@@ -69,8 +69,11 @@ function Pkmn({card}) {
           <Typography gutterBottom variant="h5" component="h2">
             {card.name}
           </Typography>
-          <Typography>
+          <Typography variant="subtitle1">
             {card.displayText}
+          </Typography>
+          <Typography gutterBottom variant="h5" component="h2" align="right">
+            #{card.id}
           </Typography>
         </CardContent>
       </Card>
