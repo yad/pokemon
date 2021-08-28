@@ -30,6 +30,9 @@ const colors = {
 const getColor = type => colors[(type)] || '#777';
 
 const useStyles = makeStyles((theme) => ({
+  grid: {
+    padding: "0!important",
+  },
   button: {
     width: '100%'
   },
@@ -40,13 +43,23 @@ const useStyles = makeStyles((theme) => ({
       display: 'flex',
       flexDirection: 'row',
       height: "140px",
+      width: "inherit",
       background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
       color: "#FFFFFF"
     }
   },
   cardMedia: {
-    "background-size": "contain",
+    backgroundSize: "contain",
     width: 151,
+    minWidth: 151,
+    animation: `$bounce 2s infinite linear`,
+  },
+  "@keyframes bounce": {
+    "0%":   { transform: "translateY(0)" },
+    "25%":  { transform: "translateY(-5px)" },
+    "50%":  { transform: "translateY(-0px)" },
+    "75%":  { transform: "translateY(5px)" },
+    "100%": { transform: "translateY(0)" },
   },
   cardContent: {
     flexGrow: 1,
@@ -57,28 +70,23 @@ function Pkmn({card}) {
   const classes = useStyles(card);
 
   return (
-    <Grid item xs={12} sm={12} md={12}>
-    <Button className={classes.button}>
-      <Card className={classes.card}>
-        <CardMedia
-          className={classes.cardMedia}
-          image={`img/${card.id.toString().padStart(3, '0')}.png`}
-          title="Image title"
-        />
-        <CardContent className={classes.cardContent}>
-          <Typography gutterBottom variant="h5" component="h2">
-            {card.name}
-          </Typography>
-          <Typography variant="subtitle1">
-            {card.displayText}
-          </Typography>
-          <Typography gutterBottom variant="h5" component="h2" align="right">
-            #{card.id}
-          </Typography>
-        </CardContent>
-      </Card>
-    </Button>
-  </Grid>
+    <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+      <Button className={classes.button}>
+        <Card className={classes.card}>
+          <CardMedia
+            className={classes.cardMedia}
+            image={`img/${card.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            <Typography gutterBottom variant="h5" component="h2">
+              {card.name}
+            </Typography>
+          </CardContent>
+        </Card>
+      </Button>
+    </Grid>
   );
 }
 
