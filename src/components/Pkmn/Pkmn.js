@@ -27,7 +27,7 @@ const colors = {
 	fairy: '#D685AD',
 };
 
-const getColor = type => colors[(type || "").toLowerCase()] || '#777';
+const getColor = type => colors[(type)] || '#777';
 
 const useStyles = makeStyles((theme) => ({
   button: {
@@ -40,7 +40,8 @@ const useStyles = makeStyles((theme) => ({
       display: 'flex',
       flexDirection: 'row',
       height: "140px",
-      background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`
+      background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
+      color: "#FFFFFF"
     }
   },
   cardMedia: {
@@ -61,15 +62,15 @@ function Pkmn({card}) {
       <Card className={classes.card}>
         <CardMedia
           className={classes.cardMedia}
-          image={`svg/${card.id}.svg`}
+          image={`img/${card.id.toString().padStart(3, '0')}.png`}
           title="Image title"
         />
         <CardContent className={classes.cardContent}>
           <Typography gutterBottom variant="h5" component="h2">
-            {card.name.french}
+            {card.name}
           </Typography>
           <Typography>
-            This is a media card. You can use this section to describe the content.
+            {card.displayText}
           </Typography>
         </CardContent>
       </Card>

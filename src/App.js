@@ -41,7 +41,7 @@ function App() {
       <main>
         <Container className={classes.cardGrid} maxWidth="md">
           <Grid container spacing={4}>
-            {cards.filter(card => card.id < 10).map((card) => (
+            {cards.map((card) => (
               <Pkmn key={card.id} card={card}></Pkmn>
             ))}
           </Grid>
