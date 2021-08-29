@@ -1,3 +1,4 @@
+import React from 'react';
 import Grid from '@material-ui/core/Grid';
 import Button from '@material-ui/core/Button';
 import Card from '@material-ui/core/Card';
@@ -66,22 +67,22 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-function Pkmn({card}) {
-  const classes = useStyles(card);
+function Pkmn({pkmn, launchPokeball}) {
+  const classes = useStyles(pkmn);
 
   return (
     <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-      <Button className={classes.button}>
+      <Button className={classes.button} onClick={() => launchPokeball()}>
         <Card className={classes.card}>
           <CardMedia
             className={classes.cardMedia}
-            image={`img/${card.id.toString().padStart(3, '0')}.png`}
+            image={`img/${pkmn.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
           <CardContent className={classes.cardContent}>
             <Typography gutterBottom variant="h5" component="h2">
-              {card.name}
+              {pkmn.name}
             </Typography>
           </CardContent>
         </Card>

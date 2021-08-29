@@ -16,8 +16,6 @@ const getPokedex = () => {
     });
 };
 
-console.log();
-
 fs.writeFile("./src/core/pokedex.json", JSON.stringify(getPokedex(), null, 4), function(err) {
     if(err) {
         return console.log(err);
