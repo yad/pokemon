@@ -68,11 +68,7 @@ const App = () => {
     setSuccessStatus(success);
     setShowPokeball(pkmn);
 
-    // const newAllCatch = {
-    //   ...allCatch,
-    //   [pkmn.uuid]: (success === "win") ? {"id": success.id} : {}
-    // };
-    allCatch[pkmn.uuid] = (success === "win") ? {"id": success.id} : {}
+    allCatch[pkmn.uuid] = (success === "win") ? {"id": pkmn.id} : {}
     setAllCatch(allCatch);
     setDisplayedPokemons(getEncounters(allCatch));
   };
