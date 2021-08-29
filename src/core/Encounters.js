@@ -10,11 +10,11 @@ const getCurrentSeed = () => {
         today.getMonth()+1,
         today.getFullYear(),
         today.getHours(),
-        Math.floor(today.getMinutes() / 1),
+        today.getMinutes(),
     ].join(""), 10);
 }
 
-const selectPokemons = (pokemons) => {
+const selectPokemons = (pokemons, allCatch) => {
     const maxDisplayPokemon = 10;
     const maxGenerationPokemon = 151;
 
@@ -27,13 +27,19 @@ const selectPokemons = (pokemons) => {
         const random = getRandom(seed);
         const id = Math.floor(random * maxGenerationPokemon) + 1;
         const pokemon = pokemons.find(pkmn => pkmn.id === id);
-        selectedPokemon.push({"uuid": (currentSeed - i), ...pokemon})
+        const uuid = seed.toString();
+        if (!Object.keys(allCatch).includes(uuid)) {
+            selectedPokemon.push({
+                uuid,
+                ...pokemon,
+                isCatch: Object.values(allCatch).some(p => p.id === pokemon.id)
+            })
+        }
     }
 
     return selectedPokemon;
 }
 
-const getEncounters = (allCatch) => selectPokemons(getPokedex()).
-    map(pkmn => ({...pkmn, isCatch: allCatch[pkmn.id]}));
+const getEncounters = (allCatch) => selectPokemons(getPokedex(), allCatch);
 
-export {getEncounters};
+export {getCurrentSeed, getEncounters};
