@@ -68,8 +68,8 @@ const App = () => {
       <main>
         <Container className={classes.cardGrid} maxWidth="md">
           <Grid className={classes.grid} container spacing={4}>
-            {pokemons.filter(pkmn => pkmn.id < 10).map((pkmn) => (
-              <Pkmn key={pkmn.id} pkmn={pkmn} launchPokeball={() => launchPokeball(pkmn)}></Pkmn>
+            {pokemons.map((pkmn) => (
+              <Pkmn key={pkmn.uuid} pkmn={pkmn} launchPokeball={() => launchPokeball(pkmn)}></Pkmn>
             ))}
           </Grid>
         </Container>
