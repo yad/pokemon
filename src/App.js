@@ -7,9 +7,9 @@ import Menu from "./components/Menu";
 import Pkmn from "./components/Pkmn";
 import Pokeball from "./components/Pokeball";
 
-import getPokedex from "./core";
+import {getEncounters, getColor} from "./core";
 
-const useStyles = makeStyles((theme) => ({
+const useStyles = makeStyles(() => ({
   cardGrid: {
     display: 'flex',
     paddingTop: 0
@@ -19,38 +19,47 @@ const useStyles = makeStyles((theme) => ({
   }
 }));
 
-const pokemons = getPokedex();
-
-function App() {
+const App = () => {
   const classes = useStyles();
 
-  const [showPokeball, setShowPokeball] = React.useState(false);
+  const [showPokeball, setShowPokeball] = React.useState(null);
   const [chance, setChance] = React.useState(0);
   const [successStatus, setSuccessStatus] = React.useState("loose");
+  const [allCatch, setAllCatch] = React.useState({});
+
+  const pokemons = getEncounters(allCatch);
 
   const renderPokeball = () => {
     if (showPokeball) {
-      setTimeout(() => setShowPokeball(false), (1.25 * chance * 1000) + 1000);
-      return <Pokeball chance={chance} successStatus={successStatus} />
+      setTimeout(() => {
+        setShowPokeball(null);
+        if (successStatus === "win") {
+          setAllCatch({...allCatch, [showPokeball.id]: true});
+        }
+      }, (1.25 * chance * 1000) + 1000);
+      return <Pokeball chance={chance} successStatus={successStatus} color1={getColor(showPokeball.type1)} color2={getColor(showPokeball.type2)} />
     }
   };
 
-  const launchPokeball = () => {
+  const launchPokeball = (pkmn) => {
     const maxTries = 3;
-    const difficulty = 2;
+    const catchRate = 80;
+    const score = Math.floor(Math.random() * 100) + 1;
+    const segment = Math.floor(catchRate / maxTries);
 
-    let score = 0;
+    let success = "loose";
+    let tries = 3;
     for (let i = 1; i <= maxTries; i++) {
-      score += (1 / (Math.pow(difficulty, i)))
+      if (score <= segment * i) {
+        success = "win";
+        tries = i;
+        break;
+      }
     }
-    score *= 100;
 
-    const success = Math.floor(Math.random() * 100) <= score ? "win" : "loose";
-
-    const tries = Math.floor(Math.random() * maxTries) + 1;
     setChance(tries);
     setSuccessStatus(success);
-    setShowPokeball(true);
+    setShowPokeball(pkmn);
   };
 
   return (
@@ -60,7 +69,7 @@ function App() {
         <Container className={classes.cardGrid} maxWidth="md">
           <Grid className={classes.grid} container spacing={4}>
             {pokemons.filter(pkmn => pkmn.id < 10).map((pkmn) => (
-              <Pkmn key={pkmn.id} pkmn={pkmn} launchPokeball={launchPokeball}></Pkmn>
+              <Pkmn key={pkmn.id} pkmn={pkmn} launchPokeball={() => launchPokeball(pkmn)}></Pkmn>
             ))}
           </Grid>
         </Container>

@@ -1,36 +1,18 @@
 import React from 'react';
 import Grid from '@material-ui/core/Grid';
+import Avatar from '@material-ui/core/Avatar';
 import Button from '@material-ui/core/Button';
 import Card from '@material-ui/core/Card';
 import CardContent from '@material-ui/core/CardContent';
+import CardHeader from '@material-ui/core/CardHeader';
 import CardMedia from '@material-ui/core/CardMedia';
 import Typography from '@material-ui/core/Typography';
 import { makeStyles } from '@material-ui/core/styles';
+import { red } from '@material-ui/core/colors';
 
-const colors = {
-	normal: '#A8A77A',
-	fire: '#EE8130',
-	water: '#6390F0',
-	electric: '#F7D02C',
-	grass: '#7AC74C',
-	ice: '#96D9D6',
-	fighting: '#C22E28',
-	poison: '#A33EA1',
-	ground: '#E2BF65',
-	flying: '#A98FF3',
-	psychic: '#F95587',
-	bug: '#A6B91A',
-	rock: '#B6A136',
-	ghost: '#735797',
-	dragon: '#6F35FC',
-	dark: '#705746',
-	steel: '#B7B7CE',
-	fairy: '#D685AD',
-};
+import {getColor} from "../../core";
 
-const getColor = type => colors[(type)] || '#777';
-
-const useStyles = makeStyles((theme) => ({
+const useStyles = makeStyles(() => ({
   grid: {
     padding: "0!important",
   },
@@ -64,16 +46,42 @@ const useStyles = makeStyles((theme) => ({
   },
   cardContent: {
     flexGrow: 1,
+    padding: "16px 0px 0px 0px"
+  },
+  cardHeader: {
+    display: "inline",
+    position: "absolute",
+    top: "0px",
+    left: "0px",
+  },
+  avatar: {
+    backgroundColor: red[500],
   },
 }));
 
-function Pkmn({pkmn, launchPokeball}) {
+const Pkmn = ({pkmn, launchPokeball}) => {
   const classes = useStyles(pkmn);
+
+  const renderHeaderCatch = (isCatch) => {
+    if (isCatch) {
+      return (
+        <CardHeader
+          className={classes.cardHeader}
+          avatar={
+            <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
+              R
+            </Avatar>
+          }
+        />
+      )
+    }
+  }
 
   return (
     <Grid item className={classes.grid} xs={12} sm={12} md={12}>
       <Button className={classes.button} onClick={() => launchPokeball()}>
         <Card className={classes.card}>
+          {renderHeaderCatch(pkmn.isCatch)}
           <CardMedia
             className={classes.cardMedia}
             image={`img/${pkmn.id.toString().padStart(3, '0')}.png`}

@@ -1,9 +1,9 @@
+import React from 'react';
 import { makeStyles } from '@material-ui/core/styles';
-
 
 const useStyles = makeStyles(() => {
   const buildPokeballClass = (chance, successStatus) => {
-    const animationLoose = successStatus === "win" ? ", $win 1s linear "+ (chance * 1.25) + "s" : ", $loose 1s linear " + (chance * 1.25) + "s";
+    const animationSuccess = `, $${successStatus} 1s linear ${chance * 1.25}s`;
     return {
       position: "relative",
       width: "400px",
@@ -13,7 +13,7 @@ const useStyles = makeStyles(() => {
       borderRadius: "100%",
       overflow: "hidden",
       boxShadow: "inset -10px 10px 0 10px #ccc",
-      animation: "$fall .25s ease-in-out, $shake 1.25s cubic-bezier(.36,.07,.19,.97) " + chance + animationLoose,
+      animation: `$fall .25s ease-in-out, $shake 1.25s cubic-bezier(.36,.07,.19,.97) ${chance}${animationSuccess}`,
       "&::before": {
           content:'""',
           position: "absolute",
@@ -34,12 +34,19 @@ const useStyles = makeStyles(() => {
 
   const chances = [1, 2, 3].reduce((acc, chance) => {
     ["win", "loose"].forEach(successStatus => {
-      acc["pokeball-" + chance + "-" + successStatus] = buildPokeballClass(chance, successStatus)
+      acc[`pokeball-${chance}-${successStatus}`] = buildPokeballClass(chance, successStatus)
     });
     return acc;
   }, {});
 
   return {
+    wrapper: ({color2, color1}) => ({
+      position: "fixed",
+      top: "0px",
+      background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
+      height: "100%",
+      width: "100%",
+    }),
     center: {
         position: "absolute",
         top: "50%",
@@ -48,57 +55,59 @@ const useStyles = makeStyles(() => {
     },
     ...chances,
     button: {
-        position: "absolute",
-        top: "calc(50% - 60px)",
-        left: "calc(50% - 60px)",
-        width: "120px",
-        height: "120px",
-        background: "#7f8c8d",
-        border: "20px solid #fff",
-        borderRadius: "100%",
-        zIndex: "10",
-        boxShadow: "0 0 0 10px black",
-        animation: "$blink .5s alternate 7",
-      },
-      "@keyframes blink": {
-        from: { background: "#eee" },
-        to: { background: "#e74c3c" },
-      },
-      "@keyframes shake": {
-        "0%": { transform: "translate(0, 0) rotate(0)" },
-        "20%": { transform: "translate(-10px, 0) rotate(-20deg)" },
-        "30%": { transform: "translate(10px, 0) rotate(20deg)" },
-        "50%": { transform: "translate(-10px, 0) rotate(-10deg)" },
-        "60%": { transform: "translate(10px, 0) rotate(10deg)" },
-        "100%": { transform: "translate(0, 0) rotate(0)" },
-      },
-      "@keyframes fall": {
-        "0%": { top: "-200px" },
-        "60%": { top: 0 },
-        "80%": { top: "-20px" },
-        "100%": { top: 0 },
-      },
-      "@keyframes loose": {
-        "0%": { top: 0 },
-        "100%": { top: "1000px" },
-      },
-      "@keyframes win": {
-        "0%": { transform: "rotate(0deg)" },
-        "50%": { transform: "rotate(360deg)" },
-        "51%": { transform: "rotate(0deg)" },
-        "100%": { transform: "rotate(360deg)" }
-      },
-    }
+      position: "absolute",
+      top: "calc(50% - 60px)",
+      left: "calc(50% - 60px)",
+      width: "120px",
+      height: "120px",
+      background: "#7f8c8d",
+      border: "20px solid #fff",
+      borderRadius: "100%",
+      zIndex: "10",
+      boxShadow: "0 0 0 10px black",
+      animation: "$blink .5s alternate 7",
+    },
+    "@keyframes blink": {
+      from: { background: "#eee" },
+      to: { background: "#e74c3c" },
+    },
+    "@keyframes shake": {
+      "0%": { transform: "translate(0, 0) rotate(0)" },
+      "20%": { transform: "translate(-10px, 0) rotate(-20deg)" },
+      "30%": { transform: "translate(10px, 0) rotate(20deg)" },
+      "50%": { transform: "translate(-10px, 0) rotate(-10deg)" },
+      "60%": { transform: "translate(10px, 0) rotate(10deg)" },
+      "100%": { transform: "translate(0, 0) rotate(0)" },
+    },
+    "@keyframes fall": {
+      "0%": { top: "-200px" },
+      "60%": { top: 0 },
+      "80%": { top: "-20px" },
+      "100%": { top: 0 },
+    },
+    "@keyframes loose": {
+      "0%": { top: 0 },
+      "100%": { top: "1000px" },
+    },
+    "@keyframes win": {
+      "0%": { transform: "rotate(0deg)" },
+      "50%": { transform: "rotate(360deg)" },
+      "51%": { transform: "rotate(0deg)" },
+      "100%": { transform: "rotate(360deg)" },
+    },
+  }
 });
 
-function Pokeball({chance, successStatus}) {
-  const classes = useStyles({chance, successStatus});
+const Pokeball = ({chance, successStatus, color1, color2}) => {
+  const classes = useStyles({chance, successStatus, color1, color2});
 
   return (
-    <div className={classes.center}>
-        <div className={classes["pokeball-" + chance + "-" + successStatus]}>
-            <div className={classes.button}></div>
-        </div>
+    <div className={classes.wrapper}>
+      <div className={classes.center}>
+          <div className={classes[`pokeball-${chance}-${successStatus}`]}>
+              <div className={classes.button}></div>
+          </div>
+      </div>
     </div>
   );
 }

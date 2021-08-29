@@ -78,7 +78,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-function Menu() {
+const Menu = () => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -111,7 +111,7 @@ function Menu() {
             <MenuIcon />
           </IconButton>
           <Typography variant="h6" noWrap>
-            Catch 'Em All !
+            Attrapez les tous !
           </Typography>
         </Toolbar>
       </AppBar>
