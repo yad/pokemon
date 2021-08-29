@@ -3,14 +3,15 @@ import seedrandom from 'seedrandom';
 
 const getRandom = (seed) => seedrandom(seed)();
 
-const getCurrentSeed = () => {
-    const today = new Date();
+const getSeed = (today, i) => {
+    const currDate = new Date(today);
+    currDate.setMinutes(currDate.getMinutes() - i);
     return Number.parseInt([
-        today.getDate(),
-        today.getMonth()+1,
-        today.getFullYear(),
-        today.getHours(),
-        today.getMinutes(),
+        currDate.getDate(),
+        currDate.getMonth()+1,
+        currDate.getFullYear(),
+        currDate.getHours(),
+        currDate.getMinutes(),
     ].join(""), 10);
 }
 
@@ -20,10 +21,10 @@ const selectPokemons = (pokemons, allCatch) => {
 
     const selectedPokemon = [];
 
-    const currentSeed = getCurrentSeed();
+    const today = new Date();
 
     for (let i = 0; i < maxDisplayPokemon; i++) {
-        const seed = currentSeed - i;
+        const seed = getSeed(today, i);
         const random = getRandom(seed);
         const id = Math.floor(random * maxGenerationPokemon) + 1;
         const pokemon = pokemons.find(pkmn => pkmn.id === id);
@@ -42,4 +43,4 @@ const selectPokemons = (pokemons, allCatch) => {
 
 const getEncounters = (allCatch) => selectPokemons(getPokedex(), allCatch);
 
-export {getCurrentSeed, getEncounters};
+export {getEncounters};
