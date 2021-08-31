@@ -30,7 +30,7 @@ const App = () => {
   const [trainerCatch, setTrainerCatch] = React.useState({});
   const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
 
-  const {catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
+  const {region, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -80,7 +80,7 @@ const App = () => {
 
   return (
     <React.Fragment>
-      <Menu catchNumber={catchNumber} maxCatch={maxCatch} />
+      <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
       <main>
         <Container className={classes.cardGrid} maxWidth="md">
           <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>

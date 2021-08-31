@@ -27,7 +27,8 @@ const getTrainerPokedex = (pokedex, trainerCatch) => {
     return {
         trainerPokedex,
         "catchNumber": trainerPokedex.filter(pokemon => pokemon.isCatch).length,
-        "maxCatch": trainerPokedex.length
+        "maxCatch": trainerPokedex.length,
+        "region": trainerPokedex[0].region
     }
 }
 

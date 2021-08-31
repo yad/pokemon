@@ -78,7 +78,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Menu = ({catchNumber, maxCatch}) => {
+const Menu = ({region, catchNumber, maxCatch}) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -111,7 +111,7 @@ const Menu = ({catchNumber, maxCatch}) => {
             <MenuIcon />
           </IconButton>
           <Typography variant="h6" noWrap>
-            Attrapez les tous ! {catchNumber}/{maxCatch}
+            {region}: {catchNumber}/{maxCatch}
           </Typography>
         </Toolbar>
       </AppBar>
