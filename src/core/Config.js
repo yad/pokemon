@@ -1,10 +1,17 @@
 const getConfig = () => {
     const devConfig = {
-        maxGenerationPokemon: 9
+        maxCatchTries: 1,
+        catchRate: 100,
+        escapeRate: 0,
+        currentPokemonGeneration: 2
     };
+
     const config = {
+        maxCatchTries: 3,
+        catchRate: 60,
+        escapeRate: 70,
         maxDisplayPokemon: 10,
-        maxGenerationPokemon: 151,
+        currentPokemonGeneration: 1,
         ...(process.env.NODE_ENV === "production" ? {} : devConfig)
     }
 

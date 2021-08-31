@@ -3,6 +3,8 @@ import seedrandom from 'seedrandom';
 
 const getRandom = (seed) => seedrandom(seed)();
 
+const cachePokemon = {};
+
 const getSeed = (today, i) => {
     const currDate = new Date(today);
     currDate.setMinutes(currDate.getMinutes() - i);
@@ -25,20 +27,25 @@ const selectPokemons = (pokemons, allCatch) => {
 
     for (let i = 0; i < maxDisplayPokemon; i++) {
         const seed = getSeed(today, i);
-        const random = getRandom(seed);
-        const rd = Math.floor(random * ratesPokemons.sum);
+        const uuid = seed.toString();
 
-        // cache rd/rate
-        let rate = null;
-        for (let j = 0; j < ratesPokemons.pokemons.length; j++) {
-            if (ratesPokemons.pokemons[j].max <= rd) {
-                break;
+        let pokemon = cachePokemon[uuid];
+        if (!pokemon) {
+            const random = getRandom(seed);
+            const rd = Math.floor(random * ratesPokemons.sum);
+
+            let rate = null;
+            for (let j = 0; j < ratesPokemons.pokemons.length; j++) {
+                if (ratesPokemons.pokemons[j].max <= rd) {
+                    break;
+                }
+                rate = ratesPokemons.pokemons[j];
             }
-            rate = ratesPokemons.pokemons[j];
+
+            pokemon = pokemons.find(pkmn => pkmn.id === rate.id);
+            cachePokemon[uuid] = pokemon;
         }
 
-        const pokemon = pokemons.find(pkmn => pkmn.id === rate.id);
-        const uuid = seed.toString();
         if (!Object.keys(allCatch).includes(uuid)) {
             selectedPokemon.push({
                 uuid,

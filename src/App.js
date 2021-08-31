@@ -6,7 +6,7 @@ import Menu from "./components/Menu";
 import PkmnList from "./components/PkmnList";
 import Pokeball from "./components/Pokeball";
 
-import {getEncounters, getColor} from "./core";
+import {getConfig, getEncounters, getColor} from "./core";
 
 const useStyles = makeStyles(() => ({
   cardGrid: {
@@ -49,14 +49,13 @@ const App = () => {
   };
 
   const launchPokeball = (pkmn) => {
-    const maxTries = 1;
-    const catchRate = 100;
+    const {maxCatchTries, catchRate, escapeRate} = getConfig();
     const score = Math.floor(Math.random() * 100) + 1;
-    const segment = Math.floor(catchRate / maxTries);
+    const segment = Math.floor(catchRate / maxCatchTries);
 
     let success = "loose";
     let tries = 3;
-    for (let i = 1; i <= maxTries; i++) {
+    for (let i = 1; i <= maxCatchTries; i++) {
       if (score <= segment * i) {
         success = "win";
         tries = i;
@@ -68,9 +67,19 @@ const App = () => {
     setSuccessStatus(success);
     setShowPokeball(pkmn);
 
-    allCatch[pkmn.uuid] = (success === "win") ? {"id": pkmn.id} : {}
-    setAllCatch(allCatch);
-    setDisplayedPokemons(getEncounters(allCatch));
+    if (success === "win") {
+      allCatch[pkmn.uuid] = {"id": pkmn.id};
+      setAllCatch(allCatch);
+      setDisplayedPokemons(getEncounters(allCatch));
+    } else {
+      const escape = Math.floor(Math.random() * 100) + 1;
+      if (escape < escapeRate) {
+        // Set escaped, revoke uuid
+        allCatch[pkmn.uuid] = {}
+        setAllCatch(allCatch);
+        setDisplayedPokemons(getEncounters(allCatch));
+      }
+    }
   };
 
   return (

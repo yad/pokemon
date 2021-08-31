@@ -16,13 +16,9 @@ const getSumRatesPokemons = arr => {
     return sumRatesPokemons;
 };
 
-let pokedex = null;
 const getPokedex = () => {
-    const {maxGenerationPokemon} = getConfig();
-    if (!pokedex) {
-        pokedex = dataPokedex.filter(pkmn => pkmn.id <= maxGenerationPokemon);
-    }
-    return pokedex;
+    const {currentPokemonGeneration} = getConfig();
+    return dataPokedex.filter(pkmn => pkmn.generation === currentPokemonGeneration);
 };
 
 export {getSumRatesPokemons, getPokedex};

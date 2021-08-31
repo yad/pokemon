@@ -1,6 +1,7 @@
 const fs = require("fs");
 const pokedex = require("../api-data/data/api/v2/pokedex/1");
 const locations = require("../api-data/data/api/v2/location-area/");
+const generations = require("../api-data/data/api/v2/generation/");
 
 const average = arr => arr.reduce((p, c) => p + c, 0) / arr.length;
 
@@ -26,6 +27,14 @@ const getPokedex = () => {
         });
     });
 
+    const gen = {};
+    generations.results.forEach((generation, index) => {
+        const details = require(`../api-data/data${generation.url}`);
+        details.pokemon_species.forEach((detail) => {
+            const genId = index + 1;
+            gen[detail.url] = genId;
+        });
+    });
 
     fs.writeFile("./src/core/chances.json", JSON.stringify(chances, null, 4), (err) => {
         if (err) {
@@ -39,6 +48,7 @@ const getPokedex = () => {
         const species = require(`../api-data/data${pokemon.pokemon_species.url}`);
         const types = details.types.map(({type}) => type.name);
         const [, chance] = Object.entries(chances).find(([url]) => url.includes(`/${pokemon.entry_number}/`)) || [];
+        const [, generation] = Object.entries(gen).find(([url]) => url.includes(`/${pokemon.entry_number}/`)) || [];
         const {name} = species.names.find(({language}) => language.name === "fr");
         let rate = 0;
         let rateType = "";
@@ -94,6 +104,7 @@ const getPokedex = () => {
             "type1": types[0],
             "type2": types[1] || types[0],
             "displayText": (species.flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text,
+            generation,
             rate,
             rateType
         };
