@@ -1,5 +1,4 @@
 import dataPokedex from "./pokedex.json"
-import { getConfig } from ".";
 
 let sumRatesPokemons = null;
 const getSumRatesPokemons = arr => {
@@ -16,9 +15,6 @@ const getSumRatesPokemons = arr => {
     return sumRatesPokemons;
 };
 
-const getPokedex = () => {
-    const {currentPokemonGeneration} = getConfig();
-    return dataPokedex.filter(pkmn => pkmn.generation === currentPokemonGeneration);
-};
+const getPokedex = (currentPokemonGeneration) => dataPokedex.filter(pokemon => pokemon.generation === currentPokemonGeneration);
 
 export {getSumRatesPokemons, getPokedex};

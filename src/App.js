@@ -3,10 +3,10 @@ import { makeStyles } from '@material-ui/core/styles';
 import Container from '@material-ui/core/Container';
 
 import Menu from "./components/Menu";
-import PkmnList from "./components/PkmnList";
+import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
 
-import {getConfig, getEncounters, getColor} from "./core";
+import {getConfig, getPokedex, getTrainerPokedex, generateEncounters} from "./core";
 
 const useStyles = makeStyles(() => ({
   cardGrid: {
@@ -18,16 +18,23 @@ const useStyles = makeStyles(() => ({
 const App = () => {
   const classes = useStyles();
 
+  const {currentPokemonGeneration, maxCatchTries, catchRate} = getConfig();
+  const pokedex = getPokedex(currentPokemonGeneration);
+  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
+
+
   const [showPokeball, setShowPokeball] = React.useState(null);
   const [chance, setChance] = React.useState(0);
   const [successStatus, setSuccessStatus] = React.useState("loose");
 
-  const [allCatch, setAllCatch] = React.useState({});
-  const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(allCatch));
+  const [trainerCatch, setTrainerCatch] = React.useState({});
+  const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
+
+  const {catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
 
   useEffect(() => {
     const interval = setInterval(() => {
-      const newDisplayedPokemons = getEncounters(allCatch);
+      const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
       if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
         setDisplayedPokemons(newDisplayedPokemons);
       }
@@ -39,17 +46,20 @@ const App = () => {
     }
   });
 
+  const updateCatch = (uuid, pokemon) => {
+    trainerCatch[uuid] = pokemon;
+    setTrainerCatch(trainerCatch);
+    setDisplayedPokemons(getEncounters(trainerCatch));
+    setShowPokeball(null);
+  };
+
   const renderPokeball = () => {
     if (showPokeball) {
-      setTimeout(() => {
-        setShowPokeball(null);
-      }, (1.25 * chance * 1000) + 1000);
-      return <Pokeball chance={chance} successStatus={successStatus} color1={getColor(showPokeball.type1)} color2={getColor(showPokeball.type2)} />
+      return <Pokeball chance={chance} successStatus={successStatus} pokemon={showPokeball} updateCatch={updateCatch} setShowPokeball={setShowPokeball} />
     }
   };
 
-  const launchPokeball = (pkmn) => {
-    const {maxCatchTries, catchRate, escapeRate} = getConfig();
+  const launchPokeball = (pokemon) => {
     const score = Math.floor(Math.random() * 100) + 1;
     const segment = Math.floor(catchRate / maxCatchTries);
 
@@ -65,29 +75,15 @@ const App = () => {
 
     setChance(tries);
     setSuccessStatus(success);
-    setShowPokeball(pkmn);
-
-    if (success === "win") {
-      allCatch[pkmn.uuid] = {"id": pkmn.id};
-      setAllCatch(allCatch);
-      setDisplayedPokemons(getEncounters(allCatch));
-    } else {
-      const escape = Math.floor(Math.random() * 100) + 1;
-      if (escape < escapeRate) {
-        // Set escaped, revoke uuid
-        allCatch[pkmn.uuid] = {}
-        setAllCatch(allCatch);
-        setDisplayedPokemons(getEncounters(allCatch));
-      }
-    }
+    setShowPokeball(pokemon);
   };
 
   return (
     <React.Fragment>
-      <Menu/>
+      <Menu catchNumber={catchNumber} maxCatch={maxCatch} />
       <main>
         <Container className={classes.cardGrid} maxWidth="md">
-          <PkmnList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PkmnList>
+          <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
         </Container>
       </main>
       {renderPokeball(showPokeball)}

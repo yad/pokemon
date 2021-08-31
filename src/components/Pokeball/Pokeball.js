@@ -1,5 +1,7 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import { makeStyles } from '@material-ui/core/styles';
+
+import {getConfig, getColor} from "../../core";
 
 const useStyles = makeStyles(() => {
   const buildPokeballClass = (chance, successStatus) => {
@@ -98,8 +100,35 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({chance, successStatus, color1, color2}) => {
+const Pokeball = ({chance, successStatus, pokemon, updateCatch, setShowPokeball}) => {
+
+  const color1 = getColor(pokemon.type1);
+  const color2 = getColor(pokemon.type2);
   const classes = useStyles({chance, successStatus, color1, color2});
+
+  const {escapeRate} = getConfig();
+
+  useEffect(() => {
+    const timeout = setTimeout(() => {
+
+      if (successStatus === "win") {
+        updateCatch(pokemon.uuid, pokemon);
+      } else {
+        const escape = Math.floor(Math.random() * 100) + 1;
+        if (escape < escapeRate) {
+          // Set escaped, revoke uuid
+          updateCatch(pokemon.uuid, {});
+        }
+      }
+
+      setShowPokeball(null);
+    }, (1.25 * chance * 1000) + 1000);
+
+    // returned function will be called on component unmount
+    return () => {
+      clearTimeout(timeout);
+    }
+  });
 
   return (
     <div className={classes.wrapper}>

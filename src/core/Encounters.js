@@ -1,9 +1,9 @@
-import { getConfig, getSumRatesPokemons, getPokedex } from ".";
+import { getConfig, getSumRatesPokemons } from ".";
 import seedrandom from 'seedrandom';
 
 const getRandom = (seed) => seedrandom(seed)();
 
-const cachePokemon = {};
+const cachePokemons = {};
 
 const getSeed = (today, i) => {
     const currDate = new Date(today);
@@ -17,9 +17,23 @@ const getSeed = (today, i) => {
     ].join(""), 10);
 }
 
-const selectPokemons = (pokemons, allCatch) => {
+const isCatch = (trainerCatch, pokemon) => Object.values(trainerCatch).some(p => p.id === pokemon.id);
+
+const getTrainerPokedex = (pokedex, trainerCatch) => {
+    const trainerPokedex = pokedex.map(pokemon => ({
+        ...pokemon,
+        isCatch: isCatch(trainerCatch, pokemon)
+    }))
+    return {
+        trainerPokedex,
+        "catchNumber": trainerPokedex.filter(pokemon => pokemon.isCatch).length,
+        "maxCatch": trainerPokedex.length
+    }
+}
+
+const generateEncounters = (pokedex, trainerCatch) => {
     const {maxDisplayPokemon} = getConfig();
-    const ratesPokemons = getSumRatesPokemons(pokemons);
+    const ratesPokemons = getSumRatesPokemons(pokedex);
 
     const selectedPokemon = [];
 
@@ -29,8 +43,8 @@ const selectPokemons = (pokemons, allCatch) => {
         const seed = getSeed(today, i);
         const uuid = seed.toString();
 
-        let pokemon = cachePokemon[uuid];
-        if (!pokemon) {
+        let cachePokemon = cachePokemons[uuid];
+        if (!cachePokemon) {
             const random = getRandom(seed);
             const rd = Math.floor(random * ratesPokemons.sum);
 
@@ -42,15 +56,15 @@ const selectPokemons = (pokemons, allCatch) => {
                 rate = ratesPokemons.pokemons[j];
             }
 
-            pokemon = pokemons.find(pkmn => pkmn.id === rate.id);
-            cachePokemon[uuid] = pokemon;
+            cachePokemon = pokedex.find(pokemon => pokemon.id === rate.id);
+            cachePokemons[uuid] = cachePokemon;
         }
 
-        if (!Object.keys(allCatch).includes(uuid)) {
+        if (!Object.keys(trainerCatch).includes(uuid)) {
             selectedPokemon.push({
                 uuid,
-                ...pokemon,
-                isCatch: Object.values(allCatch).some(p => p.id === pokemon.id)
+                ...cachePokemon,
+                isCatch: isCatch(trainerCatch, cachePokemon)
             })
         }
     }
@@ -58,6 +72,4 @@ const selectPokemons = (pokemons, allCatch) => {
     return selectedPokemon;
 }
 
-const getEncounters = (allCatch) => selectPokemons(getPokedex(), allCatch);
-
-export {getEncounters};
+export {getTrainerPokedex, generateEncounters};

@@ -59,8 +59,8 @@ const useStyles = makeStyles(() => ({
   },
 }));
 
-const Pkmn = ({pkmn, launchPokeball}) => {
-  const classes = useStyles(pkmn);
+const Pokemon = ({pokemon, launchPokeball}) => {
+  const classes = useStyles(pokemon);
 
   const renderHeaderCatch = (isCatch) => {
     if (isCatch) {
@@ -81,16 +81,16 @@ const Pkmn = ({pkmn, launchPokeball}) => {
     <Grid item className={classes.grid} xs={12} sm={12} md={12}>
       <Button className={classes.button} onClick={() => launchPokeball()}>
         <Card className={classes.card}>
-          {renderHeaderCatch(pkmn.isCatch)}
+          {renderHeaderCatch(pokemon.isCatch)}
           <CardMedia
             className={classes.cardMedia}
-            image={`img/${pkmn.id.toString().padStart(3, '0')}.png`}
+            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
           <CardContent className={classes.cardContent}>
             <Typography gutterBottom variant="h5" component="h2">
-              {pkmn.name}
+              {pokemon.name}
             </Typography>
           </CardContent>
         </Card>
@@ -99,4 +99,4 @@ const Pkmn = ({pkmn, launchPokeball}) => {
   );
 }
 
-export default Pkmn;
+export default Pokemon;

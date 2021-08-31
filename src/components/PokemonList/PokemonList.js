@@ -1,7 +1,7 @@
 import React from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Grid from '@material-ui/core/Grid';
-import Pkmn from "../Pkmn";
+import Pokemon from "../Pokemon";
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -9,16 +9,16 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const PkmnList = ({displayedPokemons, launchPokeball}) => {
+const PokemonList = ({displayedPokemons, launchPokeball}) => {
   const classes = useStyles();
 
   return (
     <Grid className={classes.grid} container spacing={4}>
-        {displayedPokemons.map((pkmn) => (
-        <Pkmn key={pkmn.uuid} pkmn={pkmn} launchPokeball={() => launchPokeball(pkmn)}></Pkmn>
+        {displayedPokemons.map((pokemon) => (
+        <Pokemon key={pokemon.uuid} pokemon={pokemon} launchPokeball={() => launchPokeball(pokemon)}></Pokemon>
         ))}
     </Grid>
   );
 }
 
-export default PkmnList;
+export default PokemonList;
