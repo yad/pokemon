@@ -4,25 +4,28 @@ import Grid from '@material-ui/core/Grid';
 import Button from '@material-ui/core/Button';
 import Card from '@material-ui/core/Card';
 import CardMedia from '@material-ui/core/CardMedia';
+import CardContent from '@material-ui/core/CardContent';
+import Typography from '@material-ui/core/Typography';
 
 const useStyles = makeStyles(() => ({
     grid: {
         marginTop: 5,
-        //     padding: "0!important",
+        padding: "0!important",
     },
     button: {
         width: '100%',
     },
     card: {
         display: 'flex',
-        flexDirection: 'row',
-        width: "inherit",
-        color: "#FFFFFF"
+        flexDirection: 'column',
+        width: "100%",
+        color: "#FFFFFF",
+        height: "90vh",
     },
     cardMedia: {
-        backgroundSize: "contain",
-        minWidth: 800,
-        minHeight: 300,
+        backgroundSize: "auto",
+        backgroundPosition: "top",
+        height: "80vh",
         animation: `$bounce 2s infinite linear`,
     },
     "@keyframes bounce": {
@@ -34,7 +37,7 @@ const useStyles = makeStyles(() => ({
     },
     cardContent: {
         flexGrow: 1,
-        padding: "16px 0px 0px 0px"
+        padding: "16px 0px 0px 0px",
     },
     cardHeader: {
         display: "inline",
@@ -44,7 +47,7 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const Chen = () => {
+const Chen = ({message}) => {
   const classes = useStyles();
 
   return (
@@ -58,11 +61,14 @@ const Chen = () => {
                         title=""
                         alt=""
                     />
-                    {/* <CardContent className={classes.cardContent}>
-                        <Typography gutterBottom variant="h5" component="h2">
-                        {pokemon.name}
+                    <CardContent className={classes.cardContent}>
+                        <Typography variant="h6" color="textPrimary" component="h3">
+                            Prof. Chen
                         </Typography>
-                    </CardContent> */}
+                        <Typography variant="body2" color="textSecondary" component="p">
+                            {message}
+                        </Typography>
+                    </CardContent>
                 </Card>
             </Button>
         </Grid>

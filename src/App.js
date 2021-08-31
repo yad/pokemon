@@ -88,11 +88,10 @@ const App = () => {
     setShowPokeball(pokemon);
   };
 
-  const displayChen = true;
-
   const render = () => {
-    if (!displayChen) {
-      return <Chen></Chen>
+    if (displayedPokemons.length === 0) {
+      const message = "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"
+      return <Chen message={message}></Chen>
     }
     return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
   }
