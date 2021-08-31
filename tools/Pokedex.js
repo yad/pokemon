@@ -26,6 +26,14 @@ const getPokedex = () => {
         });
     });
 
+
+    fs.writeFile("./src/core/chances.json", JSON.stringify(chances, null, 4), (err) => {
+        if (err) {
+            return console.log(err);
+        }
+        console.log("The file was saved!");
+    });
+
     return pokedex.pokemon_entries.map(pokemon => {
         const details = require(`../api-data/data/api/v2/pokemon/${pokemon.entry_number}`);
         const species = require(`../api-data/data${pokemon.pokemon_species.url}`);
@@ -33,31 +41,61 @@ const getPokedex = () => {
         const [, chance] = Object.entries(chances).find(([url]) => url.includes(`/${pokemon.entry_number}/`)) || [];
         const {name} = species.names.find(({language}) => language.name === "fr");
         let rate = 0;
-        if (chance && chance.walk) {
-            rate = Math.ceil(average(chance.walk));
-        } else if (chance && chance.surf) {
-            rate = Math.ceil(average(chance.surf));
-        } else if (chance && (chance["super-rod"] || chance["good-rod"] || chance["old-rod"])) {
-            rate = Math.ceil(average([
-                ...chance["super-rod"] || [],
-                ...chance["good-rod"] || [],
-                ...chance["old-rod"] || []
-            ]));
-        } else if (chance && chance["only-one"]) {
-            rate = 1;
-        } else if (chance && chance.gift) {
-            rate = 3;
+        let rateType = "";
+        if (chance) {
+            if (chance.walk) {
+                rate = Math.ceil(average(chance.walk)) * 10;
+                rateType = "walk";
+            } else if (chance.surf) {
+                rate = Math.ceil(average(chance.surf)) * 10;
+                rateType = "surf";
+            } else if (chance["old-rod"]) {
+                rate = Math.ceil(average(chance["old-rod"])) * 10;
+                rateType = "old-rod";
+            } else if (chance["good-rod"]) {
+                rate = Math.ceil(average(chance["good-rod"])) * 10;
+                rateType = "good-rod";
+            } else if (chance["super-rod"]) {
+                rate = Math.ceil(average(chance["super-rod"])) * 10;
+                rateType = "super-rod";
+            } else if (chance["only-one"]) {
+                // Mew-Mewtwo
+                rate = 1;
+                rateType = "only-one";
+            } else if (chance["grass-spots"]) {
+                // Tyranocif-Mélodelfe
+                rate = 2;
+                rateType = "grass-spots";
+            } else if (chance["super-rod-spots"]) {
+                // Dracolosse-Hyporoi
+                rate = 2;
+                rateType = "super-rod-spots";
+            } else if (chance.gift) {
+                // Builbizarre-Tygnon
+                rate = 10;
+                rateType = "gift";
+            } else if (chance.pokeflute) {
+                rate = 10;
+                rateType = "pokeflute";
+            } else {
+                rate = 7;
+                rateType = Object.keys(chance).join("-");
+                console.log(`Not impl ${pokemon.entry_number} ${name} ${rateType}`);
+            }
         } else {
-            rate = 1;
-            console.log(`Not found ${name}`);
+            rate = 7;
+            rateType = "unk";
+            // console.log(`Not found ${pokemon.entry_number} ${name}`);
         }
+
         return {
             "id": pokemon.entry_number,
             name,
             "type1": types[0],
             "type2": types[1] || types[0],
             "displayText": (species.flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text,
-            rate
+            rate,
+            rateType
         };
     });
 };
