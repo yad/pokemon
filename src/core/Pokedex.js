@@ -1,6 +1,5 @@
 import dataPokedex from "./pokedex.json"
-
-const maxGenerationPokemon = 151;
+import { getConfig } from ".";
 
 let sumRatesPokemons = null;
 const getSumRatesPokemons = arr => {
@@ -19,6 +18,7 @@ const getSumRatesPokemons = arr => {
 
 let pokedex = null;
 const getPokedex = () => {
+    const {maxGenerationPokemon} = getConfig();
     if (!pokedex) {
         pokedex = dataPokedex.filter(pkmn => pkmn.id <= maxGenerationPokemon);
     }

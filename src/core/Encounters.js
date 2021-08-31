@@ -1,4 +1,4 @@
-import { getSumRatesPokemons, getPokedex } from ".";
+import { getConfig, getSumRatesPokemons, getPokedex } from ".";
 import seedrandom from 'seedrandom';
 
 const getRandom = (seed) => seedrandom(seed)();
@@ -16,7 +16,7 @@ const getSeed = (today, i) => {
 }
 
 const selectPokemons = (pokemons, allCatch) => {
-    const maxDisplayPokemon = 10;
+    const {maxDisplayPokemon} = getConfig();
     const ratesPokemons = getSumRatesPokemons(pokemons);
 
     const selectedPokemon = [];
