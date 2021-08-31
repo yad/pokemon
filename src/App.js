@@ -6,6 +6,7 @@ import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
 import Chen from "./components/Chen";
+import PokemonDetails from './components/PokemonDetails';
 
 import {getConfig, getPokedex, getTrainerPokedex, generateEncounters} from "./core";
 
@@ -36,6 +37,7 @@ const App = () => {
   const [showPokeball, setShowPokeball] = React.useState(null);
   const [chance, setChance] = React.useState(0);
   const [successStatus, setSuccessStatus] = React.useState("loose");
+  const [showPokemonDetails, setShowPokemonDetails] = React.useState(null);
 
   const [trainerCatch, setTrainerCatch] = React.useState({});
   const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
@@ -61,6 +63,9 @@ const App = () => {
     setTrainerCatch(trainerCatch);
     setDisplayedPokemons(getEncounters(trainerCatch));
     setShowPokeball(null);
+    if (pokemon.id) {
+      setShowPokemonDetails(pokemon);
+    }
   };
 
   const renderPokeball = () => {
@@ -88,11 +93,18 @@ const App = () => {
     setShowPokeball(pokemon);
   };
 
+  const closePokemonDetails = () => setShowPokemonDetails(null);
+
   const render = () => {
+    if (showPokemonDetails) {
+      return <PokemonDetails pokemon={showPokemonDetails} close={closePokemonDetails}></PokemonDetails>
+    }
+
     if (displayedPokemons.length === 0) {
       const message = "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"
       return <Chen message={message}></Chen>
     }
+
     return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
   }
 
