@@ -5,10 +5,20 @@ import Container from '@material-ui/core/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
+import Chen from "./components/Chen";
 
 import {getConfig, getPokedex, getTrainerPokedex, generateEncounters} from "./core";
 
 const useStyles = makeStyles(() => ({
+  wrapper: {
+    backgroundImage: "url('img/placeholder.jpg')",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    backgroundAttachment: "fixed",
+    backgroundSize: "cover",
+    height: "100%",
+    minHeight: "100vh"
+  },
   cardGrid: {
     display: 'flex',
     paddingTop: 0
@@ -78,23 +88,25 @@ const App = () => {
     setShowPokeball(pokemon);
   };
 
+  const displayChen = true;
+
+  const render = () => {
+    if (!displayChen) {
+      return <Chen></Chen>
+    }
+    return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
+  }
+
   return (
     <React.Fragment>
-      <div
-          style={{
-            backgroundImage: "url('img/placeholder.jpg')",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-            backgroundAttachment: "fixed",
-            backgroundSize: "100% auto"
-          }}>
-      <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
-      <main>
-        <Container className={classes.cardGrid} maxWidth="md">
-          <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
-        </Container>
-      </main>
-      {renderPokeball(showPokeball)}
+      <div className={classes.wrapper}>
+        <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
+        <main>
+          <Container className={classes.cardGrid} maxWidth="md">
+            {render()}
+          </Container>
+        </main>
+        {renderPokeball(showPokeball)}
       </div>
     </React.Fragment>
   );

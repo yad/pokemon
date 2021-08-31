@@ -3,6 +3,7 @@ const getConfig = () => {
         maxCatchTries: 1,
         catchRate: 100,
         escapeRate: 0,
+        maxDisplayPokemon: 100,
         currentPokemonGeneration: 2
     };
 
