@@ -80,6 +80,14 @@ const App = () => {
 
   return (
     <React.Fragment>
+      <div
+          style={{
+            backgroundImage: "url('img/placeholder.jpg')",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+            backgroundAttachment: "fixed",
+            backgroundSize: "100% auto"
+          }}>
       <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
       <main>
         <Container className={classes.cardGrid} maxWidth="md">
@@ -87,6 +95,7 @@ const App = () => {
         </Container>
       </main>
       {renderPokeball(showPokeball)}
+      </div>
     </React.Fragment>
   );
 }
