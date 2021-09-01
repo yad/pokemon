@@ -38,9 +38,6 @@ const App = () => {
   const pokedex = getPokedex(currentPokemonGeneration);
   const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
 
-  const [chance, setChance] = React.useState(0);
-  const [successStatus, setSuccessStatus] = React.useState("loose");
-
   const [route, setRoute] = React.useState(routes.default);
 
   const [trainerCatch, setTrainerCatch] = React.useState({});
@@ -86,19 +83,17 @@ const App = () => {
     const score = Math.floor(Math.random() * 100) + 1;
     const segment = Math.floor(catchRate / maxCatchTries);
 
-    let success = "loose";
-    let tries = 3;
+    let successStatus = "loose";
+    let chance = 3;
     for (let i = 1; i <= maxCatchTries; i++) {
       if (score <= segment * i) {
-        success = "win";
-        tries = i;
+        successStatus = "win";
+        chance = i;
         break;
       }
     }
 
-    setChance(tries);
-    setSuccessStatus(success);
-    setRoute({"page": "pokeball", pokemon});
+    setRoute({"page": "pokeball", pokemon, successStatus, chance});
   };
 
   const withContainer = (component) => (
@@ -119,7 +114,7 @@ const App = () => {
       }
       case "pokeball": {
         const closePokeball = () => updateDisplayedPokemons(displayedPokemons);
-        return <Pokeball chance={chance} successStatus={successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={closePokeball} />;
+        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={closePokeball} />;
       }
       default: {
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>)
