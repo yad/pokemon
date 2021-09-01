@@ -15,6 +15,6 @@ const getSumRatesPokemons = arr => {
     return sumRatesPokemons;
 };
 
-const getPokedex = (currentPokemonGeneration) => dataPokedex.filter(pokemon => pokemon.generation === currentPokemonGeneration);
+const getPokedex = (region) => dataPokedex.filter(pokemon => pokemon.region === region);
 
 export {getSumRatesPokemons, getPokedex};
