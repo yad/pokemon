@@ -38,10 +38,9 @@ const App = () => {
   const pokedex = getPokedex(currentPokemonGeneration);
   const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
 
-
-  const [showPokeball, setShowPokeball] = React.useState(null);
   const [chance, setChance] = React.useState(0);
   const [successStatus, setSuccessStatus] = React.useState("loose");
+
   const [route, setRoute] = React.useState(routes.default);
 
   const [trainerCatch, setTrainerCatch] = React.useState({});
@@ -60,9 +59,11 @@ const App = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
-      if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
-        updateDisplayedPokemons(newDisplayedPokemons);
+      if (route === routes.default) {
+        const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
+        if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
+          updateDisplayedPokemons(newDisplayedPokemons);
+        }
       }
     }, 500);
 
@@ -76,15 +77,8 @@ const App = () => {
     trainerCatch[uuid] = pokemon;
     setTrainerCatch(trainerCatch);
     updateDisplayedPokemons(getEncounters(trainerCatch));
-    setShowPokeball(null);
     if (pokemon.id) {
       setRoute({"page": "pokemonDetails", pokemon});
-    }
-  };
-
-  const renderPokeball = () => {
-    if (showPokeball) {
-      return <Pokeball chance={chance} successStatus={successStatus} pokemon={showPokeball} updateCatch={updateCatch} setShowPokeball={setShowPokeball} />
     }
   };
 
@@ -104,21 +98,31 @@ const App = () => {
 
     setChance(tries);
     setSuccessStatus(success);
-    setShowPokeball(pokemon);
+    setRoute({"page": "pokeball", pokemon});
   };
+
+  const withContainer = (component) => (
+    <Container className={classes.cardGrid} maxWidth="md">
+      {component}
+    </Container>
+  );
 
   const render = () => {
     console.log(route.page)
     switch (route.page) {
       case "pokemonDetails": {
         const closePokemonDetails = () => updateDisplayedPokemons(displayedPokemons);
-        return <PokemonDetails pokemon={route.pokemon} close={closePokemonDetails}></PokemonDetails>
+        return withContainer(<PokemonDetails pokemon={route.pokemon} onClose={closePokemonDetails}></PokemonDetails>);
       }
       case "chen": {
-        return <Chen message={route.message}></Chen>
+        return withContainer(<Chen message={route.message}></Chen>)
+      }
+      case "pokeball": {
+        const closePokeball = () => updateDisplayedPokemons(displayedPokemons);
+        return <Pokeball chance={chance} successStatus={successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={closePokeball} />;
       }
       default: {
-        return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>)
       }
     }
   }
@@ -128,11 +132,8 @@ const App = () => {
       <div className={classes.wrapper}>
         <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
         <main>
-          <Container className={classes.cardGrid} maxWidth="md">
-            {render()}
-          </Container>
+          {render()}
         </main>
-        {renderPokeball(showPokeball)}
       </div>
     </React.Fragment>
   );

@@ -100,7 +100,7 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({chance, successStatus, pokemon, updateCatch, setShowPokeball}) => {
+const Pokeball = ({chance, successStatus, pokemon, updateCatch, onClose}) => {
 
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
@@ -118,10 +118,11 @@ const Pokeball = ({chance, successStatus, pokemon, updateCatch, setShowPokeball}
         if (escape < escapeRate) {
           // Set escaped, revoke uuid
           updateCatch(pokemon.uuid, {});
+        } else {
+          onClose();
         }
       }
 
-      setShowPokeball(null);
     }, (1.25 * chance * 1000) + 1000);
 
     // returned function will be called on component unmount
