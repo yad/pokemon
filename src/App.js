@@ -26,6 +26,11 @@ const useStyles = makeStyles(() => ({
   },
 }));
 
+const routes = {
+  "default": {"page": "encounters"},
+  "noMorePokemons": {"page": "chen", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
+}
+
 const App = () => {
   const classes = useStyles();
 
@@ -37,18 +42,27 @@ const App = () => {
   const [showPokeball, setShowPokeball] = React.useState(null);
   const [chance, setChance] = React.useState(0);
   const [successStatus, setSuccessStatus] = React.useState("loose");
-  const [showPokemonDetails, setShowPokemonDetails] = React.useState(null);
+  const [route, setRoute] = React.useState(routes.default);
 
   const [trainerCatch, setTrainerCatch] = React.useState({});
   const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
 
   const {region, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
 
+  const updateDisplayedPokemons = (pokemons) => {
+    setDisplayedPokemons(pokemons);
+    if (pokemons.length === 0) {
+      setRoute(routes.noMorePokemons);
+    } else {
+      setRoute(routes.default);
+    }
+  };
+
   useEffect(() => {
     const interval = setInterval(() => {
       const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
       if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
-        setDisplayedPokemons(newDisplayedPokemons);
+        updateDisplayedPokemons(newDisplayedPokemons);
       }
     }, 500);
 
@@ -61,10 +75,10 @@ const App = () => {
   const updateCatch = (uuid, pokemon) => {
     trainerCatch[uuid] = pokemon;
     setTrainerCatch(trainerCatch);
-    setDisplayedPokemons(getEncounters(trainerCatch));
+    updateDisplayedPokemons(getEncounters(trainerCatch));
     setShowPokeball(null);
     if (pokemon.id) {
-      setShowPokemonDetails(pokemon);
+      setRoute({"page": "pokemonDetails", pokemon});
     }
   };
 
@@ -93,19 +107,20 @@ const App = () => {
     setShowPokeball(pokemon);
   };
 
-  const closePokemonDetails = () => setShowPokemonDetails(null);
-
   const render = () => {
-    if (showPokemonDetails) {
-      return <PokemonDetails pokemon={showPokemonDetails} close={closePokemonDetails}></PokemonDetails>
+    console.log(route.page)
+    switch (route.page) {
+      case "pokemonDetails": {
+        const closePokemonDetails = () => updateDisplayedPokemons(displayedPokemons);
+        return <PokemonDetails pokemon={route.pokemon} close={closePokemonDetails}></PokemonDetails>
+      }
+      case "chen": {
+        return <Chen message={route.message}></Chen>
+      }
+      default: {
+        return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
+      }
     }
-
-    if (displayedPokemons.length === 0) {
-      const message = "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"
-      return <Chen message={message}></Chen>
-    }
-
-    return <PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>
   }
 
   return (

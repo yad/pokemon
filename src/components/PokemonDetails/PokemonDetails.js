@@ -51,6 +51,9 @@ const useStyles = makeStyles(() => ({
         top: "0px",
         left: "0px",
     },
+    typographyBody: {
+        margin: "35px"
+    }
 }));
 
 const PokemonDetails = ({pokemon, close}) => {
@@ -71,7 +74,7 @@ const PokemonDetails = ({pokemon, close}) => {
                         <Typography variant="h4" component="h2">
                             {pokemon.name}
                         </Typography>
-                        <Typography variant="body1" component="h3">
+                        <Typography variant="body1" component="h3" className={classes.typographyBody}>
                             {pokemon.displayText}
                         </Typography>
                     </CardContent>
