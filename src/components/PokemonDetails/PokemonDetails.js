@@ -56,13 +56,13 @@ const useStyles = makeStyles(() => ({
     }
 }));
 
-const PokemonDetails = ({pokemon, onClose}) => {
+const PokemonDetails = ({pokemon, action}) => {
   const classes = useStyles(pokemon);
 
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button className={classes.button} onClick={onClose}>
+            <Button className={classes.button} onClick={action}>
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}

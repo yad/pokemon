@@ -28,6 +28,7 @@ const useStyles = makeStyles(() => ({
 
 const routes = {
   "default": {"page": "encounters"},
+  "pokedex": {"page": "pokedex"},
   "noMorePokemons": {"page": "chen", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 }
 
@@ -43,7 +44,7 @@ const App = () => {
   const [trainerCatch, setTrainerCatch] = React.useState({});
   const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
 
-  const {region, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
+  const {trainerPokedex, region, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
 
   const updateDisplayedPokemons = (pokemons) => {
     setDisplayedPokemons(pokemons);
@@ -56,7 +57,7 @@ const App = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      if (route === routes.default) {
+      if (route === routes.default || route === routes.noMorePokemons) {
         const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
         if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
           updateDisplayedPokemons(newDisplayedPokemons);
@@ -73,9 +74,10 @@ const App = () => {
   const updateCatch = (uuid, pokemon) => {
     trainerCatch[uuid] = pokemon;
     setTrainerCatch(trainerCatch);
-    updateDisplayedPokemons(getEncounters(trainerCatch));
+    const update = () => updateDisplayedPokemons(getEncounters(trainerCatch));
+    update();
     if (pokemon.id) {
-      setRoute({"page": "pokemonDetails", pokemon});
+      setRoute({"page": "pokemonDetails", pokemon, "action": update});
     }
   };
 
@@ -103,11 +105,9 @@ const App = () => {
   );
 
   const render = () => {
-    console.log(route.page)
     switch (route.page) {
       case "pokemonDetails": {
-        const closePokemonDetails = () => updateDisplayedPokemons(displayedPokemons);
-        return withContainer(<PokemonDetails pokemon={route.pokemon} onClose={closePokemonDetails}></PokemonDetails>);
+        return withContainer(<PokemonDetails pokemon={route.pokemon} action={route.action}></PokemonDetails>);
       }
       case "chen": {
         return withContainer(<Chen message={route.message}></Chen>)
@@ -116,16 +116,27 @@ const App = () => {
         const closePokeball = () => updateDisplayedPokemons(displayedPokemons);
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={closePokeball} />;
       }
+      case "pokedex": {
+        const config = {key: "id", size: "xs", displayId: true};
+        const showPokemonDetails = (pokemon) => setRoute({"page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex)});
+        return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
+      }
       default: {
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} launchPokeball={launchPokeball}></PokemonList>)
+        const config = {key: "uuid", size: "md"};
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
       }
     }
   }
 
+  const menu = [
+    { label: "Pokedex", action: () => setRoute(routes.pokedex) },
+    { label: "Aventure", action: () => updateDisplayedPokemons(displayedPokemons) }
+  ];
+
   return (
     <React.Fragment>
       <div className={classes.wrapper}>
-        <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} />
+        <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />
         <main>
           {render()}
         </main>

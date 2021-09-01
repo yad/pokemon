@@ -78,7 +78,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Menu = ({region, catchNumber, maxCatch}) => {
+const Menu = ({region, catchNumber, maxCatch, menu}) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -131,11 +131,14 @@ const Menu = ({region, catchNumber, maxCatch}) => {
         </div>
         <Divider />
         <List>
-          {['Pokedex', 'PC de Léo', 'Options'].map((text, index) => (
-            <div key={text}>
-                <ListItem button>
+          {menu.map(({label, action}, index) => (
+            <div key={label}>
+                <ListItem button onClick={() => {
+                    handleDrawerClose();
+                    action();
+                }}>
                     <ListItemIcon>{index % 2 === 0 ? <InboxIcon /> : <MailIcon />}</ListItemIcon>
-                    <ListItemText primary={text} />
+                    <ListItemText primary={label} />
                 </ListItem>
                 <Divider />
             </div>

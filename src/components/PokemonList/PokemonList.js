@@ -9,14 +9,14 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const PokemonList = ({displayedPokemons, launchPokeball}) => {
+const PokemonList = ({displayedPokemons, action, config}) => {
   const classes = useStyles();
 
   return (
     <Grid className={classes.grid} container spacing={4}>
-        {displayedPokemons.map((pokemon) => (
-        <Pokemon key={pokemon.uuid} pokemon={pokemon} launchPokeball={() => launchPokeball(pokemon)}></Pokemon>
-        ))}
+      {displayedPokemons.map((pokemon) => (
+        <Pokemon key={pokemon[config.key]} pokemon={pokemon} action={() => action(pokemon)} config={config}></Pokemon>
+      ))}
     </Grid>
   );
 }

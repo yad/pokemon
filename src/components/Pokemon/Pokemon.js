@@ -19,22 +19,28 @@ const useStyles = makeStyles(() => ({
   button: {
     width: '100%'
   },
-  card: props => {
+  card: (props) => {
     const color1 = getColor(props.type1);
     const color2 = getColor(props.type2);
     return {
       display: 'flex',
       flexDirection: 'row',
-      height: "140px",
+      height: props.size === "xs" ? "70px" : "140px",
       width: "inherit",
       background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
       color: "#FFFFFF"
     }
   },
-  cardMedia: {
+  "cardMedia-md": {
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
+    animation: `$bounce 2s infinite linear`,
+  },
+  "cardMedia-xs": {
+    backgroundSize: "contain",
+    width: 64,
+    minWidth: 64,
     animation: `$bounce 2s infinite linear`,
   },
   "@keyframes bounce": {
@@ -59,8 +65,11 @@ const useStyles = makeStyles(() => ({
   },
 }));
 
-const Pokemon = ({pokemon, launchPokeball}) => {
-  const classes = useStyles(pokemon);
+const Pokemon = ({pokemon, action, config}) => {
+  const classes = useStyles({
+    ...pokemon,
+    ...config
+  });
 
   const renderHeaderCatch = (isCatch) => {
     if (isCatch) {
@@ -77,21 +86,35 @@ const Pokemon = ({pokemon, launchPokeball}) => {
     }
   }
 
+  const renderName = ({id, name}, displayId) => {
+    if (displayId) {
+      return (
+        <Typography gutterBottom variant="h5" component="h2">
+          #{id} {name}
+        </Typography>
+      );
+    }
+
+    return (
+      <Typography gutterBottom variant="h5" component="h2">
+        {name}
+      </Typography>
+    );
+  };
+
   return (
     <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-      <Button className={classes.button} onClick={() => launchPokeball()}>
+      <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.card}>
           {renderHeaderCatch(pokemon.isCatch)}
           <CardMedia
-            className={classes.cardMedia}
+            className={classes[`cardMedia-${config.size}`]}
             image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
           <CardContent className={classes.cardContent}>
-            <Typography gutterBottom variant="h5" component="h2">
-              {pokemon.name}
-            </Typography>
+            {renderName(pokemon, config.displayId)}
           </CardContent>
         </Card>
       </Button>
