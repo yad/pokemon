@@ -48,9 +48,13 @@ const App = () => {
   const [route, setRoute] = React.useState(routes.default);
 
   const [trainerCatch, setTrainerCatch] = React.useState({});
-  const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch));
+  if (!trainerCatch[region]) {
+    trainerCatch[region] = {}
+  }
 
-  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch);
+  const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch[region]));
+
+  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch[region]);
 
   const updateDisplayedPokemons = (pokemons) => {
     setDisplayedPokemons(pokemons);
@@ -66,7 +70,7 @@ const App = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       if (route === routes.default || route === routes.noMorePokemons) {
-        const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch);
+        const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch[region]);
         if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
           updateDisplayedPokemons(newDisplayedPokemons);
         }
@@ -80,9 +84,9 @@ const App = () => {
   });
 
   const updateCatch = (uuid, pokemon) => {
-    trainerCatch[uuid] = pokemon;
+    trainerCatch[region][uuid] = pokemon;
     setTrainerCatch(trainerCatch);
-    const update = () => updateDisplayedPokemons(getEncounters(trainerCatch));
+    const update = () => updateDisplayedPokemons(getEncounters(trainerCatch[region]));
     update();
     if (pokemon.id) {
       setRoute({"page": "pokemonDetails", pokemon, "action": update});
