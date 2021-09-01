@@ -13,31 +13,43 @@ import { red } from '@material-ui/core/colors';
 import {getColor} from "../../core";
 
 const useStyles = makeStyles(() => ({
-  grid: {
+  "grid": {
     padding: "0!important",
   },
-  button: {
+  "button": {
     width: '100%'
   },
-  card: (props) => {
+  "cardAventure": (props) => {
     const color1 = getColor(props.type1);
     const color2 = getColor(props.type2);
     return {
       display: 'flex',
       flexDirection: 'row',
-      height: props.size === "xs" ? "70px" : "140px",
+      height: "140px",
       width: "inherit",
       background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
       color: "#FFFFFF"
     }
   },
-  "cardMedia-md": {
+  "cardPokedex": (props) => {
+    const color1 = getColor(props.type1);
+    const color2 = getColor(props.type2);
+    return {
+      display: 'flex',
+      flexDirection: 'row',
+      height: "70px",
+      width: "inherit",
+      background: props.status === "unk" ? "grey" : `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
+      color: "#FFFFFF"
+    }
+  },
+  "cardMediaAventure": {
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
     animation: `$bounce 2s infinite linear`,
   },
-  "cardMedia-xs": {
+  "cardMediaPokedex": {
     backgroundSize: "contain",
     width: 64,
     minWidth: 64,
@@ -50,18 +62,19 @@ const useStyles = makeStyles(() => ({
     "75%":  { transform: "translateY(5px)" },
     "100%": { transform: "translateY(0)" },
   },
-  cardContent: {
+  "cardContent": {
     flexGrow: 1,
     padding: "16px 0px 0px 0px"
   },
-  cardHeader: {
+  "cardHeader": {
     display: "inline",
     position: "absolute",
     top: "0px",
-    left: "0px",
+    right: "0px",
   },
-  avatar: {
+  "avatar": {
     backgroundColor: red[500],
+    marginRight: "-16px",
   },
 }));
 
@@ -71,23 +84,10 @@ const Pokemon = ({pokemon, action, config}) => {
     ...config
   });
 
-  const renderHeaderCatch = (isCatch) => {
-    if (isCatch) {
-      return (
-        <CardHeader
-          className={classes.cardHeader}
-          avatar={
-            <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
-              R
-            </Avatar>
-          }
-        />
-      )
-    }
-  }
+  const renderName = ({id, name}) => {
+    const {displayMode} = config;
 
-  const renderName = ({id, name}, displayId) => {
-    if (displayId) {
+    if (displayMode === "pokedex") {
       return (
         <Typography gutterBottom variant="h5" component="h2">
           #{id} {name}
@@ -102,22 +102,124 @@ const Pokemon = ({pokemon, action, config}) => {
     );
   };
 
-  return (
-    <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+  const renderPokemon = () => {
+    const {displayMode} = config;
+    const {status} = pokemon;
+
+    const pokedexCatch = () => (
       <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.card}>
-          {renderHeaderCatch(pokemon.isCatch)}
+        <Card className={classes.cardPokedex}>
+          <CardHeader
+            className={classes.cardHeader}
+            avatar={
+              <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
+                R
+              </Avatar>
+            }
+          />
           <CardMedia
-            className={classes[`cardMedia-${config.size}`]}
+            className={classes.cardMediaPokedex}
             image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
           <CardContent className={classes.cardContent}>
-            {renderName(pokemon, config.displayId)}
+            {renderName(pokemon)}
           </CardContent>
         </Card>
       </Button>
+    );
+
+    const pokedexView = () => (
+      <Button className={classes.button}>
+        <Card className={classes.cardPokedex}>
+          <CardMedia
+            className={classes.cardMediaPokedex}
+            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            {renderName(pokemon)}
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
+    const pokedexUnk = () => (
+      <Button className={classes.button}>
+        <Card className={classes.cardPokedex}>
+          {/* <CardMedia
+            className={classes.cardMediaPokedex}
+            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          /> */}
+          <CardContent className={classes.cardContent}>
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
+    const aventureCatch = () => (
+      <Button className={classes.button} onClick={() => action()}>
+        <Card className={classes.cardAventure}>
+          <CardHeader
+            className={classes.cardHeader}
+            avatar={
+              <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
+                R
+              </Avatar>
+            }
+          />
+          <CardMedia
+            className={classes.cardMediaAventure}
+            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            {renderName(pokemon)}
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
+    const aventureViewUnk = () => (
+      <Button className={classes.button} onClick={() => action()}>
+        <Card className={classes.cardAventure}>
+          <CardMedia
+            className={classes.cardMediaAventure}
+            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            {renderName(pokemon)}
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
+    const render = {
+      "pokedex": {
+        "catch": pokedexCatch,
+        "view": pokedexView,
+        "unk": pokedexUnk,
+      },
+      "aventure": {
+        "catch": aventureCatch,
+        "view": aventureViewUnk,
+        "unk": aventureViewUnk,
+      }
+    }
+
+    return render[displayMode][status];
+  };
+
+  return (
+    <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+      {renderPokemon()()}
     </Grid>
   );
 }

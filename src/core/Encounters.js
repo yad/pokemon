@@ -17,16 +17,28 @@ const getSeed = (today, i) => {
     ].join(""), 10);
 }
 
-const isCatch = (trainerCatch, pokemon) => Object.values(trainerCatch).some(p => p.id === pokemon.id);
+const getStatus = (trainerCatch, pokemon) => {
+    const isCatch = Object.values(trainerCatch).some(p => p.id === pokemon.id);
+    if (isCatch) {
+        return "catch";
+    }
+
+    const isView = Object.values(cachePokemons).some(p => p.id === pokemon.id);
+    if (isView) {
+        return "view"
+    }
+
+    return "unk";
+}
 
 const getTrainerPokedex = (pokedex, trainerCatch) => {
     const trainerPokedex = pokedex.map(pokemon => ({
         ...pokemon,
-        isCatch: isCatch(trainerCatch, pokemon)
+        "status": getStatus(trainerCatch, pokemon)
     }))
     return {
         trainerPokedex,
-        "catchNumber": trainerPokedex.filter(pokemon => pokemon.isCatch).length,
+        "catchNumber": trainerPokedex.filter(pokemon => pokemon.status === "catch").length,
         "maxCatch": trainerPokedex.length,
         "region": trainerPokedex[0].region
     }
@@ -65,7 +77,7 @@ const generateEncounters = (pokedex, trainerCatch) => {
             selectedPokemon.push({
                 uuid,
                 ...cachePokemon,
-                isCatch: isCatch(trainerCatch, cachePokemon)
+                "status": getStatus(trainerCatch, cachePokemon)
             })
         }
     }

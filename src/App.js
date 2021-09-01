@@ -117,12 +117,12 @@ const App = () => {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={closePokeball} />;
       }
       case "pokedex": {
-        const config = {key: "id", size: "xs", displayId: true};
+        const config = {key: "id", displayMode: "pokedex"};
         const showPokemonDetails = (pokemon) => setRoute({"page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex)});
         return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
       }
       default: {
-        const config = {key: "uuid", size: "md"};
+        const config = {key: "uuid", displayMode: "aventure"};
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
       }
     }
