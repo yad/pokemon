@@ -1,6 +1,20 @@
 import {getConfig} from './Config.js';
-import {getSumRatesPokemons, getPokedex} from './Pokedex.js';
 import {getTrainerPokedex, generateEncounters} from './Encounters.js';
+import {getSumRatesPokemons, getPokedex} from './Pokedex.js';
 import {getRegions, getTrainerRegions} from './Regions.js';
+import {getProfiles, getSave, saveTrainerCaught} from './Saves.js';
 import {getColor} from './Types.js';
-export { getConfig, getSumRatesPokemons, getPokedex, getTrainerPokedex, generateEncounters, getRegions, getTrainerRegions, getColor };
+
+export {
+    getConfig,
+    getTrainerPokedex,
+    generateEncounters,
+    getSumRatesPokemons,
+    getPokedex,
+    getRegions,
+    getTrainerRegions,
+    getProfiles,
+    getSave,
+    saveTrainerCaught,
+    getColor
+};

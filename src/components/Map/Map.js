@@ -50,7 +50,7 @@ const Map = ({regions, action}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/${region}.png`}
+                        image={`img/maps/${region}.png`}
                         title=""
                         alt=""
                     />

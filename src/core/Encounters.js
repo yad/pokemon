@@ -4,6 +4,7 @@ import seedrandom from 'seedrandom';
 const getRandom = (seed) => seedrandom(seed)();
 
 const cachePokemons = {};
+const getCacheForRegion = (region) => cachePokemons[region] || {};
 
 const getSeed = (today, i) => {
     const currDate = new Date(today);
@@ -17,15 +18,15 @@ const getSeed = (today, i) => {
     ].join(""), 10);
 }
 
-const getStatus = (trainerCatch, pokemon) => {
+const getStatus = (trainerCaught, pokemon) => {
     const {region} = pokemon;
 
-    const isCatch = Object.values(trainerCatch).some(p => p.id === pokemon.id);
+    const isCatch = Object.values(trainerCaught).some(p => p.id === pokemon.id);
     if (isCatch) {
         return "catch";
     }
 
-    const isView = Object.values(cachePokemons[region]).some(p => p.id === pokemon.id);
+    const isView = Object.values(getCacheForRegion(region)).some(p => p.id === pokemon.id);
     if (isView) {
         return "view"
     }
@@ -33,26 +34,35 @@ const getStatus = (trainerCatch, pokemon) => {
     return "unk";
 }
 
-const getTrainerPokedex = (pokedex, trainerCatch) => {
+const getTrainerPokedex = (pokedex, trainerCaught) => {
+    if (pokedex.length === 0) {
+        return {
+            "trainerPokedex": [],
+            "catchNumber": "",
+            "maxCatch": ""
+        }
+    }
+
     const trainerPokedex = pokedex.map(pokemon => ({
         ...pokemon,
-        "status": getStatus(trainerCatch, pokemon)
-    }))
+        "status": getStatus(trainerCaught, pokemon)
+    }));
+
     return {
         trainerPokedex,
         "catchNumber": trainerPokedex.filter(pokemon => pokemon.status === "catch").length,
         "maxCatch": trainerPokedex.length
-    }
+    };
 }
 
-const generateEncounters = (pokedex, trainerCatch) => {
+const generateEncounters = (pokedex, trainerCaught) => {
+    if (pokedex.length === 0) {
+        return []
+    }
+
     const {maxDisplayPokemon} = getConfig();
     const ratesPokemons = getSumRatesPokemons(pokedex);
     const [{region}] = pokedex;
-
-    if (!cachePokemons[region]) {
-        cachePokemons[region] = {};
-    }
 
     const selectedPokemon = [];
 
@@ -62,7 +72,7 @@ const generateEncounters = (pokedex, trainerCatch) => {
         const seed = getSeed(today, i);
         const uuid = seed.toString();
 
-        let cachePokemon = cachePokemons[region][uuid];
+        let cachePokemon = getCacheForRegion(region)[uuid];
         if (!cachePokemon) {
             const random = getRandom(seed);
             const rd = Math.floor(random * ratesPokemons.sum);
@@ -76,14 +86,14 @@ const generateEncounters = (pokedex, trainerCatch) => {
             }
 
             cachePokemon = pokedex.find(pokemon => pokemon.id === rate.id);
-            cachePokemons[region][uuid] = cachePokemon;
+            getCacheForRegion(region)[uuid] = cachePokemon;
         }
 
-        if (!Object.keys(trainerCatch).includes(uuid)) {
+        if (!Object.keys(trainerCaught).includes(uuid)) {
             selectedPokemon.push({
                 uuid,
                 ...cachePokemon,
-                "status": getStatus(trainerCatch, cachePokemon)
+                "status": getStatus(trainerCaught, cachePokemon)
             })
         }
     }

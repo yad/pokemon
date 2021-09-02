@@ -56,12 +56,11 @@ const profs = {
     "Unys": "keteleeria",
     "Kalos": "platane",
     "Alola": "euphorbe",
-    "Galar": "sonya",
+    "Galar": "magnolia",
 }
 
 const Prof = ({region, message}) => {
   const classes = useStyles();
-  console.log(region)
   const name = profs[region] || profs.default;
 
   return (
@@ -71,7 +70,7 @@ const Prof = ({region, message}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/${name}.png`}
+                        image={`img/profs/${name}.png`}
                         title=""
                         alt=""
                     />

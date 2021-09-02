@@ -119,7 +119,7 @@ const Pokemon = ({pokemon, action, config}) => {
           />
           <CardMedia
             className={classes.cardMediaPokedex}
-            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
@@ -135,7 +135,7 @@ const Pokemon = ({pokemon, action, config}) => {
         <Card className={classes.cardPokedex}>
           <CardMedia
             className={classes.cardMediaPokedex}
-            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
@@ -151,7 +151,7 @@ const Pokemon = ({pokemon, action, config}) => {
         <Card className={classes.cardPokedex}>
           {/* <CardMedia
             className={classes.cardMediaPokedex}
-            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           /> */}
@@ -174,7 +174,7 @@ const Pokemon = ({pokemon, action, config}) => {
           />
           <CardMedia
             className={classes.cardMediaAventure}
-            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />
@@ -190,7 +190,7 @@ const Pokemon = ({pokemon, action, config}) => {
         <Card className={classes.cardAventure}>
           <CardMedia
             className={classes.cardMediaAventure}
-            image={`img/${pokemon.id.toString().padStart(3, '0')}.png`}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
             title=""
             alt=""
           />

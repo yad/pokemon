@@ -8,8 +8,9 @@ import Pokeball from "./components/Pokeball";
 import Prof from "./components/Prof";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
+import ProfilesList from './components/ProfilesList';
 
-import {getConfig, getPokedex, getTrainerPokedex, generateEncounters, getTrainerRegions} from "./core";
+import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getTrainerRegions} from "./core";
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -28,7 +29,8 @@ const useStyles = makeStyles(() => ({
 }));
 
 const routes = {
-  "default": {"page": "encounters"},
+  "default": {"page": "trainers"},
+  "encounters": {"page": "encounters"},
   "pokedex": {"page": "pokedex"},
   "map": {"page": "map"},
   "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
@@ -39,38 +41,44 @@ const App = () => {
 
   const {maxCatchTries, catchRate} = getConfig();
 
-  const [trainerCatch, setTrainerCatch] = React.useState({});
-  const regions = getTrainerRegions(trainerCatch);
-  const [region, setRegion] = React.useState(regions[0]);
-  if (!trainerCatch[region]) {
-    trainerCatch[region] = {}
-  }
-  const pokedex = getPokedex(region);
+  const trainers = getProfiles();
+
+  const [trainer, setTrainer] = React.useState("");
+  const [trainerCaught, setTrainerCaught] = React.useState({});
+  const [region, setRegion] = React.useState("");
   const [route, setRoute] = React.useState(routes.default);
+  const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
 
-  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
-
-  const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch[region]));
-
-  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerCatch[region]);
-
-  const updateDisplayedPokemons = (pokemons) => {
-    setDisplayedPokemons(pokemons);
-    if (pokemons.length === 0) {
-      setRoute(routes.noMorePokemons);
-    } else {
-      setRoute(routes.default);
+  const getRegionCaught = () => trainerCaught[region] || {};
+  const setRegionCaught = (uuid, pokemon) => {
+    if (!trainerCaught[region]) {
+      trainerCaught[region] = {};
     }
+
+    trainerCaught[region][uuid] = {id: pokemon.id};
+    setTrainerCaught(trainerCaught);
+    saveTrainerCaught(trainer, trainerCaught);
   };
 
-  const home = () => updateDisplayedPokemons(displayedPokemons);
+  const pokedex = getPokedex(region);
+  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, getRegionCaught());
+  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
+
+  const home = () => {
+    setDisplayedPokemons([]);
+    setRoute(routes.encounters);
+  };
 
   useEffect(() => {
     const interval = setInterval(() => {
-      if (route === routes.default || route === routes.noMorePokemons) {
-        const newDisplayedPokemons = generateEncounters(pokedex, trainerCatch[region]);
-        if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
-          updateDisplayedPokemons(newDisplayedPokemons);
+      if (route === routes.encounters || route === routes.noMorePokemons) {
+        const newDisplayedPokemons = getEncounters(getRegionCaught());
+        if (newDisplayedPokemons.length === 0) {
+          setRoute(routes.noMorePokemons);
+        } else if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
+          setDisplayedPokemons(newDisplayedPokemons);
+          // Check if current route is this route
+          setRoute(routes.encounters);
         }
       }
     }, 500);
@@ -82,9 +90,11 @@ const App = () => {
   });
 
   const updateCatch = (uuid, pokemon) => {
-    trainerCatch[region][uuid] = pokemon;
-    setTrainerCatch(trainerCatch);
-    const update = () => updateDisplayedPokemons(getEncounters(trainerCatch[region]));
+    setRegionCaught(uuid, pokemon);
+    const update = () => {
+      setDisplayedPokemons(getEncounters(getRegionCaught()));
+      setRoute(routes.encounters);
+    };
     update();
     if (pokemon.id) {
       setRoute({"page": "pokemonDetails", pokemon, "action": update});
@@ -110,7 +120,21 @@ const App = () => {
 
   const changeRegion = (newRegion) => {
     setRegion(newRegion);
-    updateDisplayedPokemons(getEncounters(trainerCatch[newRegion] || {}));
+    home();
+  };
+
+  const loadTrainer = (newTrainer) => {
+    setTrainer(newTrainer);
+
+    const {caught} = getSave(newTrainer);
+    setTrainerCaught(caught);
+
+    const regions = getTrainerRegions(caught);
+    const lastRegion = regions[regions.length - 1];
+    setRegion(lastRegion);
+
+    setRoute(routes.encounters);
+    setDisplayedPokemons([]);
   };
 
   const withContainer = (component) => (
@@ -131,30 +155,41 @@ const App = () => {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={home} />;
       }
       case "pokedex": {
-        const config = {key: "id", displayMode: "pokedex"};
         const showPokemonDetails = (pokemon) => setRoute({"page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex)});
+        const config = {key: "id", displayMode: "pokedex"};
         return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
       }
       case "map": {
+        const regions = getTrainerRegions(trainerCaught);
         return withContainer(<Map regions={regions} action={changeRegion}></Map>)
       }
-      default: {
+      case "encounters": {
         const config = {key: "uuid", displayMode: "aventure"};
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
+      }
+      default: {
+        return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>)
       }
     }
   }
 
   const menu = [
-    { label: "Aventure", action: () => updateDisplayedPokemons(displayedPokemons) },
+    { label: "Aventure", action: () => home() },
     { label: "Pokedex", action: () => setRoute(routes.pokedex) },
-    { label: "Carte", action: () => setRoute(routes.map) }
+    { label: "Carte", action: () => setRoute(routes.map) },
+    { label: "Sauvegardes", action: () => setRoute(routes.default) }
   ];
+
+  const renderMenu = () => {
+    if (trainer) {
+      return (<Menu trainer={trainer} region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />);
+    }
+  };
 
   return (
     <React.Fragment>
       <div className={classes.wrapper}>
-        <Menu region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />
+        {renderMenu()}
         <main>
           {render()}
         </main>

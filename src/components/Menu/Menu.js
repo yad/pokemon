@@ -15,8 +15,7 @@ import ChevronRightIcon from '@material-ui/icons/ChevronRight';
 import ListItem from '@material-ui/core/ListItem';
 import ListItemIcon from '@material-ui/core/ListItemIcon';
 import ListItemText from '@material-ui/core/ListItemText';
-import InboxIcon from '@material-ui/icons/MoveToInbox';
-import MailIcon from '@material-ui/icons/Mail';
+import { Icon } from "@material-ui/core";
 
 const drawerWidth = 240;
 
@@ -78,7 +77,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Menu = ({region, catchNumber, maxCatch, menu}) => {
+const Menu = ({trainer, region, catchNumber, maxCatch, menu}) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -110,8 +109,8 @@ const Menu = ({region, catchNumber, maxCatch, menu}) => {
           >
             <MenuIcon />
           </IconButton>
-          <Typography variant="h6" noWrap>
-            {region}: {catchNumber}/{maxCatch}
+          <Typography style={{textTransform: 'capitalize'}} variant="h6" noWrap>
+            {trainer} {region}: {catchNumber}/{maxCatch}
           </Typography>
         </Toolbar>
       </AppBar>
@@ -131,13 +130,17 @@ const Menu = ({region, catchNumber, maxCatch, menu}) => {
         </div>
         <Divider />
         <List>
-          {menu.map(({label, action}, index) => (
+          {menu.map(({label, action}) => (
             <div key={label}>
                 <ListItem button onClick={() => {
                     handleDrawerClose();
                     action();
                 }}>
-                    <ListItemIcon>{index % 2 === 0 ? <InboxIcon /> : <MailIcon />}</ListItemIcon>
+                    <ListItemIcon>
+                      <Icon>
+                        <img src={`img/${label.toLowerCase()}.svg`} height={25} width={25}/>
+                      </Icon>
+                    </ListItemIcon>
                     <ListItemText primary={label} />
                 </ListItem>
                 <Divider />
