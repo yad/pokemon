@@ -9,7 +9,7 @@ import Chen from "./components/Chen";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 
-import {getConfig, getPokedex, getTrainerPokedex, generateEncounters, getRegions} from "./core";
+import {getConfig, getPokedex, getTrainerPokedex, generateEncounters, getTrainerRegions} from "./core";
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -39,18 +39,16 @@ const App = () => {
 
   const {maxCatchTries, catchRate} = getConfig();
 
-  const regions = getRegions();
-  const [region, setRegion] = React.useState(regions[0]);
-  const pokedex = getPokedex(region);
-
-  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
-
-  const [route, setRoute] = React.useState(routes.default);
-
   const [trainerCatch, setTrainerCatch] = React.useState({});
+  const regions = getTrainerRegions(trainerCatch);
+  const [region, setRegion] = React.useState(regions[0]);
   if (!trainerCatch[region]) {
     trainerCatch[region] = {}
   }
+  const pokedex = getPokedex(region);
+  const [route, setRoute] = React.useState(routes.default);
+
+  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
 
   const [displayedPokemons, setDisplayedPokemons] = React.useState(getEncounters(trainerCatch[region]));
 
