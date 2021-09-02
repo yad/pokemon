@@ -5,7 +5,7 @@ import Container from '@material-ui/core/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
-import Chen from "./components/Chen";
+import Prof from "./components/Prof";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 
@@ -31,7 +31,7 @@ const routes = {
   "default": {"page": "encounters"},
   "pokedex": {"page": "pokedex"},
   "map": {"page": "map"},
-  "noMorePokemons": {"page": "chen", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
+  "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 }
 
 const App = () => {
@@ -110,7 +110,7 @@ const App = () => {
 
   const changeRegion = (newRegion) => {
     setRegion(newRegion);
-    home();
+    updateDisplayedPokemons(getEncounters(trainerCatch[newRegion] || {}));
   };
 
   const withContainer = (component) => (
@@ -124,8 +124,8 @@ const App = () => {
       case "pokemonDetails": {
         return withContainer(<PokemonDetails pokemon={route.pokemon} action={route.action}></PokemonDetails>);
       }
-      case "chen": {
-        return withContainer(<Chen message={route.message}></Chen>)
+      case "prof": {
+        return withContainer(<Prof region={region} message={route.message}></Prof>)
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={home} />;

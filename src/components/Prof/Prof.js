@@ -47,8 +47,22 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const Chen = ({message}) => {
+const profs = {
+    "default": "chen",
+    "Kanto": "chen",
+    "Johto": "orme",
+    "Hoenn": "seko",
+    "Sinnoh": "sorbier",
+    "Unys": "keteleeria",
+    "Kalos": "platane",
+    "Alola": "euphorbe",
+    "Galar": "sonya",
+}
+
+const Prof = ({region, message}) => {
   const classes = useStyles();
+  console.log(region)
+  const name = profs[region] || profs.default;
 
   return (
     <Grid className={classes.grid} container spacing={4}>
@@ -57,13 +71,13 @@ const Chen = ({message}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/oak.png`}
+                        image={`img/${name}.png`}
                         title=""
                         alt=""
                     />
                     <CardContent className={classes.cardContent}>
                         <Typography variant="h6" color="textPrimary" component="h3">
-                            Prof. Chen
+                            Prof. {name}
                         </Typography>
                         <Typography variant="body2" color="textSecondary" component="p">
                             {message}
@@ -77,4 +91,4 @@ const Chen = ({message}) => {
 }
 
 
-export default Chen;
+export default Prof;
