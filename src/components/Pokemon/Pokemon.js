@@ -84,13 +84,21 @@ const Pokemon = ({pokemon, action, config}) => {
     ...config
   });
 
-  const renderName = ({id, name}) => {
+  const renderName = ({id, name, date}) => {
     const {displayMode} = config;
 
     if (displayMode === "pokedex") {
       return (
         <Typography gutterBottom variant="h5" component="h2">
           #{id} {name}
+        </Typography>
+      );
+    }
+
+    if (displayMode === "pokeradar") {
+      return (
+        <Typography gutterBottom variant="h5" component="h2">
+          {name} {date}
         </Typography>
       );
     }
@@ -201,6 +209,22 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
+    const pokeradarView = () => (
+      <Button className={classes.button}>
+        <Card className={classes.cardPokedex}>
+          <CardMedia
+            className={classes.cardMediaPokedex}
+            image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            {renderName(pokemon)}
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
     const render = {
       "pokedex": {
         "catch": pokedexCatch,
@@ -211,6 +235,9 @@ const Pokemon = ({pokemon, action, config}) => {
         "catch": aventureCatch,
         "view": aventureViewUnk,
         "unk": aventureViewUnk,
+      },
+      "pokeradar": {
+        "view": pokeradarView
       }
     }
 

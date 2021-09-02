@@ -10,7 +10,7 @@ import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 
-import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getTrainerRegions} from "./core";
+import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getTrainerRegions} from "./core";
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -33,6 +33,7 @@ const routes = {
   "encounters": {"page": "encounters"},
   "pokedex": {"page": "pokedex"},
   "map": {"page": "map"},
+  "pokeradar": {"page": "pokeradar"},
   "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 }
 
@@ -167,6 +168,11 @@ const App = () => {
         const config = {key: "uuid", displayMode: "aventure"};
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
       }
+      case "pokeradar": {
+        const legendaries = getNextLegendariesEncounters(pokedex, 5);
+        const config = {key: "date", displayMode: "pokeradar"};
+        return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>)
+      }
       default: {
         return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>)
       }
@@ -177,7 +183,8 @@ const App = () => {
     { label: "Aventure", action: () => home() },
     { label: "Pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", action: () => setRoute(routes.map) },
-    { label: "Sauvegardes", action: () => setRoute(routes.default) }
+    { label: "Sauvegardes", action: () => setRoute(routes.default) },
+    { label: "Pokeradar", action: () => setRoute(routes.pokeradar) },
   ];
 
   const renderMenu = () => {
