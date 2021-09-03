@@ -1,0 +1,13 @@
+{
+    "regions": [
+        "Kanto",
+        "Johto",
+        "Hoenn",
+        "Sinnoh",
+        "Unys",
+        "Kalos",
+        "Alola",
+        "Galar"
+    ],
+    "totalPokemon": 898
+}

@@ -61,7 +61,7 @@ const App = () => {
     saveTrainerCaught(trainer, trainerCaught);
   };
 
-  const pokedex = getPokedex(region);
+  const pokedex = region ? getPokedex(region) : [];
   const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, getRegionCaught());
   const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
 

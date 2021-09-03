@@ -1,4 +1,4 @@
-import dataPokedex from "./pokedex.json"
+import {totalPokemon} from "./pokedex/index.json";
 
 const key = "pkmn-save";
 
@@ -58,8 +58,6 @@ const allProfiles = [
 ]
 
 const getProfiles = () => {
-    const maxPokemon = dataPokedex.length;
-
     const save = loadFromStorage();
     const savedProfiles = Object.entries(save).map(([name, profile]) => {
         const uniquePokemon = new Set();
@@ -73,7 +71,7 @@ const getProfiles = () => {
 
         return {
             name,
-            progress: `${(uniquePokemon.size / maxPokemon * 100).toFixed(2)}%`,
+            progress: `${(uniquePokemon.size / totalPokemon * 100).toFixed(2)}%`,
             count: uniquePokemon.size
         }
     });
