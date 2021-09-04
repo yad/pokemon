@@ -35,11 +35,11 @@ const allProfiles = [
     "christy",
     "silvere",
 
-    "flora",
     "brice",
+    "flora",
 
-    "aurore",
     "louka",
+    "aurore",
 
     "ludwig",
     "ludvina",
