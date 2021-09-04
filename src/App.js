@@ -120,6 +120,12 @@ const App = () => {
       }
     }
 
+    if (successStatus === "loose") {
+      const {escapeRate} = getConfig();
+      const escape = Math.floor(Math.random() * 100) + 1;
+      successStatus = escape < escapeRate ? "escaped" : successStatus
+    }
+
     setRoute({"page": "pokeball", pokemon, successStatus, chance});
   };
 
