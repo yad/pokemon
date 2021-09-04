@@ -45,25 +45,29 @@ const App = () => {
   const trainers = getProfiles();
 
   const [trainer, setTrainer] = React.useState("");
-  const [trainerCaught, setTrainerCaught] = React.useState({});
+  const [trainerAllCaught, setTrainerAllCaught] = React.useState({});
   const [region, setRegion] = React.useState("");
   const [route, setRoute] = React.useState(routes.default);
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
 
-  const getRegionCaught = () => trainerCaught[region] || {};
+  const getRegionCaught = () => trainerAllCaught[region] || {};
   const setRegionCaught = (uuid, pokemon) => {
-    if (!trainerCaught[region]) {
-      trainerCaught[region] = {};
+    if (!trainerAllCaught[region]) {
+      trainerAllCaught[region] = {};
     }
 
-    trainerCaught[region][uuid] = {id: pokemon.id};
-    setTrainerCaught(trainerCaught);
-    saveTrainerCaught(trainer, trainerCaught);
+    trainerAllCaught[region][uuid] = {
+      id: pokemon.id,
+      escaped: pokemon.escaped,
+      retry: pokemon.retry,
+    };
+    setTrainerAllCaught(trainerAllCaught);
+    saveTrainerCaught(trainer, trainerAllCaught);
   };
 
   const pokedex = region ? getPokedex(region) : [];
-  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, getRegionCaught());
-  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch);
+  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerAllCaught);
+  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch, trainerAllCaught);
 
   const home = () => {
     setDisplayedPokemons([]);
@@ -128,7 +132,7 @@ const App = () => {
     setTrainer(newTrainer);
 
     const {caught} = getSave(newTrainer);
-    setTrainerCaught(caught);
+    setTrainerAllCaught(caught);
 
     const regions = getTrainerRegions(caught);
     const lastRegion = regions[regions.length - 1];
@@ -161,7 +165,7 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
       }
       case "map": {
-        const regions = getTrainerRegions(trainerCaught);
+        const regions = getTrainerRegions(trainerAllCaught);
         return withContainer(<Map regions={regions} action={changeRegion}></Map>)
       }
       case "encounters": {

@@ -23,23 +23,23 @@ const getSeed = (today, i) => {
     };
 };
 
-const getStatus = (trainerCaught, pokemon) => {
-    const {region} = pokemon;
-
-    const isCatch = Object.values(trainerCaught).some(p => p.id === pokemon.id);
+const getStatus = (trainerAllCaught, pokemon) => {
+    const isCatch = Boolean(Object.values(trainerAllCaught).
+        find((region) => Object.values(region).some(({id}) => id === pokemon.id)));
     if (isCatch) {
         return "catch";
     }
 
-    const isView = Object.values(getCacheForRegion(region)).some(p => p.id === pokemon.id);
+    const isView = Boolean(Object.values(trainerAllCaught).find((region) => Object.values(region).
+        some(({escaped, retry}) => (escaped === pokemon.id || retry === pokemon.id))));
     if (isView) {
-        return "view"
+        return "view";
     }
 
     return "unk";
 };
 
-const getTrainerPokedex = (pokedex, trainerCaught) => {
+const getTrainerPokedex = (pokedex, trainerAllCaught) => {
     if (pokedex.length === 0) {
         return {
             "trainerPokedex": [],
@@ -50,7 +50,7 @@ const getTrainerPokedex = (pokedex, trainerCaught) => {
 
     const trainerPokedex = pokedex.map(pokemon => ({
         ...pokemon,
-        "status": getStatus(trainerCaught, pokemon)
+        "status": getStatus(trainerAllCaught, pokemon)
     }));
 
     return {
@@ -84,7 +84,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const generateEncounters = (pokedex, trainerCaught) => {
+const generateEncounters = (pokedex, trainerRegionCaught, trainerAllCaught) => {
     if (pokedex.length === 0) {
         return []
     }
@@ -102,11 +102,11 @@ const generateEncounters = (pokedex, trainerCaught) => {
 
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
 
-        if (!Object.keys(trainerCaught).includes(uuid)) {
+        if (!trainerRegionCaught[uuid] || trainerRegionCaught[uuid].retry) {
             selectedPokemon.push({
                 uuid,
                 ...pokemon,
-                "status": getStatus(trainerCaught, pokemon)
+                "status": getStatus(trainerAllCaught, pokemon)
             })
         }
     }

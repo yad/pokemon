@@ -117,8 +117,9 @@ const Pokeball = ({chance, successStatus, pokemon, updateCatch, onClose}) => {
         const escape = Math.floor(Math.random() * 100) + 1;
         if (escape < escapeRate) {
           // Set escaped, revoke uuid
-          updateCatch(pokemon.uuid, {});
+          updateCatch(pokemon.uuid, {"escaped": pokemon.id});
         } else {
+          updateCatch(pokemon.uuid, {"retry": pokemon.id});
           onClose();
         }
       }
