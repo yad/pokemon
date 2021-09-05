@@ -3,10 +3,7 @@
 const fs = require("fs");
 const pokedexData = require("../api-data/data/api/v2/pokedex/");
 const pokedexFullData = require("../api-data/data/api/v2/pokedex/1");
-const locationData = require("../api-data/data/api/v2/location/");
 const regionsData = require("../api-data/data/api/v2/region/");
-
-const average = arr => arr.reduce((p, c) => p + c, 0) / arr.length;
 
 const result = {};
 
@@ -17,9 +14,24 @@ regionsData.results.forEach((region) => {
     allRegions[region.name] = name;
 });
 
+const getPokemonForm = (evolutionChain, name, index = 1) => {
+    if (evolutionChain.species.name === name) {
+        return index;
+    }
+
+    for (let i = 0; i < evolutionChain.evolves_to.length; i++) {
+        const formId = getPokemonForm(evolutionChain.evolves_to[i], name, index + 1);
+        if (formId !== 0) {
+            return formId;
+        }
+    }
+
+    return 0;
+}
+
 const getSpecieInfo = (url) => {
     const species = require(`../api-data/data${url}`);
-    const {id, names = [], flavor_text_entries = [], is_legendary, is_mythical} = species;
+    const {id, names = [], flavor_text_entries = [], is_legendary, is_mythical, evolution_chain, capture_rate} = species;
     const {name} = names.find(({language}) => language.name === "fr") || {};
     const displayText = (flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text;
 
@@ -28,6 +40,31 @@ const getSpecieInfo = (url) => {
 
     const generation = species.generation && Number.parseInt(species.generation.url.split("/")[4], 10);
     const img = `img/pokemon/${id.toString().padStart(3, '0')}.png`;
+
+    let form = 1;
+    let isBaby = false;
+    if (evolution_chain) {
+        const {chain} = require(`../api-data/data${evolution_chain.url}`);
+        form = getPokemonForm(chain, species.name);
+        isBaby = chain.is_baby;
+    }
+
+    const buildStarter = (first) => [
+        first++, first++, first++,
+        first++, first++, first++,
+        first++, first++, first++
+    ]
+
+    const isStarter = [
+        ...buildStarter(1),
+        ...buildStarter(152),
+        ...buildStarter(252),
+        ...buildStarter(387),
+        ...buildStarter(495),
+        ...buildStarter(650),
+        ...buildStarter(722),
+        ...buildStarter(810)
+    ].includes(id);
 
     return {
         id,
@@ -38,7 +75,11 @@ const getSpecieInfo = (url) => {
         "type2": types[1] || types[0],
         displayText,
         "isLegendary": is_legendary,
-        "isMythical": is_mythical
+        "isMythical": is_mythical,
+        isBaby,
+        isStarter,
+        form,
+        captureRate: Math.round(capture_rate / 15)
     };
 };
 
@@ -79,88 +120,43 @@ const getVarietyForRegion = (url, region) => {
     return variety;
 }
 
-const getRatesForRegion = (region) => {
-    const rates = {}
-    locationData.results.forEach((location) => {
-        const locationDetails = require(`../api-data/data${location.url}`);
-        if (locationDetails.region) {
-            if (locationDetails.region.name === region) {
-                locationDetails.areas.forEach((area) => {
-                    const locationAreaDetails = require(`../api-data/data${area.url}`);
-                    locationAreaDetails.pokemon_encounters.forEach((pokemon_encounter) => {
-                        pokemon_encounter.version_details.forEach(version_detail => {
-                            version_detail.encounter_details.forEach(encounter_detail => {
+const calcRates = (generationId, pokemon) => {
+    const {id, name, isLegendary, isMythical, isBaby, isStarter, generation, form, captureRate} = pokemon;
 
-                                if (!rates[pokemon_encounter.pokemon.url]) {
-                                    rates[pokemon_encounter.pokemon.url] = {}
-                                }
-
-                                if (!rates[pokemon_encounter.pokemon.url][encounter_detail.method.name]) {
-                                    rates[pokemon_encounter.pokemon.url][encounter_detail.method.name] = []
-                                }
-
-                                rates[pokemon_encounter.pokemon.url][encounter_detail.method.name].push(encounter_detail.chance);
-                            });
-                        })
-                    });
-                });
-            }
-        }
-    });
-    return rates;
-};
-
-const calcRates = (rates, generationId, {id, name, isLegendary, isMythical, generation}) => {
-    if (isLegendary || isMythical) {
+    if (isMythical) {
         return {
             rate: generation < generationId ? 0 : 1,
+            rateType: "mythical"
+        }
+    }
+
+    if (isLegendary) {
+        return {
+            rate: generation < generationId ? 0 : 2,
             rateType: "legendary"
         }
     }
-    const [, rateInfo] = Object.entries(rates).find(([url]) => url.includes(`/${id}/`)) || [];
 
-    if (!rateInfo) {
-        // console.error(`Not found ${id} ${name}`);
+    if (isBaby) {
+        const rates = [-1, 30, 45, 15, 7];
         return {
-            rate: generation < generationId ? 0 : 7,
-            rateType: "unk"
-        };
+            rate: rates[form],
+            rateType: "baby"
+        }
     }
 
-    const basics = [
-        "walk", "surf", "old-rod", "good-rod", "super-rod",
-        "rough-terrain", "surf-spots", "rock-smash",
-        "headbutt-low", "headbutt-normal", "headbutt-high",
-        "seaweed", "cave-spots", "bridge-spots", "dark-grass",
-        "yellow-flowers", "red-flowers"
-    ].map((rateType) => rateInfo[rateType] ? {
-            "rate": Math.ceil(average(rateInfo[rateType])) * 10,
-            rateType
-        } : null);
-
-    const basic = basics.find(u => u);
-    if (basic) {
-        return basic;
+    if (isStarter) {
+        const rates = [-1, 20, 15, 5, 3];
+        return {
+            rate: generation < generationId ? 0 : (rates[form]),
+            rateType: "starter"
+        }
     }
 
-    const rares = [
-        ["grass-spots", 2], ["super-rod-spots", 2],
-        ["gift", 10], ["gift-egg", 10],
-        ["pokeflute", 10], ["squirt-bottle", 20]
-    ].map(([rateType, rate]) => rateInfo[rateType] ? {
-            rate,
-            rateType
-        } : null);
-
-    const rare = rares.find(u => u);
-    if (rare) {
-        return rare;
-    }
-
-    console.log(`Not impl ${id} ${name} ${Object.keys(rateInfo).join("#")}`);
+    const rates = [-1, 8, 7, 6, 1];
     return {
-        rate: 7,
-        rateType: Object.keys(rateInfo).join("#")
+        rate: rates[form] * captureRate,
+        rateType: "common"
     }
 }
 
@@ -171,8 +167,6 @@ pokedexData.results.forEach((pokedex) => {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
 
-            const rates = getRatesForRegion(regionId);
-
             const generationId = Object.values(allRegions).indexOf(regionName) + 1;
 
             const pokemons = details.pokemon_entries.map(({pokemon_species}) => {
@@ -181,7 +175,7 @@ pokedexData.results.forEach((pokedex) => {
                     ...pokemon,
                     ...getVarietyForRegion(pokemon_species.url, regionId),
                     "region": regionName,
-                    ...calcRates(rates, generationId, pokemon)
+                    ...calcRates(generationId, pokemon)
                 }
             });
 
@@ -221,13 +215,11 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
         const specieInfo = getSpecieInfo(pokemon_species.url)
         const [regionId, regionName] = Object.entries(allRegions)[specieInfo.generation - 1];
 
-        const rates = getRatesForRegion(regionId);
-
         missingPokemon.push({
             ...specieInfo,
             ...getVarietyForRegion(pokemon_species.url, regionId),
             "region": regionName,
-            ...calcRates(rates, specieInfo.generation, specieInfo)
+            ...calcRates(specieInfo.generation, specieInfo)
         });
     }
 });

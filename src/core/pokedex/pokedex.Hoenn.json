@@ -9,9 +9,13 @@
         "displayText": "Ses plantes de pieds sont couvertes\nd’épines lui permettant de marcher\nau mur et au plafond.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 253,
@@ -23,9 +27,13 @@
         "displayText": "Il vit dans les jungles denses.\nIl saute de branche en branche\npour approcher de sa proie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 254,
@@ -37,9 +45,13 @@
         "displayText": "Les feuilles sur ses bras peuvent\ntrancher des troncs épais. C’est\nle meilleur combattant des jungles.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 255,
@@ -51,9 +63,13 @@
         "displayText": "Ses câlins réchauffent car il renferme\nune fournaise. Il envoie des boules de\nfeu à 1 000 °C.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 256,
@@ -65,9 +81,13 @@
         "displayText": "Ce maître du coup de pied peut donner\n10 coups par seconde. Ses cris aigus\nintimident l’ennemi.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 257,
@@ -79,9 +99,13 @@
         "displayText": "Des flammes fusent de ses\npoignets et ses coups brûlent\nl’ennemi.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 258,
@@ -93,9 +117,13 @@
         "displayText": "Il analyse le courant grâce à la\nnageoire sur sa tête. Il est assez\nfort pour soulever des rochers.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 259,
@@ -107,9 +135,13 @@
         "displayText": "Ses jambes robustes lui donnent\nun bon appui, même dans la boue.\nIl dort enfoui dans la saleté.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 260,
@@ -121,9 +153,13 @@
         "displayText": "Il peut traîner un grand bateau en\nnageant. Il assomme l’ennemi d’un\ngrand coup de ses bras épais.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 261,
@@ -135,9 +171,13 @@
         "displayText": "Un Pokémon très obstiné qui\npoursuit sa proie jusqu’à ce\nqu’elle soit épuisée.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 262,
@@ -149,9 +189,13 @@
         "displayText": "Les Grahyèna forment des meutes de dix qui\nexcellent au travail de groupe pour capturer leurs\nproies.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 263,
@@ -163,9 +207,13 @@
         "displayText": "Il marche en zigzaguant et n’a\npas son pareil pour trouver des\nobjets dans l’herbe ou sous terre.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 264,
@@ -177,9 +225,13 @@
         "displayText": "Il fonce sur sa proie à plus de 100 km/h.\nMais il ne peut pas dévier sa course\net loupe souvent sa cible.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 265,
@@ -191,9 +243,13 @@
         "displayText": "Cible favorite des Pokémon Oiseaux,\nil tente de se protéger avec ses\népines venimeuses.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 266,
@@ -205,9 +261,13 @@
         "displayText": "Il attend d’évoluer dans son cocon\nde soie accroché aux branches et\nse nourrit d’eau de pluie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 267,
@@ -219,9 +279,13 @@
         "displayText": "Malgré les apparences, il est très\nagressif et attaque avec sa trompe\nquand on le dérange.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 268,
@@ -233,9 +297,13 @@
         "displayText": "Rancunier, il n’oublie aucune des\nattaques subies dans le cocon et\nse venge une fois qu’il a évolué.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 269,
@@ -247,9 +315,13 @@
         "displayText": "Il disperse un nuage de poudre\ntoxique à chaque coup d’aile. Il\naime les feuilles d’arbres urbains.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 270,
@@ -261,9 +333,13 @@
         "displayText": "Il ressemble à une plante aquatique\net fait la navette pour les Pokémon\nqui ne savent pas nager.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 271,
@@ -275,9 +351,13 @@
         "displayText": "C’est un mauvais plaisantin. Quand\nil repère un pêcheur, il tire sur sa\nligne pour le déranger.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 272,
@@ -289,9 +369,13 @@
         "displayText": "Ses muscles se tonifient au son\nd’une musique entraînante. Il ne\npeut pas s’empêcher de danser.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 273,
@@ -303,9 +387,13 @@
         "displayText": "Il ressemble à un gland pendu à\nune branche. Il adore effrayer\nles autres Pokémon.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 274,
@@ -317,9 +405,13 @@
         "displayText": "Le son de sa flûte d’herbe\ndéstabilise l’auditeur. Il vit au \nplus profond des forêts.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 275,
@@ -331,9 +423,13 @@
         "displayText": "D’un coup de sa feuille éventail, il\ngénère des bourrasques de 30 m/s\ncapables de souffler une maison.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 276,
@@ -345,9 +441,13 @@
         "displayText": "Ce Pokémon téméraire n’a pas peur\nd’affronter des ennemis puissants.\nIl vole en quête de climats chauds.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 277,
@@ -359,9 +459,13 @@
         "displayText": "Il vole en cercle en quête d’une\nproie. Dès qu’il l’a repérée, il fond\nsur elle en un éclair.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 278,
@@ -373,9 +477,13 @@
         "displayText": "Il utilise les courants ascendants\npour planer en altitude. Son bec lui\nsert à transporter la nourriture.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 279,
@@ -387,9 +495,13 @@
         "displayText": "Ce messager du ciel transporte\npetits Pokémon et œufs dans son\nbec en toute sécurité.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "surf"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 280,
@@ -401,9 +513,13 @@
         "displayText": "Quand ses cornes captent les ondes\npositives d’un Pokémon ou d’un\nhumain, son corps se réchauffe.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 16,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 128,
+        "rateType": "common"
     },
     {
         "id": 281,
@@ -415,9 +531,13 @@
         "displayText": "Quand il sent la joie de son\nDresseur, il se met à danser,\ndébordant d’énergie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 282,
@@ -429,9 +549,13 @@
         "displayText": "Prêt à tout pour protéger son\nDresseur, il peut créer un mini trou\nnoir par sa seule force mentale.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 283,
@@ -443,9 +567,13 @@
         "displayText": "Il semble patiner sur l’eau. Le parfum\ndiffusé par le sommet de sa tête sert\nà attirer ses proies.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 284,
@@ -457,9 +585,13 @@
         "displayText": "Des motifs en forme d’yeux ornent\nses antennes. Ses 4 ailes l’aident\nà voler dans toutes les directions.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 285,
@@ -471,9 +603,13 @@
         "displayText": "Le sommet de sa tête libère des\nspores empoisonnées. Il est\ndangereux de les inhaler.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 286,
@@ -485,9 +621,13 @@
         "displayText": "Ses petits bras s’étendent quand il\ndonne un coup de poing. Son talent\négale celui d’un boxeur pro.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 287,
@@ -499,9 +639,13 @@
         "displayText": "Il passe le plus clair de son temps\naffalé. Rien qu’à le voir, on a\nenvie de bâiller.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 288,
@@ -513,9 +657,13 @@
         "displayText": "Son cœur bat dix fois plus vite que\nla normale, c’est pourquoi il ne\ntient pas en place.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 289,
@@ -527,9 +675,13 @@
         "displayText": "Le Pokémon le plus fainéant du\nmonde. Il s’allonge pour économiser\nses forces et contre-attaquer.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 63,
@@ -541,9 +693,13 @@
         "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 64,
@@ -555,9 +711,13 @@
         "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 7,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 49,
+        "rateType": "common"
     },
     {
         "id": 65,
@@ -569,9 +729,13 @@
         "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 290,
@@ -583,9 +747,13 @@
         "displayText": "Il grandit sous terre et se repère\ngrâce à ses antennes car ses\nyeux sont quasiment aveugles.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 291,
@@ -597,9 +765,13 @@
         "displayText": "Il bouge si vite que l’œil a parfois du\nmal à le suivre. Ils se regroupent près\nde la sève des arbres.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 292,
@@ -611,9 +783,13 @@
         "displayText": "Une carapace d’insecte laissée à\nl’abandon. On dit qu’il vole l’âme\nde celui qui regarde à l’intérieur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 293,
@@ -625,9 +801,13 @@
         "displayText": "En temps normal, son cri est pareil\nà un murmure. Effrayé, il atteint le\nvolume d’un avion à réaction.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 294,
@@ -639,9 +819,13 @@
         "displayText": "L’onde de choc provoquée par son\ncri peut renverser un camion. Il\ntrépigne pour augmenter sa force.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 295,
@@ -653,9 +837,13 @@
         "displayText": "Son hurlement s’entend à 10 km à la\nronde. Ses orifices émettent toutes\nsortes de bruits.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 296,
@@ -667,9 +855,13 @@
         "displayText": "Il fortifie son corps en fonçant\nsur des arbres épais. Son nid est\nentouré d’arbres abattus.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 12,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 96,
+        "rateType": "common"
     },
     {
         "id": 297,
@@ -681,9 +873,13 @@
         "displayText": "Il aime mesurer sa force à celle des\nplus grands Pokémon. Ses coups de\npaume peuvent projeter un camion.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 91,
+        "rateType": "common"
     },
     {
         "id": 118,
@@ -695,9 +891,13 @@
         "displayText": "Malgré son élégance quand il\nnage, ses coups de corne sont\nredoutables.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "surf"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 119,
@@ -709,9 +909,13 @@
         "displayText": "En automne, à la saison des amours,\nil fait des réserves de graisse et\narbore des couleurs chatoyantes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "super-rod"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 129,
@@ -723,9 +927,13 @@
         "displayText": "Un vénérable Magicarpe peut\nfranchir une montagne en utilisant\nTrempette. Mais c’est tout...",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "surf"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 130,
@@ -737,9 +945,13 @@
         "displayText": "Quand il se laisse emporter par la\nrage, il ne se calme qu’après avoir\ndétruit tout ce qui l’entoure.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "super-rod"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 298,
@@ -751,9 +963,13 @@
         "displayText": "Sa queue est plus rebondissante\nqu’une balle du même nom. C’est\naussi une massue très puissante.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 30,
+        "rateType": "baby"
     },
     {
         "id": 183,
@@ -765,9 +981,13 @@
         "displayText": "Sa queue à l’extrémité remplie\nd’huile fait office de flotteur et\nlui permet de ne pas couler.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 184,
@@ -779,9 +999,13 @@
         "displayText": "Ses poumons peuvent contenir\nassez d’air pour lui permettre de\npasser une journée sous l’eau.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 74,
@@ -793,9 +1017,13 @@
         "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 75,
@@ -807,9 +1035,13 @@
         "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 76,
@@ -821,9 +1053,13 @@
         "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 299,
@@ -835,9 +1071,13 @@
         "displayText": "Face au danger, il se protège en\naugmentant son magnétisme et en\nattirant tout objet métallique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 300,
-        "rateType": "rock-smash"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 300,
@@ -849,9 +1089,13 @@
         "displayText": "Il poursuit tout ce qui bouge. On\nle voit parfois courir en cercle,\nchassant sa propre queue.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 301,
@@ -863,9 +1107,13 @@
         "displayText": "Les femmes Dresseurs raffolent\nde sa sublime fourrure. Il ne\npossède pas de nid.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 41,
@@ -877,9 +1125,13 @@
         "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 42,
@@ -891,9 +1143,13 @@
         "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 169,
@@ -905,9 +1161,13 @@
         "displayText": "La transformation de ses pattes en\nailes a certes amélioré sa capacité\nà voler, mais pas à marcher.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 36,
+        "rateType": "common"
     },
     {
         "id": 72,
@@ -919,9 +1179,13 @@
         "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 570,
-        "rateType": "surf"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 73,
@@ -933,9 +1197,13 @@
         "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "surf"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 302,
@@ -947,9 +1215,13 @@
         "displayText": "À force de manger des gemmes, les\nyeux de ce Pokémon des grottes\nobscures sont devenus des joyaux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 303,
@@ -961,9 +1233,13 @@
         "displayText": "Ses cornes forment une grande\nmâchoire attachée à sa tête. Elle\npeut broyer des barres de fer.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 304,
@@ -975,9 +1251,13 @@
         "displayText": "Il vit habituellement au cœur des\nmontagnes. Affamé, il dévore\nparfois des rails et des voitures.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 12,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 96,
+        "rateType": "common"
     },
     {
         "id": 305,
@@ -989,9 +1269,13 @@
         "displayText": "Il raffole du minerai de fer. Il défend son territoire\nen chargeant avec son corps d’acier.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 306,
@@ -1003,9 +1287,13 @@
         "displayText": "Il creuse des galeries à travers la\npierre avec ses cornes d’acier pour\ntrouver le fer qu’il apprécie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 66,
@@ -1017,9 +1305,13 @@
         "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 12,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 96,
+        "rateType": "common"
     },
     {
         "id": 67,
@@ -1031,9 +1323,13 @@
         "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 68,
@@ -1045,9 +1341,13 @@
         "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 307,
@@ -1059,9 +1359,13 @@
         "displayText": "Son entraînement d’ermite lui\npermet de léviter par le seul\npouvoir de la méditation.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 12,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 96,
+        "rateType": "common"
     },
     {
         "id": 308,
@@ -1073,9 +1377,13 @@
         "displayText": "Le jeûne lui permet de concentrer\nson esprit au point de déceler\nl’aura de ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 309,
@@ -1087,9 +1395,13 @@
         "displayText": "Il améliore ses réflexes en\nstimulant ses muscles grâce à \nl’électricité dans sa fourrure.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 64,
+        "rateType": "common"
     },
     {
         "id": 310,
@@ -1101,9 +1413,13 @@
         "displayText": "Il libère l’électricité par sa crinière.\nIl crée un nuage d’orage pour appeler\nla foudre.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 311,
@@ -1115,9 +1431,13 @@
         "displayText": "Il absorbe l’énergie des poteaux\nélectriques et encourage ses amis\navec des pompons d’étincelles.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 312,
@@ -1129,9 +1449,13 @@
         "displayText": "Il encourage ses amis. Son corps\nproduit plus d’étincelles quand il\nest en mauvaise posture.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 81,
@@ -1143,9 +1467,13 @@
         "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 82,
@@ -1157,9 +1485,13 @@
         "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 100,
@@ -1171,9 +1503,13 @@
         "displayText": "Il ressemble à une Poké Ball. Ce\nPokémon dangereux peut exploser\nou s’électrifier au toucher.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 101,
@@ -1185,9 +1521,13 @@
         "displayText": "Il se laisse porter par les vents\nlorsque son corps est gonflé\nd’électricité à en éclater.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 313,
@@ -1199,9 +1539,13 @@
         "displayText": "Il communique avec ses pairs en\nallumant son postérieur la nuit. Il\nadore le doux parfum de Lumivole.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 80,
+        "rateType": "common"
     },
     {
         "id": 314,
@@ -1213,9 +1557,13 @@
         "displayText": "Il utilise son doux parfum pour aider\nMuciole à décrire des arabesques\ndans le ciel nocturne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 80,
+        "rateType": "common"
     },
     {
         "id": 43,
@@ -1227,9 +1575,13 @@
         "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 44,
@@ -1241,9 +1593,13 @@
         "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 45,
@@ -1255,9 +1611,13 @@
         "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 182,
@@ -1269,9 +1629,13 @@
         "displayText": "À la fin de la saison des pluies,\nil sort danser en plein air,\nattiré par la chaleur du soleil.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 84,
@@ -1283,9 +1647,13 @@
         "displayText": "Ses deux cerveaux semblent\ncommuniquer leurs émotions\ngrâce à un lien télépathique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 85,
@@ -1297,9 +1665,13 @@
         "displayText": "Quand Doduo connaît cette étrange\névolution, l’une de ses têtes se\ndédouble. Il atteint les 60 km/h.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 315,
@@ -1311,9 +1683,13 @@
         "displayText": "Plus le Rosélia est en bonne santé\net plus son parfum est agréable et\nrelaxant pour son entourage.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 316,
@@ -1325,9 +1701,13 @@
         "displayText": "Il est principalement composé d’un\nestomac dont les sucs digestifs\ndissolvent tout ce qu’il avale.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 317,
@@ -1339,9 +1719,13 @@
         "displayText": "Il avale tout en une bouchée. Ses\nfollicules sécrètent des fluides\ntoxiques qui endorment l’ennemi.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 318,
@@ -1353,9 +1737,13 @@
         "displayText": "Il attaque en banc quand on menace\nson territoire. Ses dents aiguisées\npeuvent couler un navire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "good-rod"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 319,
@@ -1367,9 +1755,13 @@
         "displayText": "Ses crocs lacèrent des feuilles\nd’acier. Il nage à 120 km/h. On\nl’appelle “tyran des mers”.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 400,
-        "rateType": "super-rod"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 320,
@@ -1381,9 +1773,13 @@
         "displayText": "Par beau temps, il se pose sur les\nplages pour jouer et rebondir. Il\nexpulse de l’eau par son évent.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "good-rod"
+        "rate": 64,
+        "rateType": "common"
     },
     {
         "id": 321,
@@ -1395,9 +1791,13 @@
         "displayText": "Le plus grand des Pokémon. Il peut\nplonger à une profondeur de \n3 000 m en retenant son souffle.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "surf"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 322,
@@ -1409,9 +1809,13 @@
         "displayText": "Son dos bossu renferme une lave\nbouillonnante. Elle refroidit par \ntemps de pluie, ce qui le ralentit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 323,
@@ -1423,9 +1827,13 @@
         "displayText": "Il porte des volcans sur son dos.\nQuand le magma remonte, il\nfrissonne et entre en éruption.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 70,
+        "rateType": "common"
     },
     {
         "id": 218,
@@ -1437,9 +1845,13 @@
         "displayText": "Son corps est fait de magma.\nS’il cesse de bouger, il refroidit\net durcit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 219,
@@ -1451,9 +1863,13 @@
         "displayText": "Sa température corporelle avoisine\nles 10 000 °C. Des flammes fusent\ndes fissures de sa coquille.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 324,
@@ -1465,9 +1881,13 @@
         "displayText": "Il tire son énergie du charbon qu’il\nbrûle dans sa carapace et crache\nde la suie noire en cas de danger.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 48,
+        "rateType": "common"
     },
     {
         "id": 88,
@@ -1479,9 +1899,13 @@
         "displayText": "Il est né d’un torrent de boue\nexposé aux rayons X de la lune.\nIl vit dans les ordures.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 89,
@@ -1493,9 +1917,13 @@
         "displayText": "Son corps exsude un fluide toxique\nqui tue instantanément les plantes\net les arbres au contact.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 109,
@@ -1507,9 +1935,13 @@
         "displayText": "Il flotte en retenant des gaz plus\nlégers que l’air. Ceux-ci sont\nexplosifs, en plus d’être fétides.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 110,
@@ -1521,9 +1953,13 @@
         "displayText": "Il grandit en absorbant les gaz des\ndétritus. Des triplés existent, bien\nqu’ils soient fort rares.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 325,
@@ -1535,9 +1971,13 @@
         "displayText": "Il utilise sa queue comme un ressort\net bondit partout. Chaque nouveau\nchoc fait battre son cœur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 326,
@@ -1549,9 +1989,13 @@
         "displayText": "Les perles noires amplifient ses\npouvoirs psy. Sa danse étrange lui\npermet de contrôler ses ennemis.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 27,
@@ -1563,9 +2007,13 @@
         "displayText": "Il vit sur des terres arides épargnées\npar la pluie. Il se roule en boule pour\nse protéger.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 28,
@@ -1577,9 +2025,13 @@
         "displayText": "Il se met en boule pour percuter\nl’ennemi. Ses épines aiguisées\nfont beaucoup de dégâts.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 327,
@@ -1591,9 +2043,13 @@
         "displayText": "Les motifs sur leur fourrure sont\npropres à chaque Spinda. Son pas\nchancelant le rend difficile à viser.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 227,
@@ -1605,9 +2061,13 @@
         "displayText": "Il peut paraître lourd, avec son armure d’acier,\nmais il est en fait capable de voler à une vitesse\nde 300 km/h.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 2,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 16,
+        "rateType": "common"
     },
     {
         "id": 328,
@@ -1619,9 +2079,13 @@
         "displayText": "Il creuse un trou conique dans le\nsable du désert et se terre en\nattendant qu’une proie trébuche.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 110,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 329,
@@ -1633,9 +2097,13 @@
         "displayText": "Ses violents battements d’ailes\ngénèrent des vagues d’ultrasons\nqui donnent mal au crâne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 330,
@@ -1647,9 +2115,13 @@
         "displayText": "Son puissant battement d’ailes\nprovoque des tempêtes de sable.\nOn l’appelle “esprit du désert”.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 331,
@@ -1661,9 +2133,13 @@
         "displayText": "En stockant l’eau dans son corps,\ncet habitant du désert peut \nsurvivre 30 jours sans boire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 332,
@@ -1675,9 +2151,13 @@
         "displayText": "Il sort la nuit pour chasser. Il\ntraque les proies épuisées après\nune journée dans le désert.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 333,
@@ -1689,9 +2169,13 @@
         "displayText": "Il ne se sent à l’aise que dans un\nmilieu propre et repousse la\npoussière avec ses ailes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 334,
@@ -1703,9 +2187,13 @@
         "displayText": "Il aime enlacer ses amis dans ses\nailes cotonneuses et ronronner.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 20,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 335,
@@ -1717,9 +2205,13 @@
         "displayText": "C’est le rival de Séviper depuis\ndes générations. Ses griffes\naiguisées sont son meilleur atout.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 48,
+        "rateType": "common"
     },
     {
         "id": 336,
@@ -1731,9 +2223,13 @@
         "displayText": "Le rival historique de Mangriff.\nIl affûte la lame de sa queue \nsur les rochers avant le combat.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 48,
+        "rateType": "common"
     },
     {
         "id": 337,
@@ -1745,9 +2241,13 @@
         "displayText": "On suppose qu’il est lié au cycle\nlunaire, car il ne sort que les\nsoirs de pleine lune.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 338,
@@ -1759,9 +2259,13 @@
         "displayText": "Le bruit court que cette nouvelle\nespèce vient du soleil. Il produit\nde la lumière en tournoyant.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 339,
@@ -1773,9 +2277,13 @@
         "displayText": "Son corps glissant est difficile à\nattraper. On dit qu’il a été créé\ndans de la boue solidifiée.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "good-rod"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 340,
@@ -1787,9 +2295,13 @@
         "displayText": "Il défend férocement son territoire\nen déclenchant des secousses\nterribles.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "super-rod"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 341,
@@ -1801,9 +2313,13 @@
         "displayText": "Sa nature robuste lui permet de\nvivre sur n’importe quel terrain. \nSes pinces ne lâchent jamais prise.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "good-rod"
+        "rate": 112,
+        "rateType": "common"
     },
     {
         "id": 342,
@@ -1815,9 +2331,13 @@
         "displayText": "C’est un voyou qui utilise ses\npinces pour chasser les autres\nPokémon hors de sa mare.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 10,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 70,
+        "rateType": "common"
     },
     {
         "id": 343,
@@ -1829,9 +2349,13 @@
         "displayText": "Il se déplace en tournoyant sur\nson pied. Ce Pokémon rare fut\ndécouvert dans de vieilles ruines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 344,
@@ -1843,9 +2367,13 @@
         "displayText": "Une ancienne figurine d’argile qui \ns’est animée suite à son exposition\nà un rayon de lumière étrange.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 345,
@@ -1857,9 +2385,13 @@
         "displayText": "Il vivait au fond de la mer il y a\n100 millions d’années. La science\na permis de le ressusciter.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 346,
@@ -1871,9 +2403,13 @@
         "displayText": "Vit dans les hauts-fonds des mers\nchaudes. Il déterre sa proie du\nsable quand la marée se retire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 347,
@@ -1885,9 +2421,13 @@
         "displayText": "Un ancêtre Pokémon réanimé à partir\nd’un fossile. Il vivait en mer et\nchassait avec ses pinces.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 348,
@@ -1899,9 +2439,13 @@
         "displayText": "Il a gagné la côte après son\névolution. Une armure robuste\nrecouvre son corps.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 174,
@@ -1913,9 +2457,13 @@
         "displayText": "Son corps est doux et élastique.\nQuand il commence à rebondir,\non ne peut plus l’arrêter.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 11,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 30,
+        "rateType": "baby"
     },
     {
         "id": 39,
@@ -1927,9 +2475,13 @@
         "displayText": "Lorsqu’il roule ses grands yeux\nronds, il entonne une berceuse\nqui endort son auditoire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 11,
         "region": "Hoenn",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 40,
@@ -1941,9 +2493,13 @@
         "displayText": "Sa fourrure est d’une douceur\nincomparable au toucher. Il \npeut gonfler en aspirant de l’air.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 349,
@@ -1955,9 +2511,13 @@
         "displayText": "Ce Pokémon a peut-être un physique\ndisgracieux, mais il est robuste et\npeut survivre dans très peu d’eau.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 350,
@@ -1969,9 +2529,13 @@
         "displayText": "Ses splendides écailles aux couleurs\nde l’arc-en-ciel changent de teinte\nselon l’angle de vue.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 351,
@@ -1983,9 +2547,13 @@
         "displayText": "Son aspect change avec la météo.\nOn a récemment découvert que ses\nmolécules étaient pareilles à l’eau.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 120,
@@ -1997,9 +2565,13 @@
         "displayText": "Même amoché, son corps se régénère\ntant que le noyau rouge est intact.\nLe noyau s’illumine à minuit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "super-rod"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 121,
@@ -2011,9 +2583,13 @@
         "displayText": "Un noyau rouge trône en son centre.\nIl envoie des signaux radio mystérieux\nvers le ciel nocturne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 352,
@@ -2025,9 +2601,13 @@
         "displayText": "Il change de couleur à volonté,\nmais le motif en zigzag qui orne\nson ventre reste le même.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 353,
@@ -2039,9 +2619,13 @@
         "displayText": "Il aime le goût de la vengeance.\nIls vivent en rangs sous les\ngouttières des gens vindicatifs.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 354,
@@ -2053,9 +2637,13 @@
         "displayText": "Une poupée mue par la tristesse qui\nla ronge depuis qu’on l’a délaissée.\nElle recherche son propriétaire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 355,
@@ -2067,9 +2655,13 @@
         "displayText": "Les cris des enfants l’amusent.\nIl effraie les moins sages d’entre\neux en traversant les murs.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 356,
@@ -2081,9 +2673,13 @@
         "displayText": "Il cherche des feux follets pour\nles avaler. Ce qui se passe alors\ndans son corps est un mystère.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Hoenn",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 357,
@@ -2095,9 +2691,13 @@
         "displayText": "À force de toujours manger le même\nfruit succulent, il en pousse à la\nbase de son cou.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 358,
@@ -2109,9 +2709,13 @@
         "displayText": "Ses cris se répercutent dans son\ncorps creux avant d’exploser en\nnotes mélodieuses et saisissantes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 359,
@@ -2123,9 +2727,13 @@
         "displayText": "La capacité de sa corne à sentir\nles catastrophes ayant trop attiré\nl’attention sur lui, il vit reclus.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 2,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 16,
+        "rateType": "common"
     },
     {
         "id": 37,
@@ -2137,9 +2745,13 @@
         "displayText": "Il envoie des boules de feu. Avec\nl’âge, ses six queues en forment de\nnouvelles. ",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 38,
@@ -2151,9 +2763,13 @@
         "displayText": "On raconte que ses neuf queues\ndétiennent un pouvoir mystique.\nIl peut vivre pendant mille ans.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 172,
@@ -2165,9 +2781,13 @@
         "displayText": "Les poches électriques de ses\njoues sont encore petites, mais\nrisquent de l’électrocuter.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 30,
+        "rateType": "baby"
     },
     {
         "id": 25,
@@ -2179,9 +2799,13 @@
         "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 26,
@@ -2193,9 +2817,13 @@
         "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 54,
@@ -2207,9 +2835,13 @@
         "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 250,
-        "rateType": "surf"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 55,
@@ -2221,9 +2853,13 @@
         "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "surf"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 360,
@@ -2235,9 +2871,13 @@
         "displayText": "Il se muscle en bousculant ses\nsemblables lors de mêlées. Il\nraffole des fruits sucrés.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 30,
+        "rateType": "baby"
     },
     {
         "id": 202,
@@ -2249,9 +2889,13 @@
         "displayText": "Il cherche désespérément à cacher\nsa queue noire. Certains pensent\nqu’elle renferme un secret.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 177,
@@ -2263,9 +2907,13 @@
         "displayText": "Il mange des cactus en prenant\nsoin d’éviter les bourgeons et les\népines. Il ne tient pas en place. ",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 178,
@@ -2277,9 +2925,13 @@
         "displayText": "Cet étrange Pokémon peut voir\nl’avenir et le passé. Il guette\nsans cesse la course du soleil.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 203,
@@ -2291,9 +2943,13 @@
         "displayText": "La tête qu’il a sur la queue dispose\nde son propre cerveau et lui\npermet de couvrir ses arrières.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 32,
+        "rateType": "common"
     },
     {
         "id": 231,
@@ -2305,9 +2961,13 @@
         "displayText": "Il est fort malgré son aspect ramassé.\nIl n’a aucun mal à porter un humain\nadulte sur son dos.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 64,
+        "rateType": "common"
     },
     {
         "id": 232,
@@ -2319,9 +2979,13 @@
         "displayText": "Il attaque en se roulant en boule\npour percuter l’ennemi. Il peut\nabattre une maison d’un seul coup.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 127,
@@ -2333,9 +2997,13 @@
         "displayText": "Il serre les proies dans ses pinces\npour les trancher en deux. S’il n’y\narrive pas, il les jette au loin.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 214,
@@ -2347,9 +3015,13 @@
         "displayText": "Il défend vaillamment sa réserve de\nmiel personnelle à grand renfort\nde coups de corne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 111,
@@ -2361,9 +3033,13 @@
         "displayText": "Ses puissantes charges pourraient\ndémolir n’importe quel bâtiment.\nDommage qu’il soit stupide.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 64,
+        "rateType": "common"
     },
     {
         "id": 112,
@@ -2375,9 +3051,13 @@
         "displayText": "La station debout a libéré ses\npattes avant et l’a rendu plus\nintelligent, mais il est distrait.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 361,
@@ -2389,9 +3069,13 @@
         "displayText": "On dit que des groupes entiers de\nStalgamin vivent en harmonie\nsous des feuilles gigantesques.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 362,
@@ -2403,9 +3087,13 @@
         "displayText": "Il empêche ses proies de prendre\nla fuite en gelant instantanément\nl’humidité de l’air.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 363,
@@ -2417,9 +3105,13 @@
         "displayText": "Il gagne la côte en roulant sur les\nblocs de glace car sa morphologie\nn’est pas adaptée à la nage.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 364,
@@ -2431,9 +3123,13 @@
         "displayText": "Il fait souvent tourner des objets\nsur son museau pour connaître\nleur odeur et leur texture.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 365,
@@ -2445,9 +3141,13 @@
         "displayText": "Il brise la glace avec ses grosses\ndéfenses. Sa graisse le protège du\nfroid, mais aussi des attaques.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 366,
@@ -2459,9 +3159,13 @@
         "displayText": "Il ne produit qu’une perle durant\nson existence. On raconte qu’elle\namplifie les pouvoirs psychiques.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Hoenn",
-        "rate": 330,
-        "rateType": "seaweed"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 367,
@@ -2473,9 +3177,13 @@
         "displayText": "Il vit loin sous la mer. Il appâte\nles proies crédules avec sa queue\nqui rappelle un petit poisson.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 368,
@@ -2487,9 +3195,13 @@
         "displayText": "Au printemps, son corps rose se\nfait plus vif sans que l’on sache\npourquoi. Il vit au fond de la mer.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 369,
@@ -2501,9 +3213,13 @@
         "displayText": "Un Pokémon rare aperçu lors d’une\nexploration sous-marine. Il n’a pas\névolué depuis 100 millions d’années.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 2,
         "region": "Hoenn",
-        "rate": 30,
-        "rateType": "seaweed"
+        "rate": 16,
+        "rateType": "common"
     },
     {
         "id": 222,
@@ -2515,9 +3231,13 @@
         "displayText": "On en trouve beaucoup dans les mers\nclaires du sud. On dirait qu’il ne peut\npas vivre en eau polluée.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "super-rod"
+        "rate": 32,
+        "rateType": "common"
     },
     {
         "id": 170,
@@ -2529,9 +3249,13 @@
         "displayText": "Il envoie des décharges électriques\npositives et négatives du bout des\nantennes pour paralyser sa proie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Hoenn",
-        "rate": 300,
-        "rateType": "seaweed"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 171,
@@ -2543,9 +3267,13 @@
         "displayText": "La lumière de Lanturn surgit des\nprofondeurs. On le surnomme\n“étoile des profondeurs”.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 370,
@@ -2557,9 +3285,13 @@
         "displayText": "Un habitant des mers chaudes. On\ndit que le couple qui tombe sur ce\nPokémon connaîtra l’amour éternel.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 200,
-        "rateType": "good-rod"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 116,
@@ -2571,9 +3303,13 @@
         "displayText": "Il niche à l’ombre du corail. Quand\nil se sent menacé, il disparaît\ndans un nuage d’encre opaque.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Hoenn",
-        "rate": 150,
-        "rateType": "super-rod"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 117,
@@ -2585,9 +3321,13 @@
         "displayText": "Son épine dorsale le protège.\nSes os et ses nageoires sont très\nprisés en médecine traditionnelle.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 230,
@@ -2599,9 +3339,13 @@
         "displayText": "Chacun de ses déplacements provoque\ndes tourbillons. Il vit dans les grottes\nsous-marines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 0,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 371,
@@ -2613,9 +3357,13 @@
         "displayText": "Il rêve de pouvoir voler un jour.\nPour l’heure, il s’entraîne en\nsautant du haut des falaises.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 372,
@@ -2627,9 +3375,13 @@
         "displayText": "Ses cellules ont commencé à changer\ndans sa robuste coquille. Il la perd\nen évoluant.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 373,
@@ -2641,9 +3393,13 @@
         "displayText": "À force de rêver de pouvoir voler,\nsa structure cellulaire a évolué\net il s’est vu pousser des ailes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 374,
@@ -2655,9 +3411,13 @@
         "displayText": "Il dialogue avec les siens par \nimpulsions magnétiques. En bande,\nils se déplacent à l’unisson.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 0,
+        "rateType": "common"
     },
     {
         "id": 375,
@@ -2669,9 +3429,13 @@
         "displayText": "Il est formé de deux Terhal\nsoudés. Son corps de fer résiste à\nun choc avec un avion à réaction.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 0,
+        "rateType": "common"
     },
     {
         "id": 376,
@@ -2683,9 +3447,13 @@
         "displayText": "Il est né de la fusion de plusieurs\nMétang. Ses quatre cerveaux en\nfont l’égal d’un superordinateur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 0,
+        "rateType": "common"
     },
     {
         "id": 377,
@@ -2697,8 +3465,12 @@
         "displayText": "Tout son corps est fait de roche.\nS’il s’ébrèche au combat, il utilise\ndes pierres pour le réparer.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2711,8 +3483,12 @@
         "displayText": "Son corps est fait de glace datant\nde l’ère glaciaire. Il contrôle un\nair gelé de -200 °C.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2725,8 +3501,12 @@
         "displayText": "Son corps invulnérable fut forgé\npar la pression souterraine durant\ndes dizaines de milliers d’années.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2739,8 +3519,12 @@
         "displayText": "Son corps est recouvert d’un \nduvet qui reflète la lumière\net le rend invisible.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2753,8 +3537,12 @@
         "displayText": "Un Pokémon très intelligent. Il\npeut voler plus vite qu’un avion à\nréaction en repliant ses ailes.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2767,8 +3555,12 @@
         "displayText": "On dit qu’il a fait monter les eaux\nen causant des pluies diluviennes.\nIl somnolait dans une fosse marine.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2781,8 +3573,12 @@
         "displayText": "Il dormait dans le magma souterrain\ndepuis sa lutte féroce contre\nKyogre, il y a longtemps de cela.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2795,8 +3591,12 @@
         "displayText": "Il vit dans la couche d’ozone, au\ndessus des nuages. Il est invisible\ndepuis le sol.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Hoenn",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2809,9 +3609,13 @@
         "displayText": "On raconte qu’une fois tous les\nmille ans, il a la capacité d’exaucer\ntous les vœux durant une semaine.",
         "isLegendary": false,
         "isMythical": true,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
         "rate": 1,
-        "rateType": "legendary"
+        "rateType": "mythical"
     },
     {
         "id": 386,
@@ -2823,8 +3627,12 @@
         "displayText": "Il vient d’un virus extraterrestre\narrivé avec une météorite et ayant\nsubi une mutation génétique.",
         "isLegendary": false,
         "isMythical": true,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Hoenn",
         "rate": 1,
-        "rateType": "legendary"
+        "rateType": "mythical"
     }
 ]

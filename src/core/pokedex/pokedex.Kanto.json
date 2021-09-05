@@ -9,9 +9,13 @@
         "displayText": "Au matin de sa vie, la graine sur\nson dos lui fournit les éléments\ndont il a besoin pour grandir.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 2,
@@ -23,9 +27,13 @@
         "displayText": "Lorsque le bourgeon sur son dos\néclot, il répand un doux parfum\npour célébrer sa floraison.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 3,
@@ -37,9 +45,13 @@
         "displayText": "Le parfum de sa fleur se fait plus\npénétrant les lendemains de pluie.\nCela appâte les autres Pokémon.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 4,
@@ -51,9 +63,13 @@
         "displayText": "La flamme de sa queue symbolise sa\nvitalité. Elle est intense quand il\nest en bonne santé.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 5,
@@ -65,9 +81,13 @@
         "displayText": "La nuit, la queue ardente du Reptincel\nbrille comme une étoile dans son\nrepaire montagneux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 6,
@@ -79,9 +99,13 @@
         "displayText": "On raconte que la flamme du\nDracaufeu s’intensifie après\nun combat difficile.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 7,
@@ -93,9 +117,13 @@
         "displayText": "Il se réfugie dans sa carapace\net réplique en éclaboussant\nl’ennemi à la première occasion.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 20,
+        "rateType": "starter"
     },
     {
         "id": 8,
@@ -107,9 +135,13 @@
         "displayText": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "starter"
     },
     {
         "id": 9,
@@ -121,9 +153,13 @@
         "displayText": "Les trombes d’eau projetées par\nles canons de sa carapace peuvent\npercer le métal le plus résistant.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 5,
+        "rateType": "starter"
     },
     {
         "id": 10,
@@ -135,9 +171,13 @@
         "displayText": "Ses antennes rouges libèrent une\npuanteur qui repousse l’ennemi.\nIl grandit par mues régulières.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 11,
@@ -149,9 +189,13 @@
         "displayText": "Son corps frêle est protégé par sa\ncarapace d’acier. Il encaisse les\ncoups durs en attendant d’évoluer.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 12,
@@ -163,9 +207,13 @@
         "displayText": "Il raffole du nectar des fleurs. Il\nest capable de repérer la plus\npetite quantité de pollen.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 13,
@@ -177,9 +225,13 @@
         "displayText": "Il mange chaque jour son poids en\nfeuilles. Il utilise l’aiguillon sur sa\ntête pour repousser l’ennemi.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 14,
@@ -191,9 +243,13 @@
         "displayText": "Il se cache sous les feuilles et les\nbranches pour fuir les prédateurs\nen attendant d’évoluer.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 15,
@@ -205,9 +261,13 @@
         "displayText": "Il virevolte rapidement autour de\nl’ennemi et frappe de son dard\nempoisonné avant de décamper.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 16,
@@ -219,9 +279,13 @@
         "displayText": "Ce Pokémon docile préfère éviter\nle combat. Toutefois, il se montre\ntrès féroce quand on l’agresse.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 17,
@@ -233,9 +297,13 @@
         "displayText": "Il survole son vaste territoire en\nquête d’une proie avant de fondre\nsur elle toutes griffes en avant.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 18,
@@ -247,9 +315,13 @@
         "displayText": "En battant des ailes de toutes ses\nforces, Roucarnage génère une\nrafale à en déraciner les arbres.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 19,
@@ -261,9 +333,13 @@
         "displayText": "D’une prudence extrême, sa nature\nrobuste lui permet de s’adapter à\ntous les terrains.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 20,
@@ -275,9 +351,13 @@
         "displayText": "Il grignote sans cesse pour apaiser\nla poussée de ses crocs. Il peut\ntranspercer un mur de parpaings.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 21,
@@ -289,9 +369,13 @@
         "displayText": "Il est incapable de voler à haute altitude.\nIl se déplace très vite pour protéger\nson territoire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 22,
@@ -303,9 +387,13 @@
         "displayText": "Il a assez d’énergie pour voler\ntoute la journée avec ses grandes\nailes. Il frappe de son bec acéré.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 23,
@@ -317,9 +405,13 @@
         "displayText": "Il se faufile dans l’herbe sans un\nbruit et frappe dans le dos quand\nsa proie s’y attend le moins.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 24,
@@ -331,9 +423,13 @@
         "displayText": "Il utilise la marque sur son ventre\npour intimider l’ennemi. Il étouffe\nl’ennemi pétrifié par la peur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 25,
@@ -345,9 +441,13 @@
         "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 26,
@@ -359,9 +459,13 @@
         "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 27,
@@ -373,9 +477,13 @@
         "displayText": "Il vit sur des terres arides épargnées\npar la pluie. Il se roule en boule pour\nse protéger.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 28,
@@ -387,9 +495,13 @@
         "displayText": "Il se met en boule pour percuter\nl’ennemi. Ses épines aiguisées\nfont beaucoup de dégâts.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 29,
@@ -401,9 +513,13 @@
         "displayText": "Bien qu’il rechigne à se battre, une\ngoutte du poison sécrété par ses\npiquants peut s’avérer fatale.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 16,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 128,
+        "rateType": "common"
     },
     {
         "id": 30,
@@ -415,9 +531,13 @@
         "displayText": "Ce Pokémon dresse ses piquants\nen cas de danger. Ils poussent\nmoins vite que ceux de Nidorino.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 200,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 31,
@@ -429,9 +549,13 @@
         "displayText": "Son corps est recouvert d’écailles\nsolides. Il donnera sa vie pour\nsecourir les petits de son terrier.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 32,
@@ -443,9 +567,13 @@
         "displayText": "Il jauge le terrain en laissant\nses oreilles dépasser de l’herbe.\nIl se défend avec sa corne toxique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 16,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 128,
+        "rateType": "common"
     },
     {
         "id": 33,
@@ -457,9 +585,13 @@
         "displayText": "D’un tempérament violent, il\nempale l’ennemi sur sa corne\nqui distille un poison puissant.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 200,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 34,
@@ -471,9 +603,13 @@
         "displayText": "Un coup de sa puissante queue\npeut briser un poteau téléphonique\ncomme une allumette.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 35,
@@ -485,9 +621,13 @@
         "displayText": "On dit que ceux qui voient danser\nun groupe de Mélofée sous la pleine\nlune connaîtront un grand bonheur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 10,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 36,
@@ -499,9 +639,13 @@
         "displayText": "Il est très farouche et se laisse\nrarement approcher. De plus, il\ndétecte les sons à plus d’1 km.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 2,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 37,
@@ -513,9 +657,13 @@
         "displayText": "Il envoie des boules de feu. Avec\nl’âge, ses six queues en forment de\nnouvelles. ",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 38,
@@ -527,9 +675,13 @@
         "displayText": "On raconte que ses neuf queues\ndétiennent un pouvoir mystique.\nIl peut vivre pendant mille ans.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 39,
@@ -541,9 +693,13 @@
         "displayText": "Lorsqu’il roule ses grands yeux\nronds, il entonne une berceuse\nqui endort son auditoire.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 11,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 40,
@@ -555,9 +711,13 @@
         "displayText": "Sa fourrure est d’une douceur\nincomparable au toucher. Il \npeut gonfler en aspirant de l’air.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 15,
+        "rateType": "baby"
     },
     {
         "id": 41,
@@ -569,9 +729,13 @@
         "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 42,
@@ -583,9 +747,13 @@
         "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 110,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 43,
@@ -597,9 +765,13 @@
         "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 44,
@@ -611,9 +783,13 @@
         "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 45,
@@ -625,9 +801,13 @@
         "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 46,
@@ -639,9 +819,13 @@
         "displayText": "Des champignons appelés “tochukaso”\npoussent sur son dos. Ils évoluent\navec le Paras hôte.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 47,
@@ -653,9 +837,13 @@
         "displayText": "Un champignon parasite plus gros\nque Parasect contrôle son corps.\nIl répand des spores empoisonnées.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 48,
@@ -667,9 +855,13 @@
         "displayText": "Ses grands yeux sont en fait des\namas d’yeux minuscules. La nuit,\nil est attiré par la lumière.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 49,
@@ -681,9 +873,13 @@
         "displayText": "Il répand ses écailles poudreuses\nen battant des ailes. Elles sont\ntoxiques au toucher.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 50,
@@ -695,9 +891,13 @@
         "displayText": "Un Pokémon qui vit sous terre.\nHabitué aux souterrains, il fuit la\nlumière du jour.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 51,
@@ -709,9 +909,13 @@
         "displayText": "Ses trois têtes creusent le sol à\ntour de rôle. Il peut atteindre des\nprofondeurs de 100 kilomètres.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 52,
@@ -723,9 +927,13 @@
         "displayText": "Son regard s’anime à la vue\nd’un objet brillant. C’est un\nPokémon nocturne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 53,
@@ -737,9 +945,13 @@
         "displayText": "Un Pokémon très snob. La taille du\njoyau qui orne son front alimente\nbien des débats parmi ses fans.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 54,
@@ -751,9 +963,13 @@
         "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 55,
@@ -765,9 +981,13 @@
         "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 56,
@@ -779,9 +999,13 @@
         "displayText": "Ils vivent en colonies sylvestres.\nQuand un Férosinge s’énerve, toute\nla colonie suit son exemple.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 110,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 57,
@@ -793,9 +1017,13 @@
         "displayText": "Il grogne quand on le toise, rugit\nquand on s’enfuit et devient fou\nde rage quand on le frappe.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 58,
@@ -807,9 +1035,13 @@
         "displayText": "Un Pokémon très loyal. Il restera\nimmobile jusqu’à ce que son\nDresseur lui donne un ordre.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 59,
@@ -821,9 +1053,13 @@
         "displayText": "Son port altier et son attitude\nfière ont depuis longtemps\nconquis le cœur des hommes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 60,
@@ -835,9 +1071,13 @@
         "displayText": "Sa peau est si mince qu’on voit\nses organes internes. Il tient\nà peine sur ses nouveaux pieds.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 200,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 61,
@@ -849,9 +1089,13 @@
         "displayText": "La spirale qui orne son ventre ondule\ndoucement. Celui qui la fixe est saisi\nd’une étrange torpeur.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 200,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 62,
@@ -863,9 +1107,13 @@
         "displayText": "Il possède de sacrés biscoteaux.\nIl peut parcourir sans relâche\nl’Océan Pacifique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 63,
@@ -877,9 +1125,13 @@
         "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 64,
@@ -891,9 +1143,13 @@
         "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 7,
         "region": "Kanto",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 49,
+        "rateType": "common"
     },
     {
         "id": 65,
@@ -905,9 +1161,13 @@
         "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 66,
@@ -919,9 +1179,13 @@
         "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 12,
         "region": "Kanto",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 96,
+        "rateType": "common"
     },
     {
         "id": 67,
@@ -933,9 +1197,13 @@
         "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 68,
@@ -947,9 +1215,13 @@
         "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 69,
@@ -961,9 +1233,13 @@
         "displayText": "Il préfère les climats chauds et\nhumides. Ses lianes peuvent\ncapturer une proie en un clin d’œil.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 70,
@@ -975,9 +1251,13 @@
         "displayText": "Un Pokémon végétal. Il capture les\nproies étourdies en les endormant\nà l’aide d’une poudre toxique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 71,
@@ -989,9 +1269,13 @@
         "displayText": "Sa bouche sécrète un fluide à\nl’odeur de miel, qui s’avère être\nun acide extrêmement corrosif.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 72,
@@ -1003,9 +1287,13 @@
         "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 270,
-        "rateType": "surf"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 73,
@@ -1017,9 +1305,13 @@
         "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "surf"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 74,
@@ -1031,9 +1323,13 @@
         "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 75,
@@ -1045,9 +1341,13 @@
         "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 150,
-        "rateType": "walk"
+        "rate": 56,
+        "rateType": "common"
     },
     {
         "id": 76,
@@ -1059,9 +1359,13 @@
         "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 77,
@@ -1073,9 +1377,13 @@
         "displayText": "Chancelantes à la naissance, ses\npattes deviennent très vite sûres\net solides à force de galoper.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 78,
@@ -1087,9 +1395,13 @@
         "displayText": "Au grand galop, sa crinière de feu\ndisperse au vent une myriade\nd’étincelles ardentes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 79,
@@ -1101,9 +1413,13 @@
         "displayText": "Bien que lent, c’est un pêcheur\nadroit qui utilise sa queue. Elle\nest insensible aux morsures.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 80,
@@ -1115,9 +1431,13 @@
         "displayText": "Ce grand benêt connaît des éclairs\nde lucidité lorsque le Kokiyas de sa\nqueue se met à mordre.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 81,
@@ -1129,9 +1449,13 @@
         "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 82,
@@ -1143,9 +1467,13 @@
         "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 80,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 83,
@@ -1157,9 +1485,13 @@
         "displayText": "Il ne peut pas vivre sans son\nlégume, c’est pourquoi il le\nprotégera au péril de sa vie.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 84,
@@ -1171,9 +1503,13 @@
         "displayText": "Ses deux cerveaux semblent\ncommuniquer leurs émotions\ngrâce à un lien télépathique.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 85,
@@ -1185,9 +1521,13 @@
         "displayText": "Quand Doduo connaît cette étrange\névolution, l’une de ses têtes se\ndédouble. Il atteint les 60 km/h.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 86,
@@ -1199,9 +1539,13 @@
         "displayText": "Un habitant des icebergs.\nEn mer, il utilise la corne sur\nsa tête pour briser la banquise.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 87,
@@ -1213,9 +1557,13 @@
         "displayText": "Son corps est couvert d’un grand\nmanteau blanc qui, dans la neige, le\ndissimule aux yeux des prédateurs.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 88,
@@ -1227,9 +1575,13 @@
         "displayText": "Il est né d’un torrent de boue\nexposé aux rayons X de la lune.\nIl vit dans les ordures.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 180,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 89,
@@ -1241,9 +1593,13 @@
         "displayText": "Son corps exsude un fluide toxique\nqui tue instantanément les plantes\net les arbres au contact.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 90,
@@ -1255,9 +1611,13 @@
         "displayText": "Il nage à reculons en ouvrant et en\nrefermant ses deux coquilles. Il\nlaisse traîner sa large langue.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 91,
@@ -1269,9 +1629,13 @@
         "displayText": "Il se défend en fermant sa coquille\net projette des piquants qui\nrepoussent ses agresseurs.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 92,
@@ -1283,9 +1647,13 @@
         "displayText": "Son corps composé de gaz toxique\npourrait asphyxier n’importe qui\nen quelques secondes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 120,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 93,
@@ -1297,9 +1665,13 @@
         "displayText": "Il adore se tapir dans l’ombre et\nfaire frissonner ses proies en leur\ntouchant l’épaule.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 42,
+        "rateType": "common"
     },
     {
         "id": 94,
@@ -1311,9 +1683,13 @@
         "displayText": "Si vous croisez un regard\ninquiétant qui perce la nuit,\nc’est sûrement un Ectoplasma.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 95,
@@ -1325,9 +1701,13 @@
         "displayText": "Il se nourrit des pierres qu’il\nrencontre en creusant le sol.\nIl peut creuser à 80 km/h!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 96,
@@ -1339,9 +1719,13 @@
         "displayText": "Son grand nez lui permet de lire\nles rêves d’autrui. Il adore les\nsonges amusants.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 110,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 97,
@@ -1353,9 +1737,13 @@
         "displayText": "La vue de son pendule oscillant\nendort en trois secondes, même\nquand on vient de se réveiller.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 98,
@@ -1367,9 +1755,13 @@
         "displayText": "Il creuse son terrier sur des plages\nsablonneuses. Ses pinces repoussent\nsi on les brise.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 99,
@@ -1381,9 +1773,13 @@
         "displayText": "Sa grande pince possède une puissance\nde 10 000 chevaux. Son poids la rend\ndifficile à manier.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 100,
@@ -1395,9 +1791,13 @@
         "displayText": "Il ressemble à une Poké Ball. Ce\nPokémon dangereux peut exploser\nou s’électrifier au toucher.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 170,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 101,
@@ -1409,9 +1809,13 @@
         "displayText": "Il se laisse porter par les vents\nlorsque son corps est gonflé\nd’électricité à en éclater.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 102,
@@ -1423,9 +1827,13 @@
         "displayText": "Ces six œufs communiquent par\ntélépathie. Ils peuvent se réunir\nrapidement si on les sépare.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 6,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "walk"
+        "rate": 48,
+        "rateType": "common"
     },
     {
         "id": 103,
@@ -1437,9 +1845,13 @@
         "displayText": "On l’appelle “jungle sur pattes”.\nSi une tête devient trop grosse,\nelle tombe et produit un Noeunoeuf.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 104,
@@ -1451,9 +1863,13 @@
         "displayText": "Il pleure en pensant à sa mère\ndisparue, et ses larmes résonnent\ndans son crâne creux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 90,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 105,
@@ -1465,9 +1881,13 @@
         "displayText": "Ce Pokémon sauvage possède des os\ndepuis sa naissance. Il s’en sert\npour combattre avec dextérité.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 106,
@@ -1479,9 +1899,13 @@
         "displayText": "Ses pattes élastiques s’allongent, ce\nqui ne manque jamais de surprendre\nau premier combat.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 107,
@@ -1493,9 +1917,13 @@
         "displayText": "Même le béton cède sous ses \npoings dévastateurs. Au combat, il\ns’essouffle au bout de 3 minutes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 108,
@@ -1507,9 +1935,13 @@
         "displayText": "Quand il déploie sa langue de près\nde deux mètres, sa queue s’agite.\nElles seraient reliées entre elles.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 109,
@@ -1521,9 +1953,13 @@
         "displayText": "Il flotte en retenant des gaz plus\nlégers que l’air. Ceux-ci sont\nexplosifs, en plus d’être fétides.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 13,
         "region": "Kanto",
-        "rate": 130,
-        "rateType": "walk"
+        "rate": 104,
+        "rateType": "common"
     },
     {
         "id": 110,
@@ -1535,9 +1971,13 @@
         "displayText": "Il grandit en absorbant les gaz des\ndétritus. Des triplés existent, bien\nqu’ils soient fort rares.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 111,
@@ -1549,9 +1989,13 @@
         "displayText": "Ses puissantes charges pourraient\ndémolir n’importe quel bâtiment.\nDommage qu’il soit stupide.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 8,
         "region": "Kanto",
-        "rate": 110,
-        "rateType": "walk"
+        "rate": 64,
+        "rateType": "common"
     },
     {
         "id": 112,
@@ -1563,9 +2007,13 @@
         "displayText": "La station debout a libéré ses\npattes avant et l’a rendu plus\nintelligent, mais il est distrait.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "walk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 113,
@@ -1577,9 +2025,13 @@
         "displayText": "Ce Pokémon très serviable distribue\nses œufs hautement nutritifs aux\nhumains et Pokémon blessés.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 2,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 114,
@@ -1591,9 +2043,13 @@
         "displayText": "Il se cache derrière des lianes\nbleues recouvertes d’un fin duvet.\nIl est chatouilleux.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 140,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 115,
@@ -1605,9 +2061,13 @@
         "displayText": "Il élève ses petits dans sa poche\nventrale. Il attend d’être en lieu\nsûr pour les laisser jouer dehors.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 116,
@@ -1619,9 +2079,13 @@
         "displayText": "Il niche à l’ombre du corail. Quand\nil se sent menacé, il disparaît\ndans un nuage d’encre opaque.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Kanto",
         "rate": 120,
-        "rateType": "walk"
+        "rateType": "common"
     },
     {
         "id": 117,
@@ -1633,9 +2097,13 @@
         "displayText": "Son épine dorsale le protège.\nSes os et ses nageoires sont très\nprisés en médecine traditionnelle.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 5,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 118,
@@ -1647,9 +2115,13 @@
         "displayText": "Malgré son élégance quand il\nnage, ses coups de corne sont\nredoutables.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Kanto",
-        "rate": 450,
-        "rateType": "surf"
+        "rate": 120,
+        "rateType": "common"
     },
     {
         "id": 119,
@@ -1661,9 +2133,13 @@
         "displayText": "En automne, à la saison des amours,\nil fait des réserves de graisse et\narbore des couleurs chatoyantes.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 60,
-        "rateType": "surf"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 120,
@@ -1675,9 +2151,13 @@
         "displayText": "Même amoché, son corps se régénère\ntant que le noyau rouge est intact.\nLe noyau s’illumine à minuit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 15,
         "region": "Kanto",
         "rate": 120,
-        "rateType": "walk"
+        "rateType": "common"
     },
     {
         "id": 121,
@@ -1689,9 +2169,13 @@
         "displayText": "Un noyau rouge trône en son centre.\nIl envoie des signaux radio mystérieux\nvers le ciel nocturne.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 28,
+        "rateType": "common"
     },
     {
         "id": 122,
@@ -1703,9 +2187,13 @@
         "displayText": "En modifiant les molécules de l’air\ndu bout de ses doigts, il parvient\nà créer un mur invisible devant lui.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 123,
@@ -1717,9 +2205,13 @@
         "displayText": "À force de trancher des objets\nsolides, les faux de ses bras\nsont très aiguisées.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 124,
@@ -1731,9 +2223,13 @@
         "displayText": "Son cri ressemble à des paroles\nhumaines. Mais nul n’est jamais\nparvenu à les comprendre.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 125,
@@ -1745,9 +2241,13 @@
         "displayText": "Il fait tournoyer ses bras pour\ndonner de la force à ses coups.\nProfitez-en pour filer!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 126,
@@ -1759,9 +2259,13 @@
         "displayText": "Quand il respire profondément, des\nvagues de chaleur émanent de son\ncorps et le rendent difficile à voir.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 50,
-        "rateType": "walk"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 127,
@@ -1773,9 +2277,13 @@
         "displayText": "Il serre les proies dans ses pinces\npour les trancher en deux. S’il n’y\narrive pas, il les jette au loin.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 30,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 128,
@@ -1787,9 +2295,13 @@
         "displayText": "Après avoir choisi sa cible, il fonce\ndessus tête baissée. Il est réputé\npour sa nature violente.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 40,
-        "rateType": "walk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 129,
@@ -1801,9 +2313,13 @@
         "displayText": "Un vénérable Magicarpe peut\nfranchir une montagne en utilisant\nTrempette. Mais c’est tout...",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 17,
         "region": "Kanto",
-        "rate": 220,
-        "rateType": "surf"
+        "rate": 136,
+        "rateType": "common"
     },
     {
         "id": 130,
@@ -1815,9 +2331,13 @@
         "displayText": "Quand il se laisse emporter par la\nrage, il ne se calme qu’après avoir\ndétruit tout ce qui l’entoure.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 100,
-        "rateType": "good-rod"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 131,
@@ -1829,9 +2349,13 @@
         "displayText": "Il aime naviguer en portant des\nhumains et des Pokémon sur son\ndos. Il comprend le langage humain.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "surf"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 132,
@@ -1843,9 +2367,13 @@
         "displayText": "Il a la capacité de modifier sa\nstructure cellulaire pour prendre\nl’apparence de ce qu’il voit.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 2,
         "region": "Kanto",
-        "rate": 70,
-        "rateType": "walk"
+        "rate": 16,
+        "rateType": "common"
     },
     {
         "id": 133,
@@ -1857,9 +2385,13 @@
         "displayText": "Son ADN particulier lui permet de\ns’adapter très rapidement à son\nenvironnement.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "gift"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 134,
@@ -1871,9 +2403,13 @@
         "displayText": "Sa composition moléculaire est\nproche de celle de l’eau, ce qui\nlui permet de se liquéfier.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 135,
@@ -1885,9 +2421,13 @@
         "displayText": "Face au danger, il fait appel à\nl’électricité pour dresser ses\npoils et lancer des décharges.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 136,
@@ -1899,9 +2439,13 @@
         "displayText": "L’air qu’il inspire est chauffé par\nla glande enflammée de son corps,\natteignant les 1 700 °C.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 137,
@@ -1913,9 +2457,13 @@
         "displayText": "Ce Pokémon créé par des\nscientifiques peut arpenter\nlibrement le cyberespace.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 138,
@@ -1927,9 +2475,13 @@
         "displayText": "Un Pokémon ramené à la vie par\nla science à partir d’un fossile. Il\npeuplait autrefois les mers.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 139,
@@ -1941,9 +2493,13 @@
         "displayText": "On pense que ce Pokémon a disparu\nparce que sa coquille en spirale\nétait devenue trop grosse.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 140,
@@ -1955,9 +2511,13 @@
         "displayText": "On pense qu’il peuplait les plages\nil y a 300 millions d’années. Il est\nprotégé par une coquille robuste.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 141,
@@ -1969,9 +2529,13 @@
         "displayText": "On pense que ce Pokémon est\nvenu sur la terre ferme pour\nsuivre l’évolution de ses proies.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 142,
@@ -1983,9 +2547,13 @@
         "displayText": "Un Pokémon qui arpentait le ciel\nau temps des dinosaures. Ses\ncrocs sont pareils à des scies.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 143,
@@ -1997,9 +2565,13 @@
         "displayText": "Une fois le ventre plein, il est trop\namorphe pour lever le petit doigt.\nSautez sur son ventre!",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": true,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 2,
         "region": "Kanto",
-        "rate": 10,
-        "rateType": "pokeflute"
+        "rate": 45,
+        "rateType": "baby"
     },
     {
         "id": 144,
@@ -2011,8 +2583,12 @@
         "displayText": "Un Pokémon Oiseau légendaire.\nIl peut provoquer des blizzards\nen gelant l’humidité de l’air.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Kanto",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2025,8 +2601,12 @@
         "displayText": "Un Pokémon Oiseau légendaire dont\non dit qu’il vit dans les nuages\nd’orage. Il contrôle la foudre.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Kanto",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2039,8 +2619,12 @@
         "displayText": "L’un des Pokémon Oiseaux légendaires.\nOn dit que sa venue annonce l’arrivée\ndu printemps.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Kanto",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2053,9 +2637,13 @@
         "displayText": "On l’appelle “Pokémon mirage”\nen raison de sa rareté. On a\ndécouvert sa mue.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 190,
-        "rateType": "super-rod"
+        "rate": 24,
+        "rateType": "common"
     },
     {
         "id": 148,
@@ -2067,9 +2655,13 @@
         "displayText": "La météo change brusquement quand\nil est entouré d’une aura. On dit\nqu’il peuple les mers et les lacs.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 20,
-        "rateType": "super-rod"
+        "rate": 21,
+        "rateType": "common"
     },
     {
         "id": 149,
@@ -2081,9 +2673,13 @@
         "displayText": "On raconte qu’il vit quelque part\nen mer. Il guide les équipages\nnaufragés jusqu’à la terre ferme.",
         "isLegendary": false,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 7,
-        "rateType": "unk"
+        "rate": 18,
+        "rateType": "common"
     },
     {
         "id": 150,
@@ -2095,8 +2691,12 @@
         "displayText": "Un Pokémon conçu en réorganisant\nles gènes de Mew. On raconte qu’il\ns’agit du Pokémon le plus féroce.",
         "isLegendary": true,
         "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 0,
         "region": "Kanto",
-        "rate": 1,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -2109,8 +2709,12 @@
         "displayText": "Nombre de scientifiques voient en\nlui l’ancêtre des Pokémon car il\nmaîtrise toutes leurs capacités.",
         "isLegendary": false,
         "isMythical": true,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "captureRate": 3,
         "region": "Kanto",
         "rate": 1,
-        "rateType": "legendary"
+        "rateType": "mythical"
     }
 ]
