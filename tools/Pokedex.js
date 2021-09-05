@@ -79,7 +79,7 @@ const getSpecieInfo = (url) => {
         isBaby,
         isStarter,
         form,
-        captureRate: Math.round(capture_rate / 15)
+        captureRate: Math.ceil(capture_rate / 15)
     };
 };
 
@@ -125,14 +125,14 @@ const calcRates = (generationId, pokemon) => {
 
     if (isMythical) {
         return {
-            rate: generation < generationId ? 0 : 1,
+            rate: generation === generationId ? 1 : 0,
             rateType: "mythical"
         }
     }
 
     if (isLegendary) {
         return {
-            rate: generation < generationId ? 0 : 2,
+            rate: generation === generationId ? 2 : 0,
             rateType: "legendary"
         }
     }
@@ -148,14 +148,16 @@ const calcRates = (generationId, pokemon) => {
     if (isStarter) {
         const rates = [-1, 20, 15, 5, 3];
         return {
-            rate: generation < generationId ? 0 : (rates[form]),
+            rate: generation === generationId ? rates[form] : 0,
             rateType: "starter"
         }
     }
 
     const rates = [-1, 8, 7, 6, 1];
+    const rate = rates[form] * captureRate;
+    // TODO add region variant 100% rate
     return {
-        rate: rates[form] * captureRate,
+        rate: generation === generationId ? rate : Math.ceil(rate / 2),
         rateType: "common"
     }
 }

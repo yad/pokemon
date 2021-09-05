@@ -246,9 +246,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Sinnoh",
-        "rate": 56,
+        "rate": 63,
         "rateType": "common"
     },
     {
@@ -354,9 +354,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -374,7 +374,7 @@
         "form": 2,
         "captureRate": 7,
         "region": "Sinnoh",
-        "rate": 49,
+        "rate": 25,
         "rateType": "common"
     },
     {
@@ -390,9 +390,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -410,7 +410,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -428,7 +428,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -500,7 +500,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -518,7 +518,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -536,7 +536,7 @@
         "form": 3,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 36,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -554,7 +554,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -572,7 +572,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -590,7 +590,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -608,7 +608,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -626,7 +626,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Sinnoh",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -716,7 +716,7 @@
         "form": 1,
         "captureRate": 12,
         "region": "Sinnoh",
-        "rate": 96,
+        "rate": 48,
         "rateType": "common"
     },
     {
@@ -734,7 +734,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -752,7 +752,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -770,7 +770,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -788,7 +788,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -860,7 +860,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -878,7 +878,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -896,7 +896,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -914,7 +914,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -932,7 +932,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -984,9 +984,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -1112,7 +1112,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1130,7 +1130,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1164,9 +1164,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Sinnoh",
-        "rate": 64,
+        "rate": 72,
         "rateType": "common"
     },
     {
@@ -1238,7 +1238,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1256,7 +1256,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -1274,7 +1274,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1292,7 +1292,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1328,7 +1328,7 @@
         "form": 1,
         "captureRate": 2,
         "region": "Sinnoh",
-        "rate": 16,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -1400,7 +1400,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Sinnoh",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -1418,7 +1418,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1436,7 +1436,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1454,7 +1454,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1544,7 +1544,7 @@
         "form": 1,
         "captureRate": 12,
         "region": "Sinnoh",
-        "rate": 96,
+        "rate": 48,
         "rateType": "common"
     },
     {
@@ -1562,7 +1562,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -1616,7 +1616,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1634,7 +1634,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1668,7 +1668,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
-        "captureRate": 4,
+        "captureRate": 5,
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -1904,7 +1904,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1922,7 +1922,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -2010,7 +2010,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2048,7 +2048,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Sinnoh",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -2102,7 +2102,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2120,7 +2120,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -2138,7 +2138,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2156,7 +2156,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2174,7 +2174,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -2190,9 +2190,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 9,
+        "captureRate": 10,
         "region": "Sinnoh",
-        "rate": 72,
+        "rate": 80,
         "rateType": "common"
     },
     {
@@ -2316,9 +2316,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 9,
+        "captureRate": 10,
         "region": "Sinnoh",
-        "rate": 72,
+        "rate": 80,
         "rateType": "common"
     },
     {
@@ -2352,9 +2352,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2372,7 +2372,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2390,7 +2390,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -2444,7 +2444,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2462,7 +2462,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2480,7 +2480,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2498,7 +2498,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2588,7 +2588,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -2622,7 +2622,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2640,7 +2640,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2658,7 +2658,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2676,7 +2676,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2694,7 +2694,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2712,7 +2712,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2730,7 +2730,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -2748,7 +2748,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -2766,7 +2766,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -2802,7 +2802,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -2840,7 +2840,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -2876,7 +2876,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2912,7 +2912,7 @@
         "form": 1,
         "captureRate": 16,
         "region": "Sinnoh",
-        "rate": 128,
+        "rate": 64,
         "rateType": "common"
     },
     {
@@ -2930,7 +2930,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -2948,7 +2948,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -2984,7 +2984,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3020,7 +3020,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3038,7 +3038,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3056,7 +3056,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3074,7 +3074,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3092,7 +3092,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3110,7 +3110,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3164,7 +3164,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Sinnoh",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -3182,7 +3182,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3254,7 +3254,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -3272,7 +3272,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3290,7 +3290,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -3308,7 +3308,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3344,7 +3344,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3380,7 +3380,7 @@
         "form": 1,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 40,
+        "rate": 20,
         "rateType": "common"
     },
     {
@@ -3414,9 +3414,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -3434,7 +3434,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Sinnoh",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -3452,7 +3452,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3488,7 +3488,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -3506,7 +3506,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Sinnoh",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -3542,7 +3542,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3560,7 +3560,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3596,7 +3596,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Sinnoh",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3614,7 +3614,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Sinnoh",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3740,7 +3740,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Sinnoh",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -3758,7 +3758,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -3774,9 +3774,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Sinnoh",
-        "rate": 18,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -3794,7 +3794,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Sinnoh",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -3812,7 +3812,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -3848,7 +3848,7 @@
         "form": 1,
         "captureRate": 2,
         "region": "Sinnoh",
-        "rate": 16,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3864,7 +3864,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -3882,7 +3882,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"

@@ -354,9 +354,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Kanto",
-        "rate": 56,
+        "rate": 63,
         "rateType": "common"
     },
     {
@@ -696,7 +696,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
-        "captureRate": 11,
+        "captureRate": 12,
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -714,7 +714,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Kanto",
         "rate": 15,
         "rateType": "baby"
@@ -912,9 +912,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 21,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -1128,9 +1128,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Kanto",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -1164,9 +1164,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2370,9 +2370,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 2,
+        "captureRate": 3,
         "region": "Kanto",
-        "rate": 16,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2586,7 +2586,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -2604,7 +2604,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -2622,7 +2622,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -2694,7 +2694,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"

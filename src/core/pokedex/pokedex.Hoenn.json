@@ -192,9 +192,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Hoenn",
-        "rate": 56,
+        "rate": 63,
         "rateType": "common"
     },
     {
@@ -444,9 +444,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -570,9 +570,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -696,9 +696,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -716,7 +716,7 @@
         "form": 2,
         "captureRate": 7,
         "region": "Hoenn",
-        "rate": 49,
+        "rate": 25,
         "rateType": "common"
     },
     {
@@ -732,9 +732,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -876,9 +876,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 91,
+        "rate": 98,
         "rateType": "common"
     },
     {
@@ -896,7 +896,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Hoenn",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -914,7 +914,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -932,7 +932,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Hoenn",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -950,7 +950,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1022,7 +1022,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Hoenn",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1040,7 +1040,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Hoenn",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -1058,7 +1058,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1130,7 +1130,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Hoenn",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1148,7 +1148,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Hoenn",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -1166,7 +1166,7 @@
         "form": 3,
         "captureRate": 6,
         "region": "Hoenn",
-        "rate": 36,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1184,7 +1184,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1202,7 +1202,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1310,7 +1310,7 @@
         "form": 1,
         "captureRate": 12,
         "region": "Hoenn",
-        "rate": 96,
+        "rate": 48,
         "rateType": "common"
     },
     {
@@ -1328,7 +1328,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Hoenn",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -1346,7 +1346,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1434,9 +1434,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -1452,9 +1452,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -1472,7 +1472,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1490,7 +1490,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1508,7 +1508,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1526,7 +1526,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1580,7 +1580,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Hoenn",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1598,7 +1598,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Hoenn",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -1616,7 +1616,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1634,7 +1634,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1652,7 +1652,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1670,7 +1670,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1776,9 +1776,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Hoenn",
-        "rate": 64,
+        "rate": 72,
         "rateType": "common"
     },
     {
@@ -1850,7 +1850,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1868,7 +1868,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1904,7 +1904,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1922,7 +1922,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1940,7 +1940,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1958,7 +1958,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2012,7 +2012,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Hoenn",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2030,7 +2030,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Hoenn",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -2066,7 +2066,7 @@
         "form": 1,
         "captureRate": 2,
         "region": "Hoenn",
-        "rate": 16,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -2334,9 +2334,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 10,
+        "captureRate": 11,
         "region": "Hoenn",
-        "rate": 70,
+        "rate": 77,
         "rateType": "common"
     },
     {
@@ -2460,7 +2460,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
-        "captureRate": 11,
+        "captureRate": 12,
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -2478,7 +2478,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
-        "captureRate": 11,
+        "captureRate": 12,
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -2496,7 +2496,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Hoenn",
         "rate": 15,
         "rateType": "baby"
@@ -2570,7 +2570,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Hoenn",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -2588,7 +2588,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2604,9 +2604,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2694,9 +2694,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2750,7 +2750,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2768,7 +2768,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -2840,7 +2840,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2858,7 +2858,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -2874,7 +2874,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -2912,7 +2912,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2930,7 +2930,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -2948,7 +2948,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -2966,7 +2966,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Hoenn",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -2984,7 +2984,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3002,7 +3002,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3020,7 +3020,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3038,7 +3038,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Hoenn",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -3056,7 +3056,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3236,7 +3236,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Hoenn",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -3254,7 +3254,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Hoenn",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -3272,7 +3272,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -3308,7 +3308,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Hoenn",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -3326,7 +3326,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Hoenn",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -3344,7 +3344,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Hoenn",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -3414,9 +3414,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
-        "rate": 0,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3432,9 +3432,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
-        "rate": 0,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3450,9 +3450,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
-        "rate": 0,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -3468,7 +3468,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3486,7 +3486,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3504,7 +3504,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3522,7 +3522,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3540,7 +3540,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3558,7 +3558,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3576,7 +3576,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3612,7 +3612,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 1,
         "rateType": "mythical"
@@ -3630,7 +3630,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Hoenn",
         "rate": 1,
         "rateType": "mythical"

@@ -12,7 +12,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 1,
         "rateType": "mythical"
@@ -374,7 +374,7 @@
         "form": 1,
         "captureRate": 16,
         "region": "Unys",
-        "rate": 128,
+        "rate": 64,
         "rateType": "common"
     },
     {
@@ -392,7 +392,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -464,7 +464,7 @@
         "form": 1,
         "captureRate": 16,
         "region": "Unys",
-        "rate": 128,
+        "rate": 64,
         "rateType": "common"
     },
     {
@@ -482,7 +482,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -500,7 +500,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -518,7 +518,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -536,7 +536,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -644,7 +644,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -842,7 +842,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -860,7 +860,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -878,7 +878,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -896,7 +896,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -914,7 +914,7 @@
         "form": 3,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 12,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -932,7 +932,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -950,7 +950,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1076,7 +1076,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1092,9 +1092,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Unys",
-        "rate": 56,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -1112,7 +1112,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1130,7 +1130,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -1148,7 +1148,7 @@
         "form": 3,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 36,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1166,7 +1166,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1184,7 +1184,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -1292,7 +1292,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1310,7 +1310,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -1418,7 +1418,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -1436,7 +1436,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1454,7 +1454,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -1472,7 +1472,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1652,7 +1652,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1670,7 +1670,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1688,7 +1688,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1706,7 +1706,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1724,7 +1724,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1742,7 +1742,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1760,7 +1760,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -1778,7 +1778,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2048,7 +2048,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2066,7 +2066,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -2192,7 +2192,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2210,7 +2210,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -2228,7 +2228,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -2460,9 +2460,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2496,9 +2496,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Unys",
-        "rate": 18,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2514,9 +2514,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2550,9 +2550,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Unys",
-        "rate": 18,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2570,7 +2570,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -2588,7 +2588,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2604,9 +2604,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2624,7 +2624,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2642,7 +2642,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2696,7 +2696,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -2714,7 +2714,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -2802,9 +2802,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2838,9 +2838,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 112,
         "rateType": "common"
     },
     {
@@ -2948,7 +2948,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2966,7 +2966,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -2984,7 +2984,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3002,7 +3002,7 @@
         "form": 1,
         "captureRate": 12,
         "region": "Unys",
-        "rate": 96,
+        "rate": 48,
         "rateType": "common"
     },
     {
@@ -3020,7 +3020,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -3038,7 +3038,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -3056,7 +3056,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -3074,7 +3074,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -3362,7 +3362,7 @@
         "form": 1,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 48,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -3380,7 +3380,7 @@
         "form": 1,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 48,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -3576,7 +3576,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -3594,7 +3594,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -3612,7 +3612,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -3632,7 +3632,7 @@
         "form": 1,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 64,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -3650,7 +3650,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3668,7 +3668,7 @@
         "form": 1,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 16,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3686,7 +3686,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -3704,7 +3704,7 @@
         "form": 2,
         "captureRate": 10,
         "region": "Unys",
-        "rate": 70,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3722,7 +3722,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -3740,7 +3740,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3756,9 +3756,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Unys",
-        "rate": 64,
+        "rate": 36,
         "rateType": "common"
     },
     {
@@ -3776,7 +3776,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3794,7 +3794,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Unys",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -3812,7 +3812,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3830,7 +3830,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -3848,7 +3848,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -3866,7 +3866,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3884,7 +3884,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3902,7 +3902,7 @@
         "form": 1,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 16,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3920,7 +3920,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3938,7 +3938,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3992,7 +3992,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -4010,7 +4010,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4062,7 +4062,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -4080,7 +4080,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -4098,7 +4098,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -4190,7 +4190,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -4244,7 +4244,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -4262,7 +4262,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -4280,7 +4280,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -4298,7 +4298,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Unys",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -4316,7 +4316,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -4332,9 +4332,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 8,
+        "captureRate": 9,
         "region": "Unys",
-        "rate": 64,
+        "rate": 36,
         "rateType": "common"
     },
     {
@@ -4352,7 +4352,7 @@
         "form": 2,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 28,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -4370,7 +4370,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4388,7 +4388,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -4406,7 +4406,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -4424,7 +4424,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -4442,7 +4442,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -4460,7 +4460,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -4478,7 +4478,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -4496,7 +4496,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -4514,7 +4514,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -4532,7 +4532,7 @@
         "form": 2,
         "captureRate": 6,
         "region": "Unys",
-        "rate": 42,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4550,7 +4550,7 @@
         "form": 1,
         "captureRate": 4,
         "region": "Unys",
-        "rate": 32,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -4568,7 +4568,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -4586,7 +4586,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4658,7 +4658,7 @@
         "form": 1,
         "captureRate": 15,
         "region": "Unys",
-        "rate": 120,
+        "rate": 60,
         "rateType": "common"
     },
     {
@@ -4676,7 +4676,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -4692,9 +4692,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Unys",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4710,9 +4710,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 2,
+        "captureRate": 3,
         "region": "Unys",
-        "rate": 16,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4728,9 +4728,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
-        "rate": 0,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -4746,9 +4746,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
-        "rate": 0,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -4764,9 +4764,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
-        "rate": 0,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -4784,7 +4784,7 @@
         "form": 1,
         "captureRate": 13,
         "region": "Unys",
-        "rate": 104,
+        "rate": 52,
         "rateType": "common"
     },
     {
@@ -4802,7 +4802,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -4982,7 +4982,7 @@
         "form": 1,
         "captureRate": 17,
         "region": "Unys",
-        "rate": 136,
+        "rate": 68,
         "rateType": "common"
     },
     {
@@ -5000,7 +5000,7 @@
         "form": 2,
         "captureRate": 8,
         "region": "Unys",
-        "rate": 56,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -5018,7 +5018,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -5036,7 +5036,7 @@
         "form": 1,
         "captureRate": 14,
         "region": "Unys",
-        "rate": 112,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -5052,9 +5052,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
-        "captureRate": 10,
+        "captureRate": 11,
         "region": "Unys",
-        "rate": 70,
+        "rate": 39,
         "rateType": "common"
     },
     {
@@ -5070,7 +5070,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
-        "captureRate": 11,
+        "captureRate": 12,
         "region": "Unys",
         "rate": 30,
         "rateType": "baby"
@@ -5088,7 +5088,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
-        "captureRate": 11,
+        "captureRate": 12,
         "region": "Unys",
         "rate": 45,
         "rateType": "baby"
@@ -5106,7 +5106,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
-        "captureRate": 3,
+        "captureRate": 4,
         "region": "Unys",
         "rate": 15,
         "rateType": "baby"
@@ -5126,7 +5126,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5144,7 +5144,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5162,7 +5162,7 @@
         "form": 1,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 40,
+        "rate": 20,
         "rateType": "common"
     },
     {
@@ -5180,7 +5180,7 @@
         "form": 2,
         "captureRate": 2,
         "region": "Unys",
-        "rate": 14,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5196,9 +5196,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -5214,9 +5214,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 13,
+        "captureRate": 14,
         "region": "Unys",
-        "rate": 104,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -5232,9 +5232,9 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 9,
+        "captureRate": 10,
         "region": "Unys",
-        "rate": 72,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -5252,7 +5252,7 @@
         "form": 2,
         "captureRate": 5,
         "region": "Unys",
-        "rate": 35,
+        "rate": 18,
         "rateType": "common"
     },
     {
@@ -5270,7 +5270,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5288,7 +5288,7 @@
         "form": 2,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 21,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -5306,7 +5306,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Unys",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -5322,7 +5322,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -5340,7 +5340,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -5358,7 +5358,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 2,
         "rateType": "legendary"
@@ -5376,7 +5376,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 1,
         "rateType": "mythical"
@@ -5394,7 +5394,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 1,
         "rateType": "mythical"
@@ -5412,7 +5412,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
-        "captureRate": 0,
+        "captureRate": 1,
         "region": "Unys",
         "rate": 1,
         "rateType": "mythical"
