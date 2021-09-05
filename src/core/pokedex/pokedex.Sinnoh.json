@@ -2,6 +2,7 @@
     {
         "id": 387,
         "name": "Tortipouss",
+        "img": "img/pokemon/387.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -15,6 +16,7 @@
     {
         "id": 388,
         "name": "Boskara",
+        "img": "img/pokemon/388.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -22,12 +24,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 389,
         "name": "Torterra",
+        "img": "img/pokemon/389.png",
         "generation": 4,
         "type1": "grass",
         "type2": "ground",
@@ -35,12 +38,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 390,
         "name": "Ouisticram",
+        "img": "img/pokemon/390.png",
         "generation": 4,
         "type1": "fire",
         "type2": "fire",
@@ -54,6 +58,7 @@
     {
         "id": 391,
         "name": "Chimpenfeu",
+        "img": "img/pokemon/391.png",
         "generation": 4,
         "type1": "fire",
         "type2": "fighting",
@@ -61,12 +66,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 392,
         "name": "Simiabraz",
+        "img": "img/pokemon/392.png",
         "generation": 4,
         "type1": "fire",
         "type2": "fighting",
@@ -74,12 +80,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 393,
         "name": "Tiplouf",
+        "img": "img/pokemon/393.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -93,6 +100,7 @@
     {
         "id": 394,
         "name": "Prinplouf",
+        "img": "img/pokemon/394.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -100,12 +108,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 395,
         "name": "Pingoléon",
+        "img": "img/pokemon/395.png",
         "generation": 4,
         "type1": "water",
         "type2": "steel",
@@ -113,12 +122,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 396,
         "name": "Étourmi",
+        "img": "img/pokemon/396.png",
         "generation": 4,
         "type1": "normal",
         "type2": "flying",
@@ -132,6 +142,7 @@
     {
         "id": 397,
         "name": "Étourvol",
+        "img": "img/pokemon/397.png",
         "generation": 4,
         "type1": "normal",
         "type2": "flying",
@@ -145,6 +156,7 @@
     {
         "id": 398,
         "name": "Étouraptor",
+        "img": "img/pokemon/398.png",
         "generation": 4,
         "type1": "normal",
         "type2": "flying",
@@ -152,12 +164,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 399,
         "name": "Keunotor",
+        "img": "img/pokemon/399.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -171,6 +184,7 @@
     {
         "id": 400,
         "name": "Castorno",
+        "img": "img/pokemon/400.png",
         "generation": 4,
         "type1": "normal",
         "type2": "water",
@@ -184,6 +198,7 @@
     {
         "id": 401,
         "name": "Crikzik",
+        "img": "img/pokemon/401.png",
         "generation": 4,
         "type1": "bug",
         "type2": "bug",
@@ -197,6 +212,7 @@
     {
         "id": 402,
         "name": "Mélokrik",
+        "img": "img/pokemon/402.png",
         "generation": 4,
         "type1": "bug",
         "type2": "bug",
@@ -210,6 +226,7 @@
     {
         "id": 403,
         "name": "Lixy",
+        "img": "img/pokemon/403.png",
         "generation": 4,
         "type1": "electric",
         "type2": "electric",
@@ -223,6 +240,7 @@
     {
         "id": 404,
         "name": "Luxio",
+        "img": "img/pokemon/404.png",
         "generation": 4,
         "type1": "electric",
         "type2": "electric",
@@ -236,6 +254,7 @@
     {
         "id": 405,
         "name": "Luxray",
+        "img": "img/pokemon/405.png",
         "generation": 4,
         "type1": "electric",
         "type2": "electric",
@@ -243,12 +262,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 63,
         "name": "Abra",
+        "img": "img/pokemon/063.png",
         "generation": 1,
         "type1": "psychic",
         "type2": "psychic",
@@ -262,6 +282,7 @@
     {
         "id": 64,
         "name": "Kadabra",
+        "img": "img/pokemon/064.png",
         "generation": 1,
         "type1": "psychic",
         "type2": "psychic",
@@ -275,6 +296,7 @@
     {
         "id": 65,
         "name": "Alakazam",
+        "img": "img/pokemon/065.png",
         "generation": 1,
         "type1": "psychic",
         "type2": "psychic",
@@ -288,6 +310,7 @@
     {
         "id": 129,
         "name": "Magicarpe",
+        "img": "img/pokemon/129.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -301,6 +324,7 @@
     {
         "id": 130,
         "name": "Léviator",
+        "img": "img/pokemon/130.png",
         "generation": 1,
         "type1": "water",
         "type2": "flying",
@@ -314,6 +338,7 @@
     {
         "id": 406,
         "name": "Rozbouton",
+        "img": "img/pokemon/406.png",
         "generation": 4,
         "type1": "grass",
         "type2": "poison",
@@ -327,6 +352,7 @@
     {
         "id": 315,
         "name": "Rosélia",
+        "img": "img/pokemon/315.png",
         "generation": 3,
         "type1": "grass",
         "type2": "poison",
@@ -340,6 +366,7 @@
     {
         "id": 407,
         "name": "Roserade",
+        "img": "img/pokemon/407.png",
         "generation": 4,
         "type1": "grass",
         "type2": "poison",
@@ -347,12 +374,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 41,
         "name": "Nosferapti",
+        "img": "img/pokemon/041.png",
         "generation": 1,
         "type1": "poison",
         "type2": "flying",
@@ -366,6 +394,7 @@
     {
         "id": 42,
         "name": "Nosferalto",
+        "img": "img/pokemon/042.png",
         "generation": 1,
         "type1": "poison",
         "type2": "flying",
@@ -379,6 +408,7 @@
     {
         "id": 169,
         "name": "Nostenfer",
+        "img": "img/pokemon/169.png",
         "generation": 2,
         "type1": "poison",
         "type2": "flying",
@@ -392,6 +422,7 @@
     {
         "id": 74,
         "name": "Racaillou",
+        "img": "img/pokemon/074.png",
         "generation": 1,
         "type1": "rock",
         "type2": "ground",
@@ -405,6 +436,7 @@
     {
         "id": 75,
         "name": "Gravalanch",
+        "img": "img/pokemon/075.png",
         "generation": 1,
         "type1": "rock",
         "type2": "ground",
@@ -418,6 +450,7 @@
     {
         "id": 76,
         "name": "Grolem",
+        "img": "img/pokemon/076.png",
         "generation": 1,
         "type1": "rock",
         "type2": "ground",
@@ -431,6 +464,7 @@
     {
         "id": 95,
         "name": "Onix",
+        "img": "img/pokemon/095.png",
         "generation": 1,
         "type1": "rock",
         "type2": "ground",
@@ -444,6 +478,7 @@
     {
         "id": 208,
         "name": "Steelix",
+        "img": "img/pokemon/208.png",
         "generation": 2,
         "type1": "steel",
         "type2": "ground",
@@ -457,6 +492,7 @@
     {
         "id": 408,
         "name": "Kranidos",
+        "img": "img/pokemon/408.png",
         "generation": 4,
         "type1": "rock",
         "type2": "rock",
@@ -464,12 +500,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 409,
         "name": "Charkos",
+        "img": "img/pokemon/409.png",
         "generation": 4,
         "type1": "rock",
         "type2": "rock",
@@ -477,12 +514,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 410,
         "name": "Dinoclier",
+        "img": "img/pokemon/410.png",
         "generation": 4,
         "type1": "rock",
         "type2": "steel",
@@ -490,12 +528,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 411,
         "name": "Bastiodon",
+        "img": "img/pokemon/411.png",
         "generation": 4,
         "type1": "rock",
         "type2": "steel",
@@ -503,12 +542,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 66,
         "name": "Machoc",
+        "img": "img/pokemon/066.png",
         "generation": 1,
         "type1": "fighting",
         "type2": "fighting",
@@ -522,6 +562,7 @@
     {
         "id": 67,
         "name": "Machopeur",
+        "img": "img/pokemon/067.png",
         "generation": 1,
         "type1": "fighting",
         "type2": "fighting",
@@ -535,6 +576,7 @@
     {
         "id": 68,
         "name": "Mackogneur",
+        "img": "img/pokemon/068.png",
         "generation": 1,
         "type1": "fighting",
         "type2": "fighting",
@@ -548,6 +590,7 @@
     {
         "id": 54,
         "name": "Psykokwak",
+        "img": "img/pokemon/054.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -561,6 +604,7 @@
     {
         "id": 55,
         "name": "Akwakwak",
+        "img": "img/pokemon/055.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -574,6 +618,7 @@
     {
         "id": 412,
         "name": "Cheniti",
+        "img": "img/pokemon/412.png",
         "generation": 4,
         "type1": "bug",
         "type2": "bug",
@@ -581,12 +626,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 413,
         "name": "Cheniselle",
+        "img": "img/pokemon/413.png",
         "generation": 4,
         "type1": "bug",
         "type2": "grass",
@@ -594,12 +640,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 414,
         "name": "Papilord",
+        "img": "img/pokemon/414.png",
         "generation": 4,
         "type1": "bug",
         "type2": "flying",
@@ -607,12 +654,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 265,
         "name": "Chenipotte",
+        "img": "img/pokemon/265.png",
         "generation": 3,
         "type1": "bug",
         "type2": "bug",
@@ -626,6 +674,7 @@
     {
         "id": 266,
         "name": "Armulys",
+        "img": "img/pokemon/266.png",
         "generation": 3,
         "type1": "bug",
         "type2": "bug",
@@ -639,6 +688,7 @@
     {
         "id": 267,
         "name": "Charmillon",
+        "img": "img/pokemon/267.png",
         "generation": 3,
         "type1": "bug",
         "type2": "flying",
@@ -652,6 +702,7 @@
     {
         "id": 268,
         "name": "Blindalys",
+        "img": "img/pokemon/268.png",
         "generation": 3,
         "type1": "bug",
         "type2": "bug",
@@ -665,6 +716,7 @@
     {
         "id": 269,
         "name": "Papinox",
+        "img": "img/pokemon/269.png",
         "generation": 3,
         "type1": "bug",
         "type2": "poison",
@@ -678,6 +730,7 @@
     {
         "id": 415,
         "name": "Apitrini",
+        "img": "img/pokemon/415.png",
         "generation": 4,
         "type1": "bug",
         "type2": "flying",
@@ -685,12 +738,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 416,
         "name": "Apireine",
+        "img": "img/pokemon/416.png",
         "generation": 4,
         "type1": "bug",
         "type2": "flying",
@@ -698,12 +752,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 417,
         "name": "Pachirisu",
+        "img": "img/pokemon/417.png",
         "generation": 4,
         "type1": "electric",
         "type2": "electric",
@@ -717,6 +772,7 @@
     {
         "id": 418,
         "name": "Mustébouée",
+        "img": "img/pokemon/418.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -730,6 +786,7 @@
     {
         "id": 419,
         "name": "Mustéflott",
+        "img": "img/pokemon/419.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -743,6 +800,7 @@
     {
         "id": 420,
         "name": "Ceribou",
+        "img": "img/pokemon/420.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -750,12 +808,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 421,
         "name": "Ceriflor",
+        "img": "img/pokemon/421.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -763,12 +822,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 422,
         "name": "Sancoki",
+        "img": "img/pokemon/422.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -782,6 +842,7 @@
     {
         "id": 423,
         "name": "Tritosor",
+        "img": "img/pokemon/423.png",
         "generation": 4,
         "type1": "water",
         "type2": "ground",
@@ -795,6 +856,7 @@
     {
         "id": 214,
         "name": "Scarhino",
+        "img": "img/pokemon/214.png",
         "generation": 2,
         "type1": "bug",
         "type2": "fighting",
@@ -808,6 +870,7 @@
     {
         "id": 190,
         "name": "Capumain",
+        "img": "img/pokemon/190.png",
         "generation": 2,
         "type1": "normal",
         "type2": "normal",
@@ -821,6 +884,7 @@
     {
         "id": 424,
         "name": "Capidextre",
+        "img": "img/pokemon/424.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -828,12 +892,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 425,
         "name": "Baudrive",
+        "img": "img/pokemon/425.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "flying",
@@ -841,12 +906,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 426,
         "name": "Grodrive",
+        "img": "img/pokemon/426.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "flying",
@@ -854,12 +920,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 427,
         "name": "Laporeille",
+        "img": "img/pokemon/427.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -873,6 +940,7 @@
     {
         "id": 428,
         "name": "Lockpin",
+        "img": "img/pokemon/428.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -880,12 +948,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 92,
         "name": "Fantominus",
+        "img": "img/pokemon/092.png",
         "generation": 1,
         "type1": "ghost",
         "type2": "poison",
@@ -899,6 +968,7 @@
     {
         "id": 93,
         "name": "Spectrum",
+        "img": "img/pokemon/093.png",
         "generation": 1,
         "type1": "ghost",
         "type2": "poison",
@@ -912,6 +982,7 @@
     {
         "id": 94,
         "name": "Ectoplasma",
+        "img": "img/pokemon/094.png",
         "generation": 1,
         "type1": "ghost",
         "type2": "poison",
@@ -925,6 +996,7 @@
     {
         "id": 200,
         "name": "Feuforêve",
+        "img": "img/pokemon/200.png",
         "generation": 2,
         "type1": "ghost",
         "type2": "ghost",
@@ -938,6 +1010,7 @@
     {
         "id": 429,
         "name": "Magirêve",
+        "img": "img/pokemon/429.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "ghost",
@@ -945,12 +1018,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 198,
         "name": "Cornèbre",
+        "img": "img/pokemon/198.png",
         "generation": 2,
         "type1": "dark",
         "type2": "flying",
@@ -964,6 +1038,7 @@
     {
         "id": 430,
         "name": "Corboss",
+        "img": "img/pokemon/430.png",
         "generation": 4,
         "type1": "dark",
         "type2": "flying",
@@ -971,12 +1046,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 431,
         "name": "Chaglam",
+        "img": "img/pokemon/431.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -990,6 +1066,7 @@
     {
         "id": 432,
         "name": "Chaffreux",
+        "img": "img/pokemon/432.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -1003,6 +1080,7 @@
     {
         "id": 118,
         "name": "Poissirène",
+        "img": "img/pokemon/118.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -1016,6 +1094,7 @@
     {
         "id": 119,
         "name": "Poissoroy",
+        "img": "img/pokemon/119.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -1029,6 +1108,7 @@
     {
         "id": 339,
         "name": "Barloche",
+        "img": "img/pokemon/339.png",
         "generation": 3,
         "type1": "water",
         "type2": "ground",
@@ -1042,6 +1122,7 @@
     {
         "id": 340,
         "name": "Barbicha",
+        "img": "img/pokemon/340.png",
         "generation": 3,
         "type1": "water",
         "type2": "ground",
@@ -1055,6 +1136,7 @@
     {
         "id": 433,
         "name": "Korillon",
+        "img": "img/pokemon/433.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -1068,6 +1150,7 @@
     {
         "id": 358,
         "name": "Éoko",
+        "img": "img/pokemon/358.png",
         "generation": 3,
         "type1": "psychic",
         "type2": "psychic",
@@ -1081,6 +1164,7 @@
     {
         "id": 434,
         "name": "Moufouette",
+        "img": "img/pokemon/434.png",
         "generation": 4,
         "type1": "poison",
         "type2": "dark",
@@ -1094,6 +1178,7 @@
     {
         "id": 435,
         "name": "Moufflair",
+        "img": "img/pokemon/435.png",
         "generation": 4,
         "type1": "poison",
         "type2": "dark",
@@ -1107,6 +1192,7 @@
     {
         "id": 307,
         "name": "Méditikka",
+        "img": "img/pokemon/307.png",
         "generation": 3,
         "type1": "fighting",
         "type2": "psychic",
@@ -1120,6 +1206,7 @@
     {
         "id": 308,
         "name": "Charmina",
+        "img": "img/pokemon/308.png",
         "generation": 3,
         "type1": "fighting",
         "type2": "psychic",
@@ -1133,6 +1220,7 @@
     {
         "id": 436,
         "name": "Archéomire",
+        "img": "img/pokemon/436.png",
         "generation": 4,
         "type1": "steel",
         "type2": "psychic",
@@ -1146,6 +1234,7 @@
     {
         "id": 437,
         "name": "Archéodong",
+        "img": "img/pokemon/437.png",
         "generation": 4,
         "type1": "steel",
         "type2": "psychic",
@@ -1159,6 +1248,7 @@
     {
         "id": 77,
         "name": "Ponyta",
+        "img": "img/pokemon/077.png",
         "generation": 1,
         "type1": "fire",
         "type2": "fire",
@@ -1172,6 +1262,7 @@
     {
         "id": 78,
         "name": "Galopa",
+        "img": "img/pokemon/078.png",
         "generation": 1,
         "type1": "fire",
         "type2": "fire",
@@ -1185,6 +1276,7 @@
     {
         "id": 438,
         "name": "Manzaï",
+        "img": "img/pokemon/438.png",
         "generation": 4,
         "type1": "rock",
         "type2": "rock",
@@ -1198,6 +1290,7 @@
     {
         "id": 185,
         "name": "Simularbre",
+        "img": "img/pokemon/185.png",
         "generation": 2,
         "type1": "rock",
         "type2": "rock",
@@ -1211,6 +1304,7 @@
     {
         "id": 439,
         "name": "Mime Jr.",
+        "img": "img/pokemon/439.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "fairy",
@@ -1224,6 +1318,7 @@
     {
         "id": 122,
         "name": "M. Mime",
+        "img": "img/pokemon/122.png",
         "generation": 1,
         "type1": "psychic",
         "type2": "fairy",
@@ -1237,6 +1332,7 @@
     {
         "id": 440,
         "name": "Ptiravi",
+        "img": "img/pokemon/440.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -1250,6 +1346,7 @@
     {
         "id": 113,
         "name": "Leveinard",
+        "img": "img/pokemon/113.png",
         "generation": 1,
         "type1": "normal",
         "type2": "normal",
@@ -1263,6 +1360,7 @@
     {
         "id": 242,
         "name": "Leuphorie",
+        "img": "img/pokemon/242.png",
         "generation": 2,
         "type1": "normal",
         "type2": "normal",
@@ -1276,6 +1374,7 @@
     {
         "id": 173,
         "name": "Mélo",
+        "img": "img/pokemon/173.png",
         "generation": 2,
         "type1": "fairy",
         "type2": "fairy",
@@ -1289,6 +1388,7 @@
     {
         "id": 35,
         "name": "Mélofée",
+        "img": "img/pokemon/035.png",
         "generation": 1,
         "type1": "fairy",
         "type2": "fairy",
@@ -1302,6 +1402,7 @@
     {
         "id": 36,
         "name": "Mélodelfe",
+        "img": "img/pokemon/036.png",
         "generation": 1,
         "type1": "fairy",
         "type2": "fairy",
@@ -1315,6 +1416,7 @@
     {
         "id": 441,
         "name": "Pijako",
+        "img": "img/pokemon/441.png",
         "generation": 4,
         "type1": "normal",
         "type2": "flying",
@@ -1328,6 +1430,7 @@
     {
         "id": 172,
         "name": "Pichu",
+        "img": "img/pokemon/172.png",
         "generation": 2,
         "type1": "electric",
         "type2": "electric",
@@ -1341,6 +1444,7 @@
     {
         "id": 25,
         "name": "Pikachu",
+        "img": "img/pokemon/025.png",
         "generation": 1,
         "type1": "electric",
         "type2": "electric",
@@ -1354,6 +1458,7 @@
     {
         "id": 26,
         "name": "Raichu",
+        "img": "img/pokemon/026.png",
         "generation": 1,
         "type1": "electric",
         "type2": "electric",
@@ -1367,6 +1472,7 @@
     {
         "id": 163,
         "name": "Hoothoot",
+        "img": "img/pokemon/163.png",
         "generation": 2,
         "type1": "normal",
         "type2": "flying",
@@ -1380,6 +1486,7 @@
     {
         "id": 164,
         "name": "Noarfang",
+        "img": "img/pokemon/164.png",
         "generation": 2,
         "type1": "normal",
         "type2": "flying",
@@ -1393,6 +1500,7 @@
     {
         "id": 442,
         "name": "Spiritomb",
+        "img": "img/pokemon/442.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "dark",
@@ -1400,12 +1508,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 443,
         "name": "Griknot",
+        "img": "img/pokemon/443.png",
         "generation": 4,
         "type1": "dragon",
         "type2": "ground",
@@ -1419,6 +1528,7 @@
     {
         "id": 444,
         "name": "Carmache",
+        "img": "img/pokemon/444.png",
         "generation": 4,
         "type1": "dragon",
         "type2": "ground",
@@ -1432,6 +1542,7 @@
     {
         "id": 445,
         "name": "Carchacrok",
+        "img": "img/pokemon/445.png",
         "generation": 4,
         "type1": "dragon",
         "type2": "ground",
@@ -1439,12 +1550,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 446,
         "name": "Goinfrex",
+        "img": "img/pokemon/446.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -1452,12 +1564,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 143,
         "name": "Ronflex",
+        "img": "img/pokemon/143.png",
         "generation": 1,
         "type1": "normal",
         "type2": "normal",
@@ -1471,6 +1584,7 @@
     {
         "id": 201,
         "name": "Zarbi",
+        "img": "img/pokemon/201.png",
         "generation": 2,
         "type1": "psychic",
         "type2": "psychic",
@@ -1484,6 +1598,7 @@
     {
         "id": 447,
         "name": "Riolu",
+        "img": "img/pokemon/447.png",
         "generation": 4,
         "type1": "fighting",
         "type2": "fighting",
@@ -1497,6 +1612,7 @@
     {
         "id": 448,
         "name": "Lucario",
+        "img": "img/pokemon/448.png",
         "generation": 4,
         "type1": "fighting",
         "type2": "steel",
@@ -1504,12 +1620,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 194,
         "name": "Axoloto",
+        "img": "img/pokemon/194.png",
         "generation": 2,
         "type1": "water",
         "type2": "ground",
@@ -1523,6 +1640,7 @@
     {
         "id": 195,
         "name": "Maraiste",
+        "img": "img/pokemon/195.png",
         "generation": 2,
         "type1": "water",
         "type2": "ground",
@@ -1536,6 +1654,7 @@
     {
         "id": 278,
         "name": "Goélise",
+        "img": "img/pokemon/278.png",
         "generation": 3,
         "type1": "water",
         "type2": "flying",
@@ -1549,6 +1668,7 @@
     {
         "id": 279,
         "name": "Bekipan",
+        "img": "img/pokemon/279.png",
         "generation": 3,
         "type1": "water",
         "type2": "flying",
@@ -1562,6 +1682,7 @@
     {
         "id": 203,
         "name": "Girafarig",
+        "img": "img/pokemon/203.png",
         "generation": 2,
         "type1": "normal",
         "type2": "psychic",
@@ -1575,6 +1696,7 @@
     {
         "id": 449,
         "name": "Hippopotas",
+        "img": "img/pokemon/449.png",
         "generation": 4,
         "type1": "ground",
         "type2": "ground",
@@ -1588,6 +1710,7 @@
     {
         "id": 450,
         "name": "Hippodocus",
+        "img": "img/pokemon/450.png",
         "generation": 4,
         "type1": "ground",
         "type2": "ground",
@@ -1601,6 +1724,7 @@
     {
         "id": 298,
         "name": "Azurill",
+        "img": "img/pokemon/298.png",
         "generation": 3,
         "type1": "normal",
         "type2": "fairy",
@@ -1614,6 +1738,7 @@
     {
         "id": 183,
         "name": "Marill",
+        "img": "img/pokemon/183.png",
         "generation": 2,
         "type1": "water",
         "type2": "fairy",
@@ -1627,6 +1752,7 @@
     {
         "id": 184,
         "name": "Azumarill",
+        "img": "img/pokemon/184.png",
         "generation": 2,
         "type1": "water",
         "type2": "fairy",
@@ -1640,6 +1766,7 @@
     {
         "id": 451,
         "name": "Rapion",
+        "img": "img/pokemon/451.png",
         "generation": 4,
         "type1": "poison",
         "type2": "bug",
@@ -1647,12 +1774,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 452,
         "name": "Drascore",
+        "img": "img/pokemon/452.png",
         "generation": 4,
         "type1": "poison",
         "type2": "dark",
@@ -1660,12 +1788,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 453,
         "name": "Cradopaud",
+        "img": "img/pokemon/453.png",
         "generation": 4,
         "type1": "poison",
         "type2": "fighting",
@@ -1679,6 +1808,7 @@
     {
         "id": 454,
         "name": "Coatox",
+        "img": "img/pokemon/454.png",
         "generation": 4,
         "type1": "poison",
         "type2": "fighting",
@@ -1686,12 +1816,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 455,
         "name": "Vortente",
+        "img": "img/pokemon/455.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -1699,12 +1830,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 223,
         "name": "Rémoraid",
+        "img": "img/pokemon/223.png",
         "generation": 2,
         "type1": "water",
         "type2": "water",
@@ -1718,6 +1850,7 @@
     {
         "id": 224,
         "name": "Octillery",
+        "img": "img/pokemon/224.png",
         "generation": 2,
         "type1": "water",
         "type2": "water",
@@ -1731,6 +1864,7 @@
     {
         "id": 456,
         "name": "Écayon",
+        "img": "img/pokemon/456.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -1744,6 +1878,7 @@
     {
         "id": 457,
         "name": "Luminéon",
+        "img": "img/pokemon/457.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -1757,6 +1892,7 @@
     {
         "id": 72,
         "name": "Tentacool",
+        "img": "img/pokemon/072.png",
         "generation": 1,
         "type1": "water",
         "type2": "poison",
@@ -1770,6 +1906,7 @@
     {
         "id": 73,
         "name": "Tentacruel",
+        "img": "img/pokemon/073.png",
         "generation": 1,
         "type1": "water",
         "type2": "poison",
@@ -1783,6 +1920,7 @@
     {
         "id": 349,
         "name": "Barpau",
+        "img": "img/pokemon/349.png",
         "generation": 3,
         "type1": "water",
         "type2": "water",
@@ -1796,6 +1934,7 @@
     {
         "id": 350,
         "name": "Milobellus",
+        "img": "img/pokemon/350.png",
         "generation": 3,
         "type1": "water",
         "type2": "water",
@@ -1809,6 +1948,7 @@
     {
         "id": 458,
         "name": "Babimanta",
+        "img": "img/pokemon/458.png",
         "generation": 4,
         "type1": "water",
         "type2": "flying",
@@ -1822,6 +1962,7 @@
     {
         "id": 226,
         "name": "Démanta",
+        "img": "img/pokemon/226.png",
         "generation": 2,
         "type1": "water",
         "type2": "flying",
@@ -1835,6 +1976,7 @@
     {
         "id": 459,
         "name": "Blizzi",
+        "img": "img/pokemon/459.png",
         "generation": 4,
         "type1": "grass",
         "type2": "ice",
@@ -1848,6 +1990,7 @@
     {
         "id": 460,
         "name": "Blizzaroi",
+        "img": "img/pokemon/460.png",
         "generation": 4,
         "type1": "grass",
         "type2": "ice",
@@ -1861,6 +2004,7 @@
     {
         "id": 215,
         "name": "Farfuret",
+        "img": "img/pokemon/215.png",
         "generation": 2,
         "type1": "dark",
         "type2": "ice",
@@ -1874,6 +2018,7 @@
     {
         "id": 461,
         "name": "Dimoret",
+        "img": "img/pokemon/461.png",
         "generation": 4,
         "type1": "dark",
         "type2": "ice",
@@ -1881,12 +2026,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 480,
         "name": "Créhelf",
+        "img": "img/pokemon/480.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -1900,6 +2046,7 @@
     {
         "id": 481,
         "name": "Créfollet",
+        "img": "img/pokemon/481.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -1913,6 +2060,7 @@
     {
         "id": 482,
         "name": "Créfadet",
+        "img": "img/pokemon/482.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -1926,6 +2074,7 @@
     {
         "id": 483,
         "name": "Dialga",
+        "img": "img/pokemon/483.png",
         "generation": 4,
         "type1": "steel",
         "type2": "dragon",
@@ -1939,6 +2088,7 @@
     {
         "id": 484,
         "name": "Palkia",
+        "img": "img/pokemon/484.png",
         "generation": 4,
         "type1": "water",
         "type2": "dragon",
@@ -1952,6 +2102,7 @@
     {
         "id": 485,
         "name": "Heatran",
+        "img": "img/pokemon/485.png",
         "generation": 4,
         "type1": "fire",
         "type2": "steel",
@@ -1965,6 +2116,7 @@
     {
         "id": 486,
         "name": "Regigigas",
+        "img": "img/pokemon/486.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -1978,6 +2130,7 @@
     {
         "id": 490,
         "name": "Manaphy",
+        "img": "img/pokemon/490.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",
@@ -1991,6 +2144,7 @@
     {
         "id": 491,
         "name": "Darkrai",
+        "img": "img/pokemon/491.png",
         "generation": 4,
         "type1": "dark",
         "type2": "dark",
@@ -2004,6 +2158,7 @@
     {
         "id": 492,
         "name": "Shaymin",
+        "img": "img/pokemon/492.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -2017,6 +2172,7 @@
     {
         "id": 493,
         "name": "Arceus",
+        "img": "img/pokemon/493.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -2030,6 +2186,7 @@
     {
         "id": 479,
         "name": "Motisma",
+        "img": "img/pokemon/479.png",
         "generation": 4,
         "type1": "electric",
         "type2": "ghost",
@@ -2037,12 +2194,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 207,
         "name": "Scorplane",
+        "img": "img/pokemon/207.png",
         "generation": 2,
         "type1": "ground",
         "type2": "flying",
@@ -2056,6 +2214,7 @@
     {
         "id": 472,
         "name": "Scorvol",
+        "img": "img/pokemon/472.png",
         "generation": 4,
         "type1": "ground",
         "type2": "flying",
@@ -2063,12 +2222,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 299,
         "name": "Tarinor",
+        "img": "img/pokemon/299.png",
         "generation": 3,
         "type1": "rock",
         "type2": "rock",
@@ -2082,6 +2242,7 @@
     {
         "id": 476,
         "name": "Tarinorme",
+        "img": "img/pokemon/476.png",
         "generation": 4,
         "type1": "rock",
         "type2": "steel",
@@ -2089,12 +2250,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 280,
         "name": "Tarsal",
+        "img": "img/pokemon/280.png",
         "generation": 3,
         "type1": "psychic",
         "type2": "fairy",
@@ -2108,6 +2270,7 @@
     {
         "id": 281,
         "name": "Kirlia",
+        "img": "img/pokemon/281.png",
         "generation": 3,
         "type1": "psychic",
         "type2": "fairy",
@@ -2121,6 +2284,7 @@
     {
         "id": 282,
         "name": "Gardevoir",
+        "img": "img/pokemon/282.png",
         "generation": 3,
         "type1": "psychic",
         "type2": "fairy",
@@ -2134,6 +2298,7 @@
     {
         "id": 475,
         "name": "Gallame",
+        "img": "img/pokemon/475.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "fighting",
@@ -2141,12 +2306,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 108,
         "name": "Excelangue",
+        "img": "img/pokemon/108.png",
         "generation": 1,
         "type1": "normal",
         "type2": "normal",
@@ -2160,6 +2326,7 @@
     {
         "id": 463,
         "name": "Coudlangue",
+        "img": "img/pokemon/463.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -2167,12 +2334,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 133,
         "name": "Évoli",
+        "img": "img/pokemon/133.png",
         "generation": 1,
         "type1": "normal",
         "type2": "normal",
@@ -2186,6 +2354,7 @@
     {
         "id": 134,
         "name": "Aquali",
+        "img": "img/pokemon/134.png",
         "generation": 1,
         "type1": "water",
         "type2": "water",
@@ -2199,6 +2368,7 @@
     {
         "id": 135,
         "name": "Voltali",
+        "img": "img/pokemon/135.png",
         "generation": 1,
         "type1": "electric",
         "type2": "electric",
@@ -2212,6 +2382,7 @@
     {
         "id": 136,
         "name": "Pyroli",
+        "img": "img/pokemon/136.png",
         "generation": 1,
         "type1": "fire",
         "type2": "fire",
@@ -2225,6 +2396,7 @@
     {
         "id": 196,
         "name": "Mentali",
+        "img": "img/pokemon/196.png",
         "generation": 2,
         "type1": "psychic",
         "type2": "psychic",
@@ -2238,6 +2410,7 @@
     {
         "id": 197,
         "name": "Noctali",
+        "img": "img/pokemon/197.png",
         "generation": 2,
         "type1": "dark",
         "type2": "dark",
@@ -2251,6 +2424,7 @@
     {
         "id": 470,
         "name": "Phyllali",
+        "img": "img/pokemon/470.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -2258,12 +2432,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 471,
         "name": "Givrali",
+        "img": "img/pokemon/471.png",
         "generation": 4,
         "type1": "ice",
         "type2": "ice",
@@ -2271,12 +2446,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 333,
         "name": "Tylton",
+        "img": "img/pokemon/333.png",
         "generation": 3,
         "type1": "normal",
         "type2": "flying",
@@ -2290,6 +2466,7 @@
     {
         "id": 334,
         "name": "Altaria",
+        "img": "img/pokemon/334.png",
         "generation": 3,
         "type1": "dragon",
         "type2": "flying",
@@ -2303,6 +2480,7 @@
     {
         "id": 175,
         "name": "Togepi",
+        "img": "img/pokemon/175.png",
         "generation": 2,
         "type1": "fairy",
         "type2": "fairy",
@@ -2316,6 +2494,7 @@
     {
         "id": 176,
         "name": "Togetic",
+        "img": "img/pokemon/176.png",
         "generation": 2,
         "type1": "fairy",
         "type2": "flying",
@@ -2329,6 +2508,7 @@
     {
         "id": 468,
         "name": "Togekiss",
+        "img": "img/pokemon/468.png",
         "generation": 4,
         "type1": "fairy",
         "type2": "flying",
@@ -2336,12 +2516,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 228,
         "name": "Malosse",
+        "img": "img/pokemon/228.png",
         "generation": 2,
         "type1": "dark",
         "type2": "fire",
@@ -2355,6 +2536,7 @@
     {
         "id": 229,
         "name": "Démolosse",
+        "img": "img/pokemon/229.png",
         "generation": 2,
         "type1": "dark",
         "type2": "fire",
@@ -2368,6 +2550,7 @@
     {
         "id": 81,
         "name": "Magnéti",
+        "img": "img/pokemon/081.png",
         "generation": 1,
         "type1": "electric",
         "type2": "steel",
@@ -2381,6 +2564,7 @@
     {
         "id": 82,
         "name": "Magnéton",
+        "img": "img/pokemon/082.png",
         "generation": 1,
         "type1": "electric",
         "type2": "steel",
@@ -2394,6 +2578,7 @@
     {
         "id": 462,
         "name": "Magnézone",
+        "img": "img/pokemon/462.png",
         "generation": 4,
         "type1": "electric",
         "type2": "steel",
@@ -2401,12 +2586,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 114,
         "name": "Saquedeneu",
+        "img": "img/pokemon/114.png",
         "generation": 1,
         "type1": "grass",
         "type2": "grass",
@@ -2420,6 +2606,7 @@
     {
         "id": 465,
         "name": "Bouldeneu",
+        "img": "img/pokemon/465.png",
         "generation": 4,
         "type1": "grass",
         "type2": "grass",
@@ -2427,12 +2614,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 193,
         "name": "Yanma",
+        "img": "img/pokemon/193.png",
         "generation": 2,
         "type1": "bug",
         "type2": "flying",
@@ -2446,6 +2634,7 @@
     {
         "id": 469,
         "name": "Yanmega",
+        "img": "img/pokemon/469.png",
         "generation": 4,
         "type1": "bug",
         "type2": "flying",
@@ -2453,12 +2642,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 357,
         "name": "Tropius",
+        "img": "img/pokemon/357.png",
         "generation": 3,
         "type1": "grass",
         "type2": "flying",
@@ -2472,6 +2662,7 @@
     {
         "id": 111,
         "name": "Rhinocorne",
+        "img": "img/pokemon/111.png",
         "generation": 1,
         "type1": "ground",
         "type2": "rock",
@@ -2485,6 +2676,7 @@
     {
         "id": 112,
         "name": "Rhinoféros",
+        "img": "img/pokemon/112.png",
         "generation": 1,
         "type1": "ground",
         "type2": "rock",
@@ -2498,6 +2690,7 @@
     {
         "id": 464,
         "name": "Rhinastoc",
+        "img": "img/pokemon/464.png",
         "generation": 4,
         "type1": "ground",
         "type2": "rock",
@@ -2505,12 +2698,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 355,
         "name": "Skelénox",
+        "img": "img/pokemon/355.png",
         "generation": 3,
         "type1": "ghost",
         "type2": "ghost",
@@ -2524,6 +2718,7 @@
     {
         "id": 356,
         "name": "Téraclope",
+        "img": "img/pokemon/356.png",
         "generation": 3,
         "type1": "ghost",
         "type2": "ghost",
@@ -2537,6 +2732,7 @@
     {
         "id": 477,
         "name": "Noctunoir",
+        "img": "img/pokemon/477.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "ghost",
@@ -2544,12 +2740,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 137,
         "name": "Porygon",
+        "img": "img/pokemon/137.png",
         "generation": 1,
         "type1": "normal",
         "type2": "normal",
@@ -2563,6 +2760,7 @@
     {
         "id": 233,
         "name": "Porygon2",
+        "img": "img/pokemon/233.png",
         "generation": 2,
         "type1": "normal",
         "type2": "normal",
@@ -2576,6 +2774,7 @@
     {
         "id": 474,
         "name": "Porygon-Z",
+        "img": "img/pokemon/474.png",
         "generation": 4,
         "type1": "normal",
         "type2": "normal",
@@ -2583,12 +2782,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 123,
         "name": "Insécateur",
+        "img": "img/pokemon/123.png",
         "generation": 1,
         "type1": "bug",
         "type2": "flying",
@@ -2602,6 +2802,7 @@
     {
         "id": 212,
         "name": "Cizayox",
+        "img": "img/pokemon/212.png",
         "generation": 2,
         "type1": "bug",
         "type2": "steel",
@@ -2615,6 +2816,7 @@
     {
         "id": 239,
         "name": "Élekid",
+        "img": "img/pokemon/239.png",
         "generation": 2,
         "type1": "electric",
         "type2": "electric",
@@ -2628,6 +2830,7 @@
     {
         "id": 125,
         "name": "Élektek",
+        "img": "img/pokemon/125.png",
         "generation": 1,
         "type1": "electric",
         "type2": "electric",
@@ -2641,6 +2844,7 @@
     {
         "id": 466,
         "name": "Élekable",
+        "img": "img/pokemon/466.png",
         "generation": 4,
         "type1": "electric",
         "type2": "electric",
@@ -2648,12 +2852,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 240,
         "name": "Magby",
+        "img": "img/pokemon/240.png",
         "generation": 2,
         "type1": "fire",
         "type2": "fire",
@@ -2667,6 +2872,7 @@
     {
         "id": 126,
         "name": "Magmar",
+        "img": "img/pokemon/126.png",
         "generation": 1,
         "type1": "fire",
         "type2": "fire",
@@ -2680,6 +2886,7 @@
     {
         "id": 467,
         "name": "Maganon",
+        "img": "img/pokemon/467.png",
         "generation": 4,
         "type1": "fire",
         "type2": "fire",
@@ -2687,12 +2894,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 220,
         "name": "Marcacrin",
+        "img": "img/pokemon/220.png",
         "generation": 2,
         "type1": "ice",
         "type2": "ground",
@@ -2706,6 +2914,7 @@
     {
         "id": 221,
         "name": "Cochignon",
+        "img": "img/pokemon/221.png",
         "generation": 2,
         "type1": "ice",
         "type2": "ground",
@@ -2719,6 +2928,7 @@
     {
         "id": 473,
         "name": "Mammochon",
+        "img": "img/pokemon/473.png",
         "generation": 4,
         "type1": "ice",
         "type2": "ground",
@@ -2726,12 +2936,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 361,
         "name": "Stalgamin",
+        "img": "img/pokemon/361.png",
         "generation": 3,
         "type1": "ice",
         "type2": "ice",
@@ -2745,6 +2956,7 @@
     {
         "id": 362,
         "name": "Oniglali",
+        "img": "img/pokemon/362.png",
         "generation": 3,
         "type1": "ice",
         "type2": "ice",
@@ -2758,6 +2970,7 @@
     {
         "id": 478,
         "name": "Momartik",
+        "img": "img/pokemon/478.png",
         "generation": 4,
         "type1": "ice",
         "type2": "ghost",
@@ -2765,12 +2978,13 @@
         "isLegendary": false,
         "isMythical": false,
         "region": "Sinnoh",
-        "rate": 0,
+        "rate": 7,
         "rateType": "unk"
     },
     {
         "id": 359,
         "name": "Absol",
+        "img": "img/pokemon/359.png",
         "generation": 3,
         "type1": "dark",
         "type2": "dark",
@@ -2784,6 +2998,7 @@
     {
         "id": 487,
         "name": "Giratina",
+        "img": "img/pokemon/487.png",
         "generation": 4,
         "type1": "ghost",
         "type2": "dragon",
@@ -2797,6 +3012,7 @@
     {
         "id": 488,
         "name": "Cresselia",
+        "img": "img/pokemon/488.png",
         "generation": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -2810,6 +3026,7 @@
     {
         "id": 489,
         "name": "Phione",
+        "img": "img/pokemon/489.png",
         "generation": 4,
         "type1": "water",
         "type2": "water",

@@ -66,7 +66,7 @@ const PokemonDetails = ({pokemon, action}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/pokemon/${pokemon.id.toString().padStart(3, '0')}.png`}
+                        image={pokemon.img}
                         title=""
                         alt=""
                     />
