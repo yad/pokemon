@@ -66,6 +66,10 @@ const useStyles = makeStyles(() => ({
     flexGrow: 1,
     padding: "16px 0px 0px 0px"
   },
+  "cardContentPokeradar": {
+    flexGrow: 1,
+    padding: "1px 0px 0px 0px"
+  },
   "cardHeader": {
     display: "inline",
     position: "absolute",
@@ -89,7 +93,7 @@ const Pokemon = ({pokemon, action, config}) => {
 
     if (displayMode === "pokedex") {
       return (
-        <Typography gutterBottom variant="h5" component="h2">
+        <Typography gutterBottom variant="h5" component="h2" align="left">
           #{id} {name}
         </Typography>
       );
@@ -97,22 +101,28 @@ const Pokemon = ({pokemon, action, config}) => {
 
     if (displayMode === "pokeradar") {
       return (
-        <Typography gutterBottom variant="h5" component="h2">
-          {name} {date}
-        </Typography>
+        <div>
+          <Typography gutterBottom variant="h5" component="h2" align="left">
+            <div>{name}</div>
+          </Typography>
+          <Typography gutterBottom variant="subtitle1" component="h3" align="left">
+            <div>{date}</div>
+          </Typography>
+        </div>
+
       );
     }
 
     if (displayMode === "rarity") {
       return (
-        <Typography gutterBottom variant="h5" component="h2">
+        <Typography gutterBottom variant="h5" component="h2" align="left">
           {name} {`${(rarity).toFixed(2)}%`}
         </Typography>
       );
     }
 
     return (
-      <Typography gutterBottom variant="h5" component="h2">
+      <Typography gutterBottom variant="h5" component="h2" align="left">
         {name}
       </Typography>
     );
@@ -226,7 +236,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           />
-          <CardContent className={classes.cardContent}>
+          <CardContent className={classes.cardContentPokeradar}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
