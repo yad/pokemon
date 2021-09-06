@@ -14,19 +14,19 @@ regionsData.results.forEach((region) => {
     allRegions[region.name] = name;
 });
 
-const getPokemonForm = (evolutionChain, name, index = 1) => {
+const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
     if (evolutionChain.species.name === name) {
-        return index;
+        return {"form": index, chain};
     }
 
     for (let i = 0; i < evolutionChain.evolves_to.length; i++) {
-        const formId = getPokemonForm(evolutionChain.evolves_to[i], name, index + 1);
-        if (formId !== 0) {
-            return formId;
+        const pokemonForm = getPokemonForm(evolutionChain.evolves_to[i], chain, name, index + 1);
+        if (pokemonForm.form !== 0) {
+            return pokemonForm;
         }
     }
 
-    return 0;
+    return {"form": 0, chain};
 }
 
 const getSpecieInfo = (url) => {
@@ -42,11 +42,16 @@ const getSpecieInfo = (url) => {
     const img = `img/pokemon/${id.toString().padStart(3, '0')}.png`;
 
     let form = 1;
+    let chain = null;
     let isBaby = false;
     if (evolution_chain) {
-        const {chain} = require(`../api-data/data${evolution_chain.url}`);
-        form = getPokemonForm(chain, species.name);
-        isBaby = chain.is_baby;
+        const {chain: evolutionChain} = require(`../api-data/data${evolution_chain.url}`);
+        const evolutionChainId = evolution_chain.url.split("/")[4];
+        isBaby = evolutionChain.is_baby;
+        
+        const pokemonForm = getPokemonForm(evolutionChain, evolutionChainId, species.name);
+        form = pokemonForm.form;
+        chain = pokemonForm.chain;
     }
 
     const buildStarter = (first) => [
@@ -79,6 +84,7 @@ const getSpecieInfo = (url) => {
         isBaby,
         isStarter,
         form,
+        chain,
         captureRate: Math.ceil(capture_rate / 15)
     };
 };
@@ -157,7 +163,7 @@ const calcRates = (generationId, pokemon) => {
     const rate = rates[form] * captureRate;
     // TODO add region variant 100% rate
     return {
-        rate: generation === generationId ? rate : Math.ceil(rate / 2),
+        rate: generation === generationId ? rate : Math.ceil(rate / 3),
         rateType: "common"
     }
 }

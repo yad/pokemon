@@ -12,6 +12,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "374",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -30,6 +31,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "374",
         "captureRate": 3,
         "region": "Alola",
         "rate": 15,
@@ -48,6 +50,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "374",
         "captureRate": 3,
         "region": "Alola",
         "rate": 5,
@@ -66,6 +69,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "375",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -84,6 +88,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "375",
         "captureRate": 3,
         "region": "Alola",
         "rate": 15,
@@ -102,6 +107,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "375",
         "captureRate": 3,
         "region": "Alola",
         "rate": 5,
@@ -120,6 +126,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "376",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -138,6 +145,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "376",
         "captureRate": 3,
         "region": "Alola",
         "rate": 15,
@@ -156,6 +164,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "376",
         "captureRate": 3,
         "region": "Alola",
         "rate": 5,
@@ -174,6 +183,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "377",
         "captureRate": 17,
         "region": "Alola",
         "rate": 136,
@@ -192,6 +202,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "377",
         "captureRate": 8,
         "region": "Alola",
         "rate": 56,
@@ -210,6 +221,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "377",
         "captureRate": 3,
         "region": "Alola",
         "rate": 9,
@@ -228,6 +240,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "378",
         "captureRate": 17,
         "region": "Alola",
         "rate": 136,
@@ -246,6 +259,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "378",
         "captureRate": 9,
         "region": "Alola",
         "rate": 63,
@@ -264,9 +278,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "7",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -282,9 +297,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "7",
         "captureRate": 9,
         "region": "Alola",
-        "rate": 32,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -300,9 +316,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "4",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -318,9 +335,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "4",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -336,9 +354,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "4",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -354,9 +373,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "84",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -372,9 +392,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "84",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -390,9 +411,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "85",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -408,9 +430,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "85",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -426,9 +449,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "220",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -444,9 +468,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "220",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -462,9 +487,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "352",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -480,9 +506,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "352",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -498,9 +525,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "291",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -516,9 +544,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "291",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -534,9 +563,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "347",
         "captureRate": 11,
         "region": "Alola",
-        "rate": 44,
+        "rate": 30,
         "rateType": "common"
     },
     {
@@ -552,6 +582,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "10",
         "captureRate": 13,
         "region": "Alola",
         "rate": 30,
@@ -570,6 +601,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "10",
         "captureRate": 13,
         "region": "Alola",
         "rate": 45,
@@ -588,6 +620,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "10",
         "captureRate": 5,
         "region": "Alola",
         "rate": 15,
@@ -606,6 +639,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "379",
         "captureRate": 17,
         "region": "Alola",
         "rate": 136,
@@ -624,6 +658,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "379",
         "captureRate": 8,
         "region": "Alola",
         "rate": 56,
@@ -642,6 +677,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "379",
         "captureRate": 3,
         "region": "Alola",
         "rate": 9,
@@ -660,6 +696,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "91",
         "captureRate": 17,
         "region": "Alola",
         "rate": 30,
@@ -678,6 +715,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "91",
         "captureRate": 5,
         "region": "Alola",
         "rate": 45,
@@ -696,6 +734,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "51",
         "captureRate": 9,
         "region": "Alola",
         "rate": 30,
@@ -714,6 +753,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "51",
         "captureRate": 2,
         "region": "Alola",
         "rate": 45,
@@ -732,6 +772,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "51",
         "captureRate": 2,
         "region": "Alola",
         "rate": 15,
@@ -750,6 +791,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "72",
         "captureRate": 4,
         "region": "Alola",
         "rate": 30,
@@ -768,6 +810,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "72",
         "captureRate": 2,
         "region": "Alola",
         "rate": 45,
@@ -786,9 +829,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "33",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -804,9 +848,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "33",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -822,9 +867,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "33",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -840,9 +886,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "139",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -858,9 +905,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "139",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -876,9 +924,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "27",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -894,9 +943,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "27",
         "captureRate": 7,
         "region": "Alola",
-        "rate": 25,
+        "rate": 17,
         "rateType": "common"
     },
     {
@@ -912,9 +962,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "27",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 6,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -930,9 +981,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "22",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -948,9 +1000,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "22",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -966,9 +1019,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "34",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -984,9 +1038,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "34",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1002,9 +1057,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "34",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 3,
+        "rate": 2,
         "rateType": "common"
     },
     {
@@ -1020,9 +1076,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "38",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1038,9 +1095,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "38",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1056,6 +1114,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "57",
         "captureRate": 10,
         "region": "Alola",
         "rate": 30,
@@ -1074,6 +1133,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "57",
         "captureRate": 3,
         "region": "Alola",
         "rate": 45,
@@ -1092,9 +1152,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "9",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1110,9 +1171,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "9",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1128,9 +1190,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "103",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1146,9 +1209,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "25",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1164,9 +1228,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "25",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1182,9 +1247,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "42",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1200,9 +1266,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "42",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1218,9 +1285,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "146",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -1236,9 +1304,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "146",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 49,
+        "rate": 33,
         "rateType": "common"
     },
     {
@@ -1254,9 +1323,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "121",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -1272,6 +1342,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "380",
         "captureRate": 15,
         "region": "Alola",
         "rate": 120,
@@ -1290,6 +1361,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "380",
         "captureRate": 4,
         "region": "Alola",
         "rate": 28,
@@ -1308,9 +1380,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "40",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1326,9 +1399,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "40",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1344,9 +1418,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "40",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -1362,9 +1437,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "219",
         "captureRate": 9,
         "region": "Alola",
-        "rate": 36,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -1380,9 +1456,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "219",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1398,9 +1475,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "97",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -1416,9 +1494,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "97",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 7,
+        "rate": 5,
         "rateType": "common"
     },
     {
@@ -1434,9 +1513,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "17",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1452,9 +1532,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "17",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1470,9 +1551,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "17",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 9,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -1488,9 +1570,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "367",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1506,9 +1589,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "367",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -1524,9 +1608,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "21",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1542,9 +1627,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "21",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1560,9 +1646,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "8",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1578,9 +1665,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "8",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1596,9 +1684,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "319",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1614,9 +1703,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "319",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1632,9 +1722,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "320",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1650,9 +1741,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "320",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1668,9 +1760,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "24",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1686,9 +1779,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "24",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1704,9 +1798,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "115",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -1722,9 +1817,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "359",
         "captureRate": 7,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -1740,6 +1836,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "381",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -1758,6 +1855,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "382",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -1776,6 +1874,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "382",
         "captureRate": 5,
         "region": "Alola",
         "rate": 35,
@@ -1794,9 +1893,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "344",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -1812,9 +1912,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "344",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -1830,9 +1931,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "344",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -1848,9 +1950,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "279",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1866,9 +1969,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "279",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1884,9 +1988,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "278",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1902,9 +2007,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "278",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1920,9 +2026,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "23",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1938,9 +2045,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "23",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1956,6 +2064,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "59",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -1974,6 +2083,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "59",
         "captureRate": 3,
         "region": "Alola",
         "rate": 45,
@@ -1992,9 +2102,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "64",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2010,9 +2121,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "64",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2028,9 +2140,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "173",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2046,9 +2159,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "173",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2064,9 +2178,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "37",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2082,9 +2197,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "37",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2100,9 +2216,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "28",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -2118,9 +2235,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "28",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2136,9 +2254,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "28",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2154,9 +2273,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "268",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2172,9 +2292,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "268",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -2190,9 +2311,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "268",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2208,9 +2330,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "361",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2226,9 +2349,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "149",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -2244,9 +2368,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "150",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -2262,6 +2387,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "383",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -2280,6 +2406,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "383",
         "captureRate": 6,
         "region": "Alola",
         "rate": 42,
@@ -2298,9 +2425,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "165",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2316,9 +2444,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "30",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2334,9 +2463,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "30",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2352,9 +2482,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "237",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2370,9 +2501,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "237",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2388,6 +2520,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "384",
         "captureRate": 4,
         "region": "Alola",
         "rate": 32,
@@ -2406,9 +2539,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "190",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -2424,9 +2558,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "113",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2442,6 +2577,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "385",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -2460,6 +2596,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "385",
         "captureRate": 5,
         "region": "Alola",
         "rate": 35,
@@ -2478,9 +2615,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "39",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2496,9 +2634,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "39",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2514,9 +2653,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "188",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2532,9 +2672,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "188",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2550,9 +2691,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "188",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2568,9 +2710,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "114",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2586,9 +2729,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "114",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2604,6 +2748,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "116",
         "captureRate": 2,
         "region": "Alola",
         "rate": 30,
@@ -2622,6 +2767,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "116",
         "captureRate": 2,
         "region": "Alola",
         "rate": 45,
@@ -2640,9 +2786,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "191",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -2658,9 +2805,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "191",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2676,9 +2824,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "191",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2694,9 +2843,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "260",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2712,9 +2862,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "260",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -2730,9 +2881,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "260",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2748,9 +2900,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -2766,9 +2919,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2784,9 +2938,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2802,9 +2957,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2820,9 +2976,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2838,9 +2995,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2856,9 +3014,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2874,9 +3033,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2892,9 +3052,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2910,9 +3071,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "89",
         "captureRate": 16,
         "region": "Alola",
-        "rate": 64,
+        "rate": 43,
         "rateType": "common"
     },
     {
@@ -2928,9 +3090,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "89",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -2946,9 +3109,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "89",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2964,6 +3128,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "386",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -2982,6 +3147,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "386",
         "captureRate": 4,
         "region": "Alola",
         "rate": 28,
@@ -3000,6 +3166,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "16",
         "captureRate": 12,
         "region": "Alola",
         "rate": 30,
@@ -3018,6 +3185,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "16",
         "captureRate": 12,
         "region": "Alola",
         "rate": 45,
@@ -3036,6 +3204,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "16",
         "captureRate": 4,
         "region": "Alola",
         "rate": 15,
@@ -3054,9 +3223,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "63",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3072,9 +3242,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "122",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3090,9 +3261,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "141",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -3108,9 +3280,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "141",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3126,6 +3299,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "387",
         "captureRate": 14,
         "region": "Alola",
         "rate": 112,
@@ -3144,6 +3318,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "387",
         "captureRate": 7,
         "region": "Alola",
         "rate": 49,
@@ -3162,6 +3337,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "388",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -3180,6 +3356,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "388",
         "captureRate": 5,
         "region": "Alola",
         "rate": 35,
@@ -3198,6 +3375,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "389",
         "captureRate": 13,
         "region": "Alola",
         "rate": 104,
@@ -3216,6 +3394,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "389",
         "captureRate": 5,
         "region": "Alola",
         "rate": 35,
@@ -3234,9 +3413,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "19",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3252,9 +3432,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "19",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3270,9 +3451,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "26",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3288,9 +3470,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "26",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -3306,9 +3489,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "26",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3324,9 +3508,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "26",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3342,9 +3527,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "55",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -3360,9 +3546,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "55",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -3378,9 +3565,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "280",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -3396,9 +3584,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "178",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3414,9 +3603,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "178",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -3432,9 +3622,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "302",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3450,9 +3641,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "341",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3468,9 +3660,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "341",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -3486,9 +3679,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "341",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3504,6 +3698,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "390",
         "captureRate": 8,
         "region": "Alola",
         "rate": 64,
@@ -3522,6 +3717,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "390",
         "captureRate": 3,
         "region": "Alola",
         "rate": 21,
@@ -3540,9 +3736,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "46",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3558,9 +3755,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "46",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3576,9 +3774,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "53",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3594,6 +3793,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "61",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -3612,6 +3812,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "61",
         "captureRate": 3,
         "region": "Alola",
         "rate": 45,
@@ -3630,6 +3831,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "61",
         "captureRate": 2,
         "region": "Alola",
         "rate": 15,
@@ -3648,9 +3850,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "324",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3666,9 +3869,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "324",
         "captureRate": 1,
         "region": "Alola",
-        "rate": 4,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3684,6 +3888,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "391",
         "captureRate": 10,
         "region": "Alola",
         "rate": 80,
@@ -3702,6 +3907,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "391",
         "captureRate": 5,
         "region": "Alola",
         "rate": 35,
@@ -3720,6 +3926,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "392",
         "captureRate": 16,
         "region": "Alola",
         "rate": 128,
@@ -3738,6 +3945,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "392",
         "captureRate": 8,
         "region": "Alola",
         "rate": 56,
@@ -3756,6 +3964,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "392",
         "captureRate": 3,
         "region": "Alola",
         "rate": 9,
@@ -3774,6 +3983,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "393",
         "captureRate": 4,
         "region": "Alola",
         "rate": 32,
@@ -3792,9 +4002,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "62",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3810,9 +4021,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "83",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3828,9 +4040,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "83",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3846,9 +4059,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "180",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -3864,6 +4078,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "394",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -3882,6 +4097,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "395",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -3900,9 +4116,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "362",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3918,9 +4135,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "362",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3936,9 +4154,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "362",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3954,9 +4173,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "179",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3972,6 +4192,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "396",
         "captureRate": 6,
         "region": "Alola",
         "rate": 48,
@@ -3990,6 +4211,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "396",
         "captureRate": 3,
         "region": "Alola",
         "rate": 21,
@@ -4008,9 +4230,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "56",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -4026,9 +4249,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "56",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4044,6 +4268,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "397",
         "captureRate": 10,
         "region": "Alola",
         "rate": 80,
@@ -4062,6 +4287,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "397",
         "captureRate": 4,
         "region": "Alola",
         "rate": 28,
@@ -4080,9 +4306,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "69",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4098,9 +4325,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "69",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4116,9 +4344,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "70",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4134,9 +4363,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "70",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4152,9 +4382,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "176",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4170,9 +4401,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "176",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4188,9 +4420,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "177",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4206,9 +4439,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "177",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4224,9 +4458,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "211",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4242,9 +4477,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "211",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4260,9 +4496,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "212",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4278,9 +4515,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "212",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4296,9 +4534,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "289",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4314,9 +4553,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "289",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4332,9 +4572,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "288",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4350,9 +4591,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "288",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4368,9 +4610,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "357",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4386,9 +4629,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "357",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4404,9 +4648,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "358",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4422,9 +4667,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "358",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4440,9 +4686,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "126",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4458,9 +4705,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "126",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4476,9 +4724,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "126",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -4494,9 +4743,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "364",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -4512,9 +4762,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "364",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4530,9 +4781,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "88",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4548,9 +4800,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "88",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4566,9 +4819,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "147",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -4584,9 +4838,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "147",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4602,6 +4857,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "398",
         "captureRate": 4,
         "region": "Alola",
         "rate": 32,
@@ -4620,9 +4876,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "86",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4638,9 +4895,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "86",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4656,6 +4914,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "399",
         "captureRate": 1,
         "region": "Alola",
         "rate": 8,
@@ -4674,6 +4933,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "399",
         "captureRate": 1,
         "region": "Alola",
         "rate": 7,
@@ -4692,6 +4952,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "424",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -4710,6 +4971,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "424",
         "captureRate": 3,
         "region": "Alola",
         "rate": 21,
@@ -4728,6 +4990,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "370",
         "captureRate": 1,
         "region": "Alola",
         "rate": 0,
@@ -4746,9 +5009,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "290",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4764,9 +5028,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "290",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4782,9 +5047,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "292",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -4800,9 +5066,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "292",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4818,9 +5085,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "102",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4836,9 +5104,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "102",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4854,9 +5123,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "117",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -4872,9 +5142,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "66",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4890,6 +5161,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "14",
         "captureRate": 10,
         "region": "Alola",
         "rate": 30,
@@ -4908,6 +5180,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "14",
         "captureRate": 10,
         "region": "Alola",
         "rate": 45,
@@ -4926,6 +5199,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "14",
         "captureRate": 2,
         "region": "Alola",
         "rate": 15,
@@ -4944,9 +5218,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "307",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -4962,9 +5237,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "307",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -4980,6 +5256,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "400",
         "captureRate": 2,
         "region": "Alola",
         "rate": 16,
@@ -4998,9 +5275,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "192",
         "captureRate": 1,
         "region": "Alola",
-        "rate": 4,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5016,9 +5294,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "192",
         "captureRate": 1,
         "region": "Alola",
-        "rate": 4,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5034,9 +5313,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "192",
         "captureRate": 1,
         "region": "Alola",
-        "rate": 2,
+        "rate": 1,
         "rateType": "common"
     },
     {
@@ -5052,9 +5332,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "68",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5070,9 +5351,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "68",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5088,9 +5370,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "68",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 3,
+        "rate": 2,
         "rateType": "common"
     },
     {
@@ -5106,9 +5389,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "346",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -5124,9 +5408,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "346",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5142,6 +5427,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "401",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -5160,9 +5446,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "163",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -5178,6 +5465,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "402",
         "captureRate": 5,
         "region": "Alola",
         "rate": 40,
@@ -5196,9 +5484,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "118",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -5214,9 +5503,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "118",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5232,9 +5522,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "360",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -5250,6 +5541,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "403",
         "captureRate": 12,
         "region": "Alola",
         "rate": 96,
@@ -5268,9 +5560,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "153",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -5286,9 +5579,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "153",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5304,6 +5598,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "60",
         "captureRate": 3,
         "region": "Alola",
         "rate": 30,
@@ -5322,6 +5617,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "60",
         "captureRate": 3,
         "region": "Alola",
         "rate": 45,
@@ -5340,6 +5636,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "60",
         "captureRate": 2,
         "region": "Alola",
         "rate": 15,
@@ -5358,9 +5655,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "31",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5376,9 +5674,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "31",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -5394,9 +5693,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "31",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5412,9 +5712,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "281",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -5430,9 +5731,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "281",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5448,9 +5750,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "281",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5466,9 +5769,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "166",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5484,9 +5788,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "166",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -5502,9 +5807,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "166",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5520,9 +5826,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "230",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5538,9 +5845,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "230",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5556,9 +5864,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "230",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5574,9 +5883,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "175",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5592,9 +5902,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "175",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5610,9 +5921,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "316",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5628,9 +5940,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "316",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5646,9 +5959,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "363",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5664,6 +5978,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "404",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -5682,9 +5997,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "181",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -5700,9 +6016,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "181",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5718,9 +6035,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "301",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5736,9 +6054,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "301",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5754,6 +6073,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "405",
         "captureRate": 6,
         "region": "Alola",
         "rate": 48,
@@ -5772,6 +6092,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "406",
         "captureRate": 5,
         "region": "Alola",
         "rate": 40,
@@ -5790,9 +6111,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "185",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -5808,9 +6130,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "186",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5826,9 +6149,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "186",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5844,9 +6168,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "186",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5862,9 +6187,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "109",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -5880,9 +6206,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "109",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5898,9 +6225,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "11",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5916,9 +6244,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "11",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5934,9 +6263,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "15",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5952,9 +6282,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "15",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5970,9 +6301,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "296",
         "captureRate": 17,
         "region": "Alola",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5988,9 +6320,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "296",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -6006,9 +6339,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "296",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6024,9 +6358,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "285",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -6042,9 +6377,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "285",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -6060,9 +6396,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "317",
         "captureRate": 8,
         "region": "Alola",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -6078,9 +6415,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "317",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6096,9 +6434,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "105",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6114,9 +6453,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "105",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -6132,9 +6472,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "218",
         "captureRate": 13,
         "region": "Alola",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6150,9 +6491,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "218",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -6168,9 +6510,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "189",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -6186,6 +6529,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "407",
         "captureRate": 2,
         "region": "Alola",
         "rate": 16,
@@ -6204,9 +6548,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "160",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -6222,9 +6567,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "160",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6240,9 +6586,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "354",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -6258,9 +6605,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "354",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6276,9 +6624,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "355",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -6294,9 +6643,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "355",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6312,9 +6662,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "161",
         "captureRate": 9,
         "region": "Alola",
-        "rate": 36,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -6330,9 +6681,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "161",
         "captureRate": 4,
         "region": "Alola",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6348,9 +6700,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "65",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6366,9 +6719,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "183",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -6384,9 +6738,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "45",
         "captureRate": 6,
         "region": "Alola",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -6402,9 +6757,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "45",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6420,9 +6776,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "174",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -6438,9 +6795,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "174",
         "captureRate": 11,
         "region": "Alola",
-        "rate": 39,
+        "rate": 26,
         "rateType": "common"
     },
     {
@@ -6456,9 +6814,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "314",
         "captureRate": 12,
         "region": "Alola",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -6474,9 +6833,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "314",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6492,6 +6852,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "408",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -6510,6 +6871,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "408",
         "captureRate": 3,
         "region": "Alola",
         "rate": 21,
@@ -6528,6 +6890,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "408",
         "captureRate": 3,
         "region": "Alola",
         "rate": 9,
@@ -6546,9 +6909,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "298",
         "captureRate": 14,
         "region": "Alola",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -6564,9 +6928,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "58",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6582,9 +6947,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "58",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 7,
+        "rate": 5,
         "rateType": "common"
     },
     {
@@ -6600,9 +6966,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "108",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6618,9 +6985,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "93",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6636,9 +7004,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "93",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6654,9 +7023,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "343",
         "captureRate": 15,
         "region": "Alola",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -6672,9 +7042,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "343",
         "captureRate": 5,
         "region": "Alola",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -6690,9 +7061,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "98",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6708,9 +7080,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "98",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6726,9 +7099,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "315",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6744,9 +7118,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "48",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6762,9 +7137,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "48",
         "captureRate": 2,
         "region": "Alola",
-        "rate": 7,
+        "rate": 5,
         "rateType": "common"
     },
     {
@@ -6780,6 +7156,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "232",
         "captureRate": 5,
         "region": "Alola",
         "rate": 30,
@@ -6798,6 +7175,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "232",
         "captureRate": 3,
         "region": "Alola",
         "rate": 45,
@@ -6816,9 +7194,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "76",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6834,9 +7213,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "76",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6852,9 +7232,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "76",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6870,9 +7251,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "71",
         "captureRate": 3,
         "region": "Alola",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6888,6 +7270,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "409",
         "captureRate": 1,
         "region": "Alola",
         "rate": 2,
@@ -6906,6 +7289,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "410",
         "captureRate": 1,
         "region": "Alola",
         "rate": 2,
@@ -6924,6 +7308,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "411",
         "captureRate": 1,
         "region": "Alola",
         "rate": 2,
@@ -6942,6 +7327,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "412",
         "captureRate": 1,
         "region": "Alola",
         "rate": 2,
@@ -6960,6 +7346,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "413",
         "captureRate": 3,
         "region": "Alola",
         "rate": 2,
@@ -6978,6 +7365,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "413",
         "captureRate": 3,
         "region": "Alola",
         "rate": 2,
@@ -6996,6 +7384,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "413",
         "captureRate": 3,
         "region": "Alola",
         "rate": 2,
@@ -7014,6 +7403,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "413",
         "captureRate": 3,
         "region": "Alola",
         "rate": 2,
@@ -7032,6 +7422,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "414",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7050,6 +7441,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "425",
         "captureRate": 2,
         "region": "Alola",
         "rate": 16,
@@ -7068,6 +7460,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "426",
         "captureRate": 2,
         "region": "Alola",
         "rate": 16,
@@ -7086,6 +7479,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "415",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7104,6 +7498,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "416",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7122,6 +7517,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "417",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7140,6 +7536,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "418",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7158,6 +7555,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "419",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7176,6 +7574,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "420",
         "captureRate": 3,
         "region": "Alola",
         "rate": 24,
@@ -7194,6 +7593,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "421",
         "captureRate": 17,
         "region": "Alola",
         "rate": 2,
@@ -7212,6 +7612,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "422",
         "captureRate": 1,
         "region": "Alola",
         "rate": 1,
@@ -7230,6 +7631,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "423",
         "captureRate": 1,
         "region": "Alola",
         "rate": 1,
@@ -7248,6 +7650,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "427",
         "captureRate": 1,
         "region": "Alola",
         "rate": 1,
@@ -7266,6 +7669,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "428",
         "captureRate": 1,
         "region": "Alola",
         "rate": 1,
@@ -7284,6 +7688,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "428",
         "captureRate": 1,
         "region": "Alola",
         "rate": 1,

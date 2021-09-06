@@ -12,6 +12,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "429",
         "captureRate": 3,
         "region": "Galar",
         "rate": 30,
@@ -30,6 +31,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "429",
         "captureRate": 3,
         "region": "Galar",
         "rate": 15,
@@ -48,6 +50,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "429",
         "captureRate": 3,
         "region": "Galar",
         "rate": 5,
@@ -66,6 +69,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "430",
         "captureRate": 3,
         "region": "Galar",
         "rate": 30,
@@ -84,6 +88,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "430",
         "captureRate": 3,
         "region": "Galar",
         "rate": 15,
@@ -102,6 +107,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "430",
         "captureRate": 3,
         "region": "Galar",
         "rate": 5,
@@ -120,6 +126,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "431",
         "captureRate": 3,
         "region": "Galar",
         "rate": 30,
@@ -138,6 +145,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "431",
         "captureRate": 3,
         "region": "Galar",
         "rate": 15,
@@ -156,6 +164,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "431",
         "captureRate": 3,
         "region": "Galar",
         "rate": 5,
@@ -174,6 +183,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "434",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -192,6 +202,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "434",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -210,6 +221,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "434",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -228,9 +240,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "4",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -246,9 +259,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "4",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -264,9 +278,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "4",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -282,9 +297,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "379",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -300,9 +316,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "379",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -318,9 +335,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "379",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -336,9 +354,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "83",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -354,9 +373,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "83",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -372,6 +392,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "433",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -390,6 +411,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "433",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -408,6 +430,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "433",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -426,6 +449,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "432",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -444,6 +468,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "432",
         "captureRate": 6,
         "region": "Galar",
         "rate": 42,
@@ -462,9 +487,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "266",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -480,9 +506,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "266",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -498,9 +525,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "266",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -516,6 +544,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "435",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -534,6 +563,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "435",
         "captureRate": 9,
         "region": "Galar",
         "rate": 63,
@@ -552,9 +582,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "134",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -570,9 +601,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "134",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -588,6 +620,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "134",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -606,6 +639,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "437",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -624,6 +658,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "437",
         "captureRate": 9,
         "region": "Galar",
         "rate": 63,
@@ -642,9 +677,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "136",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -660,9 +696,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "136",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -678,9 +715,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "136",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -696,9 +734,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "137",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -714,9 +753,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "137",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -732,9 +772,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "137",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -750,6 +791,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "438",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -768,6 +810,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "438",
         "captureRate": 5,
         "region": "Galar",
         "rate": 35,
@@ -786,9 +829,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "261",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -804,9 +848,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "261",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -822,6 +867,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "439",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -840,6 +886,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "439",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -858,9 +905,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "340",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -876,9 +924,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "340",
         "captureRate": 9,
         "region": "Galar",
-        "rate": 32,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -894,9 +943,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "292",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -912,9 +962,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "292",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -930,9 +981,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "392",
         "captureRate": 16,
         "region": "Galar",
-        "rate": 64,
+        "rate": 43,
         "rateType": "common"
     },
     {
@@ -948,9 +1000,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "392",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -966,9 +1019,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "392",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -984,9 +1038,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "18",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1002,9 +1057,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "18",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -1020,9 +1076,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "18",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -1038,9 +1095,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "18",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -1056,6 +1114,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "158",
         "captureRate": 17,
         "region": "Galar",
         "rate": 30,
@@ -1074,6 +1133,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "158",
         "captureRate": 10,
         "region": "Galar",
         "rate": 45,
@@ -1092,6 +1152,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "158",
         "captureRate": 5,
         "region": "Galar",
         "rate": 15,
@@ -1110,9 +1171,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "139",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1128,9 +1190,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "139",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -1146,9 +1209,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "303",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1164,9 +1228,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "303",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1182,9 +1247,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "153",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -1200,9 +1266,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "153",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -1218,9 +1285,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "15",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1236,9 +1304,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "15",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1254,9 +1323,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "25",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1272,9 +1342,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "25",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1290,9 +1361,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "296",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1308,9 +1380,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "296",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -1326,9 +1399,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "296",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -1344,9 +1418,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "112",
         "captureRate": 15,
         "region": "Galar",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -1362,9 +1437,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "112",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1380,9 +1456,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "112",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 6,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -1398,9 +1475,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "115",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -1416,9 +1494,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "186",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1434,9 +1513,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "186",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1452,9 +1532,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "186",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1470,9 +1551,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "175",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1488,9 +1570,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "175",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1506,9 +1589,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "386",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1524,9 +1608,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "386",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1542,9 +1627,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "284",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1560,9 +1646,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "284",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1578,9 +1665,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "316",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1596,9 +1684,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "316",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1614,9 +1703,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "265",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1632,9 +1722,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "265",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1650,9 +1741,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "88",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -1668,9 +1760,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "88",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1686,9 +1779,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "391",
         "captureRate": 10,
         "region": "Galar",
-        "rate": 40,
+        "rate": 27,
         "rateType": "common"
     },
     {
@@ -1704,9 +1798,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "391",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1722,9 +1817,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "239",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -1740,9 +1836,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "239",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1758,9 +1855,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "43",
         "captureRate": 15,
         "region": "Galar",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -1776,9 +1874,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "43",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -1794,9 +1893,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "96",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1812,9 +1912,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "96",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -1830,9 +1931,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "174",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -1848,9 +1950,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "174",
         "captureRate": 11,
         "region": "Galar",
-        "rate": 39,
+        "rate": 26,
         "rateType": "common"
     },
     {
@@ -1866,9 +1969,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "144",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -1884,9 +1988,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "144",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -1902,9 +2007,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "144",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -1920,6 +2026,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "47",
         "captureRate": 5,
         "region": "Galar",
         "rate": 30,
@@ -1938,6 +2045,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "47",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -1956,6 +2064,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "47",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -1974,6 +2083,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "47",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -1992,9 +2102,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "346",
         "captureRate": 15,
         "region": "Galar",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -2010,9 +2121,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "346",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2028,9 +2140,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "305",
         "captureRate": 9,
         "region": "Galar",
-        "rate": 36,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2046,9 +2159,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "305",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2064,9 +2178,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "305",
         "captureRate": 2,
         "region": "Galar",
-        "rate": 3,
+        "rate": 2,
         "rateType": "common"
     },
     {
@@ -2082,9 +2197,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "214",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -2100,9 +2216,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "214",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2118,9 +2235,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "224",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2136,9 +2254,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "224",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2154,9 +2273,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "140",
         "captureRate": 16,
         "region": "Galar",
-        "rate": 64,
+        "rate": 43,
         "rateType": "common"
     },
     {
@@ -2172,9 +2292,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "140",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -2190,9 +2311,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "140",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2208,9 +2330,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "140",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2226,9 +2349,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "219",
         "captureRate": 9,
         "region": "Galar",
-        "rate": 36,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -2244,9 +2368,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "219",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2262,6 +2387,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "436",
         "captureRate": 13,
         "region": "Galar",
         "rate": 104,
@@ -2280,6 +2406,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "436",
         "captureRate": 5,
         "region": "Galar",
         "rate": 35,
@@ -2298,9 +2425,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "217",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2316,9 +2444,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "217",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2334,9 +2463,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "223",
         "captureRate": 15,
         "region": "Galar",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -2352,9 +2482,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "223",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2370,9 +2501,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "273",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2388,9 +2520,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "273",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -2406,9 +2539,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "273",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2424,9 +2558,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "182",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2442,9 +2577,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "182",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2460,9 +2596,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "182",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2478,9 +2615,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "28",
         "captureRate": 12,
         "region": "Galar",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -2496,9 +2634,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "28",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2514,9 +2653,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "28",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2532,9 +2672,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "40",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2550,9 +2691,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "40",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -2568,9 +2710,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "40",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -2586,9 +2729,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "64",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2604,9 +2748,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "64",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -2622,9 +2767,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "55",
         "captureRate": 15,
         "region": "Galar",
-        "rate": 60,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -2640,9 +2786,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "55",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2658,9 +2805,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "114",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2676,9 +2824,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "114",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -2694,9 +2843,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "39",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2712,9 +2862,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "39",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2730,9 +2881,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "178",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2748,9 +2900,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "178",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2766,9 +2919,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "280",
         "captureRate": 2,
         "region": "Galar",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -2784,9 +2938,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "384",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2802,9 +2957,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "398",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -2820,9 +2976,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "290",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2838,9 +2995,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "290",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2856,6 +3014,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "446",
         "captureRate": 13,
         "region": "Galar",
         "rate": 104,
@@ -2874,6 +3033,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "446",
         "captureRate": 5,
         "region": "Galar",
         "rate": 35,
@@ -2892,6 +3052,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "440",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -2910,6 +3071,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "440",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -2928,6 +3090,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "440",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -2946,9 +3109,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "21",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -2964,9 +3128,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "21",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -2982,9 +3147,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "270",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -3000,9 +3166,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "270",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -3018,9 +3185,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "268",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3036,9 +3204,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "268",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -3054,9 +3223,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "268",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3072,9 +3242,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "272",
         "captureRate": 12,
         "region": "Galar",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -3090,9 +3261,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "272",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3108,9 +3280,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "272",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -3126,9 +3299,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "269",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3144,9 +3318,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "269",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3162,9 +3337,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "367",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3180,9 +3356,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "367",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3198,9 +3375,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "41",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3216,9 +3394,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "41",
         "captureRate": 2,
         "region": "Galar",
-        "rate": 7,
+        "rate": 5,
         "rateType": "common"
     },
     {
@@ -3234,6 +3413,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "444",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -3252,6 +3432,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "444",
         "captureRate": 4,
         "region": "Galar",
         "rate": 28,
@@ -3270,9 +3451,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "22",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3288,6 +3470,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "22",
         "captureRate": 6,
         "region": "Galar",
         "rate": 42,
@@ -3306,9 +3489,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "22",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3324,6 +3508,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "451",
         "captureRate": 14,
         "region": "Galar",
         "rate": 112,
@@ -3342,6 +3527,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "451",
         "captureRate": 7,
         "region": "Galar",
         "rate": 49,
@@ -3360,9 +3546,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "382",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3378,9 +3565,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "382",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3396,9 +3584,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "304",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -3414,9 +3603,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "304",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -3432,9 +3622,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "365",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -3450,9 +3641,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "365",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -3468,6 +3660,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "10",
         "captureRate": 13,
         "region": "Galar",
         "rate": 30,
@@ -3486,6 +3679,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "10",
         "captureRate": 13,
         "region": "Galar",
         "rate": 45,
@@ -3504,6 +3698,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "10",
         "captureRate": 5,
         "region": "Galar",
         "rate": 15,
@@ -3522,9 +3717,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3540,9 +3736,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3558,9 +3755,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3576,9 +3774,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3594,9 +3793,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3612,9 +3812,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3630,9 +3831,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3648,9 +3850,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3666,9 +3869,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "67",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -3684,6 +3888,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "441",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -3702,6 +3907,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "441",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -3720,6 +3926,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "441",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -3738,9 +3945,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "348",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3756,9 +3964,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "348",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3774,9 +3983,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "351",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -3792,9 +4002,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "351",
         "captureRate": 10,
         "region": "Galar",
-        "rate": 35,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -3810,9 +4021,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "350",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -3828,9 +4040,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "350",
         "captureRate": 10,
         "region": "Galar",
-        "rate": 35,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -3846,9 +4059,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "387",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -3864,9 +4078,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "387",
         "captureRate": 7,
         "region": "Galar",
-        "rate": 25,
+        "rate": 17,
         "rateType": "common"
     },
     {
@@ -3882,6 +4097,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "100",
         "captureRate": 9,
         "region": "Galar",
         "rate": 30,
@@ -3900,6 +4116,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "100",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -3918,9 +4135,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "35",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -3936,6 +4154,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "35",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -3954,9 +4173,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "86",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -3972,9 +4192,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "86",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -3990,9 +4211,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "235",
         "captureRate": 10,
         "region": "Galar",
-        "rate": 40,
+        "rate": 27,
         "rateType": "common"
     },
     {
@@ -4008,9 +4230,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "235",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4026,9 +4249,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "285",
         "captureRate": 12,
         "region": "Galar",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -4044,9 +4268,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "285",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -4062,9 +4287,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "313",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -4080,9 +4306,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "107",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4098,9 +4325,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "173",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4116,9 +4344,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "173",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4134,9 +4363,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "218",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4152,9 +4382,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "218",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4170,9 +4401,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "396",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -4188,9 +4420,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "396",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4206,9 +4439,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "353",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -4224,9 +4458,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "353",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4242,9 +4477,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "113",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -4260,6 +4496,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "113",
         "captureRate": 2,
         "region": "Galar",
         "rate": 14,
@@ -4278,6 +4515,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "450",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -4296,6 +4534,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "450",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -4314,6 +4553,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "450",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -4332,6 +4572,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "449",
         "captureRate": 16,
         "region": "Galar",
         "rate": 128,
@@ -4350,6 +4591,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "449",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -4368,6 +4610,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "449",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -4386,9 +4629,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "390",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -4404,9 +4648,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "390",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4422,9 +4667,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "317",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -4440,9 +4686,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "317",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -4458,9 +4705,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "274",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4476,9 +4724,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "275",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -4494,9 +4743,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "49",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4512,9 +4762,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "49",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4530,6 +4781,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "91",
         "captureRate": 17,
         "region": "Galar",
         "rate": 30,
@@ -4548,6 +4800,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "91",
         "captureRate": 5,
         "region": "Galar",
         "rate": 45,
@@ -4566,6 +4819,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "14",
         "captureRate": 10,
         "region": "Galar",
         "rate": 30,
@@ -4584,6 +4838,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "14",
         "captureRate": 10,
         "region": "Galar",
         "rate": 45,
@@ -4602,6 +4857,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "14",
         "captureRate": 2,
         "region": "Galar",
         "rate": 15,
@@ -4620,6 +4876,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "87",
         "captureRate": 13,
         "region": "Galar",
         "rate": 30,
@@ -4638,6 +4895,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "87",
         "captureRate": 5,
         "region": "Galar",
         "rate": 45,
@@ -4656,6 +4914,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "87",
         "captureRate": 2,
         "region": "Galar",
         "rate": 15,
@@ -4674,6 +4933,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "72",
         "captureRate": 4,
         "region": "Galar",
         "rate": 30,
@@ -4692,6 +4952,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "72",
         "captureRate": 2,
         "region": "Galar",
         "rate": 45,
@@ -4710,9 +4971,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "278",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -4728,9 +4990,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "278",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4746,9 +5009,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "50",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -4764,9 +5028,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "50",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -4782,9 +5047,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "50",
         "captureRate": 2,
         "region": "Galar",
-        "rate": 3,
+        "rate": 2,
         "rateType": "common"
     },
     {
@@ -4800,9 +5066,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "293",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -4818,9 +5085,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "293",
         "captureRate": 7,
         "region": "Galar",
-        "rate": 25,
+        "rate": 17,
         "rateType": "common"
     },
     {
@@ -4836,9 +5104,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "293",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 6,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -4854,9 +5123,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "294",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -4872,9 +5142,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "294",
         "captureRate": 7,
         "region": "Galar",
-        "rate": 25,
+        "rate": 17,
         "rateType": "common"
     },
     {
@@ -4890,9 +5161,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "294",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 6,
+        "rate": 4,
         "rateType": "common"
     },
     {
@@ -4908,9 +5180,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "299",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -4926,9 +5199,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "299",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4944,9 +5218,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "312",
         "captureRate": 14,
         "region": "Galar",
-        "rate": 56,
+        "rate": 38,
         "rateType": "common"
     },
     {
@@ -4962,9 +5237,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "312",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -4980,9 +5256,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "307",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -4998,9 +5275,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "307",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5016,9 +5294,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "310",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -5034,9 +5313,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "310",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5052,9 +5332,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "319",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5070,9 +5351,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "319",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5088,9 +5370,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "320",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5106,9 +5389,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "320",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5124,9 +5408,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "234",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -5142,9 +5427,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "234",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5160,9 +5446,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "308",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5178,9 +5465,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "308",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5196,9 +5484,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "308",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5214,9 +5503,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "352",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5232,9 +5522,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "352",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5250,9 +5541,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "109",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 16,
+        "rate": 11,
         "rateType": "common"
     },
     {
@@ -5268,9 +5560,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "109",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -5286,9 +5579,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "149",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5304,9 +5598,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "150",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5322,9 +5617,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "283",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5340,9 +5636,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "286",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5358,6 +5655,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "232",
         "captureRate": 5,
         "region": "Galar",
         "rate": 30,
@@ -5376,6 +5674,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "232",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -5394,9 +5693,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "163",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -5412,9 +5712,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "404",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5430,6 +5731,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "459",
         "captureRate": 13,
         "region": "Galar",
         "rate": 104,
@@ -5448,6 +5750,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "459",
         "captureRate": 6,
         "region": "Galar",
         "rate": 42,
@@ -5466,9 +5769,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "106",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -5484,9 +5788,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "301",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5502,9 +5807,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "301",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5520,9 +5826,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "385",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5538,9 +5845,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "385",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5556,6 +5864,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "443",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -5574,6 +5883,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "445",
         "captureRate": 5,
         "region": "Galar",
         "rate": 40,
@@ -5592,6 +5902,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "445",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -5610,6 +5921,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "442",
         "captureRate": 17,
         "region": "Galar",
         "rate": 136,
@@ -5628,6 +5940,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "442",
         "captureRate": 8,
         "region": "Galar",
         "rate": 56,
@@ -5646,9 +5959,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "233",
         "captureRate": 10,
         "region": "Galar",
-        "rate": 40,
+        "rate": 27,
         "rateType": "common"
     },
     {
@@ -5664,9 +5978,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "233",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5682,9 +5997,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "322",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -5700,9 +6016,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "321",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 24,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -5718,9 +6035,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "356",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5736,9 +6054,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "356",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -5754,9 +6073,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "359",
         "captureRate": 7,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -5772,9 +6092,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "166",
         "captureRate": 17,
         "region": "Galar",
-        "rate": 68,
+        "rate": 46,
         "rateType": "common"
     },
     {
@@ -5790,9 +6111,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "166",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 28,
+        "rate": 19,
         "rateType": "common"
     },
     {
@@ -5808,9 +6130,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "166",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5826,9 +6149,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "309",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5844,9 +6168,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "309",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -5862,9 +6187,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "309",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5880,9 +6206,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "287",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5898,6 +6225,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "287",
         "captureRate": 6,
         "region": "Galar",
         "rate": 42,
@@ -5916,9 +6244,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "287",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5934,9 +6263,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "349",
         "captureRate": 12,
         "region": "Galar",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -5952,9 +6282,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "349",
         "captureRate": 6,
         "region": "Galar",
-        "rate": 21,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -5970,9 +6301,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "349",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -5988,9 +6320,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "32",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6006,9 +6339,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "32",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6024,6 +6358,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "448",
         "captureRate": 8,
         "region": "Galar",
         "rate": 64,
@@ -6042,6 +6377,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "448",
         "captureRate": 4,
         "region": "Galar",
         "rate": 28,
@@ -6060,6 +6396,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "457",
         "captureRate": 2,
         "region": "Galar",
         "rate": 16,
@@ -6078,9 +6415,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "364",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -6096,9 +6434,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "364",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6114,9 +6453,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "389",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6132,9 +6472,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "389",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 18,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -6150,9 +6491,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "394",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6168,9 +6510,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "395",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6186,6 +6529,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "458",
         "captureRate": 12,
         "region": "Galar",
         "rate": 96,
@@ -6204,6 +6548,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "452",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6222,9 +6567,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "406",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -6240,9 +6586,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "402",
         "captureRate": 5,
         "region": "Galar",
-        "rate": 20,
+        "rate": 14,
         "rateType": "common"
     },
     {
@@ -6258,9 +6605,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "403",
         "captureRate": 12,
         "region": "Galar",
-        "rate": 48,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -6276,6 +6624,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "454",
         "captureRate": 13,
         "region": "Galar",
         "rate": 104,
@@ -6294,6 +6643,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "454",
         "captureRate": 5,
         "region": "Galar",
         "rate": 35,
@@ -6312,6 +6662,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "447",
         "captureRate": 12,
         "region": "Galar",
         "rate": 96,
@@ -6330,6 +6681,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "447",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -6348,6 +6700,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "453",
         "captureRate": 5,
         "region": "Galar",
         "rate": 40,
@@ -6366,6 +6719,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "116",
         "captureRate": 2,
         "region": "Galar",
         "rate": 30,
@@ -6384,6 +6738,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "116",
         "captureRate": 2,
         "region": "Galar",
         "rate": 45,
@@ -6402,9 +6757,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "161",
         "captureRate": 9,
         "region": "Galar",
-        "rate": 36,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -6420,9 +6776,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "161",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6438,9 +6795,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "366",
         "captureRate": 13,
         "region": "Galar",
-        "rate": 52,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6456,9 +6814,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "366",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6474,9 +6833,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "407",
         "captureRate": 2,
         "region": "Galar",
-        "rate": 8,
+        "rate": 6,
         "rateType": "common"
     },
     {
@@ -6492,9 +6852,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "65",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6510,9 +6871,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "171",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6528,9 +6890,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "172",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6546,6 +6909,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 1,
+        "chain": "57",
         "captureRate": 10,
         "region": "Galar",
         "rate": 30,
@@ -6564,6 +6928,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 2,
+        "chain": "57",
         "captureRate": 3,
         "region": "Galar",
         "rate": 45,
@@ -6582,6 +6947,7 @@
         "isBaby": true,
         "isStarter": false,
         "form": 3,
+        "chain": "57",
         "captureRate": 3,
         "region": "Galar",
         "rate": 15,
@@ -6600,9 +6966,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "282",
         "captureRate": 8,
         "region": "Galar",
-        "rate": 32,
+        "rate": 22,
         "rateType": "common"
     },
     {
@@ -6618,9 +6985,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "282",
         "captureRate": 4,
         "region": "Galar",
-        "rate": 14,
+        "rate": 10,
         "rateType": "common"
     },
     {
@@ -6636,6 +7004,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "455",
         "captureRate": 4,
         "region": "Galar",
         "rate": 32,
@@ -6654,6 +7023,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "456",
         "captureRate": 4,
         "region": "Galar",
         "rate": 32,
@@ -6672,6 +7042,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "464",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6690,9 +7061,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "240",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6708,9 +7080,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "66",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6726,6 +7099,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "460",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6744,6 +7118,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "461",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6762,6 +7137,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "462",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6780,6 +7156,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "463",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -6798,6 +7175,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 1,
+        "chain": "2",
         "captureRate": 3,
         "region": "Galar",
         "rate": 0,
@@ -6816,6 +7194,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 2,
+        "chain": "2",
         "captureRate": 3,
         "region": "Galar",
         "rate": 0,
@@ -6834,6 +7213,7 @@
         "isBaby": false,
         "isStarter": true,
         "form": 3,
+        "chain": "2",
         "captureRate": 3,
         "region": "Galar",
         "rate": 0,
@@ -6852,9 +7232,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "399",
         "captureRate": 1,
         "region": "Galar",
-        "rate": 4,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6870,9 +7251,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "399",
         "captureRate": 1,
         "region": "Galar",
-        "rate": 4,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6888,9 +7270,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "126",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6906,9 +7289,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "126",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6924,9 +7308,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "126",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6942,9 +7327,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "323",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -6960,9 +7346,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "323",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -6978,9 +7365,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "323",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -6996,9 +7384,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "362",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -7014,9 +7403,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "362",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -7032,9 +7422,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "362",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -7050,9 +7441,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "408",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 12,
+        "rate": 8,
         "rateType": "common"
     },
     {
@@ -7068,9 +7460,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "408",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 11,
+        "rate": 7,
         "rateType": "common"
     },
     {
@@ -7086,9 +7479,10 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "408",
         "captureRate": 3,
         "region": "Galar",
-        "rate": 5,
+        "rate": 3,
         "rateType": "common"
     },
     {
@@ -7104,6 +7498,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "465",
         "captureRate": 3,
         "region": "Galar",
         "rate": 24,
@@ -7122,6 +7517,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "465",
         "captureRate": 3,
         "region": "Galar",
         "rate": 21,
@@ -7140,6 +7536,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 3,
+        "chain": "465",
         "captureRate": 3,
         "region": "Galar",
         "rate": 9,
@@ -7158,6 +7555,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "466",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7176,6 +7574,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "467",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7194,6 +7593,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "468",
         "captureRate": 17,
         "region": "Galar",
         "rate": 2,
@@ -7212,6 +7612,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "469",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7230,6 +7631,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 2,
+        "chain": "469",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7248,6 +7650,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "470",
         "captureRate": 1,
         "region": "Galar",
         "rate": 1,
@@ -7265,6 +7668,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "471",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7282,6 +7686,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "472",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7299,6 +7704,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "473",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7316,6 +7722,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "474",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
@@ -7333,6 +7740,7 @@
         "isBaby": false,
         "isStarter": false,
         "form": 1,
+        "chain": "475",
         "captureRate": 1,
         "region": "Galar",
         "rate": 2,
