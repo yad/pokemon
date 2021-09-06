@@ -176,7 +176,7 @@ const App = () => {
         return withContainer(<Map regions={regions} action={changeRegion}></Map>)
       }
       case "encounters": {
-        const config = {key: "uuid", displayMode: "aventure"};
+        const config = {key: "uuid", displayMode: "adventure"};
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
       }
       case "pokeradar": {

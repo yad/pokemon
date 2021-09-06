@@ -19,7 +19,7 @@ const useStyles = makeStyles(() => ({
   "button": {
     width: '100%'
   },
-  "cardAventure": (props) => {
+  "cardAdventure": (props) => {
     const color1 = getColor(props.type1);
     const color2 = getColor(props.type2);
     return {
@@ -43,7 +43,7 @@ const useStyles = makeStyles(() => ({
       color: "#FFFFFF"
     }
   },
-  "cardMediaAventure": {
+  "cardMediaAdventure": {
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
@@ -187,9 +187,9 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
-    const aventureCatch = () => (
+    const adventureCatch = () => (
       <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.cardAventure}>
+        <Card className={classes.cardAdventure}>
           <CardHeader
             className={classes.cardHeader}
             avatar={
@@ -199,7 +199,7 @@ const Pokemon = ({pokemon, action, config}) => {
             }
           />
           <CardMedia
-            className={classes.cardMediaAventure}
+            className={classes.cardMediaAdventure}
             image={pokemon.img}
             title=""
             alt=""
@@ -211,11 +211,11 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
-    const aventureViewUnk = () => (
+    const adventureViewUnk = () => (
       <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.cardAventure}>
+        <Card className={classes.cardAdventure}>
           <CardMedia
-            className={classes.cardMediaAventure}
+            className={classes.cardMediaAdventure}
             image={pokemon.img}
             title=""
             alt=""
@@ -265,10 +265,10 @@ const Pokemon = ({pokemon, action, config}) => {
         "view": pokedexView,
         "unk": pokedexUnk,
       },
-      "aventure": {
-        "catch": aventureCatch,
-        "view": aventureViewUnk,
-        "unk": aventureViewUnk,
+      "adventure": {
+        "catch": adventureCatch,
+        "view": adventureViewUnk,
+        "unk": adventureViewUnk,
       },
       "pokeradar": {
         "view": pokeradarView
@@ -281,8 +281,11 @@ const Pokemon = ({pokemon, action, config}) => {
     return render[displayMode][status];
   };
 
+  const {displayMode} = config;
+  const md = displayMode === "adventure" ? 6 : 12;
+
   return (
-    <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+    <Grid item className={classes.grid} xs={12} sm={12} md={md}>
       {renderPokemon()()}
     </Grid>
   );
