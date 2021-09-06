@@ -14,7 +14,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 20,
+        "rate": 30,
         "rateType": "starter"
     },
     {
@@ -68,7 +68,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 20,
+        "rate": 30,
         "rateType": "starter"
     },
     {
@@ -122,7 +122,7 @@
         "form": 1,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 20,
+        "rate": 30,
         "rateType": "starter"
     },
     {
@@ -212,7 +212,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -266,7 +266,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -320,7 +320,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -554,7 +554,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -608,7 +608,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -806,7 +806,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1112,7 +1112,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1166,7 +1166,7 @@
         "form": 3,
         "captureRate": 4,
         "region": "Kanto",
-        "rate": 24,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -1220,7 +1220,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1274,7 +1274,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1364,7 +1364,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -1688,7 +1688,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -2678,7 +2678,7 @@
         "form": 3,
         "captureRate": 3,
         "region": "Kanto",
-        "rate": 18,
+        "rate": 9,
         "rateType": "common"
     },
     {

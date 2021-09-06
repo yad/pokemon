@@ -134,6 +134,18 @@ const getNextLegendariesEncounters = (pokedex, limit) => {
     } while (pokemons.length < limit);
 
     return pokemons;
-}
+};
 
-export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters};
+const getPokedexRarity = (pokedex) => {
+    const ratesPokemons = getSumRatesPokemons(pokedex);
+    return pokedex.map(pokemon => {
+        const rarity = ratesPokemons.pokemons.find(({id}) => id === pokemon.id);
+        return {
+            ...pokemon,
+            "status": "view",
+            "rarity": (rarity.max - rarity.min) / ratesPokemons.sum * 100
+        }
+    }).sort((a, b) => b.rarity - a.rarity);
+};
+
+export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity};

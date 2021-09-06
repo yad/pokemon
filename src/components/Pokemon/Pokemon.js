@@ -84,7 +84,7 @@ const Pokemon = ({pokemon, action, config}) => {
     ...config
   });
 
-  const renderName = ({id, name, date}) => {
+  const renderName = ({id, name, date, rarity}) => {
     const {displayMode} = config;
 
     if (displayMode === "pokedex") {
@@ -99,6 +99,14 @@ const Pokemon = ({pokemon, action, config}) => {
       return (
         <Typography gutterBottom variant="h5" component="h2">
           {name} {date}
+        </Typography>
+      );
+    }
+
+    if (displayMode === "rarity") {
+      return (
+        <Typography gutterBottom variant="h5" component="h2">
+          {name} {`${(rarity).toFixed(2)}%`}
         </Typography>
       );
     }
@@ -225,6 +233,22 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
+    const rarityView = () => (
+      <Button className={classes.button}>
+        <Card className={classes.cardPokedex}>
+          <CardMedia
+            className={classes.cardMediaPokedex}
+            image={pokemon.img}
+            title=""
+            alt=""
+          />
+          <CardContent className={classes.cardContent}>
+            {renderName(pokemon)}
+          </CardContent>
+        </Card>
+      </Button>
+    );
+
     const render = {
       "pokedex": {
         "catch": pokedexCatch,
@@ -238,6 +262,9 @@ const Pokemon = ({pokemon, action, config}) => {
       },
       "pokeradar": {
         "view": pokeradarView
+      },
+      "rarity": {
+        "view": rarityView
       }
     }
 

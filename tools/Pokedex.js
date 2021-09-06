@@ -146,14 +146,14 @@ const calcRates = (generationId, pokemon) => {
     }
 
     if (isStarter) {
-        const rates = [-1, 20, 15, 5, 3];
+        const rates = [-1, 30, 15, 5, 3];
         return {
             rate: generation === generationId ? rates[form] : 0,
             rateType: "starter"
         }
     }
 
-    const rates = [-1, 8, 7, 6, 1];
+    const rates = [-1, 8, 7, 3, 1];
     const rate = rates[form] * captureRate;
     // TODO add region variant 100% rate
     return {

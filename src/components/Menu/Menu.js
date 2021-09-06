@@ -130,7 +130,7 @@ const Menu = ({trainer, region, catchNumber, maxCatch, menu}) => {
         </div>
         <Divider />
         <List>
-          {menu.map(({label, action}) => (
+          {menu.map(({label, img, action}) => (
             <div key={label}>
                 <ListItem button onClick={() => {
                     handleDrawerClose();
@@ -138,7 +138,7 @@ const Menu = ({trainer, region, catchNumber, maxCatch, menu}) => {
                 }}>
                     <ListItemIcon>
                       <Icon>
-                        <img src={`img/${label.toLowerCase()}.svg`} height={25} width={25}/>
+                        <img src={`img/${img}.svg`} height={25} width={25}/>
                       </Icon>
                     </ListItemIcon>
                     <ListItemText primary={label} />

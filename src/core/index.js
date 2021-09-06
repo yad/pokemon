@@ -1,5 +1,5 @@
 import {getConfig} from './Config.js';
-import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters} from './Encounters.js';
+import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity} from './Encounters.js';
 import {getSumRatesPokemons, getPokedex} from './Pokedex.js';
 import {getRegions, getTrainerRegions} from './Regions.js';
 import {getProfiles, getSave, saveTrainerCaught} from './Saves.js';
@@ -10,6 +10,7 @@ export {
     getTrainerPokedex,
     generateEncounters,
     getNextLegendariesEncounters,
+    getPokedexRarity,
     getSumRatesPokemons,
     getPokedex,
     getRegions,

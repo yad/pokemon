@@ -10,7 +10,7 @@ import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 
-import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getTrainerRegions} from "./core";
+import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getTrainerRegions} from "./core";
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -32,8 +32,9 @@ const routes = {
   "default": {"page": "trainers"},
   "encounters": {"page": "encounters"},
   "pokedex": {"page": "pokedex"},
-  "map": {"page": "map"},
+  "maps": {"page": "maps"},
   "pokeradar": {"page": "pokeradar"},
+  "rarity": {"page": "rarity"},
   "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 }
 
@@ -170,7 +171,7 @@ const App = () => {
         const config = {key: "id", displayMode: "pokedex"};
         return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
       }
-      case "map": {
+      case "maps": {
         const regions = getTrainerRegions(trainerAllCaught);
         return withContainer(<Map regions={regions} action={changeRegion}></Map>)
       }
@@ -183,6 +184,11 @@ const App = () => {
         const config = {key: "date", displayMode: "pokeradar"};
         return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>)
       }
+      case "rarity": {
+        const rarities = getPokedexRarity(pokedex);
+        const config = {key: "id", displayMode: "rarity"};
+        return withContainer(<PokemonList displayedPokemons={rarities} config={config}></PokemonList>)
+      }
       default: {
         return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>)
       }
@@ -190,11 +196,12 @@ const App = () => {
   }
 
   const menu = [
-    { label: "Aventure", action: () => home() },
-    { label: "Pokedex", action: () => setRoute(routes.pokedex) },
-    { label: "Carte", action: () => setRoute(routes.map) },
-    { label: "Sauvegardes", action: () => setRoute(routes.default) },
-    { label: "Pokeradar", action: () => setRoute(routes.pokeradar) },
+    { label: "Aventure", img: "adventure", action: () => home() },
+    { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
+    { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
+    { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
+    { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
+    { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
   ];
 
   const renderMenu = () => {
