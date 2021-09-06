@@ -50,6 +50,8 @@
         "form": 3,
         "chain": "429",
         "captureRate": 3,
+        "type1": "grass",
+        "type2": "grass",
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -105,6 +107,8 @@
         "form": 3,
         "chain": "430",
         "captureRate": 3,
+        "type1": "fire",
+        "type2": "fire",
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -160,6 +164,8 @@
         "form": 3,
         "chain": "431",
         "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -215,6 +221,8 @@
         "form": 3,
         "chain": "434",
         "captureRate": 3,
+        "type1": "bug",
+        "type2": "psychic",
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -270,6 +278,8 @@
         "form": 3,
         "chain": "4",
         "captureRate": 3,
+        "type1": "bug",
+        "type2": "flying",
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -420,6 +430,8 @@
         "form": 3,
         "chain": "433",
         "captureRate": 3,
+        "type1": "flying",
+        "type2": "steel",
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -798,6 +810,8 @@
         "form": 2,
         "chain": "438",
         "captureRate": 5,
+        "type1": "water",
+        "type2": "rock",
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1860,6 +1874,8 @@
         "form": 2,
         "chain": "43",
         "captureRate": 4,
+        "type1": "water",
+        "type2": "water",
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2637,6 +2653,8 @@
         "form": 3,
         "chain": "28",
         "captureRate": 3,
+        "type1": "fighting",
+        "type2": "fighting",
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2692,6 +2710,8 @@
         "form": 3,
         "chain": "40",
         "captureRate": 3,
+        "type1": "ghost",
+        "type2": "poison",
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2975,6 +2995,8 @@
         "form": 2,
         "chain": "290",
         "captureRate": 4,
+        "type1": "poison",
+        "type2": "poison",
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -3011,6 +3033,8 @@
         "form": 2,
         "chain": "446",
         "captureRate": 5,
+        "type1": "fire",
+        "type2": "bug",
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3066,6 +3090,8 @@
         "form": 3,
         "chain": "440",
         "captureRate": 3,
+        "type1": "rock",
+        "type2": "fire",
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -3425,6 +3451,8 @@
         "form": 1,
         "chain": "22",
         "captureRate": 17,
+        "type1": "normal",
+        "type2": "normal",
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -3499,6 +3527,8 @@
         "form": 2,
         "chain": "451",
         "captureRate": 7,
+        "type1": "fairy",
+        "type2": "fairy",
         "region": "Galar",
         "rate": 49,
         "rateType": "common"
@@ -3649,6 +3679,8 @@
         "form": 2,
         "chain": "10",
         "captureRate": 13,
+        "type1": "electric",
+        "type2": "electric",
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -3685,6 +3717,8 @@
         "form": 1,
         "chain": "67",
         "captureRate": 3,
+        "type1": "normal",
+        "type2": "normal",
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -3873,6 +3907,8 @@
         "form": 2,
         "chain": "441",
         "captureRate": 3,
+        "type1": "grass",
+        "type2": "dragon",
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -3890,6 +3926,8 @@
         "form": 2,
         "chain": "441",
         "captureRate": 3,
+        "type1": "grass",
+        "type2": "dragon",
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -4515,6 +4553,8 @@
         "form": 3,
         "chain": "450",
         "captureRate": 3,
+        "type1": "dark",
+        "type2": "fairy",
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -4570,6 +4610,8 @@
         "form": 3,
         "chain": "449",
         "captureRate": 3,
+        "type1": "psychic",
+        "type2": "fairy",
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -4910,6 +4952,8 @@
         "form": 2,
         "chain": "72",
         "captureRate": 2,
+        "type1": "normal",
+        "type2": "normal",
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -5706,6 +5750,8 @@
         "form": 2,
         "chain": "459",
         "captureRate": 6,
+        "type1": "steel",
+        "type2": "steel",
         "region": "Galar",
         "rate": 42,
         "rateType": "common"
@@ -5856,6 +5902,8 @@
         "form": 2,
         "chain": "445",
         "captureRate": 3,
+        "type1": "electric",
+        "type2": "poison",
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -5892,6 +5940,8 @@
         "form": 2,
         "chain": "442",
         "captureRate": 8,
+        "type1": "ground",
+        "type2": "ground",
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -6802,6 +6852,8 @@
         "form": 1,
         "chain": "65",
         "captureRate": 3,
+        "type1": "water",
+        "type2": "ice",
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6990,6 +7042,8 @@
         "form": 1,
         "chain": "464",
         "captureRate": 3,
+        "type1": "steel",
+        "type2": "dragon",
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7159,6 +7213,8 @@
         "form": 3,
         "chain": "2",
         "captureRate": 3,
+        "type1": "fire",
+        "type2": "flying",
         "region": "Galar",
         "rate": 0,
         "rateType": "starter"
@@ -7575,6 +7631,8 @@
         "form": 2,
         "chain": "469",
         "captureRate": 1,
+        "type1": "fighting",
+        "type2": "water",
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"

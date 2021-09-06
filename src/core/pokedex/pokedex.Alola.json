@@ -278,6 +278,8 @@
         "form": 1,
         "chain": "7",
         "captureRate": 17,
+        "type1": "dark",
+        "type2": "normal",
         "region": "Alola",
         "rate": 46,
         "rateType": "common"
@@ -295,6 +297,8 @@
         "form": 2,
         "chain": "7",
         "captureRate": 9,
+        "type1": "dark",
+        "type2": "normal",
         "region": "Alola",
         "rate": 21,
         "rateType": "common"
@@ -597,6 +601,8 @@
         "form": 2,
         "chain": "10",
         "captureRate": 13,
+        "type1": "electric",
+        "type2": "electric",
         "region": "Alola",
         "rate": 45,
         "rateType": "baby"
@@ -614,6 +620,8 @@
         "form": 3,
         "chain": "10",
         "captureRate": 5,
+        "type1": "electric",
+        "type2": "psychic",
         "region": "Alola",
         "rate": 15,
         "rateType": "baby"
@@ -973,6 +981,8 @@
         "form": 1,
         "chain": "22",
         "captureRate": 17,
+        "type1": "dark",
+        "type2": "dark",
         "region": "Alola",
         "rate": 46,
         "rateType": "common"
@@ -990,6 +1000,8 @@
         "form": 2,
         "chain": "22",
         "captureRate": 6,
+        "type1": "dark",
+        "type2": "dark",
         "region": "Alola",
         "rate": 14,
         "rateType": "common"
@@ -1064,6 +1076,8 @@
         "form": 1,
         "chain": "38",
         "captureRate": 13,
+        "type1": "poison",
+        "type2": "dark",
         "region": "Alola",
         "rate": 35,
         "rateType": "common"
@@ -1081,6 +1095,8 @@
         "form": 2,
         "chain": "38",
         "captureRate": 5,
+        "type1": "poison",
+        "type2": "dark",
         "region": "Alola",
         "rate": 12,
         "rateType": "common"
@@ -1592,6 +1608,8 @@
         "form": 1,
         "chain": "21",
         "captureRate": 17,
+        "type1": "ground",
+        "type2": "steel",
         "region": "Alola",
         "rate": 46,
         "rateType": "common"
@@ -1609,6 +1627,8 @@
         "form": 2,
         "chain": "21",
         "captureRate": 4,
+        "type1": "ground",
+        "type2": "steel",
         "region": "Alola",
         "rate": 10,
         "rateType": "common"
@@ -3735,6 +3755,8 @@
         "form": 2,
         "chain": "46",
         "captureRate": 5,
+        "type1": "fire",
+        "type2": "ghost",
         "region": "Alola",
         "rate": 12,
         "rateType": "common"
@@ -5633,6 +5655,8 @@
         "form": 1,
         "chain": "31",
         "captureRate": 17,
+        "type1": "rock",
+        "type2": "electric",
         "region": "Alola",
         "rate": 46,
         "rateType": "common"
@@ -5650,6 +5674,8 @@
         "form": 2,
         "chain": "31",
         "captureRate": 8,
+        "type1": "rock",
+        "type2": "electric",
         "region": "Alola",
         "rate": 19,
         "rateType": "common"
@@ -5667,6 +5693,8 @@
         "form": 3,
         "chain": "31",
         "captureRate": 3,
+        "type1": "rock",
+        "type2": "electric",
         "region": "Alola",
         "rate": 3,
         "rateType": "common"
@@ -6197,6 +6225,8 @@
         "form": 1,
         "chain": "11",
         "captureRate": 17,
+        "type1": "ice",
+        "type2": "steel",
         "region": "Alola",
         "rate": 46,
         "rateType": "common"
@@ -6214,6 +6244,8 @@
         "form": 2,
         "chain": "11",
         "captureRate": 6,
+        "type1": "ice",
+        "type2": "steel",
         "region": "Alola",
         "rate": 14,
         "rateType": "common"
@@ -6231,6 +6263,8 @@
         "form": 1,
         "chain": "15",
         "captureRate": 13,
+        "type1": "ice",
+        "type2": "ice",
         "region": "Alola",
         "rate": 35,
         "rateType": "common"
@@ -6248,6 +6282,8 @@
         "form": 2,
         "chain": "15",
         "captureRate": 5,
+        "type1": "ice",
+        "type2": "fairy",
         "region": "Alola",
         "rate": 12,
         "rateType": "common"
@@ -6721,6 +6757,8 @@
         "form": 2,
         "chain": "45",
         "captureRate": 3,
+        "type1": "grass",
+        "type2": "dragon",
         "region": "Alola",
         "rate": 7,
         "rateType": "common"

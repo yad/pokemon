@@ -84,6 +84,15 @@ const getSpecieInfo = (url) => {
     };
 };
 
+const getTypes = types => {
+    const typesNames = types.map(({type}) => type.name);
+
+    return {
+        "type1": typesNames[0],
+        "type2": typesNames[1] || typesNames[0],
+    }
+}
+
 const getVarietyForRegion = (url, region) => {
     const species = require(`../api-data/data${url}`);
     const {id, varieties} = species;
@@ -105,23 +114,20 @@ const getVarietyForRegion = (url, region) => {
         }
     }
 
-    const types = useTypes.map(({type}) => type.name);
-
     // TODO :
     // multiple variety / région (dracaufeu méga)
     // textes selon la région
     // getStatus
     // créer une méta idVariant ?
-    const variety = {
-        "type1": types[0],
-        "type2": types[1] || types[0],
-    };
+    const variety = getTypes(useTypes);
 
     varieties
         .filter(({is_default}) => !is_default)
         .forEach(({pokemon}) => {
             const varietyName = pokemon.name;
-            const {type1, type2} = getSpecieInfo(pokemon.url);
+            const variantId = pokemon.url.split('/')[4];
+            const variant = require(`../api-data/data/api/v2/pokemon/${variantId}`);
+            const {type1, type2} = getTypes(variant.types);
 
             if (varietyName.includes("-mega") && region === "kalos") {
                 variety.img = `img/pokemon/${id.toString().padStart(3, '0')}_f2.png`;

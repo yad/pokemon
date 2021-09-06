@@ -354,6 +354,8 @@
         "form": 3,
         "chain": "6",
         "captureRate": 3,
+        "type1": "normal",
+        "type2": "flying",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -523,6 +525,8 @@
         "form": 3,
         "chain": "5",
         "captureRate": 3,
+        "type1": "bug",
+        "type2": "poison",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -939,6 +943,8 @@
         "form": 2,
         "chain": "64",
         "captureRate": 3,
+        "type1": "water",
+        "type2": "dark",
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -1051,6 +1057,8 @@
         "form": 2,
         "chain": "160",
         "captureRate": 4,
+        "type1": "water",
+        "type2": "dark",
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1182,6 +1190,8 @@
         "form": 2,
         "chain": "232",
         "captureRate": 3,
+        "type1": "fighting",
+        "type2": "steel",
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -1237,6 +1247,8 @@
         "form": 3,
         "chain": "140",
         "captureRate": 3,
+        "type1": "psychic",
+        "type2": "fairy",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -1254,6 +1266,8 @@
         "form": 3,
         "chain": "140",
         "captureRate": 3,
+        "type1": "psychic",
+        "type2": "fighting",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -1537,6 +1551,8 @@
         "form": 3,
         "chain": "1",
         "captureRate": 3,
+        "type1": "grass",
+        "type2": "poison",
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1592,6 +1608,8 @@
         "form": 3,
         "chain": "2",
         "captureRate": 3,
+        "type1": "fire",
+        "type2": "flying",
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1647,6 +1665,8 @@
         "form": 3,
         "chain": "3",
         "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1949,6 +1969,8 @@
         "form": 3,
         "chain": "27",
         "captureRate": 4,
+        "type1": "psychic",
+        "type2": "psychic",
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -2308,6 +2330,8 @@
         "form": 1,
         "chain": "271",
         "captureRate": 17,
+        "type1": "normal",
+        "type2": "fairy",
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2705,6 +2729,8 @@
         "form": 2,
         "chain": "152",
         "captureRate": 6,
+        "type1": "fighting",
+        "type2": "psychic",
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2988,6 +3014,8 @@
         "form": 1,
         "chain": "185",
         "captureRate": 2,
+        "type1": "dark",
+        "type2": "dark",
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -3119,6 +3147,8 @@
         "form": 3,
         "chain": "191",
         "captureRate": 3,
+        "type1": "dragon",
+        "type2": "flying",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3839,6 +3869,8 @@
         "form": 2,
         "chain": "41",
         "captureRate": 2,
+        "type1": "steel",
+        "type2": "ground",
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -3989,6 +4021,8 @@
         "form": 1,
         "chain": "53",
         "captureRate": 3,
+        "type1": "normal",
+        "type2": "normal",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4006,6 +4040,8 @@
         "form": 1,
         "chain": "150",
         "captureRate": 3,
+        "type1": "steel",
+        "type2": "fairy",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4099,6 +4135,8 @@
         "form": 1,
         "chain": "71",
         "captureRate": 3,
+        "type1": "rock",
+        "type2": "flying",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4211,6 +4249,8 @@
         "form": 2,
         "chain": "153",
         "captureRate": 3,
+        "type1": "electric",
+        "type2": "electric",
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4247,6 +4287,8 @@
         "form": 2,
         "chain": "118",
         "captureRate": 3,
+        "type1": "dark",
+        "type2": "fire",
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5138,6 +5180,8 @@
         "form": 1,
         "chain": "149",
         "captureRate": 3,
+        "type1": "dark",
+        "type2": "ghost",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5250,6 +5294,8 @@
         "form": 3,
         "chain": "89",
         "captureRate": 3,
+        "type1": "electric",
+        "type2": "dragon",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5267,6 +5313,8 @@
         "form": 1,
         "chain": "62",
         "captureRate": 3,
+        "type1": "bug",
+        "type2": "flying",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5284,6 +5332,8 @@
         "form": 1,
         "chain": "108",
         "captureRate": 3,
+        "type1": "bug",
+        "type2": "fighting",
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5339,6 +5389,8 @@
         "form": 2,
         "chain": "33",
         "captureRate": 5,
+        "type1": "water",
+        "type2": "psychic",
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5850,6 +5902,8 @@
         "form": 3,
         "chain": "230",
         "captureRate": 3,
+        "type1": "dragon",
+        "type2": "ground",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6304,6 +6358,8 @@
         "form": 3,
         "chain": "40",
         "captureRate": 3,
+        "type1": "ghost",
+        "type2": "poison",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7385,6 +7441,8 @@
         "form": 2,
         "chain": "239",
         "captureRate": 4,
+        "type1": "grass",
+        "type2": "ice",
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7611,6 +7669,8 @@
         "form": 3,
         "chain": "151",
         "captureRate": 3,
+        "type1": "steel",
+        "type2": "steel",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7666,6 +7726,8 @@
         "form": 3,
         "chain": "126",
         "captureRate": 3,
+        "type1": "rock",
+        "type2": "dark",
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8025,6 +8087,8 @@
         "form": 2,
         "chain": "181",
         "captureRate": 3,
+        "type1": "ghost",
+        "type2": "ghost",
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8289,6 +8353,8 @@
         "form": 2,
         "chain": "58",
         "captureRate": 2,
+        "type1": "bug",
+        "type2": "steel",
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -8344,6 +8410,8 @@
         "form": 2,
         "chain": "168",
         "captureRate": 3,
+        "type1": "dragon",
+        "type2": "fairy",
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8551,6 +8619,8 @@
         "form": 1,
         "chain": "371",
         "captureRate": 1,
+        "type1": "rock",
+        "type2": "fairy",
         "region": "Kalos",
         "rate": 1,
         "rateType": "mythical"
@@ -8606,6 +8676,8 @@
         "form": 1,
         "chain": "77",
         "captureRate": 1,
+        "type1": "psychic",
+        "type2": "psychic",
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
