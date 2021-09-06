@@ -35,9 +35,6 @@ const getSpecieInfo = (url) => {
     const {name} = names.find(({language}) => language.name === "fr") || {};
     const displayText = (flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text;
 
-    const details = require(`../api-data/data/api/v2/pokemon/${id}`);
-    const types = details.types.map(({type}) => type.name);
-
     const generation = species.generation && Number.parseInt(species.generation.url.split("/")[4], 10);
     const img = `img/pokemon/${id.toString().padStart(3, '0')}.png`;
 
@@ -76,8 +73,6 @@ const getSpecieInfo = (url) => {
         name,
         img,
         generation,
-        "type1": types[0],
-        "type2": types[1] || types[0],
         displayText,
         "isLegendary": is_legendary,
         "isMythical": is_mythical,
@@ -93,12 +88,34 @@ const getVarietyForRegion = (url, region) => {
     const species = require(`../api-data/data${url}`);
     const {id, varieties} = species;
 
+    const details = require(`../api-data/data/api/v2/pokemon/${id}`);
+    let useTypes = details.types;
+    const pastTypes = details.past_types;
+    if (pastTypes.length > 0) {
+        if (pastTypes.length > 1) {
+            throw "pastTypes" + id
+        }
+
+        const pastTypesGenerationId = pastTypes[0].generation.url.split('/')[4];
+        const generationId = Object.keys(allRegions).indexOf(region) + 1;
+
+        
+        if(generationId < pastTypesGenerationId) {
+            useTypes = pastTypes[0].types;
+        }
+    }
+
+    const types = useTypes.map(({type}) => type.name);
+
     // TODO :
     // multiple variety / région (dracaufeu méga)
     // textes selon la région
     // getStatus
     // créer une méta idVariant ?
-    const variety = {};
+    const variety = {
+        "type1": types[0],
+        "type2": types[1] || types[0],
+    };
 
     varieties
         .filter(({is_default}) => !is_default)
