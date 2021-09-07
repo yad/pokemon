@@ -89,4 +89,11 @@ const getProfiles = () => {
     ].sort((a, b) => b.count - a.count);
 };
 
-export {getProfiles, getSave, saveTrainerCaught};
+const resetSave = (profile) => {
+    const allSaves = loadFromStorage();
+    delete allSaves[profile];
+    const data = JSON.stringify(allSaves);
+    localStorage.setItem(key, data);
+};
+
+export {getProfiles, getSave, saveTrainerCaught, resetSave};

@@ -10,7 +10,11 @@ import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 
-import {getConfig, getProfiles, getSave, saveTrainerCaught, getPokedex, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getTrainerRegions} from "./core";
+import {
+  getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
+  getPokedex, getTrainerPokedex, getTrainerRegions,
+  generateEncounters, getNextLegendariesEncounters, getPokedexRarity
+} from "./core";
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -36,9 +40,10 @@ const routes = {
   "pokeradar": {"page": "pokeradar"},
   "rarity": {"page": "rarity"},
   "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
-}
+};
 
 const App = () => {
+
   const classes = useStyles();
 
   const {maxCatchTries, catchRate} = getConfig();
@@ -73,6 +78,33 @@ const App = () => {
   const home = () => {
     setDisplayedPokemons([]);
     setRoute(routes.encounters);
+  };
+
+  routes.delete = {"page": "prof", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options" : [
+    { "label": "Non !", "action": () => home() },
+    {
+      "label": "Oui !",
+      "action": () => {
+        resetSave(trainer);
+        document.location.reload();
+      }
+    }
+  ]};
+
+  const menu = [
+    { label: "Aventure", img: "adventure", action: () => home() },
+    { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
+    { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
+    { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
+    { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
+    { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
+    { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) }
+  ];
+
+  const renderMenu = () => {
+    if (trainer) {
+      return (<Menu trainer={trainer} region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />);
+    }
   };
 
   useEffect(() => {
@@ -161,7 +193,7 @@ const App = () => {
         return withContainer(<PokemonDetails pokemon={route.pokemon} action={route.action}></PokemonDetails>);
       }
       case "prof": {
-        return withContainer(<Prof region={region} message={route.message}></Prof>)
+        return withContainer(<Prof region={region} message={route.message} options={route.options}></Prof>)
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={home} />;
@@ -194,21 +226,6 @@ const App = () => {
       }
     }
   }
-
-  const menu = [
-    { label: "Aventure", img: "adventure", action: () => home() },
-    { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
-    { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
-    { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
-    { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
-    { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
-  ];
-
-  const renderMenu = () => {
-    if (trainer) {
-      return (<Menu trainer={trainer} region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />);
-    }
-  };
 
   return (
     <React.Fragment>

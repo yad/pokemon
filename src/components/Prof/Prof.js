@@ -5,6 +5,7 @@ import Button from '@material-ui/core/Button';
 import Card from '@material-ui/core/Card';
 import CardMedia from '@material-ui/core/CardMedia';
 import CardContent from '@material-ui/core/CardContent';
+import CardActions from '@material-ui/core/CardActions';
 import Typography from '@material-ui/core/Typography';
 
 const useStyles = makeStyles(() => ({
@@ -15,15 +16,15 @@ const useStyles = makeStyles(() => ({
     button: {
         width: '100%',
     },
-    card: {
+    card: ({options}) => ({
         display: 'flex',
         flexDirection: 'column',
         width: "100%",
         color: "#FFFFFF",
-        height: "90vh",
-    },
+        height: options && options.length ? "80vh" : "90vh",
+    }),
     cardMedia: {
-        backgroundSize: "auto",
+        backgroundSize: "contain",
         backgroundPosition: "top",
         height: "80vh",
         animation: `$bounce 2s infinite linear`,
@@ -45,6 +46,9 @@ const useStyles = makeStyles(() => ({
         top: "0px",
         left: "0px",
     },
+    cardActions: {
+        justifyContent: "space-around"
+    }
 }));
 
 const profs = {
@@ -59,8 +63,8 @@ const profs = {
     "Galar": "magnolia",
 }
 
-const Prof = ({region, message}) => {
-  const classes = useStyles();
+const Prof = ({region, message, options}) => {
+  const classes = useStyles({options});
   const name = profs[region] || profs.default;
 
   return (
@@ -84,6 +88,15 @@ const Prof = ({region, message}) => {
                     </CardContent>
                 </Card>
             </Button>
+            <Card>
+                <CardActions className={classes.cardActions}>
+                    {options && options.map(({label, action}) => (
+                        <Button key={label} size="medium" color="primary" onClick={action}>
+                            {label}
+                        </Button>
+                    ))}
+                </CardActions>
+            </Card>
         </Grid>
     </Grid>
   );
