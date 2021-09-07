@@ -7,6 +7,7 @@ import CardMedia from '@material-ui/core/CardMedia';
 import CardContent from '@material-ui/core/CardContent';
 import Typography from '@material-ui/core/Typography';
 import {getColor} from "../../core";
+import QrCode from "../QrCode"
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -59,10 +60,12 @@ const useStyles = makeStyles(() => ({
 const PokemonDetails = ({pokemon, action}) => {
   const classes = useStyles(pokemon);
 
+  const url = `${window.location.href}/?id=${pokemon.id}&uuid=${pokemon.uuid}`;
+
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button className={classes.button} onClick={action}>
+            <Button id="pokemon-details" className={classes.button} onClick={action}>
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
@@ -80,6 +83,7 @@ const PokemonDetails = ({pokemon, action}) => {
                     </CardContent>
                 </Card>
             </Button>
+            <QrCode text={url}></QrCode>
         </Grid>
     </Grid>
   );
