@@ -138,7 +138,7 @@ const Menu = ({trainer, region, caughtNumber, maxCaught, menu}) => {
                 }}>
                     <ListItemIcon>
                       <Icon>
-                        <img src={`img/${img}.svg`} height={25} width={25}/>
+                        <img src={`img/${img}.svg`} height={24} width={24}/>
                       </Icon>
                     </ListItemIcon>
                     <ListItemText primary={label} />
