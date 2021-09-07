@@ -46,7 +46,7 @@ const App = () => {
 
   const classes = useStyles();
 
-  const {maxCatchTries, catchRate} = getConfig();
+  const {maxCaughtTries, caughtRate} = getConfig();
 
   const trainers = getProfiles();
 
@@ -72,8 +72,8 @@ const App = () => {
   };
 
   const pokedex = region ? getPokedex(region) : [];
-  const {trainerPokedex, catchNumber, maxCatch} = getTrainerPokedex(pokedex, trainerAllCaught);
-  const getEncounters = (allCatch) => generateEncounters(pokedex, allCatch, trainerAllCaught);
+  const {trainerPokedex, caughtNumber, maxCaught} = getTrainerPokedex(pokedex, trainerAllCaught);
+  const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught);
 
   const home = () => {
     setDisplayedPokemons([]);
@@ -103,7 +103,7 @@ const App = () => {
 
   const renderMenu = () => {
     if (trainer) {
-      return (<Menu trainer={trainer} region={region} catchNumber={catchNumber} maxCatch={maxCatch} menu={menu} />);
+      return (<Menu trainer={trainer} region={region} caughtNumber={caughtNumber} maxCaught={maxCaught} menu={menu} />);
     }
   };
 
@@ -127,7 +127,7 @@ const App = () => {
     }
   });
 
-  const updateCatch = (uuid, pokemon) => {
+  const updateCaught = (uuid, pokemon) => {
     setRegionCaught(uuid, pokemon);
     const update = () => {
       setDisplayedPokemons(getEncounters(getRegionCaught()));
@@ -141,11 +141,11 @@ const App = () => {
 
   const launchPokeball = (pokemon) => {
     const score = Math.floor(Math.random() * 100) + 1;
-    const segment = Math.floor(catchRate / maxCatchTries);
+    const segment = Math.floor(caughtRate / maxCaughtTries);
 
     let successStatus = "loose";
     let chance = 3;
-    for (let i = 1; i <= maxCatchTries; i++) {
+    for (let i = 1; i <= maxCaughtTries; i++) {
       if (score <= segment * i) {
         successStatus = "win";
         chance = i;
@@ -196,7 +196,7 @@ const App = () => {
         return withContainer(<Prof region={region} message={route.message} options={route.options}></Prof>)
       }
       case "pokeball": {
-        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCatch={updateCatch} onClose={home} />;
+        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({"page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex)});

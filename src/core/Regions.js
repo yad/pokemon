@@ -13,8 +13,8 @@ const getTrainerRegions = (trainerPokedex) => {
         if (trainerPokedex[region]) {
             const regionPokedex = require(`./pokedex/pokedex.${region}.json`);
             const pokemonsIdsForRegion = regionPokedex.map(({id}) => id);
-            const catchCount = Object.values(trainerPokedex[region]).reduce((sum, pokemon) => sum + (pokemonsIdsForRegion.includes(pokemon.id) ? 1 : 0), 0);
-            const ratio = Math.ceil(catchCount / pokemonsIdsForRegion.length * 100);
+            const caughtCount = Object.values(trainerPokedex[region]).reduce((sum, pokemon) => sum + (pokemonsIdsForRegion.includes(pokemon.id) ? 1 : 0), 0);
+            const ratio = Math.ceil(caughtCount / pokemonsIdsForRegion.length * 100);
             if (ratio >= regionUnlockerRate) {
                 const nextRegion = regions[index + 1];
                 if (nextRegion) {

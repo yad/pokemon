@@ -141,7 +141,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const {displayMode} = config;
     const {status} = pokemon;
 
-    const pokedexCatch = () => (
+    const pokedexCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardPokedex}>
           <CardHeader
@@ -196,7 +196,7 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
-    const adventureCatch = () => (
+    const adventureCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
           <CardHeader
@@ -270,12 +270,12 @@ const Pokemon = ({pokemon, action, config}) => {
 
     const render = {
       "pokedex": {
-        "catch": pokedexCatch,
+        "caught": pokedexCaught,
         "view": pokedexView,
         "unk": pokedexUnk,
       },
       "adventure": {
-        "catch": adventureCatch,
+        "caught": adventureCaught,
         "view": adventureViewUnk,
         "unk": adventureViewUnk,
       },

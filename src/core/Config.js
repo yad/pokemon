@@ -1,15 +1,15 @@
 const getConfig = () => {
     const devConfig = {
-        maxCatchTries: 1,
-        catchRate: 100,
+        maxCaughtTries: 1,
+        caughtRate: 100,
         escapeRate: 0,
         maxDisplayPokemon: 1,
         regionUnlockerRate: 0,
     };
 
     const config = {
-        maxCatchTries: 3,
-        catchRate: 60,
+        maxCaughtTries: 3,
+        caughtRate: 60,
         escapeRate: 70,
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,

@@ -24,10 +24,10 @@ const getSeed = (today, i) => {
 };
 
 const getStatus = (trainerAllCaught, pokemon) => {
-    const isCatch = Boolean(Object.values(trainerAllCaught).
+    const isCaught = Boolean(Object.values(trainerAllCaught).
         find((region) => Object.values(region).some(({id}) => id === pokemon.id)));
-    if (isCatch) {
-        return "catch";
+    if (isCaught) {
+        return "caught";
     }
 
     const isView = Boolean(Object.values(trainerAllCaught).find((region) => Object.values(region).
@@ -43,8 +43,8 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
     if (pokedex.length === 0) {
         return {
             "trainerPokedex": [],
-            "catchNumber": "",
-            "maxCatch": ""
+            "caughtNumber": "",
+            "maxCaught": ""
         }
     }
 
@@ -55,8 +55,8 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
 
     return {
         trainerPokedex,
-        "catchNumber": trainerPokedex.filter(pokemon => pokemon.status === "catch").length,
-        "maxCatch": trainerPokedex.length
+        "caughtNumber": trainerPokedex.filter(pokemon => pokemon.status === "caught").length,
+        "maxCaught": trainerPokedex.length
     };
 };
 
