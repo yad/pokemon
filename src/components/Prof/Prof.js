@@ -63,14 +63,14 @@ const profs = {
     "Galar": "magnolia",
 }
 
-const Prof = ({region, message, options}) => {
+const Prof = ({region, message, options, action}) => {
   const classes = useStyles({options});
   const name = profs[region] || profs.default;
 
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button className={classes.button}>
+            <Button className={classes.button} onClick={action}>
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
@@ -90,8 +90,8 @@ const Prof = ({region, message, options}) => {
             </Button>
             <Card>
                 <CardActions className={classes.cardActions}>
-                    {options && options.map(({label, action}) => (
-                        <Button key={label} size="medium" color="primary" onClick={action}>
+                    {options && options.map(({label, action: optionAction}) => (
+                        <Button key={label} size="medium" color="primary" onClick={optionAction}>
                             {label}
                         </Button>
                     ))}

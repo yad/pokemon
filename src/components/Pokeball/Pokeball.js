@@ -1,7 +1,7 @@
 import React, {useEffect} from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 
-import {getColor} from "../../core";
+import {getColor, getConfig} from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -16,7 +16,14 @@ const animationPokemon = (chance, successStatus) => [
   successStatus === "loose" ? `$combat 3s linear ${2.5 + (chance * 1.25) + 1.25}s` : null,
 ].filter(u => u).join(", ");
 
-const getTimeoutDuration = (chance, successStatus) => 2500 + (chance * 1250) + 1250 + (successStatus === "win" ? 0 : 1250);
+const getTimeoutDuration = (chance, successStatus) => {
+  const {fastCaught} = getConfig();
+  if (fastCaught) {
+    return 100;
+  }
+
+  return 2500 + (chance * 1250) + 1250 + (successStatus === "win" ? 0 : 1250)
+};
 
 const useStyles = makeStyles(() => {
   const buildPokeballClasses = (chance, successStatus) => ({

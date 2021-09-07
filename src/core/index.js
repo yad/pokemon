@@ -1,9 +1,9 @@
 import {getConfig} from './Config.js';
-import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity} from './Encounters.js';
+import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType} from './Encounters.js';
 import {getSumRatesPokemons, getPokedex} from './Pokedex.js';
 import {getRegions, getTrainerRegions} from './Regions.js';
 import {getProfiles, getSave, saveTrainerCaught, resetSave} from './Saves.js';
-import {getColor} from './Types.js';
+import {getColor, getTypeLabel} from './Types.js';
 
 export {
     getConfig,
@@ -11,6 +11,7 @@ export {
     generateEncounters,
     getNextLegendariesEncounters,
     getPokedexRarity,
+    hasAllPokemonType,
     getSumRatesPokemons,
     getPokedex,
     getRegions,
@@ -19,5 +20,6 @@ export {
     getSave,
     saveTrainerCaught,
     resetSave,
-    getColor
+    getColor,
+    getTypeLabel
 };

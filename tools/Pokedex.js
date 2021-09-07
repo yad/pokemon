@@ -4,6 +4,7 @@ const fs = require("fs");
 const pokedexData = require("../api-data/data/api/v2/pokedex/");
 const pokedexFullData = require("../api-data/data/api/v2/pokedex/1");
 const regionsData = require("../api-data/data/api/v2/region/");
+const typesData = require("../api-data/data/api/v2/type/");
 
 const result = {};
 
@@ -12,6 +13,13 @@ regionsData.results.forEach((region) => {
     const details = require(`../api-data/data${region.url}`);
     const {name} = details.names.find(({language}) => language.name === "fr") || details.names.find(({language}) => language.name === "en");
     allRegions[region.name] = name;
+});
+
+const allTypes = {};
+typesData.results.forEach((type) => {
+    const details = require(`../api-data/data${type.url}`);
+    const {name} = details.names.find(({language}) => language.name === "fr") || details.names.find(({language}) => language.name === "en");
+    allTypes[type.name] = name;
 });
 
 const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
@@ -45,7 +53,7 @@ const getSpecieInfo = (url) => {
         const {chain: evolutionChain} = require(`../api-data/data${evolution_chain.url}`);
         const evolutionChainId = evolution_chain.url.split("/")[4];
         isBaby = evolutionChain.is_baby;
-        
+
         const pokemonForm = getPokemonForm(evolutionChain, evolutionChainId, species.name);
         form = pokemonForm.form;
         chain = pokemonForm.chain;
@@ -108,7 +116,7 @@ const getVarietyForRegion = (url, region) => {
         const pastTypesGenerationId = pastTypes[0].generation.url.split('/')[4];
         const generationId = Object.keys(allRegions).indexOf(region) + 1;
 
-        
+
         if(generationId < pastTypesGenerationId) {
             useTypes = pastTypes[0].types;
         }
@@ -268,6 +276,7 @@ missingPokemon.forEach(pokemon => {
 
 const index = {
     "regions": Object.keys(result),
+    "types": allTypes,
     "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({id}) => id)).size
 }
 

@@ -148,4 +148,24 @@ const getPokedexRarity = (pokedex) => {
     }).sort((a, b) => b.rarity - a.rarity);
 };
 
-export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity};
+const hasAllPokemonType = (pokedex, trainerAllCaught, type) => {
+    const availableTypePokemon = pokedex.filter(pokemon => pokemon.type1 === type || pokemon.type2 === type);
+
+    let count = 0;
+
+    for (let i = 0; i < availableTypePokemon.length; i++) {
+        const pokemon = availableTypePokemon[i];
+        const isCaught = Boolean(Object.values(trainerAllCaught).
+            find((region) => Object.values(region).some(({id}) => id === pokemon.id)));
+        if (isCaught) {
+            count += 1;
+        }
+    }
+
+    return {
+        "result": count === availableTypePokemon.length,
+        type
+    };
+};
+
+export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType};

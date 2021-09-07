@@ -1,3 +1,5 @@
+import {types} from "./pokedex/index.json";
+
 const colors = {
 	normal: '#A8A77A',
 	fire: '#EE8130',
@@ -21,4 +23,6 @@ const colors = {
 
 const getColor = type => colors[(type)] || '#777';
 
-export {getColor};
+const getTypeLabel = type => types[type] || "???";
+
+export {getColor, getTypeLabel};

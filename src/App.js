@@ -12,7 +12,7 @@ import ProfilesList from './components/ProfilesList';
 
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
-  getPokedex, getTrainerPokedex, getTrainerRegions,
+  getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity
 } from "./core";
 
@@ -127,6 +127,23 @@ const App = () => {
     }
   });
 
+  const unlockBadge = (type) => {
+console.log(type);
+  };
+
+  const events = [
+    {
+      "condition": ({status, type1}) => (status !== "caught") && hasAllPokemonType(pokedex, trainerAllCaught, type1),
+      "reward": ({type}) => unlockBadge(type),
+      "action": (action, {type}) => setRoute({"page": "prof", "message": `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`, action})
+    },
+    {
+      "condition": ({status, type1, type2}) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, trainerAllCaught, type2),
+      "reward": ({type}) => unlockBadge(type),
+      "action": (action, {type}) => setRoute({"page": "prof", "message": `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`, action})
+    }
+  ];
+
   const updateCaught = (uuid, pokemon) => {
     setRegionCaught(uuid, pokemon);
     const update = () => {
@@ -135,7 +152,31 @@ const App = () => {
     };
     update();
     if (pokemon.id) {
-      setRoute({"page": "pokemonDetails", pokemon, "action": update});
+      const triggerEvents = events.map(event => {
+        const conditionResult = event.condition(pokemon);
+        return {
+          ...event,
+          conditionResult,
+          "result": conditionResult && conditionResult.result,
+        };
+      }).filter(event => event.result);
+
+      if (triggerEvents.length) {
+        triggerEvents.forEach(({reward, conditionResult}) => {
+          reward(conditionResult);
+        });
+
+        const actionsChain = [];
+        triggerEvents.reverse().forEach(({action, conditionResult}, index) => {
+          const nextAction = () => action(actionsChain[index - 1] || update, conditionResult)
+          actionsChain.push(nextAction);
+        });
+        const firstAction = actionsChain[actionsChain.length - 1];
+
+        setRoute({"page": "pokemonDetails", pokemon, "action": firstAction});
+      } else {
+        setRoute({"page": "pokemonDetails", pokemon, "action": update});
+      }
     }
   };
 
@@ -193,7 +234,7 @@ const App = () => {
         return withContainer(<PokemonDetails pokemon={route.pokemon} action={route.action}></PokemonDetails>);
       }
       case "prof": {
-        return withContainer(<Prof region={region} message={route.message} options={route.options}></Prof>)
+        return withContainer(<Prof region={region} message={route.message} options={route.options} action={route.action}></Prof>)
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;
