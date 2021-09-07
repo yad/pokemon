@@ -66,9 +66,9 @@ const useStyles = makeStyles(() => ({
     flexGrow: 1,
     padding: "16px 0px 0px 0px"
   },
-  "cardContentPokeradar": {
+  "cardContentMultiline": {
     flexGrow: 1,
-    padding: "1px 0px 0px 0px"
+    padding: "3px 0px 0px 0px"
   },
   "cardHeader": {
     display: "inline",
@@ -93,31 +93,40 @@ const Pokemon = ({pokemon, action, config}) => {
 
     if (displayMode === "pokedex") {
       return (
-        <Typography gutterBottom variant="h5" component="h2" align="left">
-          #{id} {name}
-        </Typography>
+        <div>
+          <Typography gutterBottom variant="h5" component="h2">
+            <div>{name}</div>
+          </Typography>
+          <Typography gutterBottom variant="subtitle1" component="h3">
+            <div>#{id}</div>
+          </Typography>
+        </div>
       );
     }
 
     if (displayMode === "pokeradar") {
       return (
         <div>
-          <Typography gutterBottom variant="h5" component="h2" align="left">
+          <Typography gutterBottom variant="h5" component="h2">
             <div>{name}</div>
           </Typography>
-          <Typography gutterBottom variant="subtitle1" component="h3" align="left">
+          <Typography gutterBottom variant="subtitle1" component="h3">
             <div>{date}</div>
           </Typography>
         </div>
-
       );
     }
 
     if (displayMode === "rarity") {
       return (
-        <Typography gutterBottom variant="h5" component="h2" align="left">
-          {name} {`${(rarity).toFixed(2)}%`}
-        </Typography>
+        <div>
+          <Typography gutterBottom variant="h5" component="h2">
+            <div>{name}</div>
+          </Typography>
+          <Typography gutterBottom variant="subtitle1" component="h3">
+            <div>{`${(rarity).toFixed(2)}%`}</div>
+          </Typography>
+        </div>
       );
     }
 
@@ -149,7 +158,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           />
-          <CardContent className={classes.cardContent}>
+          <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
@@ -165,7 +174,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           />
-          <CardContent className={classes.cardContent}>
+          <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
@@ -181,7 +190,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           /> */}
-          <CardContent className={classes.cardContent}>
+          <CardContent className={classes.cardContentMultiline}>
           </CardContent>
         </Card>
       </Button>
@@ -236,7 +245,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           />
-          <CardContent className={classes.cardContentPokeradar}>
+          <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
@@ -252,7 +261,7 @@ const Pokemon = ({pokemon, action, config}) => {
             title=""
             alt=""
           />
-          <CardContent className={classes.cardContent}>
+          <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
