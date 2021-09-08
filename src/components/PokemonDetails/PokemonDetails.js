@@ -29,11 +29,31 @@ const useStyles = makeStyles(() => ({
             background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
         }
     },
+    cardQrCode: props => {
+        const color1 = getColor(props.type1);
+        const color2 = getColor(props.type2);
+        return {
+            display: 'flex',
+            flexDirection: 'column',
+            width: "100%",
+            color: "#FFFFFF",
+            height: "90vh",
+            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
+            alignItems: "center",
+        }
+    },
     cardMedia: {
         backgroundSize: "contain",
         backgroundPosition: "top",
         height: "60vh",
         animation: `$bounce 2s infinite linear`,
+    },
+    qrcode: {
+        position: "relative",
+        flexGrow: 1,
+        padding: "16px 0px 0px 0px",
+        width: "50%",
+        height: "50%",
     },
     "@keyframes bounce": {
         "0%":   { transform: "translateY(0)" },
@@ -65,7 +85,7 @@ const PokemonDetails = ({pokemon, action}) => {
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button id="pokemon-details" className={classes.button} onClick={action}>
+            <Button className={classes.button} onClick={action}>
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
@@ -83,7 +103,21 @@ const PokemonDetails = ({pokemon, action}) => {
                     </CardContent>
                 </Card>
             </Button>
-            <QrCode text={url}></QrCode>
+            <Button className={classes.button} onClick={action}>
+                <Card className={classes.cardQrCode}>
+                    <CardContent>
+                        <Typography variant="h4" component="h2">
+                            Code Pokamera
+                        </Typography>
+                    </CardContent>
+                    <QrCode className={classes.qrcode} text={url}></QrCode>
+                    <CardContent>
+                    <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                            Utilise la caméra de ton téléphone pour obtenir ce Pokémon !
+                        </Typography>
+                    </CardContent>
+                </Card>
+            </Button>
         </Grid>
     </Grid>
   );

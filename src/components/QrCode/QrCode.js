@@ -8,13 +8,13 @@ const QrCode = ({text}) => {
       const qr = new QRious({
           element: canvas.current,
           value: text,
-          size: 200,
+          size: 640,
       });
       console.log(qr);
     }
   });
 
-  return (<canvas ref={canvas} style={{width: "80%", padding: "20px 20%"}}></canvas>);
+  return (<canvas ref={canvas} style={{width: "80%", maxWidth: "450px"}}></canvas>);
 };
 
 export default QrCode;
