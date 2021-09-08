@@ -168,4 +168,9 @@ const hasAllPokemonType = (pokedex, trainerAllCaught, type) => {
     };
 };
 
-export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType};
+const getAllTrainerUuidForId = (trainerAllCaught, pokemonId) => Object.values(trainerAllCaught).
+    flatMap(region => Object.entries(region).
+        filter(([, pokemon]) => pokemon.id === pokemonId).
+        map(([uuid]) => uuid));
+
+export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId};

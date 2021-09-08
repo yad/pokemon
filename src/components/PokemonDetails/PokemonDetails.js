@@ -77,10 +77,14 @@ const useStyles = makeStyles(() => ({
     }
 }));
 
-const PokemonDetails = ({pokemon, action}) => {
+const PokemonDetails = ({pokemon, uuids, region, action}) => {
   const classes = useStyles(pokemon);
 
-  const url = `${window.location.href}/?id=${pokemon.id}&uuid=${pokemon.uuid}`;
+  const value = JSON.stringify({
+      id: pokemon.id,
+      region,
+      uuids
+  });
 
   return (
     <Grid className={classes.grid} container spacing={4}>
@@ -110,10 +114,10 @@ const PokemonDetails = ({pokemon, action}) => {
                             Code Pokamera
                         </Typography>
                     </CardContent>
-                    <QrCode className={classes.qrcode} text={url}></QrCode>
+                    <QrCode className={classes.qrcode} text={value}></QrCode>
                     <CardContent>
-                    <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                            Utilise la caméra de ton téléphone pour obtenir ce Pokémon !
+                        <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                            Partage ce Pokémon à un(e) ami(e), il lui suffit de passer ce code au Pokamera !
                         </Typography>
                     </CardContent>
                 </Card>

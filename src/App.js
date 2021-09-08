@@ -14,7 +14,7 @@ import Pokamera from "./components/Pokamera"
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
   getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
-  generateEncounters, getNextLegendariesEncounters, getPokedexRarity
+  generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId
 } from "./core";
 
 const useStyles = makeStyles(() => ({
@@ -183,9 +183,9 @@ console.log(type);
     }
   };
 
-  const launchPokeball = (pokemon) => {
+  const launchPokeball = (pokemon, rate) => {
     const score = Math.floor(Math.random() * 100) + 1;
-    const segment = Math.floor(caughtRate / maxCaughtTries);
+    const segment = Math.floor(rate / maxCaughtTries);
 
     let successStatus = "loose";
     let chance = 3;
@@ -204,6 +204,17 @@ console.log(type);
     }
 
     setRoute({"page": "pokeball", pokemon, successStatus, chance});
+  };
+
+  const onScan = (scanId, scanRegion, scanUuids) => {
+
+    const scanPokemon = getPokedex(scanRegion).find(({id}) => id === scanId);
+
+    setRegion(scanRegion);
+    launchPokeball({
+      ...scanPokemon,
+      "uuid": scanUuids[0]
+    }, 100);
   };
 
   const changeRegion = (newRegion) => {
@@ -234,7 +245,8 @@ console.log(type);
   const render = () => {
     switch (route.page) {
       case "pokemonDetails": {
-        return withContainer(<PokemonDetails pokemon={route.pokemon} action={route.action}></PokemonDetails>);
+        const uuids = getAllTrainerUuidForId(trainerAllCaught, route.pokemon.id);
+        return withContainer(<PokemonDetails pokemon={route.pokemon} region={region} uuids={uuids} action={route.action}></PokemonDetails>);
       }
       case "prof": {
         return withContainer(<Prof region={region} message={route.message} options={route.options} action={route.action}></Prof>)
@@ -253,7 +265,7 @@ console.log(type);
       }
       case "encounters": {
         const config = {key: "uuid", displayMode: "adventure"};
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={launchPokeball} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>)
       }
       case "pokeradar": {
         const legendaries = getNextLegendariesEncounters(pokedex, 5);
@@ -261,7 +273,7 @@ console.log(type);
         return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>)
       }
       case "pokamera": {
-        return withContainer(<Pokamera></Pokamera>)
+        return withContainer(<Pokamera onScan={onScan}></Pokamera>)
       }
       case "rarity": {
         const rarities = getPokedexRarity(pokedex);

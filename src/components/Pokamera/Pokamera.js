@@ -1,11 +1,11 @@
-import React from 'react';
+import React, {useRef} from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Grid from '@material-ui/core/Grid';
 import Button from '@material-ui/core/Button';
 import Card from '@material-ui/core/Card';
 import CardContent from '@material-ui/core/CardContent';
 import Typography from '@material-ui/core/Typography';
-import QrReader from 'react-qr-scanner'
+import QrReader from 'modern-react-qr-reader'
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -40,7 +40,7 @@ const useStyles = makeStyles(() => ({
 }));
 
 
-const Pokamera = () => {
+const Pokamera = ({onScan}) => {
   const classes = useStyles();
 
   const [state, setState] = React.useState({
@@ -49,30 +49,62 @@ const Pokamera = () => {
     result: 'No result',
   });
 
+  const [legacyMode, setLegacyMode] = React.useState(false);
+
+  navigator.mediaDevices.enumerateDevices().then((devices) => {
+    const videoDevices = devices.filter(device => device.kind === 'videoinput');
+    if (videoDevices < 1) {
+      setLegacyMode(true);
+    }
+  });
+
   const handleScan = (data) => {
     if (data) {
-      const {text} = data;
-      if (text) {
-        setState({
-          result: text
-        });
+      const {id, region, uuids} = JSON.parse(data);
+      if (id && region && uuids) {
+        setState(data);
+        onScan(id, region, uuids);
       }
     }
-  }
+  };
+
   const handleError = (err) => {
     console.error(err);
   };
 
   const previewStyle = {
-    height: 240,
     width: "80%",
     maxWidth: "450px"
+  }
+
+  const qrReader = useRef(null);
+
+  const openImageDialog = () => {
+    if (legacyMode && qrReader && qrReader.current) {
+      qrReader.current.openImageDialog();
+    }
+  };
+
+  const renderHelp = () => {
+    if (legacyMode) {
+      return (
+        <Typography variant="body1" component="h3" className={classes.typographyBody}>
+          Pas de caméra ? Ce n&apos;est pas grave clique ici pour charger une image !
+        </Typography>
+      );
+    }
+
+    return (
+      <Typography variant="body1" component="h3" className={classes.typographyBody}>
+        Utilise ta caméra pour obtenir des Pokémon !
+      </Typography>
+    );
   }
 
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button className={classes.button}>
+            <Button className={classes.button} onClick={openImageDialog}>
                 <Card className={classes.card}>
                   <CardContent>
                     <Typography variant="h4" component="h2">
@@ -80,17 +112,16 @@ const Pokamera = () => {
                     </Typography>
                   </CardContent>
                   <QrReader
+                    ref={qrReader}
                     delay={state.delay}
                     style={previewStyle}
                     onError={handleError}
                     onScan={handleScan}
                     facingMode={state.facingMode}
+                    legacyMode={legacyMode}
                   />
-                  <p>{state.result}</p>
                   <CardContent>
-                    <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                      Utilise la caméra de ton téléphone pour obtenir des Pokémon !
-                    </Typography>
+                    {renderHelp()}
                   </CardContent>
                 </Card>
             </Button>
