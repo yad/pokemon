@@ -9,6 +9,7 @@ import Prof from "./components/Prof";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
+import Pokamera from "./components/Pokamera"
 
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
@@ -39,6 +40,7 @@ const routes = {
   "maps": {"page": "maps"},
   "pokeradar": {"page": "pokeradar"},
   "rarity": {"page": "rarity"},
+  "pokamera": {"page": "pokamera"},
   "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 };
 
@@ -97,6 +99,7 @@ const App = () => {
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
     { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
+    { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
     { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
     { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) }
   ];
@@ -256,6 +259,9 @@ console.log(type);
         const legendaries = getNextLegendariesEncounters(pokedex, 5);
         const config = {key: "date", displayMode: "pokeradar"};
         return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>)
+      }
+      case "pokamera": {
+        return withContainer(<Pokamera></Pokamera>)
       }
       case "rarity": {
         const rarities = getPokedexRarity(pokedex);
