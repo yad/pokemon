@@ -1533,7 +1533,7 @@
         "chain": "34",
         "captureRate": 13,
         "type1": "electric",
-        "type2": "steel",
+        "type2": "electric",
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1552,7 +1552,7 @@
         "chain": "34",
         "captureRate": 4,
         "type1": "electric",
-        "type2": "steel",
+        "type2": "electric",
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"

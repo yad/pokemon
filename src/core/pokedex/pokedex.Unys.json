@@ -583,7 +583,7 @@
         "chain": "90",
         "captureRate": 10,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "region": "Unys",
         "rate": 30,
         "rateType": "baby"
@@ -602,7 +602,7 @@
         "chain": "90",
         "captureRate": 13,
         "type1": "water",
-        "type2": "fairy",
+        "type2": "water",
         "region": "Unys",
         "rate": 45,
         "rateType": "baby"
@@ -621,7 +621,7 @@
         "chain": "90",
         "captureRate": 5,
         "type1": "water",
-        "type2": "fairy",
+        "type2": "water",
         "region": "Unys",
         "rate": 15,
         "rateType": "baby"
@@ -1571,7 +1571,7 @@
         "chain": "278",
         "captureRate": 13,
         "type1": "grass",
-        "type2": "fairy",
+        "type2": "grass",
         "region": "Unys",
         "rate": 104,
         "rateType": "common"
@@ -1590,7 +1590,7 @@
         "chain": "278",
         "captureRate": 5,
         "type1": "grass",
-        "type2": "fairy",
+        "type2": "grass",
         "region": "Unys",
         "rate": 35,
         "rateType": "common"
@@ -1684,8 +1684,8 @@
         "form": 1,
         "chain": "14",
         "captureRate": 10,
-        "type1": "fairy",
-        "type2": "fairy",
+        "type1": "normal",
+        "type2": "normal",
         "region": "Unys",
         "rate": 30,
         "rateType": "baby"
@@ -1703,8 +1703,8 @@
         "form": 2,
         "chain": "14",
         "captureRate": 10,
-        "type1": "fairy",
-        "type2": "fairy",
+        "type1": "normal",
+        "type2": "normal",
         "region": "Unys",
         "rate": 45,
         "rateType": "baby"
@@ -1722,8 +1722,8 @@
         "form": 3,
         "chain": "14",
         "captureRate": 2,
-        "type1": "fairy",
-        "type2": "fairy",
+        "type1": "normal",
+        "type2": "normal",
         "region": "Unys",
         "rate": 15,
         "rateType": "baby"
@@ -5352,7 +5352,7 @@
         "chain": "16",
         "captureRate": 12,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "region": "Unys",
         "rate": 30,
         "rateType": "baby"
@@ -5371,7 +5371,7 @@
         "chain": "16",
         "captureRate": 12,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "region": "Unys",
         "rate": 45,
         "rateType": "baby"
@@ -5390,7 +5390,7 @@
         "chain": "16",
         "captureRate": 4,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "region": "Unys",
         "rate": 15,
         "rateType": "baby"

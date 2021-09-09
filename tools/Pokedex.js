@@ -117,7 +117,7 @@ const getVarietyForRegion = (url, region) => {
         const generationId = Object.keys(allRegions).indexOf(region) + 1;
 
 
-        if(generationId < pastTypesGenerationId) {
+        if(generationId <= pastTypesGenerationId) {
             useTypes = pastTypes[0].types;
         }
     }
