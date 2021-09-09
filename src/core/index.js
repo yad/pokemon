@@ -1,11 +1,13 @@
-import {getConfig} from './Config.js';
-import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId} from './Encounters.js';
-import {getSumRatesPokemons, getPokedex} from './Pokedex.js';
-import {getRegions, getTrainerRegions} from './Regions.js';
-import {getProfiles, getSave, saveTrainerCaught, resetSave} from './Saves.js';
-import {getColor, getTypeLabel} from './Types.js';
+import {getBadgeForTypeRegion} from './Badges';
+import {getConfig} from './Config';
+import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId} from './Encounters';
+import {getSumRatesPokemons, getPokedex} from './Pokedex';
+import {getRegions, getTrainerRegions} from './Regions';
+import {getProfiles, getSave, saveTrainerCaught, resetSave} from './Saves';
+import {getColor, getTypeLabel} from './Types';
 
 export {
+    getBadgeForTypeRegion,
     getConfig,
     getTrainerPokedex,
     generateEncounters,

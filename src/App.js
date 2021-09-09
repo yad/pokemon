@@ -5,7 +5,7 @@ import Container from '@material-ui/core/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
-import Prof from "./components/Prof";
+import Character from "./components/Character";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
@@ -14,7 +14,8 @@ import Pokamera from "./components/Pokamera"
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
   getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
-  generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId
+  generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
+  getBadgeForTypeRegion
 } from "./core";
 
 const useStyles = makeStyles(() => ({
@@ -41,7 +42,7 @@ const routes = {
   "pokeradar": {"page": "pokeradar"},
   "rarity": {"page": "rarity"},
   "pokamera": {"page": "pokamera"},
-  "noMorePokemons": {"page": "prof", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
+  "noMorePokemons": {"page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"},
 };
 
 const App = () => {
@@ -82,7 +83,7 @@ const App = () => {
     setRoute(routes.encounters);
   };
 
-  routes.delete = {"page": "prof", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options" : [
+  routes.delete = {"page": "character", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options" : [
     { "label": "Non !", "action": () => home() },
     {
       "label": "Oui !",
@@ -130,20 +131,24 @@ const App = () => {
     }
   });
 
-  const unlockBadge = (type) => {
-console.log(type);
+  const onCaught = (action, {type}) => {
+    const champion = getBadgeForTypeRegion(type, region);
+    let message = `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`;
+    if (champion) {
+      message += `\nmoi ${champion.characterName} te remets le ${champion.badgeLabel} !`;
+    }
+
+    setRoute({"page": "character", "character": champion, message, action});
   };
 
   const events = [
     {
       "condition": ({status, type1}) => (status !== "caught") && hasAllPokemonType(pokedex, trainerAllCaught, type1),
-      "reward": ({type}) => unlockBadge(type),
-      "action": (action, {type}) => setRoute({"page": "prof", "message": `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`, action})
+      "action": onCaught
     },
     {
       "condition": ({status, type1, type2}) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, trainerAllCaught, type2),
-      "reward": ({type}) => unlockBadge(type),
-      "action": (action, {type}) => setRoute({"page": "prof", "message": `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`, action})
+      "action": onCaught
     }
   ];
 
@@ -165,7 +170,7 @@ console.log(type);
       }).filter(event => event.result);
 
       if (triggerEvents.length) {
-        triggerEvents.forEach(({reward, conditionResult}) => {
+        triggerEvents.filter(({reward}) => reward).forEach(({reward, conditionResult}) => {
           reward(conditionResult);
         });
 
@@ -248,8 +253,8 @@ console.log(type);
         const uuids = getAllTrainerUuidForId(trainerAllCaught, route.pokemon.id);
         return withContainer(<PokemonDetails pokemon={route.pokemon} region={region} uuids={uuids} action={route.action}></PokemonDetails>);
       }
-      case "prof": {
-        return withContainer(<Prof region={region} message={route.message} options={route.options} action={route.action}></Prof>)
+      case "character": {
+        return withContainer(<Character region={region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;

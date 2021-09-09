@@ -31,5 +31,503 @@
         "unknown": "???",
         "shadow": "Obscur"
     },
+    "badges": [
+        {
+            "badgeLabel": "Badge Roche",
+            "badgeCode": "roche",
+            "characterName": "Pierre",
+            "characterCode": "pierre",
+            "characterRegion": "Kanto",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Cascade",
+            "badgeCode": "cascade",
+            "characterName": "Ondine",
+            "characterCode": "ondine",
+            "characterRegion": "Kanto",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Foudre",
+            "badgeCode": "foudre",
+            "characterName": "Major Bob",
+            "characterCode": "majorbob",
+            "characterRegion": "Kanto",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Prisme",
+            "badgeCode": "prisme",
+            "characterName": "Erika",
+            "characterCode": "erika",
+            "characterRegion": "Kanto",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Âme",
+            "badgeCode": "ame",
+            "characterName": "Koga",
+            "characterCode": "koga",
+            "characterRegion": "Kanto",
+            "characterType": "poison"
+        },
+        {
+            "badgeLabel": "Badge Marais",
+            "badgeCode": "marais",
+            "characterName": "Morgane",
+            "characterCode": "morgane",
+            "characterRegion": "Kanto",
+            "characterType": "psychic"
+        },
+        {
+            "badgeLabel": "Badge Volcan",
+            "badgeCode": "volcan",
+            "characterName": "Auguste",
+            "characterCode": "auguste",
+            "characterRegion": "Kanto",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Badge Terre",
+            "badgeCode": "terre",
+            "characterName": "Giovanni",
+            "characterCode": "giovanni",
+            "characterRegion": "Kanto",
+            "characterType": "ground"
+        },
+        {
+            "badgeLabel": "Badge Zéphyr",
+            "badgeCode": "zephyr",
+            "characterName": "Albert",
+            "characterCode": "albert",
+            "characterRegion": "Johto",
+            "characterType": "flying"
+        },
+        {
+            "badgeLabel": "Badge Essaim",
+            "badgeCode": "essaim",
+            "characterName": "Hector",
+            "characterCode": "hector",
+            "characterRegion": "Johto",
+            "characterType": "bug"
+        },
+        {
+            "badgeLabel": "Badge Plaine",
+            "badgeCode": "plaine",
+            "characterName": "Blanche",
+            "characterCode": "blanche",
+            "characterRegion": "Johto",
+            "characterType": "normal"
+        },
+        {
+            "badgeLabel": "Badge Brume",
+            "badgeCode": "brume",
+            "characterName": "Mortimer",
+            "characterCode": "mortimer",
+            "characterRegion": "Johto",
+            "characterType": "ghost"
+        },
+        {
+            "badgeLabel": "Badge Choc",
+            "badgeCode": "choc",
+            "characterName": "Chuck",
+            "characterCode": "chuck",
+            "characterRegion": "Johto",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Minéral",
+            "badgeCode": "mineral",
+            "characterName": "Jasmine",
+            "characterCode": "jasmine",
+            "characterRegion": "Johto",
+            "characterType": "steel"
+        },
+        {
+            "badgeLabel": "Badge Glacier",
+            "badgeCode": "glacier",
+            "characterName": "Frédo",
+            "characterCode": "fredo",
+            "characterRegion": "Johto",
+            "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Lever",
+            "badgeCode": "lever",
+            "characterName": "Sandra",
+            "characterCode": "sandra",
+            "characterRegion": "Johto",
+            "characterType": "dragon"
+        },
+        {
+            "badgeLabel": "Badge Roche",
+            "badgeCode": "roche2",
+            "characterName": "Roxanne",
+            "characterCode": "roxanne",
+            "characterRegion": "Hoenn",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Poing",
+            "badgeCode": "poing",
+            "characterName": "Bastien",
+            "characterCode": "bastien",
+            "characterRegion": "Hoenn",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Dynamo",
+            "badgeCode": "dynamo",
+            "characterName": "Voltère",
+            "characterCode": "voltere",
+            "characterRegion": "Hoenn",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Chaleur",
+            "badgeCode": "chaleur",
+            "characterName": "Adriane",
+            "characterCode": "adriane",
+            "characterRegion": "Hoenn",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Badge Balancier",
+            "badgeCode": "balancier",
+            "characterName": "Norman",
+            "characterCode": "norman",
+            "characterRegion": "Hoenn",
+            "characterType": "normal"
+        },
+        {
+            "badgeLabel": "Badge Plume",
+            "badgeCode": "plume",
+            "characterName": "Alizée",
+            "characterCode": "alizee",
+            "characterRegion": "Hoenn",
+            "characterType": "flying"
+        },
+        {
+            "badgeLabel": "Badge Esprit",
+            "badgeCode": "esprit",
+            "characterName": "Lévy & Tatia",
+            "characterCode": "levytatia",
+            "characterRegion": "Hoenn",
+            "characterType": "psychic"
+        },
+        {
+            "badgeLabel": "Badge Pluie",
+            "badgeCode": "pluie",
+            "characterName": "Marc",
+            "characterCode": "marc",
+            "characterRegion": "Hoenn",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Charbon",
+            "badgeCode": "charbon",
+            "characterName": "Pierrick",
+            "characterCode": "pierrick",
+            "characterRegion": "Sinnoh",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Forêt",
+            "badgeCode": "foret",
+            "characterName": "Flo",
+            "characterCode": "flo",
+            "characterRegion": "Sinnoh",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Pavé",
+            "badgeCode": "pave",
+            "characterName": "Mélina",
+            "characterCode": "melina",
+            "characterRegion": "Sinnoh",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Palustre",
+            "badgeCode": "palustre",
+            "characterName": "Lovis",
+            "characterCode": "lovis",
+            "characterRegion": "Sinnoh",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Fantôme",
+            "badgeCode": "fantome",
+            "characterName": "Kiméra",
+            "characterCode": "kimera",
+            "characterRegion": "Sinnoh",
+            "characterType": "ghost"
+        },
+        {
+            "badgeLabel": "Badge Mine",
+            "badgeCode": "mine",
+            "characterName": "Charles",
+            "characterCode": "charles",
+            "characterRegion": "Sinnoh",
+            "characterType": "steel"
+        },
+        {
+            "badgeLabel": "Badge Glaçon",
+            "badgeCode": "glacon",
+            "characterName": "Gladys",
+            "characterCode": "gladys",
+            "characterRegion": "Sinnoh",
+            "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Phare",
+            "badgeCode": "phare",
+            "characterName": "Tanguy",
+            "characterCode": "tanguy",
+            "characterRegion": "Sinnoh",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Triple",
+            "badgeCode": "triple",
+            "characterName": "Rachid",
+            "characterCode": "rachid",
+            "characterRegion": "Unys",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Triple",
+            "badgeCode": "triple",
+            "characterName": "Armando",
+            "characterCode": "armando",
+            "characterRegion": "Unys",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Badge Triple",
+            "badgeCode": "triple",
+            "characterName": "Noa",
+            "characterCode": "noa",
+            "characterRegion": "Unys",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Basique",
+            "badgeCode": "basique",
+            "characterName": "Aloé",
+            "characterCode": "aloe",
+            "characterRegion": "Unys",
+            "characterType": "normal"
+        },
+        {
+            "badgeLabel": "Badge Élytre",
+            "badgeCode": "elytre",
+            "characterName": "Artie",
+            "characterCode": "artie",
+            "characterRegion": "Unys",
+            "characterType": "bug"
+        },
+        {
+            "badgeLabel": "Badge Volt",
+            "badgeCode": "volt",
+            "characterName": "Inezia",
+            "characterCode": "inezia",
+            "characterRegion": "Unys",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Sismique",
+            "badgeCode": "sismique",
+            "characterName": "Bardane",
+            "characterCode": "bardane",
+            "characterRegion": "Unys",
+            "characterType": "ground"
+        },
+        {
+            "badgeLabel": "Badge Jet",
+            "badgeCode": "jet",
+            "characterName": "Carolina",
+            "characterCode": "carolina",
+            "characterRegion": "Unys",
+            "characterType": "flying"
+        },
+        {
+            "badgeLabel": "Badge Stalactite",
+            "badgeCode": "stalactite",
+            "characterName": "Zhu",
+            "characterCode": "zhu",
+            "characterRegion": "Unys",
+            "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Mythe",
+            "badgeCode": "mythe",
+            "characterName": "Watson",
+            "characterCode": "watson",
+            "characterRegion": "Unys",
+            "characterType": "dragon"
+        },
+        {
+            "badgeLabel": "Badge Toxique",
+            "badgeCode": "toxique",
+            "characterName": "Strykna",
+            "characterCode": "strykna",
+            "characterRegion": "Unys",
+            "characterType": "poison"
+        },
+        {
+            "badgeLabel": "Badge Vague",
+            "badgeCode": "vague",
+            "characterName": "Amana",
+            "characterCode": "amana",
+            "characterRegion": "Unys",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Coléoptère",
+            "badgeCode": "coleoptere",
+            "characterName": "Violette",
+            "characterCode": "violette",
+            "characterRegion": "Kalos",
+            "characterType": "bug"
+        },
+        {
+            "badgeLabel": "Badge Mur",
+            "badgeCode": "mur",
+            "characterName": "Lino",
+            "characterCode": "lino",
+            "characterRegion": "Kalos",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Lutte",
+            "badgeCode": "lutte",
+            "characterName": "Cornélia",
+            "characterCode": "cornelia",
+            "characterRegion": "Kalos",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Végétal",
+            "badgeCode": "vegetal",
+            "characterName": "Amaro",
+            "characterCode": "amaro",
+            "characterRegion": "Kalos",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Tension",
+            "badgeCode": "tension",
+            "characterName": "Lem",
+            "characterCode": "lem",
+            "characterRegion": "Kalos",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Nymphe",
+            "badgeCode": "nymphe",
+            "characterName": "Valériane",
+            "characterCode": "valeriane",
+            "characterRegion": "Kalos",
+            "characterType": "fairy"
+        },
+        {
+            "badgeLabel": "Badge Psychisme",
+            "badgeCode": "psychisme",
+            "characterName": "Astera",
+            "characterCode": "astera",
+            "characterRegion": "Kalos",
+            "characterType": "psychic"
+        },
+        {
+            "badgeLabel": "Badge Iceberg",
+            "badgeCode": "iceberg",
+            "characterName": "Urup",
+            "characterCode": "urup",
+            "characterRegion": "Kalos",
+            "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Plante",
+            "badgeCode": "plante",
+            "characterName": "Percy",
+            "characterCode": "percy",
+            "characterRegion": "Galar",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Eau",
+            "badgeCode": "eau",
+            "characterName": "Donna",
+            "characterCode": "donna",
+            "characterRegion": "Galar",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Feu",
+            "badgeCode": "feu",
+            "characterName": "Kabu",
+            "characterCode": "kabu",
+            "characterRegion": "Galar",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Badge Combat",
+            "badgeCode": "combat",
+            "characterName": "Faïza",
+            "characterCode": "faiza",
+            "characterRegion": "Galar",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Spectre",
+            "badgeCode": "spectre",
+            "characterName": "Alistair",
+            "characterCode": "alistair",
+            "characterRegion": "Galar",
+            "characterType": "ghost"
+        },
+        {
+            "badgeLabel": "Badge Fée",
+            "badgeCode": "fee",
+            "characterName": "Sally",
+            "characterCode": "sally",
+            "characterRegion": "Galar",
+            "characterType": "fairy"
+        },
+        {
+            "badgeLabel": "Badge Roche",
+            "badgeCode": "roche3",
+            "characterName": "Chaz",
+            "characterCode": "chaz",
+            "characterRegion": "Galar",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Glace",
+            "badgeCode": "glace",
+            "characterName": "Lona",
+            "characterCode": "lona",
+            "characterRegion": "Galar",
+            "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Ténèbres",
+            "badgeCode": "tenebres",
+            "characterName": "Peterson",
+            "characterCode": "peterson",
+            "characterRegion": "Galar",
+            "characterType": "dark"
+        },
+        {
+            "badgeLabel": "Badge Dragon",
+            "badgeCode": "dragon",
+            "characterName": "Roy",
+            "characterCode": "roy",
+            "characterRegion": "Galar",
+            "characterType": "dragon"
+        }
+    ],
     "totalPokemon": 898
 }

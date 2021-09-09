@@ -5,6 +5,7 @@ const pokedexData = require("../api-data/data/api/v2/pokedex/");
 const pokedexFullData = require("../api-data/data/api/v2/pokedex/1");
 const regionsData = require("../api-data/data/api/v2/region/");
 const typesData = require("../api-data/data/api/v2/type/");
+const badges = require("./Badges.json");
 
 const result = {};
 
@@ -277,6 +278,7 @@ missingPokemon.forEach(pokemon => {
 const index = {
     "regions": Object.keys(result),
     "types": allTypes,
+    badges,
     "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({id}) => id)).size
 }
 

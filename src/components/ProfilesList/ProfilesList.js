@@ -50,7 +50,7 @@ const ProfilesList = ({trainers, action}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/trainers/${trainer.name}.png`}
+                        image={`img/characters/${trainer.name}.png`}
                         title=""
                         alt=""
                     />
