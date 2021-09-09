@@ -1,9 +1,9 @@
 import {totalPokemon} from "./pokedex/index.json";
 
-const key = "pkmn-save";
+const SAVE_NAME = "pkmn-save";
 
 const loadFromStorage = () => {
-    const data = localStorage.getItem(key);
+    const data = localStorage.getItem(SAVE_NAME);
     if (!data) {
         return {}
     }
@@ -13,18 +13,21 @@ const loadFromStorage = () => {
 
 const getSave = (profile) => {
     const allSaves = loadFromStorage();
-    return allSaves[profile] || {"caught": {}};
+    return allSaves[profile] || {"caught": {}, "settings": {}};
 };
 
-const saveTrainerCaught = (profile, trainerCaught) => {
+const saveTrainerData = (profile, key, value) => {
     const allSaves = loadFromStorage();
     allSaves[profile] = {
         ...allSaves[profile],
-        "caught": trainerCaught
+        [key]: value
     };
     const data = JSON.stringify(allSaves);
-    localStorage.setItem(key, data);
+    localStorage.setItem(SAVE_NAME, data);
 };
+
+const saveTrainerCaught = (profile, trainerCaught) => saveTrainerData(profile, "caught", trainerCaught);
+const saveTrainerSettings = (profile, trainerSettings) => saveTrainerData(profile, "settings", trainerSettings);
 
 const allProfiles = [
     "chase",
@@ -93,7 +96,7 @@ const resetSave = (profile) => {
     const allSaves = loadFromStorage();
     delete allSaves[profile];
     const data = JSON.stringify(allSaves);
-    localStorage.setItem(key, data);
+    localStorage.setItem(SAVE_NAME, data);
 };
 
-export {getProfiles, getSave, saveTrainerCaught, resetSave};
+export {getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave};

@@ -12,7 +12,7 @@ import ProfilesList from './components/ProfilesList';
 import Pokamera from "./components/Pokamera"
 
 import {
-  getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
+  getConfig, getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave,
   getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
   getBadgeForTypeRegion, getBadgesForRegion
@@ -56,17 +56,19 @@ const App = () => {
 
   const [trainer, setTrainer] = React.useState("");
   const [trainerAllCaught, setTrainerAllCaught] = React.useState({});
-  const [region, setRegion] = React.useState("");
+  const [settings, setSettings] = React.useState({
+    "region": ""
+  });
   const [route, setRoute] = React.useState(routes.default);
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
 
-  const getRegionCaught = () => trainerAllCaught[region] || {};
+  const getRegionCaught = () => trainerAllCaught[settings.region] || {};
   const setRegionCaught = (uuid, pokemon) => {
-    if (!trainerAllCaught[region]) {
-      trainerAllCaught[region] = {};
+    if (!trainerAllCaught[settings.region]) {
+      trainerAllCaught[settings.region] = {};
     }
 
-    trainerAllCaught[region][uuid] = {
+    trainerAllCaught[settings.region][uuid] = {
       id: pokemon.id,
       escaped: pokemon.escaped,
       retry: pokemon.retry,
@@ -75,7 +77,7 @@ const App = () => {
     saveTrainerCaught(trainer, trainerAllCaught);
   };
 
-  const pokedex = region ? getPokedex(region) : [];
+  const pokedex = settings.region ? getPokedex(settings.region) : [];
   const {trainerPokedex, caughtNumber, maxCaught} = getTrainerPokedex(pokedex, trainerAllCaught);
   const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught);
 
@@ -109,7 +111,7 @@ const App = () => {
 
   const renderMenu = () => {
     if (trainer) {
-      return (<Menu trainer={trainer} region={region} caughtNumber={caughtNumber} maxCaught={maxCaught} menu={menu} />);
+      return (<Menu trainer={trainer} region={settings.region} caughtNumber={caughtNumber} maxCaught={maxCaught} menu={menu} />);
     }
   };
 
@@ -133,8 +135,17 @@ const App = () => {
     }
   });
 
+  const changeRegion = (region) => {
+    const newSettings = {
+      ...settings,
+      region
+    };
+    setSettings(newSettings);
+    saveTrainerSettings(trainer, newSettings);
+  };
+
   const onCaught = (action, {type}) => {
-    const champion = getBadgeForTypeRegion(type, region);
+    const champion = getBadgeForTypeRegion(type, settings.region);
     let message = `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`;
     if (champion) {
       message += `\nmoi ${champion.characterName} te remets le ${champion.badgeLabel} !`;
@@ -213,31 +224,30 @@ const App = () => {
     setRoute({"page": "pokeball", pokemon, successStatus, chance});
   };
 
-  const onScan = (scanId, scanRegion, scanUuids) => {
-
-    const scanPokemon = getPokedex(scanRegion).find(({id}) => id === scanId);
-
-    setRegion(scanRegion);
+  const onScan = (scanId, region, scanUuids) => {
+    const scanPokemon = getPokedex(region).find(({id}) => id === scanId);
+    changeRegion(region);
     launchPokeball({
       ...scanPokemon,
       "uuid": scanUuids[0]
     }, 100);
   };
 
-  const changeRegion = (newRegion) => {
-    setRegion(newRegion);
-    home();
-  };
-
   const loadTrainer = (newTrainer) => {
     setTrainer(newTrainer);
 
-    const {caught} = getSave(newTrainer);
-    setTrainerAllCaught(caught);
+    const save = getSave(newTrainer);
+    const trainerCaught = save.caught || {};
+    const trainerSettings = save.settings || {};
+    setTrainerAllCaught(trainerCaught);
+    setSettings(trainerSettings);
 
-    const regions = getTrainerRegions(caught);
-    const lastRegion = regions[regions.length - 1];
-    setRegion(lastRegion);
+    const regions = getTrainerRegions(trainerCaught);
+    const region = trainerSettings.region || regions[0];
+    setSettings({
+      ...settings,
+      region
+    });
 
     setRoute(routes.encounters);
     setDisplayedPokemons([]);
@@ -253,10 +263,10 @@ const App = () => {
     switch (route.page) {
       case "pokemonDetails": {
         const uuids = getAllTrainerUuidForId(trainerAllCaught, route.pokemon.id);
-        return withContainer(<PokemonDetails pokemon={route.pokemon} region={region} uuids={uuids} action={route.action}></PokemonDetails>);
+        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} uuids={uuids} action={route.action}></PokemonDetails>);
       }
       case "character": {
-        return withContainer(<Character region={region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
+        return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;
@@ -268,10 +278,14 @@ const App = () => {
       }
       case "maps": {
         const regions = getTrainerRegions(trainerAllCaught);
-        return withContainer(<Map regions={regions} action={changeRegion}></Map>)
+        const action = (region) => {
+          changeRegion(region);
+          home();
+        };
+        return withContainer(<Map regions={regions} action={action}></Map>)
       }
       case "rewards": {
-        const badges = getBadgesForRegion(pokedex, trainerAllCaught, region);
+        const badges = getBadgesForRegion(pokedex, trainerAllCaught, settings.region);
         const config = {key: "id", displayMode: "pokedex"};
         return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>)
       }

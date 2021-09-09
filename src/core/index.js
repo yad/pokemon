@@ -3,7 +3,7 @@ import {getConfig} from './Config';
 import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId} from './Encounters';
 import {getSumRatesPokemons, getPokedex} from './Pokedex';
 import {getRegions, getTrainerRegions} from './Regions';
-import {getProfiles, getSave, saveTrainerCaught, resetSave} from './Saves';
+import {getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave} from './Saves';
 import {getColor, getTypeLabel} from './Types';
 
 export {
@@ -23,6 +23,7 @@ export {
     getProfiles,
     getSave,
     saveTrainerCaught,
+    saveTrainerSettings,
     resetSave,
     getColor,
     getTypeLabel
