@@ -8,10 +8,9 @@
 // service worker, and the Workbox build step will be skipped.
 
 import { clientsClaim } from 'workbox-core';
-import { ExpirationPlugin } from 'workbox-expiration';
 import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
-import { StaleWhileRevalidate } from 'workbox-strategies';
+import assets from "./assets.json";
 
 clientsClaim();
 
@@ -46,20 +45,113 @@ registerRoute(
   createHandlerBoundToURL(process.env.PUBLIC_URL + '/index.html')
 );
 
-// An example runtime caching route for requests that aren't handled by the
-// precache, in this case same-origin .png requests like those from in public/
-registerRoute(
-  // Add in any other file extensions or routing criteria as needed.
-  ({ url }) => url.origin === self.location.origin && url.pathname.endsWith('.png'), // Customize this strategy as needed, e.g., by changing to CacheFirst.
-  new StaleWhileRevalidate({
-    cacheName: 'images',
-    plugins: [
-      // Ensure that once this runtime cache reaches a maximum size the
-      // least-recently used images are removed.
-      new ExpirationPlugin({ maxEntries: 2000 }),
-    ],
-  })
-);
+const ASSETS_CACHE_NAME = 'assets';
+
+const getResponseFromCache = (
+  cacheName,
+  request
+) => {
+  return caches.open(cacheName)
+    .then(cache => {
+      return cache.match(request);
+    });
+};
+
+const setResponseCache = (
+  cacheName,
+  request,
+  response
+) => {
+  return caches.open(cacheName)
+    .then(cache => {
+      return cache.put(
+        request,
+        response
+      );
+    });
+};
+
+const getResponseFromCacheFirst = (
+  cacheName,
+  request
+) => {
+  const response = getResponseFromCache(
+    cacheName,
+    request
+  )
+    .then((response) => {
+      if (response) {
+        return response;
+      } else {
+        return fetch(request)
+          .then(response => {
+            setResponseCache(
+                cacheName,
+                request,
+                response.clone()
+            );
+
+            return response;
+          });
+      }
+    });
+
+  return response;
+};
+
+self.addEventListener("fetch", event => {
+  const requestUrl = new URL(
+    event.request.url
+  );
+
+  if (
+    requestUrl.pathname.startsWith("/img")
+  ) {
+    event.respondWith(
+      getResponseFromCacheFirst(
+          ASSETS_CACHE_NAME,
+          event.request
+      )
+    );
+  }
+});
+
+const cacheAsset = (url) => {
+  return caches.open(ASSETS_CACHE_NAME)
+    .then(cache => {
+      const request = new Request(url);
+      return cache.match(request)
+        .then(response => {
+          if (!response) {
+            return fetch(request)
+              .then(
+                response => {
+                  return cache.put(
+                    request,
+                    response.clone()
+                  )
+                }
+              )
+          }
+        })
+    })
+}
+
+self.addEventListener("install", event => {
+  event.waitUntil(
+    Promise.all(
+      assets.map(({url}) => cacheAsset(url))
+    )
+  )
+});
+
+self.addEventListener("activate", event => {
+  event.waitUntil(
+    Promise.all(
+      assets.map(({url}) => cacheAsset(url))
+    )
+  )
+});
 
 // This allows the web app to trigger skipWaiting via
 // registration.waiting.postMessage({type: 'SKIP_WAITING'})
