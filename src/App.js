@@ -101,7 +101,7 @@ const App = () => {
     { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
     { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
-    { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) }
+    { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
   ];
 
   const renderMenu = () => {

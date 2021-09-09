@@ -145,14 +145,6 @@ self.addEventListener("install", event => {
   )
 });
 
-self.addEventListener("activate", event => {
-  event.waitUntil(
-    Promise.all(
-      assets.map(({url}) => cacheAsset(url))
-    )
-  )
-});
-
 // This allows the web app to trigger skipWaiting via
 // registration.waiting.postMessage({type: 'SKIP_WAITING'})
 self.addEventListener('message', (event) => {
