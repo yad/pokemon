@@ -4,271 +4,651 @@
         "revision": null
     },
     {
+        "url": "/img/badges/ame.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/balancier.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/basique.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/brume.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/cascade.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/chaleur.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/charbon.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/choc.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/coleoptere.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/combat.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/dragon.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/dynamo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/eau.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/elytre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/esprit.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/essaim.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/fantome.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/fee.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/feu.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/foret.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/foudre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/glace.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/glacier.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/glacon.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/iceberg.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/jet.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/lever.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/lutte.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/marais.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/mine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/mineral.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/mur.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/mythe.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/nymphe.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/palustre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/pave.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/phare.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/plaine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/plante.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/pluie.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/plume.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/poing.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/prisme.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/psychisme.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/roche.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/roche2.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/roche3.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/sismique.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/spectre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/stalactite.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/tenebres.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/tension.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/terre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/toxique.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/triple.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/vague.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/vegetal.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/volcan.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/volt.png",
+        "revision": null
+    },
+    {
+        "url": "/img/badges/zephyr.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/adriane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/albert.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/alistair.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/alizee.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/aloe.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/amana.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/amaro.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/armando.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/artie.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/astera.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/auguste.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/aurel.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/aurore.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/bardane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/barry.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/bastien.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/bianca.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/blanche.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/brice.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/carolina.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/charles.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/chase.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/chaz.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/chen.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/christy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/chuck.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/cornelia.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/donna.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/echo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/elaine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/elio.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/erika.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/euphorbe.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/faiza.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/flo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/flora.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/fredo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/giovanni.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/gladys.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/gloria.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/hector.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/inezia.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/iris.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/jasmine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/kabu.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/kalem.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/keteleeria.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/kimera.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/koga.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/lem.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/levytatia.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/lino.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/lona.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/louka.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/lovis.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/lucia.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/ludvina.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/ludwig.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/luth.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/magnolia.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/majorbob.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/marc.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/matis.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/melina.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/melis.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/morgane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/mortimer.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/noa.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/norman.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/ondine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/orme.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/percy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/peterson.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/pierre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/pierrick.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/platane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/rachid.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/rosemary.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/roxanne.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/roy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/sally.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/sandra.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/seko.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/selene.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/serena.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/silvere.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/sonya.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/sorbier.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/strykna.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/tanguy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/tcheren.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/timmy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/trace.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/travis.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/urup.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/valeriane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/victor.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/violette.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/voltere.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/watson.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/zhu.png",
+        "revision": null
+    },
+    {
         "url": "/img/delete.svg",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/alistair.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/chaz.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/donna.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/faiza.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/kabu.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/lona.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/percy.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/peterson.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/rosemary.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/roy.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/sally.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/galar/travis.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/adrianne.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/alizee.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/bastien.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/levytatia.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/marc.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/norman.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/roxanne.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/hoenn/voltere.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/albert.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/blanche.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/chuck.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/fredo.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/hector.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/jasmine.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/mortimer.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/johto/sandra.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/amaro.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/astera.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/cornelia.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/lem.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/lino.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/urup.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/valeriane.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kalos/violette.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/auguste.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/erika.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/giovanni.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/koga.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/majorbob.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/morgane.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/ondine.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/kanto/pierre.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/charles.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/flo.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/gladys.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/kimera.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/lovis.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/melina.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/pierrick.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/sinnoh/tanguy.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/aloe.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/amana.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/armando.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/artie.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/bardane.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/carolina.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/inezia.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/iris.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/noa.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/rachid.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/strykna.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/tcheren.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/watson.png",
-        "revision": null
-    },
-    {
-        "url": "/img/gyms/unys/zhu.png",
         "revision": null
     },
     {
@@ -4652,43 +5032,11 @@
         "revision": null
     },
     {
-        "url": "/img/profs/chen.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/euphorbe.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/keteleeria.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/magnolia.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/orme.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/platane.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/seko.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/sonya.png",
-        "revision": null
-    },
-    {
-        "url": "/img/profs/sorbier.png",
-        "revision": null
-    },
-    {
         "url": "/img/rarity.svg",
+        "revision": null
+    },
+    {
+        "url": "/img/rewards.svg",
         "revision": null
     },
     {
@@ -4697,110 +5045,6 @@
     },
     {
         "url": "/img/storage.svg",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/aurel.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/aurore.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/barry.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/bianca.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/brice.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/chase.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/christy.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/echo.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/elaine.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/elio.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/flora.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/gloria.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/kalem.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/louka.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/lucia.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/ludvina.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/ludwig.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/luth.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/matis.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/melis.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/selene.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/serena.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/silvere.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/timmy.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/trace.png",
-        "revision": null
-    },
-    {
-        "url": "/img/trainers/victor.png",
         "revision": null
     }
 ]

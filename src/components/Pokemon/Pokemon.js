@@ -8,7 +8,6 @@ import CardHeader from '@material-ui/core/CardHeader';
 import CardMedia from '@material-ui/core/CardMedia';
 import Typography from '@material-ui/core/Typography';
 import { makeStyles } from '@material-ui/core/styles';
-import { red } from '@material-ui/core/colors';
 
 import {getColor} from "../../core";
 
@@ -47,12 +46,14 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
+    margin: "7px",
     animation: `$bounce 2s infinite linear`,
   },
   "cardMediaPokedex": {
     backgroundSize: "contain",
     width: 64,
     minWidth: 64,
+    margin: "7px",
     animation: `$bounce 2s infinite linear`,
   },
   "@keyframes bounce": {
@@ -77,8 +78,10 @@ const useStyles = makeStyles(() => ({
     right: "0px",
   },
   "avatar": {
-    backgroundColor: red[500],
     marginRight: "-16px",
+    borderRadius: "unset",
+    width: "unset",
+    height: "50px"
   },
 }));
 
@@ -87,6 +90,21 @@ const Pokemon = ({pokemon, action, config}) => {
     ...pokemon,
     ...config
   });
+
+  const renderId = (id) => {
+    if (id) {
+      const identifier = Number.parseInt(id.toString(), 10);
+      const isInteger = Number.isInteger(identifier);
+      const displayId = isInteger ? `#${id}` : id;
+      return (
+        <Typography gutterBottom variant="subtitle1" component="h3">
+          <div>{displayId}</div>
+        </Typography>
+      );
+    }
+
+    return null;
+  }
 
   const renderName = ({id, name, date, rarity}) => {
     const {displayMode} = config;
@@ -97,9 +115,7 @@ const Pokemon = ({pokemon, action, config}) => {
           <Typography gutterBottom variant="h5" component="h2">
             <div>{name}</div>
           </Typography>
-          <Typography gutterBottom variant="subtitle1" component="h3">
-            <div>#{id}</div>
-          </Typography>
+          {renderId(id)}
         </div>
       );
     }
@@ -137,6 +153,29 @@ const Pokemon = ({pokemon, action, config}) => {
     );
   };
 
+  const renderImage = ({img}, useClass) => {
+    if (img) {
+      return (<CardMedia
+        className={classes[useClass]}
+        image={img}
+        title=""
+        alt=""
+      />);
+    }
+
+    return null;
+  }
+
+  const renderAvatar = ({icon}) => {
+    const src = icon || "img/pokeball.svg";
+    return (<CardHeader
+      className={classes.cardHeader}
+      avatar={
+        <Avatar aria-label="recipe" src={src} className={classes.avatar}></Avatar>
+      }
+    />);
+  }
+
   const renderPokemon = () => {
     const {displayMode} = config;
     const {status} = pokemon;
@@ -144,20 +183,8 @@ const Pokemon = ({pokemon, action, config}) => {
     const pokedexCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardPokedex}>
-          <CardHeader
-            className={classes.cardHeader}
-            avatar={
-              <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
-                R
-              </Avatar>
-            }
-          />
-          <CardMedia
-            className={classes.cardMediaPokedex}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderAvatar(pokemon)}
+          {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
@@ -168,12 +195,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const pokedexView = () => (
       <Button className={classes.button}>
         <Card className={classes.cardPokedex}>
-          <CardMedia
-            className={classes.cardMediaPokedex}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
@@ -184,12 +206,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const pokedexUnk = () => (
       <Button className={classes.button}>
         <Card className={classes.cardPokedex}>
-          {/* <CardMedia
-            className={classes.cardMediaPokedex}
-            image={pokemon.img}
-            title=""
-            alt=""
-          /> */}
+          {/* {renderImage(pokemon, "cardMediaPokedex")} */}
           <CardContent className={classes.cardContentMultiline}>
           </CardContent>
         </Card>
@@ -199,20 +216,8 @@ const Pokemon = ({pokemon, action, config}) => {
     const adventureCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
-          <CardHeader
-            className={classes.cardHeader}
-            avatar={
-              <Avatar aria-label="recipe" src={"img/pokeball.svg"} className={classes.avatar}>
-                R
-              </Avatar>
-            }
-          />
-          <CardMedia
-            className={classes.cardMediaAdventure}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderAvatar(pokemon)}
+          {renderImage(pokemon, "cardMediaAdventure")}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
           </CardContent>
@@ -223,12 +228,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const adventureViewUnk = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
-          <CardMedia
-            className={classes.cardMediaAdventure}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderImage(pokemon, "cardMediaAdventure")}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
           </CardContent>
@@ -239,12 +239,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const pokeradarView = () => (
       <Button className={classes.button}>
         <Card className={classes.cardPokedex}>
-          <CardMedia
-            className={classes.cardMediaPokedex}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
@@ -255,12 +250,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const rarityView = () => (
       <Button className={classes.button}>
         <Card className={classes.cardPokedex}>
-          <CardMedia
-            className={classes.cardMediaPokedex}
-            image={pokemon.img}
-            title=""
-            alt=""
-          />
+          {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>

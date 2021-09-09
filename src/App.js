@@ -15,7 +15,7 @@ import {
   getConfig, getProfiles, getSave, saveTrainerCaught, resetSave,
   getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
-  getBadgeForTypeRegion
+  getBadgeForTypeRegion, getBadgesForRegion
 } from "./core";
 
 const useStyles = makeStyles(() => ({
@@ -38,6 +38,7 @@ const routes = {
   "default": {"page": "trainers"},
   "encounters": {"page": "encounters"},
   "pokedex": {"page": "pokedex"},
+  "rewards": {"page": "rewards"},
   "maps": {"page": "maps"},
   "pokeradar": {"page": "pokeradar"},
   "rarity": {"page": "rarity"},
@@ -98,6 +99,7 @@ const App = () => {
     { label: "Aventure", img: "adventure", action: () => home() },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
+    { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
     { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
     { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
@@ -267,6 +269,11 @@ const App = () => {
       case "maps": {
         const regions = getTrainerRegions(trainerAllCaught);
         return withContainer(<Map regions={regions} action={changeRegion}></Map>)
+      }
+      case "rewards": {
+        const badges = getBadgesForRegion(pokedex, trainerAllCaught, region);
+        const config = {key: "id", displayMode: "pokedex"};
+        return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>)
       }
       case "encounters": {
         const config = {key: "uuid", displayMode: "adventure"};

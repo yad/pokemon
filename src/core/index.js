@@ -1,4 +1,4 @@
-import {getBadgeForTypeRegion} from './Badges';
+import {getBadgeForTypeRegion, getBadgesForRegion} from './Badges';
 import {getConfig} from './Config';
 import {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId} from './Encounters';
 import {getSumRatesPokemons, getPokedex} from './Pokedex';
@@ -8,6 +8,7 @@ import {getColor, getTypeLabel} from './Types';
 
 export {
     getBadgeForTypeRegion,
+    getBadgesForRegion,
     getConfig,
     getTrainerPokedex,
     generateEncounters,
