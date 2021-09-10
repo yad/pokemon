@@ -7,6 +7,7 @@ import CardMedia from '@material-ui/core/CardMedia';
 import CardContent from '@material-ui/core/CardContent';
 import CardActions from '@material-ui/core/CardActions';
 import Typography from '@material-ui/core/Typography';
+import {getColor} from "../../core";
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -16,13 +17,18 @@ const useStyles = makeStyles(() => ({
     button: {
         width: '100%',
     },
-    card: ({options}) => ({
-        display: 'flex',
-        flexDirection: 'column',
-        width: "100%",
-        color: "#FFFFFF",
-        height: options && options.length ? "80vh" : "90vh",
-    }),
+    card: ({type1, type2, options}) => {
+        const color1 = getColor(type1);
+        const color2 = getColor(type2);
+        return {
+            display: 'flex',
+            flexDirection: 'column',
+            width: "100%",
+            color: "#FFFFFF",
+            height: options && options.length ? "80vh" : "90vh",
+            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
+        }
+    },
     cardMedia: {
         backgroundSize: "contain",
         backgroundPosition: "top",
@@ -46,8 +52,14 @@ const useStyles = makeStyles(() => ({
         top: "0px",
         left: "0px",
     },
-    cardActions: {
-        justifyContent: "space-around"
+    cardActions: ({type1, type2}) => {
+        const color1 = getColor(type1);
+        const color2 = getColor(type2);
+        return {
+            justifyContent: "space-around",
+            color: "#FFFFFF",
+            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
+        }
     }
 }));
 
@@ -64,15 +76,20 @@ const profs = {
 }
 
 const Character = ({character, region, message, options, action}) => {
-  const classes = useStyles({options});
   let useCharacter = character;
   if (!useCharacter) {
-      const prof = profs[region] || profs.default;
+    const prof = profs[region] || profs.default;
     useCharacter = {
         characterCode: prof,
         characterName: `Prof. ${prof}`
     };
   }
+
+  const classes = useStyles({
+    options,
+    "type1": useCharacter.characterType,
+    "type2": useCharacter.characterType,
+  });
 
   return (
     <Grid className={classes.grid} container spacing={4}>
@@ -86,10 +103,10 @@ const Character = ({character, region, message, options, action}) => {
                         alt=""
                     />
                     <CardContent className={classes.cardContent}>
-                        <Typography variant="h6" color="textPrimary" component="h3">
+                        <Typography variant="h6" color="textPrimary" style={{color: "#FFFFFF"}} component="h3">
                             {useCharacter.characterName}
                         </Typography>
-                        <Typography variant="body2" color="textSecondary" component="p">
+                        <Typography variant="body2" color="textSecondary" style={{color: "#FFFFFF"}} component="p">
                             {message}
                         </Typography>
                     </CardContent>
@@ -98,7 +115,7 @@ const Character = ({character, region, message, options, action}) => {
             <Card>
                 <CardActions className={classes.cardActions}>
                     {options && options.map(({label, action: optionAction}) => (
-                        <Button key={label} size="medium" color="primary" onClick={optionAction}>
+                        <Button key={label} size="medium" color="primary" style={{color: "#FFFFFF"}} onClick={optionAction}>
                             {label}
                         </Button>
                     ))}

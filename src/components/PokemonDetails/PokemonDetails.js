@@ -17,9 +17,9 @@ const useStyles = makeStyles(() => ({
     button: {
         width: '100%',
     },
-    card: props => {
-        const color1 = getColor(props.type1);
-        const color2 = getColor(props.type2);
+    card: ({type1, type2}) => {
+        const color1 = getColor(type1);
+        const color2 = getColor(type2);
         return {
             display: 'flex',
             flexDirection: 'column',
@@ -29,9 +29,9 @@ const useStyles = makeStyles(() => ({
             background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
         }
     },
-    cardQrCode: props => {
-        const color1 = getColor(props.type1);
-        const color2 = getColor(props.type2);
+    cardQrCode: ({type1, type2}) => {
+        const color1 = getColor(type1);
+        const color2 = getColor(type2);
         return {
             display: 'flex',
             flexDirection: 'column',
