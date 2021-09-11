@@ -13,9 +13,9 @@ import Pokamera from "./components/Pokamera"
 
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave,
-  getPokedex, getTrainerPokedex, getTrainerRegions, hasAllPokemonType, getTypeLabel,
+  getPokedex, getTrainerPokedex, getTrainerRegions, isRegionCompleted, hasAllPokemonType,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
-  getBadgeForTypeRegion, getBadgesForRegion
+  getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
 
 const useStyles = makeStyles(() => ({
@@ -162,6 +162,19 @@ const App = () => {
     {
       "condition": ({status, type1, type2}) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, trainerAllCaught, type2),
       "action": onCaught
+    },
+    {
+      "condition": ({status, region}) => {
+        const regionCompleted = isRegionCompleted(trainerAllCaught, region);
+        return (status !== "caught") && regionCompleted && regionCompleted.isEvent && regionCompleted;
+      },
+      "action": (action, {caughtCount, region, nextRegion}) => {
+        if (nextRegion) {
+          setRoute({"page": "character", message: `Oh tu as capturé ${caughtCount} Pokemon à ${region}, j'ai entendu qu'il y en avait encore plus à ${nextRegion} !`, action})
+        } else {
+          setRoute({"page": "character", message: `Oh tu as capturé ${caughtCount} Pokemon à ${region}, félicitations !`, action})
+        }
+      }
     }
   ];
 

@@ -62,9 +62,9 @@ const allProfiles = [
 
 const getProfiles = () => {
     const save = loadFromStorage();
-    const savedProfiles = Object.entries(save).map(([name, profile]) => {
+    const savedProfiles = Object.entries(save).map(([name, {caught = {}}]) => {
         const uniquePokemon = new Set();
-        Object.values(profile.caught).forEach(region => {
+        Object.values(caught).forEach(region => {
             Object.values(region).forEach(pokemon => {
                 if (pokemon.id) {
                     uniquePokemon.add(pokemon.id);

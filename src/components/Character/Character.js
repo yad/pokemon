@@ -91,6 +91,23 @@ const Character = ({character, region, message, options, action}) => {
     "type2": useCharacter.characterType,
   });
 
+  const renderOptions = () => {
+    if (options) {
+        return (<Card>
+            <CardActions className={classes.cardActions}>
+                {options && options.map(({label, action: optionAction}) => (
+                    <Button key={label} size="medium" color="primary" style={{color: "#FFFFFF"}} onClick={optionAction}>
+                        {label}
+                    </Button>
+                ))}
+            </CardActions>
+        </Card>);
+    }
+
+    return null;
+  }
+
+
   return (
     <Grid className={classes.grid} container spacing={4}>
         <Grid item className={classes.grid} xs={12} sm={12} md={12}>
@@ -112,15 +129,7 @@ const Character = ({character, region, message, options, action}) => {
                     </CardContent>
                 </Card>
             </Button>
-            <Card>
-                <CardActions className={classes.cardActions}>
-                    {options && options.map(({label, action: optionAction}) => (
-                        <Button key={label} size="medium" color="primary" style={{color: "#FFFFFF"}} onClick={optionAction}>
-                            {label}
-                        </Button>
-                    ))}
-                </CardActions>
-            </Card>
+            {renderOptions()}
         </Grid>
     </Grid>
   );

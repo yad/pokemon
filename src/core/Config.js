@@ -4,8 +4,8 @@ const getConfig = () => {
         caughtRate: 100,
         escapeRate: 0,
         maxDisplayPokemon: 10,
-        regionUnlockerRate: 0,
-        fastCaught: false,
+        regionUnlockerRate: 3,
+        fastCaught: true,
     };
 
     const config = {
