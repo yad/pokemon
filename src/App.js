@@ -13,7 +13,8 @@ import Pokamera from "./components/Pokamera"
 
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave,
-  getPokedex, getTrainerPokedex, getTrainerRegions, isRegionCompleted, hasAllPokemonType,
+  getPokedex, getTrainerPokedex, hasAllPokemonType,
+  getTrainerRegions, isRegionCompleted, isNextRegionUnlocked,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
@@ -78,7 +79,7 @@ const App = () => {
   };
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
-  const {trainerPokedex, caughtNumber, maxCaught} = getTrainerPokedex(pokedex, trainerAllCaught);
+  const {trainerPokedex, caughtNumber, maxCaught, caughtPercent} = getTrainerPokedex(pokedex, trainerAllCaught);
   const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught);
 
   const home = () => {
@@ -111,7 +112,7 @@ const App = () => {
 
   const renderMenu = () => {
     if (trainer) {
-      return (<Menu trainer={trainer} region={settings.region} caughtNumber={caughtNumber} maxCaught={maxCaught} menu={menu} />);
+      return (<Menu trainer={trainer} region={settings.region} caughtNumber={caughtNumber} maxCaught={maxCaught} caughtPercent={caughtPercent} menu={menu} />);
     }
   };
 
@@ -167,6 +168,13 @@ const App = () => {
       "condition": ({status, region}) => {
         const regionCompleted = isRegionCompleted(trainerAllCaught, region);
         return (status !== "caught") && regionCompleted && regionCompleted.isEvent && regionCompleted;
+      },
+      "action": (action, {caughtCount, region}) => setRoute({"page": "character", message: `Félicitation tu as capturé les ${caughtCount} Pokemon de ${region} !`, action})
+    },
+    {
+      "condition": ({status, region}) => {
+        const nextRegionUnlocked = isNextRegionUnlocked(trainerAllCaught, region);
+        return (status !== "caught") && nextRegionUnlocked && nextRegionUnlocked.isEvent && nextRegionUnlocked;
       },
       "action": (action, {caughtCount, region, nextRegion}) => {
         if (nextRegion) {

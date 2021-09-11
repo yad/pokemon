@@ -44,7 +44,8 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
         return {
             "trainerPokedex": [],
             "caughtNumber": "",
-            "maxCaught": ""
+            "maxCaught": "",
+            "caughtPercent": ""
         }
     }
 
@@ -53,10 +54,15 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
         "status": getStatus(trainerAllCaught, pokemon)
     }));
 
+    const caughtNumber = trainerPokedex.filter(pokemon => pokemon.status === "caught").length;
+    const maxCaught = trainerPokedex.length;
+    const caughtPercent = Math.floor(caughtNumber / maxCaught * 100);
+
     return {
         trainerPokedex,
-        "caughtNumber": trainerPokedex.filter(pokemon => pokemon.status === "caught").length,
-        "maxCaught": trainerPokedex.length
+        caughtNumber,
+        maxCaught,
+        caughtPercent
     };
 };
 

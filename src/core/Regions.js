@@ -1,26 +1,35 @@
 import {regions} from "./pokedex/index.json";
-import {getConfig} from ".";
+import {getConfig, getTrainerPokedex} from ".";
 
 const getRegions = () => regions;
 
 const getNextRegion = (region) => regions[regions.indexOf(region) + 1];
 
-const isRegionCompleted = (trainerPokedex, region) => {
-    const {regionUnlockerRate} = getConfig();
-
-    if (trainerPokedex[region]) {
+const isRegionProgressCompleted = (trainerAllCaught, region, rate) => {
+    if (trainerAllCaught[region]) {
         const regionPokedex = require(`./pokedex/pokedex.${region}.json`);
-        const pokemonsIdsForRegion = regionPokedex.map(({id}) => id);
-        const caughtCount = Object.values(trainerPokedex[region]).reduce((sum, pokemon) => sum + (pokemonsIdsForRegion.includes(pokemon.id) ? 1 : 0), 0);
-        const ratio = Math.ceil(caughtCount / pokemonsIdsForRegion.length * 100);
-        const oldRatio = Math.ceil((caughtCount - 1) / pokemonsIdsForRegion.length * 100);
-        const result = ratio >= regionUnlockerRate;
+        const {caughtNumber, maxCaught, caughtPercent} = getTrainerPokedex(regionPokedex, trainerAllCaught);
+
+        if (rate === 100) {
+            const result = caughtNumber === maxCaught;
+            return {
+                region,
+                nextRegion: getNextRegion(region),
+                result,
+                caughtNumber,
+                isEvent: true
+            };
+        }
+
+        const result = caughtPercent >= rate;
+        const oldRatio = Math.floor((caughtNumber - 1) / maxCaught * 100);
+
         return {
             region,
             nextRegion: getNextRegion(region),
             result,
-            caughtCount,
-            isEvent: !(oldRatio >= regionUnlockerRate) && result
+            caughtNumber,
+            isEvent: !(oldRatio >= rate) && result
         };
     }
 
@@ -32,12 +41,19 @@ const isRegionCompleted = (trainerPokedex, region) => {
     };
 };
 
-const getTrainerRegions = (trainerPokedex) => {
+const isRegionCompleted = (trainerAllCaught, region) => isRegionProgressCompleted(trainerAllCaught, region, 100);
+const isNextRegionUnlocked = (trainerAllCaught, region) => {
+    const {regionUnlockerRate} = getConfig();
+    return isRegionProgressCompleted(trainerAllCaught, region, regionUnlockerRate);
+};
+
+const getTrainerRegions = (trainerAllCaught) => {
+    const {regionUnlockerRate} = getConfig();
     const trainerRegions = new Set();
     trainerRegions.add(regions[0]);
 
     regions.forEach((region) => {
-        const {result, nextRegion} = isRegionCompleted(trainerPokedex, region);
+        const {result, nextRegion} = isNextRegionUnlocked(trainerAllCaught, region, regionUnlockerRate);
         if (result) {
             if (nextRegion) {
                 trainerRegions.add(nextRegion);
@@ -48,4 +64,4 @@ const getTrainerRegions = (trainerPokedex) => {
     return Array.from(trainerRegions);
 };
 
-export {getRegions, isRegionCompleted, getTrainerRegions};
+export {getRegions, isRegionCompleted, isNextRegionUnlocked, getTrainerRegions};
