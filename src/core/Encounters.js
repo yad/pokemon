@@ -1,4 +1,4 @@
-import { getConfig, getSumRatesPokemons } from ".";
+import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
 import seedrandom from 'seedrandom';
 
 const getRandom = (seed) => seedrandom(seed)();
@@ -37,6 +37,32 @@ const getStatus = (trainerAllCaught, pokemon) => {
     }
 
     return "unk";
+};
+
+const shouldEvolve = (trainerAllCaught, pokemon, regions, currentRegion) => {
+    const {evolveCaughtRate} = getConfig();
+    let count = 0;
+
+    Object.values(trainerAllCaught).forEach((region) => {
+        count += Object.values(region).reduce((sum, { id }) => (sum + (pokemon.id === id ? 1 : 0)), 0);
+    });
+
+    const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
+    const nextFormId = pokemon.form + 1;
+    const possiblesPokemon = chainEvolution.filter(({ form, region }) => form === nextFormId && region === currentRegion);
+    const evolvePokemon = possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
+
+    return {
+        "result": evolveCaughtRate <= count,
+        count,
+        evolveCaughtRate,
+        pokemon,
+        "evolvePokemon": evolvePokemon ? {
+            ...evolvePokemon,
+            "uuid": `${pokemon.uuid}.${nextFormId}`,
+            "status": getStatus(trainerAllCaught, pokemon),
+        } : null
+    };
 };
 
 const getTrainerPokedex = (pokedex, trainerAllCaught) => {
@@ -90,7 +116,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const generateEncounters = (pokedex, trainerRegionCaught, trainerAllCaught) => {
+const generateEncounters = (pokedex, trainerRegionCaught, trainerAllCaught, regions, currentRegion) => {
     if (pokedex.length === 0) {
         return []
     }
@@ -112,7 +138,8 @@ const generateEncounters = (pokedex, trainerRegionCaught, trainerAllCaught) => {
             selectedPokemon.push({
                 uuid,
                 ...pokemon,
-                "status": getStatus(trainerAllCaught, pokemon)
+                "status": getStatus(trainerAllCaught, pokemon),
+                "evolveInfo": shouldEvolve(trainerAllCaught, pokemon, regions, currentRegion)
             })
         }
     }
@@ -179,4 +206,4 @@ const getAllTrainerUuidForId = (trainerAllCaught, pokemonId) => Object.values(tr
         filter(([, pokemon]) => pokemon.id === pokemonId).
         map(([uuid]) => uuid));
 
-export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, getAllTrainerUuidForId};
+export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve, getAllTrainerUuidForId};

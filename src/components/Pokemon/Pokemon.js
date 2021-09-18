@@ -7,6 +7,8 @@ import CardContent from '@material-ui/core/CardContent';
 import CardHeader from '@material-ui/core/CardHeader';
 import CardMedia from '@material-ui/core/CardMedia';
 import Typography from '@material-ui/core/Typography';
+import CircularProgress from '@material-ui/core/CircularProgress';
+
 import { makeStyles } from '@material-ui/core/styles';
 
 import {getColor} from "../../core";
@@ -29,6 +31,10 @@ const useStyles = makeStyles(() => ({
       background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
       color: "#FFFFFF"
     }
+  },
+  "circularProgressAdventure": {
+    "position": 'absolute',
+    "padding": "3px"
   },
   "cardPokedex": (props) => {
     const color1 = getColor(props.type1);
@@ -164,6 +170,21 @@ const Pokemon = ({pokemon, action, config}) => {
     }
 
     return null;
+  };
+
+  const renderCircularProgress = ({evolveInfo}) => {
+    const { count, evolveCaughtRate, evolvePokemon } = evolveInfo;
+
+    if (evolvePokemon) {
+      let value = Math.floor(count / evolveCaughtRate * 100);
+      if (value > 100) {
+        value = 100
+      }
+
+      return (<CircularProgress className={classes.circularProgressAdventure} size={140} variant="determinate" color="inherit" value={value} />);
+    }
+
+    return null;
   }
 
   const renderAvatar = ({icon}) => {
@@ -174,7 +195,7 @@ const Pokemon = ({pokemon, action, config}) => {
         <Avatar aria-label="recipe" src={src} className={classes.avatar}></Avatar>
       }
     />);
-  }
+  };
 
   const renderPokemon = () => {
     const {displayMode} = config;
@@ -217,6 +238,7 @@ const Pokemon = ({pokemon, action, config}) => {
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
           {renderAvatar(pokemon)}
+          {renderCircularProgress(pokemon)}
           {renderImage(pokemon, "cardMediaAdventure")}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
@@ -228,6 +250,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const adventureViewUnk = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
+          {renderCircularProgress(pokemon)}
           {renderImage(pokemon, "cardMediaAdventure")}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}

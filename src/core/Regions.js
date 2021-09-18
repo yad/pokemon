@@ -14,8 +14,8 @@ const isRegionProgressCompleted = (trainerAllCaught, region, rate) => {
             const result = caughtNumber === maxCaught;
             return {
                 region,
-                nextRegion: getNextRegion(region),
                 result,
+                nextRegion: getNextRegion(region),
                 caughtNumber,
                 isEvent: true
             };
@@ -26,8 +26,8 @@ const isRegionProgressCompleted = (trainerAllCaught, region, rate) => {
 
         return {
             region,
-            nextRegion: getNextRegion(region),
             result,
+            nextRegion: getNextRegion(region),
             caughtNumber,
             isEvent: !(oldRatio >= rate) && result
         };
@@ -37,7 +37,7 @@ const isRegionProgressCompleted = (trainerAllCaught, region, rate) => {
         region,
         result: false,
         nextRegion: getNextRegion(region),
-        caughtCount: 0
+        caughtNumber: 0
     };
 };
 
