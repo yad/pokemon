@@ -5,6 +5,7 @@ import Container from '@material-ui/core/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
+import Evolve from "./components/Evolve";
 import Character from "./components/Character";
 import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
@@ -157,7 +158,7 @@ const App = () => {
     setRoute({ "page": "character", "character": champion, message, action });
   };
 
-  const launchPokeball = (pokemon, rate) => {
+  const launchPokeball = (pokemon, rate, action) => {
     const score = Math.floor(Math.random() * 100) + 1;
     const segment = Math.floor(rate / maxCaughtTries);
 
@@ -177,14 +178,15 @@ const App = () => {
       successStatus = escape < escapeRate ? "escaped" : successStatus
     }
 
-    setRoute({ "page": "pokeball", pokemon, successStatus, chance });
+    setRoute({ "page": "pokeball", pokemon, successStatus, chance, action });
   };
 
   const evolves = (action, { pokemon, evolvePokemon }) => {
     if (evolvePokemon) {
-      launchPokeball({
-        ...evolvePokemon
-      }, 100, action);
+      setRoute({ "page": "evolve", pokemon, evolvePokemon, action });
+      // launchPokeball({
+      //   ...evolvePokemon
+      // }, 100, action);
     } else {
       action(pokemon);
     }
@@ -314,6 +316,9 @@ const App = () => {
       }
       case "pokeball": {
         return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;
+      }
+      case "evolve": {
+        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={updateCaught} onClose={home} />;
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
