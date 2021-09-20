@@ -11,6 +11,7 @@ import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 import Pokamera from "./components/Pokamera"
+import Footer from "./components/Footer"
 
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave,
@@ -28,7 +29,8 @@ const useStyles = makeStyles(() => ({
     backgroundAttachment: "fixed",
     backgroundSize: "cover",
     height: "100%",
-    minHeight: "100vh"
+    minHeight: "100vh",
+    paddingBottom: "86px"
   },
   cardGrid: {
     display: 'flex',
@@ -361,6 +363,30 @@ const App = () => {
     }
   }
 
+  const renderFooter = () => {
+    if (route === routes.encounters) {
+      const action = (region) => {
+        changeRegion(region);
+        home();
+      };
+      const regions = getTrainerRegions(trainerAllCaught);
+      const indexOfRegion = regions.indexOf(settings.region);
+      const prevRegion = regions[indexOfRegion - 1];
+      const prev = {
+        "action": prevRegion && (() => action(prevRegion)),
+        "text": "<"
+      }
+      const nextRegion = regions[indexOfRegion + 1];
+      const next = {
+        "action": nextRegion && (() => action(nextRegion)),
+        "text": ">"
+      }
+      return (<Footer prev={prev} next={next} />);
+    }
+
+    return null;
+  };
+
   return (
     <React.Fragment>
       <div className={classes.wrapper}>
@@ -369,6 +395,7 @@ const App = () => {
           {render()}
         </main>
       </div>
+      {renderFooter()}
     </React.Fragment>
   );
 }
