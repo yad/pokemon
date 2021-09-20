@@ -47,7 +47,7 @@ const routes = {
   "pokeradar": { "page": "pokeradar" },
   "rarity": { "page": "rarity" },
   "pokamera": { "page": "pokamera" },
-  "noMorePokemons": { "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
+  "noMorePokemons": { "id": "noMorePokemons", "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
 };
 
 const App = () => {
@@ -84,7 +84,8 @@ const App = () => {
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
   const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerAllCaught);
-  const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught, getTrainerRegions(trainerAllCaught), settings.region);
+  const regions = getTrainerRegions(trainerAllCaught);
+  const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught, regions, settings.region);
 
   const home = () => {
     setLastUUID(null);
@@ -126,18 +127,21 @@ const App = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      if (route === routes.encounters || route === routes.noMorePokemons) {
+      if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
         const uuid = getLastUuid();
         if (uuid !== lastUUID) {
           setLastUUID(uuid);
           // console.log("UPDATE !", uuid)
           const newDisplayedPokemons = getEncounters(getRegionCaught());
           if (newDisplayedPokemons.length === 0) {
-            setRoute(routes.noMorePokemons);
+            if (route.id !== routes.noMorePokemons.id) {
+              setRoute(routes.noMorePokemons);
+            }
           } else {
             setDisplayedPokemons(newDisplayedPokemons);
-            // Check if current route is this route
-            setRoute(routes.encounters);
+            if (route.page !== routes.encounters.page) {
+              setRoute(routes.encounters);
+            }
           }
         }
       }
@@ -209,10 +213,7 @@ const App = () => {
       "action": onCaught
     },
     {
-      "condition": (pokemon) => {
-        const regions = getTrainerRegions(trainerAllCaught);
-        return shouldEvolve(trainerAllCaught, pokemon, regions, settings.region)
-      },
+      "condition": (pokemon) => shouldEvolve(trainerAllCaught, pokemon, regions, settings.region),
       "action": evolves
     },
     {
@@ -291,8 +292,7 @@ const App = () => {
     setTrainerAllCaught(trainerCaught);
     setSettings(trainerSettings);
 
-    const regions = getTrainerRegions(trainerCaught);
-    const region = trainerSettings.region || regions[0];
+    const region = trainerSettings.region || getTrainerRegions(trainerCaught)[0];
     setSettings({
       ...settings,
       region
@@ -328,7 +328,6 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
       }
       case "maps": {
-        const regions = getTrainerRegions(trainerAllCaught);
         const action = (region) => {
           changeRegion(region);
           home();
@@ -364,12 +363,11 @@ const App = () => {
   }
 
   const renderFooter = () => {
-    if (route === routes.encounters) {
+    if (route.page === routes.encounters.page) {
       const action = (region) => {
         changeRegion(region);
         home();
       };
-      const regions = getTrainerRegions(trainerAllCaught);
       const indexOfRegion = regions.indexOf(settings.region);
       const prevRegion = regions[indexOfRegion - 1];
       const prev = {
