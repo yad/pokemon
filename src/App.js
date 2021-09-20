@@ -15,7 +15,7 @@ import Pokamera from "./components/Pokamera"
 import {
   getConfig, getProfiles, getSave, saveTrainerCaught, saveTrainerSettings, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
-  getTrainerRegions, isRegionCompleted, isNextRegionUnlocked,
+  getTrainerRegions, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
@@ -63,6 +63,7 @@ const App = () => {
   });
   const [route, setRoute] = React.useState(routes.default);
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
+  const [lastUUID, setLastUUID] = React.useState("-1");
 
   const getRegionCaught = () => trainerAllCaught[settings.region] || {};
   const setRegionCaught = (uuid, pokemon) => {
@@ -84,13 +85,14 @@ const App = () => {
   const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught, getTrainerRegions(trainerAllCaught), settings.region);
 
   const home = () => {
+    setLastUUID(null);
     setDisplayedPokemons([]);
     setRoute(routes.encounters);
   };
 
   routes.delete = {
     "page": "character", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options": [
-      { "label": "Non !", "action": () => home() },
+      { "label": "Non !", "action": home },
       {
         "label": "Oui !",
         "action": () => {
@@ -119,19 +121,25 @@ const App = () => {
     }
   };
 
+
   useEffect(() => {
     const interval = setInterval(() => {
       if (route === routes.encounters || route === routes.noMorePokemons) {
-        const newDisplayedPokemons = getEncounters(getRegionCaught());
-        if (newDisplayedPokemons.length === 0) {
-          setRoute(routes.noMorePokemons);
-        } else if (JSON.stringify(displayedPokemons) !== JSON.stringify(newDisplayedPokemons)) {
-          setDisplayedPokemons(newDisplayedPokemons);
-          // Check if current route is this route
-          setRoute(routes.encounters);
+        const uuid = getLastUuid();
+        if (uuid !== lastUUID) {
+          setLastUUID(uuid);
+          // console.log("UPDATE !", uuid)
+          const newDisplayedPokemons = getEncounters(getRegionCaught());
+          if (newDisplayedPokemons.length === 0) {
+            setRoute(routes.noMorePokemons);
+          } else {
+            setDisplayedPokemons(newDisplayedPokemons);
+            // Check if current route is this route
+            setRoute(routes.encounters);
+          }
         }
       }
-    }, 500);
+    }, 100);
 
     // returned function will be called on component unmount
     return () => {
@@ -184,9 +192,6 @@ const App = () => {
   const evolves = (action, { pokemon, evolvePokemon }) => {
     if (evolvePokemon) {
       setRoute({ "page": "evolve", pokemon, evolvePokemon, action });
-      // launchPokeball({
-      //   ...evolvePokemon
-      // }, 100, action);
     } else {
       action(pokemon);
     }
@@ -236,11 +241,7 @@ const App = () => {
 
   const updateCaught = (uuid, pokemon) => {
     setRegionCaught(uuid, pokemon);
-    const update = () => {
-      setDisplayedPokemons(getEncounters(getRegionCaught()));
-      setRoute(routes.encounters);
-    };
-    update();
+    home();
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
         const conditionResult = event.condition(pokemon);
@@ -258,14 +259,14 @@ const App = () => {
 
         const actionsChain = [];
         triggerEvents.reverse().forEach(({ action, conditionResult }, index) => {
-          const nextAction = () => action(actionsChain[index - 1] || update, conditionResult)
+          const nextAction = () => action(actionsChain[index - 1] || home, conditionResult)
           actionsChain.push(nextAction);
         });
         const firstAction = actionsChain[actionsChain.length - 1];
 
         setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
       } else {
-        setRoute({ "page": "pokemonDetails", pokemon, "action": update });
+        setRoute({ "page": "pokemonDetails", pokemon, "action": home });
       }
     }
   };
@@ -295,8 +296,7 @@ const App = () => {
       region
     });
 
-    setRoute(routes.encounters);
-    setDisplayedPokemons([]);
+    home();
   };
 
   const withContainer = (component) => (

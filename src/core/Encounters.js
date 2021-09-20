@@ -92,6 +92,8 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
     };
 };
 
+const getLastUuid = () => getSeed(new Date(), 0).seed.toString();
+
 const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     const [{region}] = pokedex;
     const uuid = seed.toString();
@@ -206,4 +208,4 @@ const getAllTrainerUuidForId = (trainerAllCaught, pokemonId) => Object.values(tr
         filter(([, pokemon]) => pokemon.id === pokemonId).
         map(([uuid]) => uuid));
 
-export {getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve, getAllTrainerUuidForId};
+export {getLastUuid, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve, getAllTrainerUuidForId};
