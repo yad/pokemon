@@ -23,29 +23,12 @@ const getSeed = (today, i) => {
     };
 };
 
-const getStatus = (trainerAllCaught, pokemon) => {
-    const isCaught = Boolean(Object.values(trainerAllCaught).
-        find((region) => Object.values(region).some(({id}) => id === pokemon.id)));
-    if (isCaught) {
-        return "caught";
-    }
+const getStatus = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && trainerStatsPokedex[id].status) || "unk";
+const getCount = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && trainerStatsPokedex[id].count) || 0;
 
-    const isView = Boolean(Object.values(trainerAllCaught).find((region) => Object.values(region).
-        some(({escaped, retry}) => (escaped === pokemon.id || retry === pokemon.id))));
-    if (isView) {
-        return "view";
-    }
-
-    return "unk";
-};
-
-const shouldEvolve = (trainerAllCaught, pokemon, regions, currentRegion) => {
+const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
     const {evolveCaughtRate} = getConfig();
-    let count = 0;
-
-    Object.values(trainerAllCaught).forEach((region) => {
-        count += Object.values(region).reduce((sum, { id }) => (sum + (pokemon.id === id ? 1 : 0)), 0);
-    });
+    const count = getCount(trainerStatsPokedex, pokemon.id);
 
     const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
     const nextFormId = pokemon.form + 1;
@@ -60,12 +43,12 @@ const shouldEvolve = (trainerAllCaught, pokemon, regions, currentRegion) => {
         "evolvePokemon": evolvePokemon ? {
             ...evolvePokemon,
             "uuid": `${pokemon.uuid}.${nextFormId}`,
-            "status": getStatus(trainerAllCaught, pokemon),
+            "status": getStatus(trainerStatsPokedex, pokemon.id),
         } : null
     };
 };
 
-const getTrainerPokedex = (pokedex, trainerAllCaught) => {
+const getTrainerPokedex = (pokedex, trainerStatsPokedex) => {
     if (pokedex.length === 0) {
         return {
             "trainerPokedex": [],
@@ -77,7 +60,7 @@ const getTrainerPokedex = (pokedex, trainerAllCaught) => {
 
     const trainerPokedex = pokedex.map(pokemon => ({
         ...pokemon,
-        "status": getStatus(trainerAllCaught, pokemon)
+        "status": getStatus(trainerStatsPokedex, pokemon.id)
     }));
 
     const caughtNumber = trainerPokedex.filter(pokemon => pokemon.status === "caught").length;
@@ -118,7 +101,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const generateEncounters = (pokedex, trainerAllCaught, regions, currentRegion) => {
+const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, regions, currentRegion) => {
     if (pokedex.length === 0) {
         return []
     }
@@ -142,8 +125,8 @@ const generateEncounters = (pokedex, trainerAllCaught, regions, currentRegion) =
             selectedPokemon.push({
                 uuid,
                 ...pokemon,
-                "status": getStatus(trainerAllCaught, pokemon),
-                "evolveInfo": shouldEvolve(trainerAllCaught, pokemon, regions, currentRegion)
+                "status": getStatus(trainerStatsPokedex, pokemon.id),
+                "evolveInfo": shouldEvolve(trainerStatsPokedex, pokemon, regions, currentRegion)
             })
         }
     }
@@ -185,15 +168,14 @@ const getPokedexRarity = (pokedex) => {
     }).sort((a, b) => b.rarity - a.rarity);
 };
 
-const hasAllPokemonType = (pokedex, trainerAllCaught, type) => {
+const hasAllPokemonType = (pokedex, trainerStatsPokemon, type) => {
     const availableTypePokemon = pokedex.filter(pokemon => pokemon.type1 === type || pokemon.type2 === type);
 
     let count = 0;
 
     for (let i = 0; i < availableTypePokemon.length; i++) {
         const pokemon = availableTypePokemon[i];
-        const isCaught = Boolean(Object.values(trainerAllCaught).
-            find((region) => Object.values(region).some(({id}) => id === pokemon.id)));
+        const isCaught = getStatus(trainerStatsPokemon, pokemon.id) === "caught";
         if (isCaught) {
             count += 1;
         }

@@ -250,7 +250,6 @@ const Pokemon = ({pokemon, action, config}) => {
     const adventureViewUnk = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
-          {renderCircularProgress(pokemon)}
           {renderImage(pokemon, "cardMediaAdventure")}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
