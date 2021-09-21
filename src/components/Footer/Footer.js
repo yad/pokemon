@@ -14,10 +14,16 @@ const StyledFab = styled(Fab)({
     margin: '0 auto',
 });
 
+const positions = {
+    "<": "-100px",
+    "O": "0px",
+    ">": "100px"
+}
+
 const renderButton = ({action, text}) => {
     if (action) {
         return (
-            <StyledFab color="inherit" aria-label="next" style={{ left: (text === ">" ? "+100px" : "-100px") }} onClick={() => action()}>
+            <StyledFab color="inherit" aria-label="next" style={{ left: positions[text] }} onClick={() => action()}>
                 <Icon style={{ height: 40, color: "#CC0000" }}>{text}</Icon>
             </StyledFab>
         );
@@ -26,10 +32,11 @@ const renderButton = ({action, text}) => {
     return null;
 };
 
-const Footer = ({ prev = {}, next = {} }) => (
+const Footer = ({ prev = {}, center = {}, next = {} }) => (
     <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000" }}>
         <Toolbar>
             {renderButton(prev)}
+            {renderButton(center)}
             {renderButton(next)}
         </Toolbar>
     </AppBar>
