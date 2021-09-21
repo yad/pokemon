@@ -118,10 +118,12 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const generateEncounters = (pokedex, trainerRegionCaught, trainerAllCaught, regions, currentRegion) => {
+const generateEncounters = (pokedex, trainerAllCaught, regions, currentRegion) => {
     if (pokedex.length === 0) {
         return []
     }
+
+    const trainerRegionCaught = trainerAllCaught[currentRegion] || {};
 
     const {maxDisplayPokemon} = getConfig();
     const ratesPokemons = getSumRatesPokemons(pokedex);

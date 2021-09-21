@@ -67,13 +67,12 @@ const App = () => {
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
   const [lastUUID, setLastUUID] = React.useState("-1");
 
-  const getRegionCaught = () => trainerAllCaught[settings.region] || {};
-  const setRegionCaught = (uuid, pokemon) => {
-    if (!trainerAllCaught[settings.region]) {
-      trainerAllCaught[settings.region] = {};
+  const setRegionCaught = (region, uuid, pokemon) => {
+    if (!trainerAllCaught[region]) {
+      trainerAllCaught[region] = {};
     }
 
-    trainerAllCaught[settings.region][uuid] = {
+    trainerAllCaught[region][uuid] = {
       id: pokemon.id,
       escaped: pokemon.escaped,
       retry: pokemon.retry,
@@ -85,17 +84,25 @@ const App = () => {
   const pokedex = settings.region ? getPokedex(settings.region) : [];
   const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerAllCaught);
   const regions = getTrainerRegions(trainerAllCaught);
-  const getEncounters = (allCaught) => generateEncounters(pokedex, allCaught, trainerAllCaught, regions, settings.region);
+  const getEncounters = (allCaught, currentRegion) => generateEncounters(getPokedex(currentRegion), allCaught, getTrainerRegions(allCaught), currentRegion);
 
-  const home = () => {
-    setLastUUID(null);
-    setDisplayedPokemons([]);
-    setRoute(routes.encounters);
+  const home = (allCaught, region) => {
+    const newDisplayedPokemons = getEncounters(allCaught, region);
+    if (newDisplayedPokemons.length === 0) {
+      if (route.id !== routes.noMorePokemons.id) {
+        setRoute(routes.noMorePokemons);
+      }
+    } else {
+      setDisplayedPokemons(newDisplayedPokemons);
+      if (route.page !== routes.encounters.page) {
+        setRoute(routes.encounters);
+      }
+    }
   };
 
   routes.delete = {
     "page": "character", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options": [
-      { "label": "Non !", "action": home },
+      { "label": "Non !", "action": () => home(trainerAllCaught, settings.region) },
       {
         "label": "Oui !",
         "action": () => {
@@ -107,7 +114,7 @@ const App = () => {
   };
 
   const menu = [
-    { label: "Aventure", img: "adventure", action: () => home() },
+    { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, settings.region) },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
@@ -132,7 +139,7 @@ const App = () => {
         if (uuid !== lastUUID) {
           setLastUUID(uuid);
           // console.log("UPDATE !", uuid)
-          const newDisplayedPokemons = getEncounters(getRegionCaught());
+          const newDisplayedPokemons = getEncounters(trainerAllCaught, settings.region);
           if (newDisplayedPokemons.length === 0) {
             if (route.id !== routes.noMorePokemons.id) {
               setRoute(routes.noMorePokemons);
@@ -243,8 +250,8 @@ const App = () => {
   ];
 
   const updateCaught = (uuid, pokemon) => {
-    setRegionCaught(uuid, pokemon);
-    home();
+    setRegionCaught(settings.region, uuid, pokemon);
+    home(trainerAllCaught, settings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
         const conditionResult = event.condition(pokemon);
@@ -262,14 +269,14 @@ const App = () => {
 
         const actionsChain = [];
         triggerEvents.reverse().forEach(({ action, conditionResult }, index) => {
-          const nextAction = () => action(actionsChain[index - 1] || home, conditionResult)
+          const nextAction = () => action(actionsChain[index - 1] || (() => home(trainerAllCaught, settings.region)), conditionResult)
           actionsChain.push(nextAction);
         });
         const firstAction = actionsChain[actionsChain.length - 1];
 
         setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
       } else {
-        setRoute({ "page": "pokemonDetails", pokemon, "action": home });
+        setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(trainerAllCaught, settings.region) });
       }
     }
   };
@@ -298,7 +305,7 @@ const App = () => {
       region
     });
 
-    home();
+    home(trainerAllCaught, region);
   };
 
   const withContainer = (component) => (
@@ -317,10 +324,10 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
-        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={home} />;
+        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={() => home(trainerAllCaught, settings.region)} />;
       }
       case "evolve": {
-        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={updateCaught} onClose={home} />;
+        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={updateCaught} onClose={() => home(trainerAllCaught, settings.region)} />;
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
@@ -330,7 +337,7 @@ const App = () => {
       case "maps": {
         const action = (region) => {
           changeRegion(region);
-          home();
+          home(trainerAllCaught, region)
         };
         return withContainer(<Map regions={regions} action={action}></Map>)
       }
@@ -366,7 +373,7 @@ const App = () => {
     if (route.page === routes.encounters.page) {
       const action = (region) => {
         changeRegion(region);
-        home();
+        home(trainerAllCaught, region);
       };
       const indexOfRegion = regions.indexOf(settings.region);
       const prevRegion = regions[indexOfRegion - 1];
