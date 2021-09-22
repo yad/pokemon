@@ -186,8 +186,8 @@ const App = () => {
       {
         "label": "Oui !",
         "action": () => caches.keys().
-          then((keyList) => Promise.all(keyList.map((key) => caches.delete(key)))).
-          then(() => document.location.reload())
+          then((keyList) => Promise.all(keyList.map((key) => caches.delete(key))).
+            then(() => document.location.reload()))
       }
     ]
   };
