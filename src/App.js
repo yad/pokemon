@@ -13,6 +13,9 @@ import ProfilesList from './components/ProfilesList';
 import Pokamera from "./components/Pokamera"
 import Footer from "./components/Footer"
 
+import { saveAs } from 'file-saver';
+import { useFilePicker } from 'use-file-picker';
+
 import {
   getConfig, getProfiles,
   getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, resetSave,
@@ -69,28 +72,55 @@ const App = () => {
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
   const [lastUUID, setLastUUID] = React.useState("-1");
 
-  const setRegionCaught = (region, uuid, pokemon) => {
+  const addRegionCaught = (region, uuid, pokemon) => {
     if (!trainerAllCaught[region]) {
       trainerAllCaught[region] = {};
     }
 
-    trainerAllCaught[region][uuid] = {
-      id: pokemon.id,
-      escaped: pokemon.escaped,
-      retry: pokemon.retry,
-    };
-
-    const id = pokemon.id || pokemon.escaped || pokemon.retry;
-    if (trainerStatsPokedex[id]) {
-      trainerStatsPokedex[id].count += (pokemon.escaped || pokemon.retry) ? 0 : 1;
-      trainerStatsPokedex[id].status = trainerStatsPokedex[id].count === 0 ? "view" : "caught";
+    if (trainerAllCaught[region][uuid] && trainerAllCaught[region][uuid].id) {
+      console.error("ALREADY CAUGHT:", region, uuid, pokemon)
     } else {
-      trainerStatsPokedex[id] = {
-        "count": (pokemon.escaped || pokemon.retry) ? 0 : 1,
-        "status": (pokemon.escaped || pokemon.retry) ? "view" : "caught"
+      trainerAllCaught[region][uuid] = {
+        id: pokemon.id,
+        escaped: pokemon.escaped,
+        retry: pokemon.retry,
+      };
+
+      const id = pokemon.id || pokemon.escaped || pokemon.retry;
+      if (trainerStatsPokedex[id]) {
+        trainerStatsPokedex[id].count += (pokemon.escaped || pokemon.retry) ? 0 : 1;
+        trainerStatsPokedex[id].status = trainerStatsPokedex[id].count === 0 ? "view" : "caught";
+      } else {
+        trainerStatsPokedex[id] = {
+          "count": (pokemon.escaped || pokemon.retry) ? 0 : 1,
+          "status": (pokemon.escaped || pokemon.retry) ? "view" : "caught"
+        }
       }
     }
+  };
 
+  const [openFileSelector, { filesContent }] = useFilePicker({
+    accept: '.json',
+  });
+
+  if (filesContent.length === 1) {
+    try {
+      const data = JSON.parse(filesContent[0].content);
+      if (data.caught) {
+        Object.entries(data.caught).forEach(([region, caught]) => Object.entries(caught).forEach(([uuid, pokemon]) => {
+          addRegionCaught(region, uuid, pokemon);
+        }));
+        saveTrainerCaught(trainer, trainerAllCaught);
+        saveTrainerPokedex(trainer, trainerStatsPokedex);
+        document.location.reload();
+      }
+    } catch (error) {
+      console.log(error)
+    }
+  }
+
+  const setRegionCaught = (region, uuid, pokemon) => {
+    addRegionCaught(region, uuid, pokemon);
     setTrainerAllCaught(trainerAllCaught);
     setTrainerStatsPokedex(trainerStatsPokedex);
     saveTrainerCaught(trainer, trainerAllCaught);
@@ -105,14 +135,10 @@ const App = () => {
   const home = (allCaught, stats, region) => {
     const newDisplayedPokemons = getEncounters(allCaught, stats, region);
     if (newDisplayedPokemons.length === 0) {
-      if (route.id !== routes.noMorePokemons.id) {
-        setRoute(routes.noMorePokemons);
-      }
+      setRoute(routes.noMorePokemons);
     } else {
       setDisplayedPokemons(newDisplayedPokemons);
-      if (route.page !== routes.encounters.page) {
-        setRoute(routes.encounters);
-      }
+      setRoute(routes.encounters);
     }
   };
 
@@ -129,16 +155,43 @@ const App = () => {
     ]
   };
 
+  routes.backup = {
+    "page": "character", "message": "Veux-tu expédier une copie de tes Pokémon par courrier ?", "options": [
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      {
+        "label": "Oui !",
+        "action": () => {
+          home(trainerAllCaught, trainerStatsPokedex, settings.region);
+          const save = getSave(trainer);
+          const blob = new Blob([JSON.stringify(save)], {type: "text/plain;charset=utf-8"});
+          saveAs(blob, `${trainer}.${Date.now()}.json`);
+        }
+      }
+    ]
+  };
+
+  routes.restore = {
+    "page": "character", "message": "Veux-tu récupérer les Pokémon d'un courrier ?", "options": [
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      {
+        "label": "Oui !",
+        "action": () => openFileSelector()
+      }
+    ]
+  };
+
   const menu = [
     { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
-    { label: "Sauvegardes", img: "saves", action: () => setRoute(routes.default) },
+    { label: "Profiles", img: "profiles", action: () => setRoute(routes.default) },
     { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
     { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
     { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
+    { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
+    { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
   ];
 
   const renderMenu = () => {
@@ -146,7 +199,6 @@ const App = () => {
       return (<Menu trainer={trainer} region={settings.region} caughtNumber={caughtNumber} maxCaught={maxCaught} caughtPercent={caughtPercent} menu={menu} />);
     }
   };
-
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -331,8 +383,6 @@ const App = () => {
         loadTrainerPokedex = convertTrainerPokedex;
       }));
     }
-
-    // saveTrainerPokedex(newTrainer, {});
 
     setTrainerAllCaught(loadTrainerCaught);
     setTrainerStatsPokedex(loadTrainerPokedex);

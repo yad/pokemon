@@ -137,7 +137,7 @@ const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, menu}) =
                     action();
                 }}>
                     <ListItemIcon>
-                      <Icon>
+                      <Icon style={{overflow: "visible"}}>
                         <img src={`img/${img}.svg`} height={24} width={24}/>
                       </Icon>
                     </ListItemIcon>

@@ -4,6 +4,10 @@
         "revision": null
     },
     {
+        "url": "/img/backup.svg",
+        "revision": null
+    },
+    {
         "url": "/img/badges/ame.png",
         "revision": null
     },
@@ -685,6 +689,10 @@
     },
     {
         "url": "/img/maps.svg",
+        "revision": null
+    },
+    {
+        "url": "/img/mega-ball.svg",
         "revision": null
     },
     {
@@ -5032,7 +5040,15 @@
         "revision": null
     },
     {
+        "url": "/img/profiles.svg",
+        "revision": null
+    },
+    {
         "url": "/img/rarity.svg",
+        "revision": null
+    },
+    {
+        "url": "/img/restore.svg",
         "revision": null
     },
     {
@@ -5045,6 +5061,14 @@
     },
     {
         "url": "/img/storage.svg",
+        "revision": null
+    },
+    {
+        "url": "/img/superball.svg",
+        "revision": null
+    },
+    {
+        "url": "/img/ultra-ball.svg",
         "revision": null
     }
 ]
