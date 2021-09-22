@@ -40,11 +40,12 @@ const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
         count,
         evolveCaughtRate,
         pokemon,
-        "evolvePokemon": evolvePokemon ? {
+        "evolvePokemon": evolvePokemon && {
             ...evolvePokemon,
             "uuid": `${pokemon.uuid}.${nextFormId}`,
             "status": getStatus(trainerStatsPokedex, pokemon.id),
-        } : null
+            "evolveInfo": shouldEvolve(trainerStatsPokedex, evolvePokemon, regions, currentRegion)
+        }
     };
 };
 

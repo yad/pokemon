@@ -1,3 +1,4 @@
+import _ from "lodash";
 import React from 'react';
 import Grid from '@material-ui/core/Grid';
 import Avatar from '@material-ui/core/Avatar';
@@ -32,9 +33,26 @@ const useStyles = makeStyles(() => ({
       color: "#FFFFFF"
     }
   },
-  "circularProgressAdventure": {
+  "circularProgressAdventure1": {
     "position": 'absolute',
-    "padding": "3px"
+    "padding": "31px",
+    "color": "#FFFFFF",
+    "right": "7px",
+    "top": "calc(50% - 70px)",
+  },
+  "circularProgressAdventure2": {
+    "position": 'absolute',
+    "padding": "36px",
+    "color": "#CC0000",
+    "right": "7px",
+    "top": "calc(50% - 70px)",
+  },
+  "circularProgressAdventure3": {
+    "position": 'absolute',
+    "padding": "41px",
+    "color": "#30373E",
+    "right": "7px",
+    "top": "calc(50% - 70px)",
   },
   "cardPokedex": (props) => {
     const color1 = getColor(props.type1);
@@ -52,7 +70,7 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
-    margin: "7px",
+    margin: "0px",
     animation: `$bounce 2s infinite linear`,
   },
   "cardMediaPokedex": {
@@ -77,7 +95,13 @@ const useStyles = makeStyles(() => ({
     flexGrow: 1,
     padding: "3px 0px 0px 0px"
   },
-  "cardHeader": {
+  "cardHeaderAdventure": {
+    display: "inline",
+    position: "absolute",
+    top: "35px",
+    right: "36px",
+  },
+  "cardHeaderPokedex": {
     display: "inline",
     position: "absolute",
     top: "0px",
@@ -172,25 +196,26 @@ const Pokemon = ({pokemon, action, config}) => {
     return null;
   };
 
-  const renderCircularProgress = ({evolveInfo}) => {
-    const { count, evolveCaughtRate, evolvePokemon } = evolveInfo;
+  const renderCircularProgress = (progressPokemon, index) => {
+    if (progressPokemon) {
+      const { count, evolveCaughtRate, evolvePokemon } = progressPokemon.evolveInfo;
 
-    if (evolvePokemon) {
-      let value = Math.floor(count / evolveCaughtRate * 100);
-      if (value > 100) {
-        value = 100
+      if (evolvePokemon) {
+        let value = Math.floor(count / evolveCaughtRate * 100);
+        if (value > 100) {
+          value = 100
+        }
+        return (<CircularProgress className={classes[`circularProgressAdventure${index}`]} size={140} variant="determinate" color="inherit" value={value} />);
       }
-
-      return (<CircularProgress className={classes.circularProgressAdventure} size={140} variant="determinate" color="inherit" value={value} />);
     }
 
     return null;
   }
 
-  const renderAvatar = ({icon}) => {
+  const renderAvatar = ({icon}, useClass) => {
     const src = icon || "img/pokeball.svg";
     return (<CardHeader
-      className={classes.cardHeader}
+      className={classes[useClass]}
       avatar={
         <Avatar aria-label="recipe" src={src} className={classes.avatar}></Avatar>
       }
@@ -204,7 +229,7 @@ const Pokemon = ({pokemon, action, config}) => {
     const pokedexCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardPokedex}>
-          {renderAvatar(pokemon)}
+          {renderAvatar(pokemon, "cardHeaderPokedex")}
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -237,9 +262,11 @@ const Pokemon = ({pokemon, action, config}) => {
     const adventureCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
-          {renderAvatar(pokemon)}
-          {renderCircularProgress(pokemon)}
+          {renderAvatar(pokemon, "cardHeaderAdventure")}
           {renderImage(pokemon, "cardMediaAdventure")}
+          {renderCircularProgress(pokemon, pokemon.form)}
+          {renderCircularProgress(_.get(pokemon, "evolveInfo.evolvePokemon"), pokemon.form + 1)}
+          {renderCircularProgress(_.get(pokemon, "evolveInfo.evolvePokemon.evolveInfo.evolvePokemon"), pokemon.form + 2)}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
           </CardContent>
