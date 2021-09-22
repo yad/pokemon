@@ -180,6 +180,18 @@ const App = () => {
     ]
   };
 
+  routes.assets = {
+    "page": "character", "message": "Veux-tu vraiment supprimer le cache ? Ta sauvegarde ne sera pas supprimée.", "options": [
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      {
+        "label": "Oui !",
+        "action": () => caches.keys().
+          then((keyList) => Promise.all(keyList.map((key) => caches.delete(key)))).
+          then(() => document.location.reload())
+      }
+    ]
+  };
+
   const menu = [
     { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
@@ -189,9 +201,10 @@ const App = () => {
     { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
     { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
-    { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
     { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
     { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
+    { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
+    { label: "Cache", img: "assets", action: () => setRoute(routes.assets) },
   ];
 
   const renderMenu = () => {
