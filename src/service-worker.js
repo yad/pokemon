@@ -11,6 +11,7 @@ import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
 import assets from "./assets.json";
+import { getTrainerRegions, getPokedex, generateEncounters, isRegionRadarUnlocked } from "./core";
 
 clientsClaim();
 
@@ -86,9 +87,9 @@ const getResponseFromCacheFirst = (
         return fetch(request)
           .then(response => {
             setResponseCache(
-                cacheName,
-                request,
-                response.clone()
+              cacheName,
+              request,
+              response.clone()
             );
 
             return response;
@@ -109,8 +110,8 @@ self.addEventListener("fetch", event => {
   ) {
     event.respondWith(
       getResponseFromCacheFirst(
-          ASSETS_CACHE_NAME,
-          event.request
+        ASSETS_CACHE_NAME,
+        event.request
       )
     );
   }
@@ -140,7 +141,7 @@ const cacheAsset = (url) => {
 self.addEventListener("install", event => {
   event.waitUntil(
     Promise.all(
-      assets.map(({url}) => cacheAsset(url))
+      assets.map(({ url }) => cacheAsset(url))
     )
   )
 });
@@ -148,17 +149,107 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil(
     Promise.all(
-      assets.map(({url}) => cacheAsset(url))
+      assets.map(({ url }) => cacheAsset(url))
     )
   )
 });
 
 // This allows the web app to trigger skipWaiting via
 // registration.waiting.postMessage({type: 'SKIP_WAITING'})
+// self.addEventListener('message', (event) => {
+//   if (event.data && event.data.type === 'SKIP_WAITING') {
+//     self.skipWaiting();
+//   }
+// });
+
+// Any other custom service worker logic can go here.
+
+// self.addEventListener("sync", function(event) {
+//   console.log("sync event", event);
+//   if (event.tag === "sync") {
+//     event.waitUntil(new Promise(resolve => {
+//       setTimeout(() => {
+//         console.log(context.timestamp)
+//         resolve("plop");
+//       }, 10000);
+//     }).then(msg =>
+//       self.registration.showNotification(
+//         `${msg} attendees to the PWA Workshop`
+//       )
+//     ));
+//   }
+// });
+
+const displayedNotifications = [];
+
+const context = {
+  "baseUrl": "",
+  "storage": "{}",
+}
+
 self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
+  if (event.data && event.data.type === 'STORAGE_SAVE') {
+    const { baseUrl, storage } = event.data;
+    context.baseUrl = baseUrl;
+    context.storage = storage;
   }
 });
 
-// Any other custom service worker logic can go here.
+let interval = setInterval(() => { }, 10000000000000);
+
+const handleNotifications = () => {
+  clearInterval(interval);
+  interval = setInterval(() => {
+    const { baseUrl, storage } = context;
+    const allSaves = JSON.parse(storage);
+    const trainers = Object.entries(allSaves).
+      map(([name, { settings = {} }]) => ({ name, "lastSave": settings.lastSave })).
+      filter(({ lastSave }) => lastSave).
+      sort((a, b) => b.lastSave - a.lastSave);
+
+    const trainer = (trainers[0] && trainers[0].name) || "";
+    const save = allSaves[trainer] || {};
+    const loadTrainerCaught = save.caught || {};
+    const loadTrainerPokedex = save.pokedex || {};
+    const trainerRegions = getTrainerRegions(loadTrainerPokedex);
+
+    const encounters = [];
+    trainerRegions.forEach(region => {
+      const regionRadarUnlocked = isRegionRadarUnlocked(loadTrainerPokedex, region);
+      if (regionRadarUnlocked.result) {
+        encounters.push(...generateEncounters(
+          getPokedex(region),
+          loadTrainerCaught,
+          loadTrainerPokedex,
+          trainerRegions,
+          region
+        ));
+      }
+    });
+
+    const uncaughtPokemon = encounters.filter(({ status }) => status !== "caught");
+
+    self.registration.getNotifications().then(notifications => {
+      const currentTags = uncaughtPokemon.map(({region, uuid}) => `${region}/${uuid}`);
+      notifications.
+        filter((notification) => !currentTags.includes(notification.tag)).
+        forEach(notification => notification.close())
+    });
+
+    uncaughtPokemon.forEach(({ name, img, uuid, region }) => {
+      if (!displayedNotifications.includes(uuid)) {
+        self.registration.showNotification(
+          name.toUpperCase(), {
+          "body": `${trainer.toUpperCase()} ${region}`,
+          "icon": `${baseUrl}/${img}`,
+          "requireInteraction": true,
+          "silent": false,
+          "tag": `${region}/${uuid}`,
+        });
+        displayedNotifications.push(uuid);
+      }
+    })
+  }, 1000);
+};
+
+handleNotifications();

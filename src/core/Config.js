@@ -6,6 +6,7 @@ const getConfig = () => {
         evolveCaughtRate: 5,
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,
+        radarUnlockerRate: 80,
         fastCaught: true,
     };
 
@@ -16,6 +17,7 @@ const getConfig = () => {
         evolveCaughtRate: 5,
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,
+        radarUnlockerRate: 80,
         ...(process.env.NODE_ENV === "production" ? {} : devConfig)
     }
 

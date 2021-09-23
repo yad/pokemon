@@ -20,7 +20,7 @@ import {
   getConfig, getProfiles,
   getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
-  getTrainerRegions, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
+  getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
@@ -121,6 +121,12 @@ const App = () => {
 
   const setRegionCaught = (region, uuid, pokemon) => {
     addRegionCaught(region, uuid, pokemon);
+    const newSettings = {
+      ...settings,
+      "lastSave": Date.now()
+    };
+    setSettings(newSettings);
+    saveTrainerSettings(trainer, newSettings);
     setTrainerAllCaught(trainerAllCaught);
     setTrainerStatsPokedex(trainerStatsPokedex);
     saveTrainerCaught(trainer, trainerAllCaught);
@@ -198,7 +204,16 @@ const App = () => {
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
     { label: "Profiles", img: "profiles", action: () => setRoute(routes.default) },
-    { label: "Pokeradar", img: "pokeradar", action: () => setRoute(routes.pokeradar) },
+    { label: "Pokéradar", img: "pokeradar", action: () => {
+      const regionRadarUnlocked = isRegionRadarUnlocked(trainerStatsPokedex, settings.region);
+      return regionRadarUnlocked.result
+        ? setRoute(routes.pokeradar)
+        : setRoute({
+          "page": "character",
+          message: `Tu n'as pas encore capturé assez de Pokémon à ${settings.region} pour accéder au Pokéradar. Cette technologie te notifie lorsqu'un Pokémon inconnu apparait !`,
+          action: () => home(trainerAllCaught, trainerStatsPokedex, settings.region)
+        });
+    }},
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
     { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
     { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
@@ -380,7 +395,6 @@ const App = () => {
 
     let loadTrainerPokedex = save.pokedex || {};
     if (Object.keys(loadTrainerPokedex).length === 0) {
-      console.log("Convert SAVE !!!!")
       const convertTrainerPokedex = {};
       Object.values(loadTrainerCaught).forEach((region) => Object.values(region).forEach(({id, escaped, retry}) => {
         const useId = id || escaped || retry;
@@ -407,7 +421,7 @@ const App = () => {
       region
     });
 
-    home(trainerAllCaught, trainerStatsPokedex, region);
+    home(loadTrainerCaught, loadTrainerPokedex, region);
   };
 
   const withContainer = (component) => (

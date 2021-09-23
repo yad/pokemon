@@ -86,7 +86,6 @@ const getProfiles = () => {
         count: 0
     }));
 
-
     return [
         ...savedProfiles,
         ...othersProfiles
