@@ -171,7 +171,7 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({chance, successStatus, pokemon, updateCaught, onClose}) => {
+const Pokeball = ({chance, successStatus, pokemon, savePokemon, updateCaught, onClose}) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles({chance, successStatus, color1, color2});
@@ -179,13 +179,9 @@ const Pokeball = ({chance, successStatus, pokemon, updateCaught, onClose}) => {
   useEffect(() => {
     const timeout = setTimeout(() => {
 
-      if (successStatus === "win") {
-        updateCaught(pokemon.uuid, pokemon);
-      } else if (successStatus === "escaped") {
-        // Set escaped, revoke uuid
-        updateCaught(pokemon.uuid, {"escaped": pokemon.id});
-      } else {
-        updateCaught(pokemon.uuid, {"retry": pokemon.id});
+      updateCaught(savePokemon);
+
+      if (successStatus === "retry") {
         onClose();
       }
 

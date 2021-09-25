@@ -1,3 +1,4 @@
+import _ from "lodash";
 import React, { useEffect } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Container from '@material-ui/core/Container';
@@ -73,30 +74,35 @@ const App = () => {
   const [lastUUID, setLastUUID] = React.useState("-1");
 
   const addRegionCaught = (region, uuid, pokemon) => {
-    if (!trainerAllCaught[region]) {
-      trainerAllCaught[region] = {};
+    const newTrainerAllCaught = _.cloneDeep(trainerAllCaught);
+    const newTrainerStatsPokedex = _.cloneDeep(trainerStatsPokedex);
+
+    if (!newTrainerAllCaught[region]) {
+      newTrainerAllCaught[region] = {};
     }
 
-    if (trainerAllCaught[region][uuid] && trainerAllCaught[region][uuid].id) {
+    if (newTrainerAllCaught[region][uuid] && newTrainerAllCaught[region][uuid].id) {
       console.error("ALREADY CAUGHT:", region, uuid, pokemon)
     } else {
-      trainerAllCaught[region][uuid] = {
+      newTrainerAllCaught[region][uuid] = {
         id: pokemon.id,
         escaped: pokemon.escaped,
         retry: pokemon.retry,
       };
 
       const id = pokemon.id || pokemon.escaped || pokemon.retry;
-      if (trainerStatsPokedex[id]) {
-        trainerStatsPokedex[id].count += (pokemon.escaped || pokemon.retry) ? 0 : 1;
-        trainerStatsPokedex[id].status = trainerStatsPokedex[id].count === 0 ? "view" : "caught";
+      if (newTrainerStatsPokedex[id]) {
+        newTrainerStatsPokedex[id].count += (pokemon.escaped || pokemon.retry) ? 0 : 1;
+        newTrainerStatsPokedex[id].status = newTrainerStatsPokedex[id].count === 0 ? "view" : "caught";
       } else {
-        trainerStatsPokedex[id] = {
+        newTrainerStatsPokedex[id] = {
           "count": (pokemon.escaped || pokemon.retry) ? 0 : 1,
           "status": (pokemon.escaped || pokemon.retry) ? "view" : "caught"
         }
       }
     }
+
+    return { newTrainerAllCaught, newTrainerStatsPokedex };
   };
 
   const [openFileSelector, { filesContent }] = useFilePicker({
@@ -108,10 +114,10 @@ const App = () => {
       const data = JSON.parse(filesContent[0].content);
       if (data.caught) {
         Object.entries(data.caught).forEach(([region, caught]) => Object.entries(caught).forEach(([uuid, pokemon]) => {
-          addRegionCaught(region, uuid, pokemon);
+          const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(region, uuid, pokemon);
+          saveTrainerCaught(trainer, newTrainerAllCaught);
+          saveTrainerPokedex(trainer, newTrainerStatsPokedex);
         }));
-        saveTrainerCaught(trainer, trainerAllCaught);
-        saveTrainerPokedex(trainer, trainerStatsPokedex);
         document.location.reload();
       }
     } catch (error) {
@@ -119,18 +125,22 @@ const App = () => {
     }
   }
 
-  const setRegionCaught = (region, uuid, pokemon) => {
-    addRegionCaught(region, uuid, pokemon);
+  const saveRegionCaught = (region, uuid, pokemon) => {
     const newSettings = {
       ...settings,
       "lastSave": Date.now()
     };
-    setSettings(newSettings);
+    const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(region, uuid, pokemon);
     saveTrainerSettings(trainer, newSettings);
-    setTrainerAllCaught(trainerAllCaught);
-    setTrainerStatsPokedex(trainerStatsPokedex);
-    saveTrainerCaught(trainer, trainerAllCaught);
-    saveTrainerPokedex(trainer, trainerStatsPokedex);
+    saveTrainerCaught(trainer, newTrainerAllCaught);
+    saveTrainerPokedex(trainer, newTrainerStatsPokedex);
+    return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex };
+  };
+
+  const updateRegionCaught = (newSettings, newTrainerAllCaught, newTrainerStatsPokedex) => {
+    setSettings(newSettings);
+    setTrainerAllCaught(newTrainerAllCaught);
+    setTrainerStatsPokedex(newTrainerStatsPokedex);
   };
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
@@ -295,7 +305,18 @@ const App = () => {
       successStatus = escape < escapeRate ? "escaped" : successStatus
     }
 
-    setRoute({ "page": "pokeball", pokemon, successStatus, chance, action });
+    let savePokemon = null;
+    if (successStatus === "win") {
+      savePokemon = pokemon;
+    } else if (successStatus === "escaped") {
+      // Set escaped, revoke uuid
+      savePokemon = {"escaped": pokemon.id};
+    } else {
+      savePokemon = {"retry": pokemon.id};
+    }
+
+    const save = saveRegionCaught(settings.region, pokemon.uuid, savePokemon);
+    setRoute({ "page": "pokeball", pokemon, savePokemon, save, successStatus, chance, action });
   };
 
   const evolves = (action, { pokemon, evolvePokemon }) => {
@@ -345,9 +366,9 @@ const App = () => {
     // },
   ];
 
-  const updateCaught = (uuid, pokemon) => {
-    setRegionCaught(settings.region, uuid, pokemon);
-    home(trainerAllCaught, trainerStatsPokedex, settings.region);
+  const updateCaught = (pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex}) => {
+    updateRegionCaught(newSettings, newTrainerAllCaught, newTrainerStatsPokedex);
+    home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
         const conditionResult = event.condition(pokemon);
@@ -365,14 +386,14 @@ const App = () => {
 
         const actionsChain = [];
         triggerEvents.reverse().forEach(({ action, conditionResult }, index) => {
-          const nextAction = () => action(actionsChain[index - 1] || (() => home(trainerAllCaught, trainerStatsPokedex, settings.region)), conditionResult)
+          const nextAction = () => action(actionsChain[index - 1] || (() => home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region)), conditionResult)
           actionsChain.push(nextAction);
         });
         const firstAction = actionsChain[actionsChain.length - 1];
 
         setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
       } else {
-        setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) });
+        setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region) });
       }
     }
   };
@@ -440,10 +461,11 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
-        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} updateCaught={updateCaught} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
+        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} updateCaught={pokemon => updateCaught(pokemon, route.save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
       }
       case "evolve": {
-        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={updateCaught} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
+        const save = saveRegionCaught(settings.region, route.evolvePokemon.uuid, route.evolvePokemon);
+        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });

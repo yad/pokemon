@@ -57,8 +57,7 @@ const Evolve = ({pokemon, evolvePokemon, updateCaught}) => {
 
   useEffect(() => {
     const timeout = setTimeout(() => {
-      updateCaught(evolvePokemon.uuid, evolvePokemon);
-
+      updateCaught(evolvePokemon);
     }, 2200);
 
     // returned function will be called on component unmount
