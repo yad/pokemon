@@ -1,4 +1,3 @@
-import _ from "lodash";
 import React from 'react';
 import Grid from '@material-ui/core/Grid';
 import Avatar from '@material-ui/core/Avatar';
@@ -12,7 +11,9 @@ import CircularProgress from '@material-ui/core/CircularProgress';
 
 import { makeStyles } from '@material-ui/core/styles';
 
-import {getColor} from "../../core";
+import { getColor } from "../../core";
+
+const pokemonForms = [0, 1, 2, 3];
 
 const useStyles = makeStyles(() => ({
   "grid": {
@@ -33,27 +34,6 @@ const useStyles = makeStyles(() => ({
       color: "#FFFFFF"
     }
   },
-  "circularProgressAdventure1": {
-    "position": 'absolute',
-    "padding": "31px",
-    "color": "#FFFFFF",
-    "right": "7px",
-    "top": "calc(50% - 70px)",
-  },
-  "circularProgressAdventure2": {
-    "position": 'absolute',
-    "padding": "36px",
-    "color": "#CC0000",
-    "right": "7px",
-    "top": "calc(50% - 70px)",
-  },
-  "circularProgressAdventure3": {
-    "position": 'absolute',
-    "padding": "41px",
-    "color": "#30373E",
-    "right": "7px",
-    "top": "calc(50% - 70px)",
-  },
   "cardPokedex": (props) => {
     const color1 = getColor(props.type1);
     const color2 = getColor(props.type2);
@@ -66,13 +46,6 @@ const useStyles = makeStyles(() => ({
       color: "#FFFFFF"
     }
   },
-  "cardMediaAdventure": {
-    backgroundSize: "contain",
-    width: 151,
-    minWidth: 151,
-    margin: "0px",
-    animation: `$bounce 2s infinite linear`,
-  },
   "cardMediaPokedex": {
     backgroundSize: "contain",
     width: 64,
@@ -80,11 +53,18 @@ const useStyles = makeStyles(() => ({
     margin: "7px",
     animation: `$bounce 2s infinite linear`,
   },
+  "cardMediaAdventure": {
+    backgroundSize: "contain",
+    width: 151,
+    minWidth: 151,
+    margin: "0px",
+    animation: `$bounce 2s infinite linear`,
+  },
   "@keyframes bounce": {
-    "0%":   { transform: "translateY(0)" },
-    "25%":  { transform: "translateY(-5px)" },
-    "50%":  { transform: "translateY(-0px)" },
-    "75%":  { transform: "translateY(5px)" },
+    "0%": { transform: "translateY(0)" },
+    "25%": { transform: "translateY(-5px)" },
+    "50%": { transform: "translateY(-0px)" },
+    "75%": { transform: "translateY(5px)" },
     "100%": { transform: "translateY(0)" },
   },
   "cardContent": {
@@ -95,27 +75,121 @@ const useStyles = makeStyles(() => ({
     flexGrow: 1,
     padding: "3px 0px 0px 0px"
   },
-  "cardHeaderAdventure": {
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderPokedexAvatar${index}`] = {
+      marginRight: "-16px",
+      borderRadius: "unset",
+      width: "unset",
+      height: "50px",
+    };
+    return acc;
+  }, {}),
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderAdventureAvatar${index}`] = {
+      marginRight: "-16px",
+      borderRadius: "unset",
+      width: "unset",
+      height: "34px",
+    };
+    return acc;
+  }, {}),
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderAdventureAvatarMini${index}`] = {
+      marginRight: "-16px",
+      left: "5px",
+      borderRadius: "unset",
+      width: "unset",
+      height: "24px"
+    };
+    return acc;
+  }, {}),
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderAdventureAvatarDisabled${index}`] = {
+      marginRight: "-16px",
+      borderRadius: "unset",
+      width: "unset",
+      height: "34px",
+      filter: "grayscale(100%)",
+      opacity: "0.6"
+    };
+    return acc;
+  }, {}),
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderAdventureAvatarMiniDisabled${index}`] = {
+      marginRight: "-16px",
+      left: "5px",
+      borderRadius: "unset",
+      width: "unset",
+      height: "24px",
+      filter: "grayscale(100%)",
+      opacity: "0.6"
+    };
+    return acc;
+  }, {}),
+  "cardHeaderAdventure0": {
     display: "inline",
     position: "absolute",
-    top: "35px",
-    right: "36px",
+    bottom: "0px",
+    left: "140px",
   },
-  "cardHeaderPokedex": {
+  "circularProgressAdventure0": {
+    "position": 'absolute',
+    "padding": "50px",
+    "color": "#FFFFFF",
+    bottom: "-37px",
+    left: "103px",
+  },
+  "cardHeaderAdventure1": {
     display: "inline",
     position: "absolute",
-    top: "0px",
-    right: "0px",
+    bottom: "0px",
+    left: "210px",
   },
-  "avatar": {
-    marginRight: "-16px",
-    borderRadius: "unset",
-    width: "unset",
-    height: "50px"
+  "circularProgressAdventure1": {
+    "position": 'absolute',
+    "padding": "50px",
+    "color": "#FFFFFF",
+    bottom: "-37px",
+    left: "173px",
   },
+  "cardHeaderAdventure2": {
+    display: "inline",
+    position: "absolute",
+    bottom: "0px",
+    left: "280px",
+  },
+  "circularProgressAdventure2": {
+    "position": 'absolute',
+    "padding": "50px",
+    "color": "#FFFFFF",
+    bottom: "-37px",
+    left: "243px",
+  },
+  "cardHeaderAdventure3": {
+    display: "inline",
+    position: "absolute",
+    bottom: "0px",
+    left: "350px",
+  },
+  "circularProgressAdventure3": {
+    "position": 'absolute',
+    "padding": "50px",
+    "color": "#FFFFFF",
+    bottom: "-37px",
+    left: "313px",
+  },
+  ...pokemonForms.reduce((acc, index) => {
+    acc[`cardHeaderPokedex${index}`] = {
+      display: "inline",
+      position: "absolute",
+      top: "0px",
+      right: "0px",
+    };
+    return acc;
+  }, {}),
 }));
 
-const Pokemon = ({pokemon, action, config}) => {
+const Pokemon = ({ pokemon, action, config }) => {
   const classes = useStyles({
     ...pokemon,
     ...config
@@ -134,10 +208,10 @@ const Pokemon = ({pokemon, action, config}) => {
     }
 
     return null;
-  }
+  };
 
-  const renderName = ({id, name, date, rarity}) => {
-    const {displayMode} = config;
+  const renderName = ({ id, name, date, rarity }) => {
+    const { displayMode } = config;
 
     if (displayMode === "pokedex") {
       return (
@@ -183,7 +257,7 @@ const Pokemon = ({pokemon, action, config}) => {
     );
   };
 
-  const renderImage = ({img}, useClass) => {
+  const renderImage = ({ img }, useClass) => {
     if (img) {
       return (<CardMedia
         className={classes[useClass]}
@@ -210,26 +284,37 @@ const Pokemon = ({pokemon, action, config}) => {
     }
 
     return null;
-  }
+  };
 
-  const renderAvatar = ({icon}, useClass) => {
-    const src = icon || "img/pokeball.svg";
+  const pokeballs = [
+    "img/pokeball.svg",
+    "img/superball.svg",
+    "img/ultra-ball.svg",
+    "img/mega-ball.svg"
+  ];
+
+  const renderPokeball = ({ icon, rateType }, useClass, form, isMini, isDisabled) => {
+    const useForm = rateType === "legendary" || rateType === "" ? 3 : form;
+    const src = icon || pokeballs[useForm];
+    const cardHeaderClassName = `${useClass}${form}`;
+    const avatarClassName = `${useClass}Avatar${isMini ? "Mini" : ""}${isDisabled ? "Disabled" : ""}${form}`;
+
     return (<CardHeader
-      className={classes[useClass]}
+      className={classes[cardHeaderClassName]}
       avatar={
-        <Avatar aria-label="recipe" src={src} className={classes.avatar}></Avatar>
+        <Avatar aria-label="recipe" src={src} className={classes[avatarClassName]}></Avatar>
       }
     />);
   };
 
   const renderPokemon = () => {
-    const {displayMode} = config;
-    const {status} = pokemon;
+    const { displayMode } = config;
+    const { status } = pokemon;
 
     const pokedexCaught = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardPokedex}>
-          {renderAvatar(pokemon, "cardHeaderPokedex")}
+          {renderPokeball(pokemon, "cardHeaderPokedex", pokemon.form - 1)}
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -259,25 +344,29 @@ const Pokemon = ({pokemon, action, config}) => {
       </Button>
     );
 
-    const adventureCaught = () => (
-      <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.cardAdventure}>
-          {renderAvatar(pokemon, "cardHeaderAdventure")}
-          {renderImage(pokemon, "cardMediaAdventure")}
-          {renderCircularProgress(pokemon, pokemon.form)}
-          {renderCircularProgress(_.get(pokemon, "evolveInfo.evolvePokemon"), pokemon.form + 1)}
-          {renderCircularProgress(_.get(pokemon, "evolveInfo.evolvePokemon.evolveInfo.evolvePokemon"), pokemon.form + 2)}
-          <CardContent className={classes.cardContent}>
-            {renderName(pokemon)}
-          </CardContent>
-        </Card>
-      </Button>
-    );
+    const renderProgress = (index) => {
+      const { regionChainEvolution } = pokemon.evolveInfo;
+      const forms = regionChainEvolution.filter(({ form }) => form === (index + 1));
+      if (forms.length) {
+        const hasAllForms = forms.every(({ evolveInfo }) => evolveInfo.count > 0);
+        const isCurrentProgress = forms[0].form === pokemon.form;
+        const isMini = !isCurrentProgress;
+        const isDisabled = !hasAllForms;
 
-    const adventureViewUnk = () => (
+        return (<React.Fragment key={index}>
+          {isCurrentProgress && (!isDisabled) && renderCircularProgress(forms[0], index)}
+          {renderPokeball(forms[0], "cardHeaderAdventure", index, isMini, isDisabled)}
+        </React.Fragment>)
+      }
+
+      return null;
+    };
+
+    const adventure = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
           {renderImage(pokemon, "cardMediaAdventure")}
+          {pokemonForms.map((index) => renderProgress(index))}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
           </CardContent>
@@ -314,9 +403,9 @@ const Pokemon = ({pokemon, action, config}) => {
         "unk": pokedexUnk,
       },
       "adventure": {
-        "caught": adventureCaught,
-        "view": adventureViewUnk,
-        "unk": adventureViewUnk,
+        "caught": adventure,
+        "view": adventure,
+        "unk": adventure,
       },
       "pokeradar": {
         "view": pokeradarView
@@ -329,7 +418,7 @@ const Pokemon = ({pokemon, action, config}) => {
     return render[displayMode][status];
   };
 
-  const {displayMode} = config;
+  const { displayMode } = config;
   const md = displayMode === "adventure" ? 6 : 12;
 
   return (

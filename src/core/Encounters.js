@@ -32,7 +32,8 @@ const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
 
     const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
     const nextFormId = pokemon.form + 1;
-    const possiblesPokemon = chainEvolution.filter(({ form, region }) => form === nextFormId && region === currentRegion);
+    const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
+    const possiblesPokemon = regionChainEvolution.filter(({ form }) => form === nextFormId);
     const evolvePokemon = possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
 
     return {
@@ -45,7 +46,16 @@ const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
             "uuid": `${pokemon.uuid}.${nextFormId}`,
             "status": getStatus(trainerStatsPokedex, pokemon.id),
             "evolveInfo": shouldEvolve(trainerStatsPokedex, evolvePokemon, regions, currentRegion)
-        }
+        },
+        "regionChainEvolution": regionChainEvolution.map((evolution) => ({
+            ...evolution,
+            "status": getStatus(trainerStatsPokedex, evolution.id),
+            "evolveInfo": {
+                "count": getCount(trainerStatsPokedex, evolution.id),
+                evolveCaughtRate,
+                "evolvePokemon": {}
+            }
+        }))
     };
 };
 
