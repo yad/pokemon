@@ -244,7 +244,6 @@ const App = () => {
         const uuid = getLastUuid();
         if (uuid !== lastUUID) {
           setLastUUID(uuid);
-          // console.log("UPDATE !", uuid)
           const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, settings.region);
           if (newDisplayedPokemons.length === 0) {
             if (route.id !== routes.noMorePokemons.id) {

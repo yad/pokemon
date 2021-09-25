@@ -36,11 +36,6 @@ const registerNotifications = () => {
       catch((error) => {
         console.error(error.message);
       });
-
-      // navigator.serviceWorker.ready.
-      //   then(registration => registration.sync.register("sync")).
-      //   then(() => console.log("Registered background sync")).
-      //   catch(err => console.error("Error registering background sync", err));
   }
 };
 

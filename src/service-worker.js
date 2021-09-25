@@ -164,22 +164,6 @@ self.addEventListener("activate", event => {
 
 // Any other custom service worker logic can go here.
 
-// self.addEventListener("sync", function(event) {
-//   console.log("sync event", event);
-//   if (event.tag === "sync") {
-//     event.waitUntil(new Promise(resolve => {
-//       setTimeout(() => {
-//         console.log(context.timestamp)
-//         resolve("plop");
-//       }, 10000);
-//     }).then(msg =>
-//       self.registration.showNotification(
-//         `${msg} attendees to the PWA Workshop`
-//       )
-//     ));
-//   }
-// });
-
 const displayedNotifications = [];
 
 const context = {
