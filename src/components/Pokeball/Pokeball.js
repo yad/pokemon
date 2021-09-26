@@ -22,7 +22,7 @@ const getTimeoutDuration = (chance, successStatus) => {
     return 100;
   }
 
-  return 2500 + (chance * 1250) + 1250 + (successStatus === "win" ? 0 : 1250)
+  return 2500 + (chance * 1250) + 1250 + (successStatus === "escaped" ? 1250 : 0)
 };
 
 const useStyles = makeStyles(() => {
@@ -140,11 +140,11 @@ const useStyles = makeStyles(() => {
       "100%": { top: 0, transform: "rotate(360deg)" },
     },
     "@keyframes combat": {
-      "0%":   { transform: "translate(-50%,-50%)" },
+      "0%":   { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
       "25%":  { transform: "translate(-40%,-60%)" },
       "50%":  { transform: "translate(-50%,-60%)" },
       "75%":  { transform: "translate(-60%,-60%)" },
-      "100%": { transform: "translate(-50%,-50%)" },
+      "100%": { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes enter-pokeball": {
       "0%": { transform: "translate(-50%,-50%)" },
@@ -171,20 +171,14 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({chance, successStatus, pokemon, savePokemon, updateCaught, onClose}) => {
+const Pokeball = ({chance, successStatus, pokemon, savePokemon, save, action}) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles({chance, successStatus, color1, color2});
 
   useEffect(() => {
     const timeout = setTimeout(() => {
-
-      updateCaught(savePokemon);
-
-      if (successStatus === "retry") {
-        onClose();
-      }
-
+      action(savePokemon, save);
     }, getTimeoutDuration(chance, successStatus));
 
     // returned function will be called on component unmount

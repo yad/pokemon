@@ -284,40 +284,6 @@ const App = () => {
     setRoute({ "page": "character", "character": champion, message, action });
   };
 
-  const launchPokeball = (pokemon, rate, action) => {
-    const score = Math.floor(Math.random() * 100) + 1;
-    const segment = Math.floor(rate / maxCaughtTries);
-
-    let successStatus = "loose";
-    let chance = 3;
-    for (let i = 1; i <= maxCaughtTries; i++) {
-      if (score <= segment * i) {
-        successStatus = "win";
-        chance = i;
-        break;
-      }
-    }
-
-    if (successStatus === "loose") {
-      const { escapeRate } = getConfig();
-      const escape = Math.floor(Math.random() * 100) + 1;
-      successStatus = escape < escapeRate ? "escaped" : successStatus
-    }
-
-    let savePokemon = null;
-    if (successStatus === "win") {
-      savePokemon = pokemon;
-    } else if (successStatus === "escaped") {
-      // Set escaped, revoke uuid
-      savePokemon = {"escaped": pokemon.id};
-    } else {
-      savePokemon = {"retry": pokemon.id};
-    }
-
-    const save = saveRegionCaught(settings.region, pokemon.uuid, savePokemon);
-    setRoute({ "page": "pokeball", pokemon, savePokemon, save, successStatus, chance, action });
-  };
-
   const evolves = (action, { pokemon, evolvePokemon }) => {
     if (evolvePokemon) {
       setRoute({ "page": "evolve", pokemon, evolvePokemon, action });
@@ -397,6 +363,41 @@ const App = () => {
     }
   };
 
+  const launchPokeball = (pokemon, rate, retry = 0) => {
+    const score = Math.floor(Math.random() * 100) + 1;
+    const segment = Math.floor(rate / maxCaughtTries);
+
+    let successStatus = "loose";
+    let chance = 3;
+    for (let i = 1; i <= maxCaughtTries; i++) {
+      if (score <= segment * i) {
+        successStatus = "win";
+        chance = i;
+        break;
+      }
+    }
+
+    if (successStatus === "loose") {
+      const { escapeRate } = getConfig();
+      const escape = Math.floor(Math.random() * 100) + 1;
+      successStatus = escape < escapeRate ? "escaped" : successStatus
+    }
+
+    let savePokemon = null;
+    let action = (pokemonAction, save) => updateCaught(pokemonAction, save);
+    if (successStatus === "win") {
+      savePokemon = pokemon;
+    } else if (successStatus === "escaped") {
+      // Set escaped, revoke uuid
+      savePokemon = {"escaped": pokemon.id};
+    } else {
+      savePokemon = {"retry": pokemon.id};
+      action = () => launchPokeball(pokemon, rate, retry + 1);
+    }
+    const save = saveRegionCaught(settings.region, pokemon.uuid, savePokemon);
+    setRoute({ "page": "pokeball", pokemon, savePokemon, save, successStatus, chance, action, retry });
+  };
+
   const onScan = (scanId, region, scanUuids) => {
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
     changeRegion(region);
@@ -460,7 +461,7 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
-        return <Pokeball chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} updateCaught={pokemon => updateCaught(pokemon, route.save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
+        return <Pokeball key={route.retry} chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />;
       }
       case "evolve": {
         const save = saveRegionCaught(settings.region, route.evolvePokemon.uuid, route.evolvePokemon);
