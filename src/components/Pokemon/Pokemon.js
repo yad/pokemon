@@ -347,11 +347,19 @@ const Pokemon = ({ pokemon, action, config }) => {
     const renderProgress = (index) => {
       const { regionChainEvolution } = pokemon.evolveInfo;
       const forms = regionChainEvolution.filter(({ form }) => form === (index + 1));
+      const isLastForm = !regionChainEvolution.some(({ form }) => form === (pokemon.form + 1));
       if (forms.length) {
         const hasAllForms = forms.every(({ evolveInfo }) => evolveInfo.count > 0);
         const isCurrentProgress = forms[0].form === pokemon.form;
         const isMini = !isCurrentProgress;
         const isDisabled = !hasAllForms;
+
+        if (isCurrentProgress && isLastForm && pokemon.status === "caught") {
+          // If you caught multi evolution form pokemon, force enable
+          return (<React.Fragment key={index}>
+            {renderPokeball(forms[0], "cardHeaderAdventure", index, isMini, false)}
+          </React.Fragment>)
+        }
 
         return (<React.Fragment key={index}>
           {isCurrentProgress && (!isDisabled) && renderCircularProgress(forms[0], index)}
