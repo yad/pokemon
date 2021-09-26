@@ -211,7 +211,10 @@ const handleNotifications = () => {
       }
     });
 
-    const uncaughtPokemon = encounters.filter(({ status }) => status !== "caught");
+    const uncaughtPokemon = encounters.filter(({ status, evolveInfo }) =>
+      status !== "caught" ||
+      evolveInfo.regionChainEvolution.some(({status}) => status !== "caught")
+    );
 
     self.registration.getNotifications().then(notifications => {
       const currentTags = uncaughtPokemon.map(({region, uuid}) => `${region}/${uuid}`);
