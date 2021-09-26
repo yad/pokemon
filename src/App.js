@@ -328,27 +328,27 @@ const App = () => {
 
   const events = [
     {
-      "condition": ({ status, type1 }) => (status !== "caught") && hasAllPokemonType(pokedex, trainerStatsPokedex, type1),
+      "condition": ({ status, type1 }, {newTrainerStatsPokedex}) => (status !== "caught") && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type1),
       "action": onCaught
     },
     {
-      "condition": ({ status, type1, type2 }) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, trainerStatsPokedex, type2),
+      "condition": ({ status, type1, type2 }, {newTrainerStatsPokedex}) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type2),
       "action": onCaught
     },
     {
-      "condition": (pokemon) => shouldEvolve(trainerStatsPokedex, pokemon, regions, settings.region),
+      "condition": (pokemon, {newSettings, newTrainerStatsPokedex}) => shouldEvolve(newTrainerStatsPokedex, pokemon, regions, newSettings.region),
       "action": evolves
     },
     {
-      "condition": ({ status, region }) => {
-        const regionCompleted = isRegionCompleted(trainerStatsPokedex, region);
+      "condition": ({ status, region }, {newTrainerStatsPokedex}) => {
+        const regionCompleted = isRegionCompleted(newTrainerStatsPokedex, region);
         return (status !== "caught") && regionCompleted && regionCompleted.isEvent && regionCompleted;
       },
       "action": (action, { "caughtNumber": count, region }) => setRoute({ "page": "character", message: `Félicitation tu as capturé les ${count} Pokemon de ${region} !`, action })
     },
     {
-      "condition": ({ status, region }) => {
-        const nextRegionUnlocked = isNextRegionUnlocked(trainerStatsPokedex, region);
+      "condition": ({ status, region }, {newTrainerStatsPokedex}) => {
+        const nextRegionUnlocked = isNextRegionUnlocked(newTrainerStatsPokedex, region);
         return (status !== "caught") && nextRegionUnlocked && nextRegionUnlocked.isEvent && nextRegionUnlocked;
       },
       "action": (action, { "caughtNumber": count, region, nextRegion }) => {
@@ -370,7 +370,7 @@ const App = () => {
     home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
-        const conditionResult = event.condition(pokemon);
+        const conditionResult = event.condition(pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex});
         return {
           ...event,
           conditionResult,
