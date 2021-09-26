@@ -275,6 +275,30 @@ missingPokemon.forEach(pokemon => {
     }
 });
 
+Object.values(result).forEach((data) => {
+    const chains = Object.values(data).reduce((acc, pokemon) => {
+        if (!acc[pokemon.chain]) {
+            acc[pokemon.chain] = []
+        }
+        acc[pokemon.chain].push(pokemon);
+        return acc;
+    }, {});
+
+    Object.values(chains).forEach((chain) => {
+        if (!chain.map(({form}) => form).includes(1)) {
+            chain.forEach((evolution) => {
+                evolution.form -= 1;
+            })
+        }
+    });
+
+    Object.values(chains).forEach((chain) => {
+        if (!chain.map(({form}) => form).includes(1)) {
+            console.log("Missing evolution form info", chain);
+        }
+    });
+});
+
 const index = {
     "regions": Object.keys(result),
     "types": allTypes,
