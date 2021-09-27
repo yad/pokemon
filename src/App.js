@@ -156,10 +156,10 @@ const App = () => {
   const pokedex = settings.region ? getPokedex(settings.region) : [];
   const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
   const regions = getTrainerRegions(trainerStatsPokedex);
-  const getEncounters = (allCaught, stats, currentRegion) => generateEncounters(getPokedex(currentRegion), allCaught, stats, getTrainerRegions(stats), currentRegion);
+  const getEncounters = (allCaught, stats, variants, currentRegion) => generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, getTrainerRegions(stats), currentRegion);
 
-  const home = (allCaught, stats, region) => {
-    const newDisplayedPokemons = getEncounters(allCaught, stats, region);
+  const home = (allCaught, stats, variants, region) => {
+    const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region);
     if (newDisplayedPokemons.length === 0) {
       setRoute(routes.noMorePokemons);
     } else {
@@ -170,7 +170,7 @@ const App = () => {
 
   routes.delete = {
     "page": "character", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options": [
-      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
       {
         "label": "Oui !",
         "action": () => {
@@ -183,7 +183,7 @@ const App = () => {
 
   routes.backup = {
     "page": "character", "message": "Veux-tu expédier une copie de tes Pokémon par courrier ?", "options": [
-      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
       {
         "label": "Oui !",
         "action": () => {
@@ -198,7 +198,7 @@ const App = () => {
 
   routes.restore = {
     "page": "character", "message": "Veux-tu récupérer les Pokémon d'un courrier ?", "options": [
-      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
       {
         "label": "Oui !",
         "action": () => openFileSelector()
@@ -208,7 +208,7 @@ const App = () => {
 
   routes.assets = {
     "page": "character", "message": "Veux-tu vraiment supprimer le cache ? Ta sauvegarde ne sera pas supprimée.", "options": [
-      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+      { "label": "Non !", "action": () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
       {
         "label": "Oui !",
         "action": () => caches.keys().
@@ -219,7 +219,7 @@ const App = () => {
   };
 
   const menu = [
-    { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, trainerStatsPokedex, settings.region) },
+    { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
@@ -231,7 +231,7 @@ const App = () => {
         : setRoute({
           "page": "character",
           message: `Tu n'as pas encore capturé assez de Pokémon à ${settings.region} pour accéder au Pokéradar. Cette technologie te notifie lorsqu'un Pokémon inconnu apparait !`,
-          action: () => home(trainerAllCaught, trainerStatsPokedex, settings.region)
+          action: () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region)
         });
     }},
     { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
@@ -254,7 +254,7 @@ const App = () => {
         const uuid = getLastUuid();
         if (uuid !== lastUUID) {
           setLastUUID(uuid);
-          const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, settings.region);
+          const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region);
           if (newDisplayedPokemons.length === 0) {
             if (route.id !== routes.noMorePokemons.id) {
               setRoute(routes.noMorePokemons);
@@ -343,7 +343,7 @@ const App = () => {
 
   const updateCaught = (pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants}) => {
     updateRegionCaught(newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants);
-    home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region);
+    home(newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
         const conditionResult = event.condition(pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex});
@@ -361,14 +361,14 @@ const App = () => {
 
         const actionsChain = [];
         triggerEvents.reverse().forEach(({ action, conditionResult }, index) => {
-          const nextAction = () => action(actionsChain[index - 1] || (() => home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region)), conditionResult)
+          const nextAction = () => action(actionsChain[index - 1] || (() => home(newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region)), conditionResult)
           actionsChain.push(nextAction);
         });
         const firstAction = actionsChain[actionsChain.length - 1];
 
         setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
       } else {
-        setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region) });
+        setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region) });
       }
     }
   };
@@ -466,7 +466,7 @@ const App = () => {
       region
     });
 
-    home(loadTrainerCaught, loadTrainerPokedex, region);
+    home(loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region);
   };
 
   const withContainer = (component) => (
@@ -490,7 +490,7 @@ const App = () => {
       }
       case "evolve": {
         const save = saveRegionCaught(settings.region, route.evolvePokemon.uuid, route.evolvePokemon);
-        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, settings.region)} />;
+        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region)} />;
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
@@ -500,7 +500,7 @@ const App = () => {
       case "maps": {
         const action = (region) => {
           changeRegion(region);
-          home(trainerAllCaught, trainerStatsPokedex, region)
+          home(trainerAllCaught, trainerStatsPokedex, trainerVariants, region)
         };
         return withContainer(<Map regions={regions} action={action}></Map>)
       }
@@ -536,7 +536,7 @@ const App = () => {
     if (route.page === routes.encounters.page) {
       const action = (region) => {
         changeRegion(region);
-        home(trainerAllCaught, trainerStatsPokedex, region);
+        home(trainerAllCaught, trainerStatsPokedex, trainerVariants, region);
       };
       const indexOfRegion = regions.indexOf(settings.region);
       const prevRegion = regions[indexOfRegion - 1];

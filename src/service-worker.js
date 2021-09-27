@@ -195,6 +195,7 @@ const handleNotifications = () => {
     const save = allSaves[trainer] || {};
     const loadTrainerCaught = save.caught || {};
     const loadTrainerPokedex = save.pokedex || {};
+    const loadTrainerVariants = save.variants || [];
     const trainerRegions = getTrainerRegions(loadTrainerPokedex);
 
     const encounters = [];
@@ -205,6 +206,7 @@ const handleNotifications = () => {
           getPokedex(region),
           loadTrainerCaught,
           loadTrainerPokedex,
+          loadTrainerVariants,
           trainerRegions,
           region
         ));

@@ -117,7 +117,7 @@ module.exports = {
         "max-lines": "off",
         "max-lines-per-function": "off",
         "max-nested-callbacks": "error",
-        "max-params": ["error", 5],
+        "max-params": ["error", 6],
         "max-statements": "off",
         "max-statements-per-line": "error",
         "multiline-comment-style": [
