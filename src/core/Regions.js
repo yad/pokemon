@@ -4,6 +4,7 @@ import {getConfig, getTrainerPokedex} from ".";
 const getRegions = () => regions;
 
 const getNextRegion = (region) => regions[regions.indexOf(region) + 1];
+const getPreviousRegion = (region) => regions[regions.indexOf(region) - 1];
 
 const isRegionProgressExceeded = (trainerStatsPokedex, region, rate) => {
     const regionPokedex = require(`./pokedex/pokedex.${region}.json`);
@@ -37,6 +38,15 @@ const isRegionRadarUnlocked = (trainerStatsPokedex, region) => {
     const {radarUnlockerRate} = getConfig();
     return isRegionProgressExceeded(trainerStatsPokedex, region, radarUnlockerRate);
 };
+const isRegionUnlocked = (trainerStatsPokedex, region) => {
+    const {regionUnlockerRate} = getConfig();
+    const previousRegion = getPreviousRegion(region);
+    if (previousRegion) {
+        return isRegionProgressExceeded(trainerStatsPokedex, previousRegion, regionUnlockerRate);
+    }
+
+    return true;
+}
 const isNextRegionUnlocked = (trainerStatsPokedex, region) => {
     const {regionUnlockerRate} = getConfig();
     return isRegionProgressExceeded(trainerStatsPokedex, region, regionUnlockerRate);
@@ -59,4 +69,4 @@ const getTrainerRegions = (trainerStatsPokedex) => {
     return Array.from(trainerRegions);
 };
 
-export {getRegions, isRegionCompleted, isRegionRadarUnlocked, isNextRegionUnlocked, getTrainerRegions};
+export {getRegions, isRegionCompleted, isRegionRadarUnlocked, isRegionUnlocked, isNextRegionUnlocked, getTrainerRegions};

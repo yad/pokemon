@@ -1,7 +1,5 @@
-import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
+import { getConfig, getSumRatesPokemons, getChainEvolution, isRegionUnlocked } from ".";
 import seedrandom from 'seedrandom';
-
-const getRandom = (seed) => seedrandom(seed)();
 
 const cachePokemons = {};
 const getCacheForRegion = (region) => cachePokemons[region] || {};
@@ -94,7 +92,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
 
     let cachePokemon = getCacheForRegion(region)[uuid];
     if (!cachePokemon) {
-        const random = getRandom(seed);
+        const random = seedrandom(seed)();
         const rd = Math.floor(random * ratesPokemons.sum);
 
         let rate = null;
@@ -110,6 +108,53 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     }
 
     return cachePokemon;
+};
+
+const getVariantInfo = (trainerStatsPokedex, pokemon) => {
+    const variant = {
+        img: pokemon.img,
+        mod: null
+    }
+
+    if (pokemon.status !== "caught") {
+        return variant;
+    }
+
+    const {ultimateEvolutions, rareSkins, ultimatesRate, raresRates} = getConfig();
+
+    const trainerUltimateEvolutions = [];
+
+    Object.entries(ultimateEvolutions).forEach(([region, value]) => {
+        if (isRegionUnlocked(trainerStatsPokedex, region)) {
+            trainerUltimateEvolutions.push(...value);
+        }
+    })
+
+    const random = seedrandom(pokemon.uuid);
+
+    // Mega / gigamax
+    const ultimates = pokemon.variants.filter((img) => trainerUltimateEvolutions.some(mod => img.includes(mod)));
+    if (ultimates.length && Math.floor(random() * (100 / ultimatesRate)) === 0) {
+        variant.img = ultimates[Math.floor(random() * ultimates.length)];
+        variant.mod = "ultimates"
+        return variant;
+    }
+
+    // Pikachu
+    const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) && !trainerUltimateEvolutions.some(mod => img.includes(mod)));
+    if (rares.length && Math.floor(random() * (100 / raresRates)) === 0) {
+        variant.img = rares[Math.floor(random() * rares.length)];
+        return variant;
+    }
+
+    // N skins
+    const variants = pokemon.variants.filter((img) => !rareSkins.includes(pokemon.id) && !trainerUltimateEvolutions.some(mod => img.includes(mod)));
+    if (variants.length) {
+        variant.img = variants[Math.floor(random() * (variants.length + 1))] || pokemon.img;
+        return variant;
+    }
+
+    return variant;
 };
 
 const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, regions, currentRegion) => {
@@ -133,12 +178,16 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, regi
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
 
         if (!trainerRegionCaught[uuid] || trainerRegionCaught[uuid].retry) {
-            selectedPokemon.push({
+            const enhancedPokemon = {
                 uuid,
                 ...pokemon,
                 "status": getStatus(trainerStatsPokedex, pokemon.id),
                 "evolveInfo": shouldEvolve(trainerStatsPokedex, pokemon, regions, currentRegion)
-            })
+            }
+            selectedPokemon.push({
+                ...enhancedPokemon,
+                ...getVariantInfo(trainerStatsPokedex, enhancedPokemon)
+            });
         }
     }
 

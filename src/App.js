@@ -19,7 +19,7 @@ import { useFilePicker } from 'use-file-picker';
 
 import {
   getConfig, getProfiles,
-  getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, resetSave,
+  getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
   getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
@@ -66,6 +66,7 @@ const App = () => {
   const [trainer, setTrainer] = React.useState("");
   const [trainerAllCaught, setTrainerAllCaught] = React.useState({});
   const [trainerStatsPokedex, setTrainerStatsPokedex] = React.useState({});
+  const [trainerVariants, setTrainerVariants] = React.useState([]);
   const [settings, setSettings] = React.useState({
     "region": ""
   });
@@ -130,17 +131,26 @@ const App = () => {
       ...settings,
       "lastSave": Date.now()
     };
+
     const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(region, uuid, pokemon);
     saveTrainerSettings(trainer, newSettings);
     saveTrainerCaught(trainer, newTrainerAllCaught);
     saveTrainerPokedex(trainer, newTrainerStatsPokedex);
-    return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex };
+
+    let newTrainerVariants = trainerVariants;
+    if (pokemon.img.includes("-") && pokemon.variants.includes(pokemon.img)) {
+      newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]))
+      saveTrainerVariants(trainer, newTrainerVariants);
+    }
+
+    return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants };
   };
 
-  const updateRegionCaught = (newSettings, newTrainerAllCaught, newTrainerStatsPokedex) => {
+  const updateRegionCaught = (newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants) => {
     setSettings(newSettings);
     setTrainerAllCaught(newTrainerAllCaught);
     setTrainerStatsPokedex(newTrainerStatsPokedex);
+    setTrainerVariants(newTrainerVariants);
   };
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
@@ -331,8 +341,8 @@ const App = () => {
     // },
   ];
 
-  const updateCaught = (pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex}) => {
-    updateRegionCaught(newSettings, newTrainerAllCaught, newTrainerStatsPokedex);
+  const updateCaught = (pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants}) => {
+    updateRegionCaught(newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants);
     home(newTrainerAllCaught, newTrainerStatsPokedex, newSettings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
@@ -364,16 +374,20 @@ const App = () => {
   };
 
   const launchPokeball = (pokemon, rate, retry = 0) => {
-    const score = Math.floor(Math.random() * 100) + 1;
-    const segment = Math.floor(rate / maxCaughtTries);
-
     let successStatus = "loose";
     let chance = 3;
-    for (let i = 1; i <= maxCaughtTries; i++) {
-      if (score <= segment * i) {
-        successStatus = "win";
-        chance = i;
-        break;
+
+    if (pokemon.mod === "ultimates") {
+      successStatus = "win";
+    } else {
+      const score = Math.floor(Math.random() * 100) + 1;
+      const segment = Math.floor(rate / maxCaughtTries);
+      for (let i = 1; i <= maxCaughtTries; i++) {
+        if (score <= segment * i) {
+          successStatus = "win";
+          chance = i;
+          break;
+        }
       }
     }
 
@@ -389,9 +403,17 @@ const App = () => {
       savePokemon = pokemon;
     } else if (successStatus === "escaped") {
       // Set escaped, revoke uuid
-      savePokemon = {"escaped": pokemon.id};
+      savePokemon = {
+        "escaped": pokemon.id,
+        "img": pokemon.img,
+        "variants": pokemon.variants
+      };
     } else {
-      savePokemon = {"retry": pokemon.id};
+      savePokemon = {
+        "retry": pokemon.id,
+        "img": pokemon.img,
+        "variants": pokemon.variants
+      };
       action = () => launchPokeball(pokemon, rate, retry + 1);
     }
     const save = saveRegionCaught(settings.region, pokemon.uuid, savePokemon);
@@ -413,6 +435,7 @@ const App = () => {
     const save = getSave(newTrainer);
     const loadTrainerCaught = save.caught || {};
     const loadTrainerSettings = save.settings || {};
+    const loadTrainerVariants = save.variants || [];
 
     let loadTrainerPokedex = save.pokedex || {};
     if (Object.keys(loadTrainerPokedex).length === 0) {
@@ -434,6 +457,7 @@ const App = () => {
 
     setTrainerAllCaught(loadTrainerCaught);
     setTrainerStatsPokedex(loadTrainerPokedex);
+    setTrainerVariants(loadTrainerVariants);
     setSettings(loadTrainerSettings);
 
     const region = loadTrainerSettings.region || getTrainerRegions(loadTrainerPokedex)[0];
@@ -455,7 +479,8 @@ const App = () => {
     switch (route.page) {
       case "pokemonDetails": {
         const uuids = getAllTrainerUuidForId(trainerAllCaught, route.pokemon.id);
-        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} uuids={uuids} action={route.action}></PokemonDetails>);
+        const variants = route.pokemon.variants.filter((variant) => trainerVariants.includes(variant));
+        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} uuids={uuids} variants={variants} action={route.action}></PokemonDetails>);
       }
       case "character": {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)

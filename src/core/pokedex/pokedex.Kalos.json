@@ -14,6 +14,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "starter"
@@ -33,6 +34,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "starter"
@@ -52,6 +54,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "starter"
@@ -71,6 +74,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "starter"
@@ -90,6 +94,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "starter"
@@ -109,6 +114,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "starter"
@@ -128,6 +134,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "starter"
@@ -147,6 +154,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "starter"
@@ -166,6 +174,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/658-sacha.png"
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "starter"
@@ -185,6 +196,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 136,
         "rateType": "common"
@@ -204,6 +216,7 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 63,
         "rateType": "common"
@@ -223,6 +236,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -242,6 +256,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -261,6 +276,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 136,
         "rateType": "common"
@@ -280,6 +296,7 @@
         "captureRate": 8,
         "type1": "fire",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 56,
         "rateType": "common"
@@ -299,6 +316,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -306,7 +324,7 @@
     {
         "id": 16,
         "name": "Roucool",
-        "img": "img/pokemon/016.png",
+        "img": "img/pokemon/16.png",
         "generation": 1,
         "displayText": "Ce Pokémon docile préfère éviter\nle combat. Toutefois, il se montre\ntrès féroce quand on l’agresse.",
         "isLegendary": false,
@@ -318,6 +336,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -325,7 +344,7 @@
     {
         "id": 17,
         "name": "Roucoups",
-        "img": "img/pokemon/017.png",
+        "img": "img/pokemon/17.png",
         "generation": 1,
         "displayText": "Il survole son vaste territoire en\nquête d’une proie avant de fondre\nsur elle toutes griffes en avant.",
         "isLegendary": false,
@@ -337,6 +356,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -344,7 +364,7 @@
     {
         "id": 18,
         "name": "Roucarnage",
-        "img": "img/pokemon/018_f2.png",
+        "img": "img/pokemon/18.png",
         "generation": 1,
         "displayText": "En battant des ailes de toutes ses\nforces, Roucarnage génère une\nrafale à en déraciner les arbres.",
         "isLegendary": false,
@@ -356,6 +376,9 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/18-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -375,6 +398,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 136,
         "rateType": "common"
@@ -394,6 +418,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 56,
         "rateType": "common"
@@ -413,6 +438,28 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/666-archipelago.png",
+            "img/pokemon/666-continental.png",
+            "img/pokemon/666-elegant.png",
+            "img/pokemon/666-fancy.png",
+            "img/pokemon/666-garden.png",
+            "img/pokemon/666-high-plains.png",
+            "img/pokemon/666-icy-snow.png",
+            "img/pokemon/666-jungle.png",
+            "img/pokemon/666-marine.png",
+            "img/pokemon/666-meadow.png",
+            "img/pokemon/666-modern.png",
+            "img/pokemon/666-monsoon.png",
+            "img/pokemon/666-ocean.png",
+            "img/pokemon/666-poke-ball.png",
+            "img/pokemon/666-polar.png",
+            "img/pokemon/666-river.png",
+            "img/pokemon/666-sandstorm.png",
+            "img/pokemon/666-savanna.png",
+            "img/pokemon/666-sun.png",
+            "img/pokemon/666-tundra.png"
+        ],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -420,7 +467,7 @@
     {
         "id": 10,
         "name": "Chenipan",
-        "img": "img/pokemon/010.png",
+        "img": "img/pokemon/10.png",
         "generation": 1,
         "displayText": "Ses antennes rouges libèrent une\npuanteur qui repousse l’ennemi.\nIl grandit par mues régulières.",
         "isLegendary": false,
@@ -432,6 +479,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -439,7 +487,7 @@
     {
         "id": 11,
         "name": "Chrysacier",
-        "img": "img/pokemon/011.png",
+        "img": "img/pokemon/11.png",
         "generation": 1,
         "displayText": "Son corps frêle est protégé par sa\ncarapace d’acier. Il encaisse les\ncoups durs en attendant d’évoluer.",
         "isLegendary": false,
@@ -451,6 +499,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -458,7 +507,7 @@
     {
         "id": 12,
         "name": "Papilusion",
-        "img": "img/pokemon/012.png",
+        "img": "img/pokemon/12.png",
         "generation": 1,
         "displayText": "Il raffole du nectar des fleurs. Il\nest capable de repérer la plus\npetite quantité de pollen.",
         "isLegendary": false,
@@ -470,6 +519,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/12-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -477,7 +529,7 @@
     {
         "id": 13,
         "name": "Aspicot",
-        "img": "img/pokemon/013.png",
+        "img": "img/pokemon/13.png",
         "generation": 1,
         "displayText": "Il mange chaque jour son poids en\nfeuilles. Il utilise l’aiguillon sur sa\ntête pour repousser l’ennemi.",
         "isLegendary": false,
@@ -489,6 +541,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -496,7 +549,7 @@
     {
         "id": 14,
         "name": "Coconfort",
-        "img": "img/pokemon/014.png",
+        "img": "img/pokemon/14.png",
         "generation": 1,
         "displayText": "Il se cache sous les feuilles et les\nbranches pour fuir les prédateurs\nen attendant d’évoluer.",
         "isLegendary": false,
@@ -508,6 +561,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -515,7 +569,7 @@
     {
         "id": 15,
         "name": "Dardargnan",
-        "img": "img/pokemon/015_f2.png",
+        "img": "img/pokemon/15.png",
         "generation": 1,
         "displayText": "Il virevolte rapidement autour de\nl’ennemi et frappe de son dard\nempoisonné avant de décamper.",
         "isLegendary": false,
@@ -527,6 +581,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/15-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -546,6 +603,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -565,6 +623,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -584,6 +643,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -603,6 +663,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -622,6 +683,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -641,6 +703,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -660,6 +723,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -667,7 +731,7 @@
     {
         "id": 25,
         "name": "Pikachu",
-        "img": "img/pokemon/025.png",
+        "img": "img/pokemon/25.png",
         "generation": 1,
         "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
@@ -679,6 +743,14 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/25-gmax.png",
+            "img/pokemon/25-belle.png",
+            "img/pokemon/25-libre.png",
+            "img/pokemon/25-phd.png",
+            "img/pokemon/25-pop-star.png",
+            "img/pokemon/25-rock-star.png"
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -686,7 +758,7 @@
     {
         "id": 26,
         "name": "Raichu",
-        "img": "img/pokemon/026.png",
+        "img": "img/pokemon/26.png",
         "generation": 1,
         "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
@@ -698,6 +770,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -717,6 +790,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -736,6 +810,7 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -755,6 +830,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -774,6 +850,7 @@
         "captureRate": 10,
         "type1": "normal",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -793,6 +870,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -812,6 +890,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -831,6 +910,10 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [
+            "img/pokemon/412-sandy.png",
+            "img/pokemon/412-trash.png"
+        ],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -850,6 +933,10 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "grass",
+        "variants": [
+            "img/pokemon/413-sandy.png",
+            "img/pokemon/413-trash.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -869,6 +956,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -888,6 +976,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -907,6 +996,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -926,6 +1016,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -933,7 +1024,7 @@
     {
         "id": 130,
         "name": "Léviator",
-        "img": "img/pokemon/130_f2.png",
+        "img": "img/pokemon/130.png",
         "generation": 1,
         "displayText": "Quand il se laisse emporter par la\nrage, il ne se calme qu’après avoir\ndétruit tout ce qui l’entoure.",
         "isLegendary": false,
@@ -945,6 +1036,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/130-mega.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -964,6 +1058,7 @@
         "captureRate": 14,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -983,6 +1078,7 @@
         "captureRate": 11,
         "type1": "water",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 26,
         "rateType": "common"
@@ -1002,6 +1098,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -1021,6 +1118,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1040,6 +1138,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -1047,7 +1146,7 @@
     {
         "id": 319,
         "name": "Sharpedo",
-        "img": "img/pokemon/319_f2.png",
+        "img": "img/pokemon/319.png",
         "generation": 3,
         "displayText": "Ses crocs lacèrent des feuilles\nd’acier. Il nage à 120 km/h. On\nl’appelle “tyran des mers”.",
         "isLegendary": false,
@@ -1059,6 +1158,9 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/319-mega.png"
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1078,6 +1180,7 @@
         "captureRate": 15,
         "type1": "fire",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 120,
         "rateType": "common"
@@ -1097,6 +1200,9 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/668-female.png"
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -1104,7 +1210,7 @@
     {
         "id": 54,
         "name": "Psykokwak",
-        "img": "img/pokemon/054.png",
+        "img": "img/pokemon/54.png",
         "generation": 1,
         "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
@@ -1116,6 +1222,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -1123,7 +1230,7 @@
     {
         "id": 55,
         "name": "Akwakwak",
-        "img": "img/pokemon/055.png",
+        "img": "img/pokemon/55.png",
         "generation": 1,
         "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
@@ -1135,6 +1242,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -1142,7 +1250,7 @@
     {
         "id": 83,
         "name": "Canarticho",
-        "img": "img/pokemon/083.png",
+        "img": "img/pokemon/83.png",
         "generation": 1,
         "displayText": "Il ne peut pas vivre sans son\nlégume, c’est pourquoi il le\nprotégera au péril de sa vie.",
         "isLegendary": false,
@@ -1154,6 +1262,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -1173,6 +1282,7 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -1180,7 +1290,7 @@
     {
         "id": 448,
         "name": "Lucario",
-        "img": "img/pokemon/448_f2.png",
+        "img": "img/pokemon/448.png",
         "generation": 4,
         "displayText": "Un spécimen bien entraîné peut\nsentir et identifier les émotions de\nquelqu’un à plus d’un kilomètre.",
         "isLegendary": false,
@@ -1192,6 +1302,9 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/448-mega.png"
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -1211,6 +1324,7 @@
         "captureRate": 16,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 43,
         "rateType": "common"
@@ -1230,6 +1344,7 @@
         "captureRate": 8,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -1237,7 +1352,7 @@
     {
         "id": 282,
         "name": "Gardevoir",
-        "img": "img/pokemon/282_f2.png",
+        "img": "img/pokemon/282.png",
         "generation": 3,
         "displayText": "Prêt à tout pour protéger son\nDresseur, il peut créer un mini trou\nnoir par sa seule force mentale.",
         "isLegendary": false,
@@ -1249,6 +1364,9 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/282-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -1256,7 +1374,7 @@
     {
         "id": 475,
         "name": "Gallame",
-        "img": "img/pokemon/475_f2.png",
+        "img": "img/pokemon/475.png",
         "generation": 4,
         "displayText": "Toujours prêt à protéger son prochain,\nil se bat férocement avec ses coudes\nen forme d’épées.",
         "isLegendary": false,
@@ -1268,6 +1386,9 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/475-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -1287,6 +1408,7 @@
         "captureRate": 15,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 120,
         "rateType": "common"
@@ -1306,6 +1428,7 @@
         "captureRate": 8,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 56,
         "rateType": "common"
@@ -1325,6 +1448,7 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -1344,6 +1468,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -1363,6 +1488,7 @@
         "captureRate": 10,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -1382,6 +1508,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -1401,6 +1528,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -1420,6 +1548,7 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -1439,6 +1568,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -1458,6 +1588,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -1477,6 +1608,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -1496,6 +1628,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1503,7 +1636,7 @@
     {
         "id": 1,
         "name": "Bulbizarre",
-        "img": "img/pokemon/001.png",
+        "img": "img/pokemon/1.png",
         "generation": 1,
         "displayText": "Au matin de sa vie, la graine sur\nson dos lui fournit les éléments\ndont il a besoin pour grandir.",
         "isLegendary": false,
@@ -1515,6 +1648,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1522,7 +1656,7 @@
     {
         "id": 2,
         "name": "Herbizarre",
-        "img": "img/pokemon/002.png",
+        "img": "img/pokemon/2.png",
         "generation": 1,
         "displayText": "Lorsque le bourgeon sur son dos\néclot, il répand un doux parfum\npour célébrer sa floraison.",
         "isLegendary": false,
@@ -1534,6 +1668,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1541,7 +1676,7 @@
     {
         "id": 3,
         "name": "Florizarre",
-        "img": "img/pokemon/003_f2.png",
+        "img": "img/pokemon/3.png",
         "generation": 1,
         "displayText": "Le parfum de sa fleur se fait plus\npénétrant les lendemains de pluie.\nCela appâte les autres Pokémon.",
         "isLegendary": false,
@@ -1553,6 +1688,10 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/3-mega.png",
+            "img/pokemon/3-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1560,7 +1699,7 @@
     {
         "id": 4,
         "name": "Salamèche",
-        "img": "img/pokemon/004.png",
+        "img": "img/pokemon/4.png",
         "generation": 1,
         "displayText": "La flamme de sa queue symbolise sa\nvitalité. Elle est intense quand il\nest en bonne santé.",
         "isLegendary": false,
@@ -1572,6 +1711,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1579,7 +1719,7 @@
     {
         "id": 5,
         "name": "Reptincel",
-        "img": "img/pokemon/005.png",
+        "img": "img/pokemon/5.png",
         "generation": 1,
         "displayText": "La nuit, la queue ardente du Reptincel\nbrille comme une étoile dans son\nrepaire montagneux.",
         "isLegendary": false,
@@ -1591,6 +1731,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1598,7 +1739,7 @@
     {
         "id": 6,
         "name": "Dracaufeu",
-        "img": "img/pokemon/006_f2.png",
+        "img": "img/pokemon/6.png",
         "generation": 1,
         "displayText": "On raconte que la flamme du\nDracaufeu s’intensifie après\nun combat difficile.",
         "isLegendary": false,
@@ -1610,6 +1751,11 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/6-mega-x.png",
+            "img/pokemon/6-mega-y.png",
+            "img/pokemon/6-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1617,7 +1763,7 @@
     {
         "id": 7,
         "name": "Carapuce",
-        "img": "img/pokemon/007.png",
+        "img": "img/pokemon/7.png",
         "generation": 1,
         "displayText": "Il se réfugie dans sa carapace\net réplique en éclaboussant\nl’ennemi à la première occasion.",
         "isLegendary": false,
@@ -1629,6 +1775,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1636,7 +1783,7 @@
     {
         "id": 8,
         "name": "Carabaffe",
-        "img": "img/pokemon/008.png",
+        "img": "img/pokemon/8.png",
         "generation": 1,
         "displayText": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
         "isLegendary": false,
@@ -1648,6 +1795,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1655,7 +1803,7 @@
     {
         "id": 9,
         "name": "Tortank",
-        "img": "img/pokemon/009_f2.png",
+        "img": "img/pokemon/9.png",
         "generation": 1,
         "displayText": "Les trombes d’eau projetées par\nles canons de sa carapace peuvent\npercer le métal le plus résistant.",
         "isLegendary": false,
@@ -1667,6 +1815,10 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/9-mega.png",
+            "img/pokemon/9-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "starter"
@@ -1686,6 +1838,7 @@
         "captureRate": 14,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 112,
         "rateType": "common"
@@ -1705,6 +1858,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -1724,6 +1878,7 @@
         "captureRate": 15,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 120,
         "rateType": "common"
@@ -1743,6 +1898,7 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -1762,6 +1918,11 @@
         "captureRate": 11,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/676-diamond.png",
+            "img/pokemon/676-heart.png",
+            "img/pokemon/676-star.png"
+        ],
         "region": "Kalos",
         "rate": 88,
         "rateType": "common"
@@ -1769,7 +1930,7 @@
     {
         "id": 84,
         "name": "Doduo",
-        "img": "img/pokemon/084.png",
+        "img": "img/pokemon/84.png",
         "generation": 1,
         "displayText": "Ses deux cerveaux semblent\ncommuniquer leurs émotions\ngrâce à un lien télépathique.",
         "isLegendary": false,
@@ -1781,6 +1942,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -1788,7 +1950,7 @@
     {
         "id": 85,
         "name": "Dodrio",
-        "img": "img/pokemon/085.png",
+        "img": "img/pokemon/85.png",
         "generation": 1,
         "displayText": "Quand Doduo connaît cette étrange\névolution, l’une de ses têtes se\ndédouble. Il atteint les 60 km/h.",
         "isLegendary": false,
@@ -1800,6 +1962,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -1819,6 +1982,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -1838,6 +2002,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -1857,6 +2022,7 @@
         "captureRate": 15,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -1876,6 +2042,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -1895,6 +2062,7 @@
         "captureRate": 12,
         "type1": "dark",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -1914,6 +2082,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -1921,7 +2090,7 @@
     {
         "id": 63,
         "name": "Abra",
-        "img": "img/pokemon/063.png",
+        "img": "img/pokemon/63.png",
         "generation": 1,
         "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
@@ -1933,6 +2102,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -1940,7 +2110,7 @@
     {
         "id": 64,
         "name": "Kadabra",
-        "img": "img/pokemon/064.png",
+        "img": "img/pokemon/64.png",
         "generation": 1,
         "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
@@ -1952,6 +2122,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 17,
         "rateType": "common"
@@ -1959,7 +2130,7 @@
     {
         "id": 65,
         "name": "Alakazam",
-        "img": "img/pokemon/065_f2.png",
+        "img": "img/pokemon/65.png",
         "generation": 1,
         "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
@@ -1971,6 +2142,9 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/65-mega.png"
+        ],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -1978,7 +2152,7 @@
     {
         "id": 43,
         "name": "Mystherbe",
-        "img": "img/pokemon/043.png",
+        "img": "img/pokemon/43.png",
         "generation": 1,
         "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
@@ -1990,6 +2164,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -1997,7 +2172,7 @@
     {
         "id": 44,
         "name": "Ortide",
-        "img": "img/pokemon/044.png",
+        "img": "img/pokemon/44.png",
         "generation": 1,
         "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
@@ -2009,6 +2184,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2016,7 +2192,7 @@
     {
         "id": 45,
         "name": "Rafflesia",
-        "img": "img/pokemon/045.png",
+        "img": "img/pokemon/45.png",
         "generation": 1,
         "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
@@ -2028,6 +2204,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2047,6 +2224,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2066,6 +2244,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2085,6 +2264,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2104,6 +2284,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2123,6 +2304,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2142,6 +2324,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2161,6 +2344,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 104,
         "rateType": "common"
@@ -2180,6 +2364,9 @@
         "captureRate": 5,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/678-female.png"
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -2199,6 +2386,7 @@
         "captureRate": 14,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -2218,6 +2406,7 @@
         "captureRate": 12,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 96,
         "rateType": "common"
@@ -2237,6 +2426,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 42,
         "rateType": "common"
@@ -2256,6 +2446,10 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/681-blade.png",
+            "img/pokemon/681-shield.png"
+        ],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -2275,6 +2469,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2294,6 +2489,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2313,6 +2509,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2320,7 +2517,7 @@
     {
         "id": 531,
         "name": "Nanméouïe",
-        "img": "img/pokemon/531_f2.png",
+        "img": "img/pokemon/531.png",
         "generation": 5,
         "displayText": "Il ausculte les gens avec ses antennes\nauriculaires pour juger de leurs\némotions ou de leur santé.",
         "isLegendary": false,
@@ -2332,6 +2529,9 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/531-mega.png"
+        ],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2351,6 +2551,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -2370,6 +2571,7 @@
         "captureRate": 10,
         "type1": "poison",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -2389,6 +2591,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -2408,6 +2611,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -2427,6 +2631,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2446,6 +2651,7 @@
         "captureRate": 14,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 112,
         "rateType": "common"
@@ -2465,6 +2671,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 70,
         "rateType": "common"
@@ -2484,6 +2691,7 @@
         "captureRate": 14,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 112,
         "rateType": "common"
@@ -2503,6 +2711,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 70,
         "rateType": "common"
@@ -2522,6 +2731,7 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -2541,6 +2751,7 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -2560,6 +2771,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2579,6 +2791,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2598,6 +2811,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2617,6 +2831,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -2636,6 +2851,9 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/143-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -2655,6 +2873,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -2674,6 +2893,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2693,6 +2913,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2712,6 +2933,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -2719,7 +2941,7 @@
     {
         "id": 308,
         "name": "Charmina",
-        "img": "img/pokemon/308_f2.png",
+        "img": "img/pokemon/308.png",
         "generation": 3,
         "displayText": "Le jeûne lui permet de concentrer\nson esprit au point de déceler\nl’aura de ses adversaires.",
         "isLegendary": false,
@@ -2731,6 +2953,9 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/308-mega.png"
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2738,7 +2963,7 @@
     {
         "id": 41,
         "name": "Nosferapti",
-        "img": "img/pokemon/041.png",
+        "img": "img/pokemon/41.png",
         "generation": 1,
         "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
@@ -2750,6 +2975,7 @@
         "captureRate": 17,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2757,7 +2983,7 @@
     {
         "id": 42,
         "name": "Nosferalto",
-        "img": "img/pokemon/042.png",
+        "img": "img/pokemon/42.png",
         "generation": 1,
         "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
@@ -2769,6 +2995,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2788,6 +3015,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -2807,6 +3035,7 @@
         "captureRate": 5,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2826,6 +3055,7 @@
         "captureRate": 4,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -2845,6 +3075,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2864,6 +3095,7 @@
         "captureRate": 9,
         "type1": "ghost",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 24,
         "rateType": "common"
@@ -2883,8 +3115,51 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
+        "rateType": "common"
+    },
+    {
+        "id": 427,
+        "name": "Laporeille",
+        "img": "img/pokemon/427.png",
+        "generation": 4,
+        "displayText": "Ses oreilles repliées se déroulent\navec une force capable de briser\nun gros rocher.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "220",
+        "captureRate": 13,
+        "type1": "normal",
+        "type2": "normal",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 104,
+        "rateType": "common"
+    },
+    {
+        "id": 428,
+        "name": "Lockpin",
+        "img": "img/pokemon/428.png",
+        "generation": 4,
+        "displayText": "Il est capable de décocher de\npuissants coups de pied si on\ntouche à ses délicates oreilles.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "220",
+        "captureRate": 4,
+        "type1": "normal",
+        "type2": "fighting",
+        "variants": [
+            "img/pokemon/428-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -2902,6 +3177,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -2921,6 +3197,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2940,6 +3217,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -2959,6 +3237,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -2978,6 +3257,7 @@
         "captureRate": 17,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -2997,6 +3277,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3004,7 +3285,7 @@
     {
         "id": 359,
         "name": "Absol",
-        "img": "img/pokemon/359_f2.png",
+        "img": "img/pokemon/359.png",
         "generation": 3,
         "displayText": "La capacité de sa corne à sentir\nles catastrophes ayant trop attiré\nl’attention sur lui, il vit reclus.",
         "isLegendary": false,
@@ -3016,6 +3297,9 @@
         "captureRate": 2,
         "type1": "dark",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/359-mega.png"
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -3035,6 +3319,7 @@
         "captureRate": 13,
         "type1": "dark",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 104,
         "rateType": "common"
@@ -3054,6 +3339,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 42,
         "rateType": "common"
@@ -3073,6 +3359,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3092,6 +3379,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3111,6 +3399,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3130,6 +3419,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3137,7 +3427,7 @@
     {
         "id": 373,
         "name": "Drattak",
-        "img": "img/pokemon/373_f2.png",
+        "img": "img/pokemon/373.png",
         "generation": 3,
         "displayText": "À force de rêver de pouvoir voler,\nsa structure cellulaire a évolué\net il s’est vu pousser des ailes.",
         "isLegendary": false,
@@ -3149,6 +3439,71 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/373-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 3,
+        "rateType": "common"
+    },
+    {
+        "id": 374,
+        "name": "Terhal",
+        "img": "img/pokemon/374.png",
+        "generation": 3,
+        "displayText": "Il dialogue avec les siens par \nimpulsions magnétiques. En bande,\nils se déplacent à l’unisson.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "192",
+        "captureRate": 1,
+        "type1": "steel",
+        "type2": "psychic",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 8,
+        "rateType": "common"
+    },
+    {
+        "id": 375,
+        "name": "Métang",
+        "img": "img/pokemon/375.png",
+        "generation": 3,
+        "displayText": "Il est formé de deux Terhal\nsoudés. Son corps de fer résiste à\nun choc avec un avion à réaction.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "192",
+        "captureRate": 1,
+        "type1": "steel",
+        "type2": "psychic",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 7,
+        "rateType": "common"
+    },
+    {
+        "id": 376,
+        "name": "Métalosse",
+        "img": "img/pokemon/376.png",
+        "generation": 3,
+        "displayText": "Il est né de la fusion de plusieurs\nMétang. Ses quatre cerveaux en\nfont l’égal d’un superordinateur.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 3,
+        "chain": "192",
+        "captureRate": 1,
+        "type1": "steel",
+        "type2": "psychic",
+        "variants": [
+            "img/pokemon/376-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3168,6 +3523,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3187,6 +3543,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3206,6 +3563,7 @@
         "captureRate": 14,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -3225,6 +3583,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3244,6 +3603,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 64,
         "rateType": "common"
@@ -3263,6 +3623,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -3282,6 +3643,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3301,6 +3663,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -3308,7 +3671,7 @@
     {
         "id": 72,
         "name": "Tentacool",
-        "img": "img/pokemon/072.png",
+        "img": "img/pokemon/72.png",
         "generation": 1,
         "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
@@ -3320,6 +3683,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3327,7 +3691,7 @@
     {
         "id": 73,
         "name": "Tentacruel",
-        "img": "img/pokemon/073.png",
+        "img": "img/pokemon/73.png",
         "generation": 1,
         "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
@@ -3339,6 +3703,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3358,6 +3723,7 @@
         "captureRate": 9,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 24,
         "rateType": "common"
@@ -3377,8 +3743,51 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
+        "rateType": "common"
+    },
+    {
+        "id": 322,
+        "name": "Chamallot",
+        "img": "img/pokemon/322.png",
+        "generation": 3,
+        "displayText": "Son dos bossu renferme une lave\nbouillonnante. Elle refroidit par \ntemps de pluie, ce qui le ralentit.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "162",
+        "captureRate": 17,
+        "type1": "fire",
+        "type2": "ground",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 136,
+        "rateType": "common"
+    },
+    {
+        "id": 323,
+        "name": "Camérupt",
+        "img": "img/pokemon/323.png",
+        "generation": 3,
+        "displayText": "Il porte des volcans sur son dos.\nQuand le magma remonte, il\nfrissonne et entre en éruption.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "162",
+        "captureRate": 10,
+        "type1": "fire",
+        "type2": "ground",
+        "variants": [
+            "img/pokemon/323-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 70,
         "rateType": "common"
     },
     {
@@ -3396,6 +3805,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -3415,6 +3825,7 @@
         "captureRate": 15,
         "type1": "poison",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 120,
         "rateType": "common"
@@ -3434,6 +3845,7 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -3453,6 +3865,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 120,
         "rateType": "common"
@@ -3472,6 +3885,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -3491,6 +3905,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -3510,6 +3925,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3517,7 +3933,7 @@
     {
         "id": 90,
         "name": "Kokiyas",
-        "img": "img/pokemon/090.png",
+        "img": "img/pokemon/90.png",
         "generation": 1,
         "displayText": "Il nage à reculons en ouvrant et en\nrefermant ses deux coquilles. Il\nlaisse traîner sa large langue.",
         "isLegendary": false,
@@ -3529,6 +3945,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3536,7 +3953,7 @@
     {
         "id": 91,
         "name": "Crustabri",
-        "img": "img/pokemon/091.png",
+        "img": "img/pokemon/91.png",
         "generation": 1,
         "displayText": "Il se défend en fermant sa coquille\net projette des piquants qui\nrepoussent ses agresseurs.",
         "isLegendary": false,
@@ -3548,6 +3965,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3567,6 +3985,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3586,6 +4005,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -3605,6 +4025,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -3624,6 +4045,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3643,6 +4065,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -3662,6 +4085,7 @@
         "captureRate": 12,
         "type1": "ground",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -3681,6 +4105,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -3700,6 +4125,7 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3719,6 +4145,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 104,
         "rateType": "common"
@@ -3738,6 +4165,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3757,6 +4185,7 @@
         "captureRate": 10,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -3776,6 +4205,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3795,6 +4225,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -3814,6 +4245,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3833,6 +4265,7 @@
         "captureRate": 2,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 2,
         "rateType": "common"
@@ -3840,7 +4273,7 @@
     {
         "id": 95,
         "name": "Onix",
-        "img": "img/pokemon/095.png",
+        "img": "img/pokemon/95.png",
         "generation": 1,
         "displayText": "Il se nourrit des pierres qu’il\nrencontre en creusant le sol.\nIl peut creuser à 80 km/h!",
         "isLegendary": false,
@@ -3852,6 +4285,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3859,7 +4293,7 @@
     {
         "id": 208,
         "name": "Steelix",
-        "img": "img/pokemon/208_f2.png",
+        "img": "img/pokemon/208.png",
         "generation": 2,
         "displayText": "On pense que son corps s’est\ntransformé à cause du fer contenu\ndans la terre dont il se nourrit.",
         "isLegendary": false,
@@ -3871,6 +4305,9 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/208-mega.png"
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -3890,6 +4327,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -3909,6 +4347,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3916,7 +4355,7 @@
     {
         "id": 66,
         "name": "Machoc",
-        "img": "img/pokemon/066.png",
+        "img": "img/pokemon/66.png",
         "generation": 1,
         "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
@@ -3928,6 +4367,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -3935,7 +4375,7 @@
     {
         "id": 67,
         "name": "Machopeur",
-        "img": "img/pokemon/067.png",
+        "img": "img/pokemon/67.png",
         "generation": 1,
         "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
@@ -3947,6 +4387,7 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -3954,7 +4395,7 @@
     {
         "id": 68,
         "name": "Mackogneur",
-        "img": "img/pokemon/068.png",
+        "img": "img/pokemon/68.png",
         "generation": 1,
         "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
@@ -3966,6 +4407,9 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/68-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3985,6 +4429,7 @@
         "captureRate": 13,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -4004,6 +4449,7 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -4011,7 +4457,7 @@
     {
         "id": 115,
         "name": "Kangourex",
-        "img": "img/pokemon/115_f2.png",
+        "img": "img/pokemon/115.png",
         "generation": 1,
         "displayText": "Il élève ses petits dans sa poche\nventrale. Il attend d’être en lieu\nsûr pour les laisser jouer dehors.",
         "isLegendary": false,
@@ -4023,6 +4469,9 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/115-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4030,7 +4479,7 @@
     {
         "id": 303,
         "name": "Mysdibule",
-        "img": "img/pokemon/303_f2.png",
+        "img": "img/pokemon/303.png",
         "generation": 3,
         "displayText": "Ses cornes forment une grande\nmâchoire attachée à sa tête. Elle\npeut broyer des barres de fer.",
         "isLegendary": false,
@@ -4042,6 +4491,9 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/303-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4061,6 +4513,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 24,
         "rateType": "common"
@@ -4080,6 +4533,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -4099,6 +4553,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 24,
         "rateType": "common"
@@ -4118,6 +4573,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -4125,7 +4581,7 @@
     {
         "id": 142,
         "name": "Ptéra",
-        "img": "img/pokemon/142_f2.png",
+        "img": "img/pokemon/142.png",
         "generation": 1,
         "displayText": "Un Pokémon qui arpentait le ciel\nau temps des dinosaures. Ses\ncrocs sont pareils à des scies.",
         "isLegendary": false,
@@ -4137,6 +4593,9 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/142-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4156,6 +4615,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -4175,6 +4635,7 @@
         "captureRate": 6,
         "type1": "grass",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -4194,6 +4655,7 @@
         "captureRate": 13,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -4213,6 +4675,7 @@
         "captureRate": 5,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -4232,6 +4695,7 @@
         "captureRate": 8,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -4239,7 +4703,7 @@
     {
         "id": 310,
         "name": "Élecsprint",
-        "img": "img/pokemon/310_f2.png",
+        "img": "img/pokemon/310.png",
         "generation": 3,
         "displayText": "Il libère l’électricité par sa crinière.\nIl crée un nuage d’orage pour appeler\nla foudre.",
         "isLegendary": false,
@@ -4251,6 +4715,9 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/310-mega.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4270,6 +4737,7 @@
         "captureRate": 8,
         "type1": "dark",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -4277,7 +4745,7 @@
     {
         "id": 229,
         "name": "Démolosse",
-        "img": "img/pokemon/229_f2.png",
+        "img": "img/pokemon/229.png",
         "generation": 2,
         "displayText": "En colère, il crache des flammes\ncontenant une toxine qui peut\ncauser des dégâts irréversibles.",
         "isLegendary": false,
@@ -4289,6 +4757,9 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "fire",
+        "variants": [
+            "img/pokemon/229-mega.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4308,6 +4779,9 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/133-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4327,6 +4801,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4346,6 +4821,7 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4365,6 +4841,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4384,6 +4861,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4403,6 +4881,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4422,6 +4901,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4441,6 +4921,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4460,6 +4941,7 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -4479,6 +4961,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -4498,6 +4981,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -4517,6 +5001,7 @@
         "captureRate": 2,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -4536,6 +5021,7 @@
         "captureRate": 7,
         "type1": "fighting",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 56,
         "rateType": "common"
@@ -4555,6 +5041,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4574,6 +5061,7 @@
         "captureRate": 13,
         "type1": "ground",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -4593,6 +5081,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -4612,6 +5101,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -4631,6 +5121,7 @@
         "captureRate": 4,
         "type1": "rock",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4650,6 +5141,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -4669,6 +5161,7 @@
         "captureRate": 14,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 33,
         "rateType": "common"
@@ -4688,6 +5181,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4707,6 +5201,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4726,6 +5221,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -4745,6 +5241,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -4764,6 +5261,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -4783,6 +5281,7 @@
         "captureRate": 15,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -4802,6 +5301,7 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4809,7 +5309,7 @@
     {
         "id": 29,
         "name": "Nidoran♀",
-        "img": "img/pokemon/029.png",
+        "img": "img/pokemon/29.png",
         "generation": 1,
         "displayText": "Bien qu’il rechigne à se battre, une\ngoutte du poison sécrété par ses\npiquants peut s’avérer fatale.",
         "isLegendary": false,
@@ -4821,6 +5321,7 @@
         "captureRate": 16,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 43,
         "rateType": "common"
@@ -4828,7 +5329,7 @@
     {
         "id": 30,
         "name": "Nidorina",
-        "img": "img/pokemon/030.png",
+        "img": "img/pokemon/30.png",
         "generation": 1,
         "displayText": "Ce Pokémon dresse ses piquants\nen cas de danger. Ils poussent\nmoins vite que ceux de Nidorino.",
         "isLegendary": false,
@@ -4840,6 +5341,7 @@
         "captureRate": 8,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -4847,7 +5349,7 @@
     {
         "id": 31,
         "name": "Nidoqueen",
-        "img": "img/pokemon/031.png",
+        "img": "img/pokemon/31.png",
         "generation": 1,
         "displayText": "Son corps est recouvert d’écailles\nsolides. Il donnera sa vie pour\nsecourir les petits de son terrier.",
         "isLegendary": false,
@@ -4859,6 +5361,7 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -4866,7 +5369,7 @@
     {
         "id": 32,
         "name": "Nidoran♂",
-        "img": "img/pokemon/032.png",
+        "img": "img/pokemon/32.png",
         "generation": 1,
         "displayText": "Il jauge le terrain en laissant\nses oreilles dépasser de l’herbe.\nIl se défend avec sa corne toxique.",
         "isLegendary": false,
@@ -4878,6 +5381,7 @@
         "captureRate": 16,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 43,
         "rateType": "common"
@@ -4885,7 +5389,7 @@
     {
         "id": 33,
         "name": "Nidorino",
-        "img": "img/pokemon/033.png",
+        "img": "img/pokemon/33.png",
         "generation": 1,
         "displayText": "D’un tempérament violent, il\nempale l’ennemi sur sa corne\nqui distille un poison puissant.",
         "isLegendary": false,
@@ -4897,6 +5401,7 @@
         "captureRate": 8,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -4904,7 +5409,7 @@
     {
         "id": 34,
         "name": "Nidoking",
-        "img": "img/pokemon/034.png",
+        "img": "img/pokemon/34.png",
         "generation": 1,
         "displayText": "Un coup de sa puissante queue\npeut briser un poteau téléphonique\ncomme une allumette.",
         "isLegendary": false,
@@ -4916,6 +5421,7 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -4935,6 +5441,7 @@
         "captureRate": 12,
         "type1": "electric",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 96,
         "rateType": "common"
@@ -4954,6 +5461,7 @@
         "captureRate": 8,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -4973,6 +5481,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -4992,6 +5501,7 @@
         "captureRate": 10,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -5011,6 +5521,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -5030,6 +5541,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -5049,6 +5561,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 17,
         "rateType": "common"
@@ -5068,6 +5581,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -5087,9 +5601,52 @@
         "captureRate": 9,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
+    },
+    {
+        "id": 361,
+        "name": "Stalgamin",
+        "img": "img/pokemon/361.png",
+        "generation": 3,
+        "displayText": "On dit que des groupes entiers de\nStalgamin vivent en harmonie\nsous des feuilles gigantesques.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "186",
+        "captureRate": 13,
+        "type1": "ice",
+        "type2": "ice",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 104,
+        "rateType": "common"
+    },
+    {
+        "id": 362,
+        "name": "Oniglali",
+        "img": "img/pokemon/362.png",
+        "generation": 3,
+        "displayText": "Il empêche ses proies de prendre\nla fuite en gelant instantanément\nl’humidité de l’air.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "186",
+        "captureRate": 5,
+        "type1": "ice",
+        "type2": "ice",
+        "variants": [
+            "img/pokemon/362-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 35,
+        "rateType": "common"
     },
     {
         "id": 202,
@@ -5106,6 +5663,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -5125,6 +5683,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -5144,6 +5703,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -5163,6 +5723,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5170,7 +5731,7 @@
     {
         "id": 302,
         "name": "Ténéfix",
-        "img": "img/pokemon/302_f2.png",
+        "img": "img/pokemon/302.png",
         "generation": 3,
         "displayText": "À force de manger des gemmes, les\nyeux de ce Pokémon des grottes\nobscures sont devenus des joyaux.",
         "isLegendary": false,
@@ -5182,6 +5743,9 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/302-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5201,6 +5765,7 @@
         "captureRate": 4,
         "type1": "rock",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -5220,6 +5785,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5239,6 +5805,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5258,6 +5825,7 @@
         "captureRate": 16,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 43,
         "rateType": "common"
@@ -5277,6 +5845,7 @@
         "captureRate": 8,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -5284,7 +5853,7 @@
     {
         "id": 181,
         "name": "Pharamp",
-        "img": "img/pokemon/181_f2.png",
+        "img": "img/pokemon/181.png",
         "generation": 2,
         "displayText": "Le bout de sa queue brille avec\nintensité. Jadis, on s’en servait\npour envoyer des signaux.",
         "isLegendary": false,
@@ -5296,6 +5865,9 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "dragon",
+        "variants": [
+            "img/pokemon/181-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5303,7 +5875,7 @@
     {
         "id": 127,
         "name": "Scarabrute",
-        "img": "img/pokemon/127_f2.png",
+        "img": "img/pokemon/127.png",
         "generation": 1,
         "displayText": "Il serre les proies dans ses pinces\npour les trancher en deux. S’il n’y\narrive pas, il les jette au loin.",
         "isLegendary": false,
@@ -5315,6 +5887,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/127-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5322,7 +5897,7 @@
     {
         "id": 214,
         "name": "Scarhino",
-        "img": "img/pokemon/214_f2.png",
+        "img": "img/pokemon/214.png",
         "generation": 2,
         "displayText": "Il défend vaillamment sa réserve de\nmiel personnelle à grand renfort\nde coups de corne.",
         "isLegendary": false,
@@ -5334,6 +5909,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/214-mega.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5353,6 +5931,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -5360,7 +5939,7 @@
     {
         "id": 79,
         "name": "Ramoloss",
-        "img": "img/pokemon/079.png",
+        "img": "img/pokemon/79.png",
         "generation": 1,
         "displayText": "Bien que lent, c’est un pêcheur\nadroit qui utilise sa queue. Elle\nest insensible aux morsures.",
         "isLegendary": false,
@@ -5372,6 +5951,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -5379,7 +5959,7 @@
     {
         "id": 80,
         "name": "Flagadoss",
-        "img": "img/pokemon/080_f2.png",
+        "img": "img/pokemon/80.png",
         "generation": 1,
         "displayText": "Ce grand benêt connaît des éclairs\nde lucidité lorsque le Kokiyas de sa\nqueue se met à mordre.",
         "isLegendary": false,
@@ -5391,6 +5971,9 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/80-mega.png"
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5410,6 +5993,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5429,6 +6013,7 @@
         "captureRate": 6,
         "type1": "grass",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -5448,6 +6033,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5467,6 +6053,7 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -5486,6 +6073,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -5505,6 +6093,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -5524,6 +6113,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -5543,6 +6133,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -5562,6 +6153,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -5581,6 +6173,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -5600,6 +6193,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5619,6 +6213,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 11,
         "rateType": "common"
@@ -5638,6 +6233,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -5657,6 +6253,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5676,6 +6273,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -5695,6 +6293,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/131-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5714,6 +6315,7 @@
         "captureRate": 1,
         "type1": "ice",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -5733,6 +6335,7 @@
         "captureRate": 1,
         "type1": "electric",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -5752,6 +6355,7 @@
         "captureRate": 1,
         "type1": "fire",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -5759,7 +6363,7 @@
     {
         "id": 50,
         "name": "Taupiqueur",
-        "img": "img/pokemon/050.png",
+        "img": "img/pokemon/50.png",
         "generation": 1,
         "displayText": "Un Pokémon qui vit sous terre.\nHabitué aux souterrains, il fuit la\nlumière du jour.",
         "isLegendary": false,
@@ -5771,6 +6375,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -5778,7 +6383,7 @@
     {
         "id": 51,
         "name": "Triopikeur",
-        "img": "img/pokemon/051.png",
+        "img": "img/pokemon/51.png",
         "generation": 1,
         "displayText": "Ses trois têtes creusent le sol à\ntour de rôle. Il peut atteindre des\nprofondeurs de 100 kilomètres.",
         "isLegendary": false,
@@ -5790,6 +6395,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -5809,6 +6415,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -5828,6 +6435,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -5847,6 +6455,7 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5866,6 +6475,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5885,6 +6495,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5892,7 +6503,7 @@
     {
         "id": 445,
         "name": "Carchacrok",
-        "img": "img/pokemon/445_f2.png",
+        "img": "img/pokemon/445.png",
         "generation": 4,
         "displayText": "On dit que lancé à pleine vitesse,\nil crée des lames de vent avec ses\nailes pouvant trancher un arbre.",
         "isLegendary": false,
@@ -5904,6 +6515,9 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/445-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5911,7 +6525,7 @@
     {
         "id": 74,
         "name": "Racaillou",
-        "img": "img/pokemon/074.png",
+        "img": "img/pokemon/74.png",
         "generation": 1,
         "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
@@ -5923,6 +6537,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -5930,7 +6545,7 @@
     {
         "id": 75,
         "name": "Gravalanch",
-        "img": "img/pokemon/075.png",
+        "img": "img/pokemon/75.png",
         "generation": 1,
         "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
@@ -5942,6 +6557,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -5949,7 +6565,7 @@
     {
         "id": 76,
         "name": "Grolem",
-        "img": "img/pokemon/076.png",
+        "img": "img/pokemon/76.png",
         "generation": 1,
         "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
@@ -5961,6 +6577,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5980,6 +6597,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -5999,6 +6617,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6018,6 +6637,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -6037,6 +6657,7 @@
         "captureRate": 8,
         "type1": "poison",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -6056,6 +6677,7 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -6075,6 +6697,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6094,6 +6717,7 @@
         "captureRate": 6,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6113,6 +6737,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 24,
         "rateType": "common"
@@ -6132,6 +6757,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -6151,6 +6777,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -6170,6 +6797,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -6189,6 +6817,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6208,6 +6837,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -6227,6 +6857,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6234,7 +6865,7 @@
     {
         "id": 69,
         "name": "Chétiflor",
-        "img": "img/pokemon/069.png",
+        "img": "img/pokemon/69.png",
         "generation": 1,
         "displayText": "Il préfère les climats chauds et\nhumides. Ses lianes peuvent\ncapturer une proie en un clin d’œil.",
         "isLegendary": false,
@@ -6246,6 +6877,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6253,7 +6885,7 @@
     {
         "id": 70,
         "name": "Boustiflor",
-        "img": "img/pokemon/070.png",
+        "img": "img/pokemon/70.png",
         "generation": 1,
         "displayText": "Un Pokémon végétal. Il capture les\nproies étourdies en les endormant\nà l’aide d’une poudre toxique.",
         "isLegendary": false,
@@ -6265,6 +6897,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -6272,7 +6905,7 @@
     {
         "id": 71,
         "name": "Empiflor",
-        "img": "img/pokemon/071.png",
+        "img": "img/pokemon/71.png",
         "generation": 1,
         "displayText": "Sa bouche sécrète un fluide à\nl’odeur de miel, qui s’avère être\nun acide extrêmement corrosif.",
         "isLegendary": false,
@@ -6284,6 +6917,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6303,6 +6937,7 @@
         "captureRate": 14,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -6310,7 +6945,7 @@
     {
         "id": 92,
         "name": "Fantominus",
-        "img": "img/pokemon/092.png",
+        "img": "img/pokemon/92.png",
         "generation": 1,
         "displayText": "Son corps composé de gaz toxique\npourrait asphyxier n’importe qui\nen quelques secondes.",
         "isLegendary": false,
@@ -6322,6 +6957,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -6329,7 +6965,7 @@
     {
         "id": 93,
         "name": "Spectrum",
-        "img": "img/pokemon/093.png",
+        "img": "img/pokemon/93.png",
         "generation": 1,
         "displayText": "Il adore se tapir dans l’ombre et\nfaire frissonner ses proies en leur\ntouchant l’épaule.",
         "isLegendary": false,
@@ -6341,6 +6977,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6348,7 +6985,7 @@
     {
         "id": 94,
         "name": "Ectoplasma",
-        "img": "img/pokemon/094_f2.png",
+        "img": "img/pokemon/94.png",
         "generation": 1,
         "displayText": "Si vous croisez un regard\ninquiétant qui perce la nuit,\nc’est sûrement un Ectoplasma.",
         "isLegendary": false,
@@ -6360,6 +6997,10 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/94-mega.png",
+            "img/pokemon/94-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6367,7 +7008,7 @@
     {
         "id": 60,
         "name": "Ptitard",
-        "img": "img/pokemon/060.png",
+        "img": "img/pokemon/60.png",
         "generation": 1,
         "displayText": "Sa peau est si mince qu’on voit\nses organes internes. Il tient\nà peine sur ses nouveaux pieds.",
         "isLegendary": false,
@@ -6379,6 +7020,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6386,7 +7028,7 @@
     {
         "id": 61,
         "name": "Têtarte",
-        "img": "img/pokemon/061.png",
+        "img": "img/pokemon/61.png",
         "generation": 1,
         "displayText": "La spirale qui orne son ventre ondule\ndoucement. Celui qui la fixe est saisi\nd’une étrange torpeur.",
         "isLegendary": false,
@@ -6398,6 +7040,7 @@
         "captureRate": 8,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -6405,7 +7048,7 @@
     {
         "id": 62,
         "name": "Tartard",
-        "img": "img/pokemon/062.png",
+        "img": "img/pokemon/62.png",
         "generation": 1,
         "displayText": "Il possède de sacrés biscoteaux.\nIl peut parcourir sans relâche\nl’Océan Pacifique.",
         "isLegendary": false,
@@ -6417,6 +7060,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6436,6 +7080,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6443,7 +7088,7 @@
     {
         "id": 23,
         "name": "Abo",
-        "img": "img/pokemon/023.png",
+        "img": "img/pokemon/23.png",
         "generation": 1,
         "displayText": "Il se faufile dans l’herbe sans un\nbruit et frappe dans le dos quand\nsa proie s’y attend le moins.",
         "isLegendary": false,
@@ -6455,6 +7100,7 @@
         "captureRate": 17,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6462,7 +7108,7 @@
     {
         "id": 24,
         "name": "Arbok",
-        "img": "img/pokemon/024.png",
+        "img": "img/pokemon/24.png",
         "generation": 1,
         "displayText": "Il utilise la marque sur son ventre\npour intimider l’ennemi. Il étouffe\nl’ennemi pétrifié par la peur.",
         "isLegendary": false,
@@ -6474,6 +7120,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6493,6 +7140,7 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6512,6 +7160,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -6531,6 +7180,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6550,6 +7200,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6569,6 +7220,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6588,6 +7240,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6607,6 +7260,7 @@
         "captureRate": 9,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -6626,6 +7280,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6645,6 +7300,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -6664,6 +7320,7 @@
         "captureRate": 8,
         "type1": "dark",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -6683,6 +7340,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -6702,6 +7360,7 @@
         "captureRate": 5,
         "type1": "steel",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -6721,6 +7380,7 @@
         "captureRate": 2,
         "type1": "dark",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -6740,6 +7400,7 @@
         "captureRate": 2,
         "type1": "dark",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -6759,6 +7420,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -6778,6 +7440,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6797,6 +7460,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -6816,6 +7480,7 @@
         "captureRate": 8,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -6835,6 +7500,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6854,6 +7520,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -6873,6 +7540,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6892,6 +7560,9 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/550-blue-striped.png"
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -6911,6 +7582,7 @@
         "captureRate": 8,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 64,
         "rateType": "common"
@@ -6930,6 +7602,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -6949,6 +7622,7 @@
         "captureRate": 8,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 64,
         "rateType": "common"
@@ -6968,6 +7642,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -6987,6 +7662,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -7006,6 +7682,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7025,6 +7702,7 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7044,6 +7722,13 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/479-fan.png",
+            "img/pokemon/479-frost.png",
+            "img/pokemon/479-heat.png",
+            "img/pokemon/479-mow.png",
+            "img/pokemon/479-wash.png"
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -7051,7 +7736,7 @@
     {
         "id": 81,
         "name": "Magnéti",
-        "img": "img/pokemon/081.png",
+        "img": "img/pokemon/81.png",
         "generation": 1,
         "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
@@ -7063,6 +7748,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -7070,7 +7756,7 @@
     {
         "id": 82,
         "name": "Magnéton",
-        "img": "img/pokemon/082.png",
+        "img": "img/pokemon/82.png",
         "generation": 1,
         "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
@@ -7082,6 +7768,7 @@
         "captureRate": 4,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7101,6 +7788,7 @@
         "captureRate": 2,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 2,
         "rateType": "common"
@@ -7120,6 +7808,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -7139,6 +7828,7 @@
         "captureRate": 4,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7158,6 +7848,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -7177,6 +7868,9 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/569-gmax.png"
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7196,6 +7890,7 @@
         "captureRate": 15,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -7215,6 +7910,7 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7234,6 +7930,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -7253,6 +7950,7 @@
         "captureRate": 13,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 104,
         "rateType": "common"
@@ -7272,6 +7970,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -7291,6 +7990,7 @@
         "captureRate": 8,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -7310,6 +8010,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7329,6 +8030,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -7348,6 +8050,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -7367,6 +8070,7 @@
         "captureRate": 17,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -7386,6 +8090,7 @@
         "captureRate": 8,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -7405,6 +8110,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7424,6 +8130,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -7431,7 +8138,7 @@
     {
         "id": 460,
         "name": "Blizzaroi",
-        "img": "img/pokemon/460_f2.png",
+        "img": "img/pokemon/460.png",
         "generation": 4,
         "displayText": "Il apparaît quand les fleurs des\nterres enneigées fleurissent et\nse retire quand elles se fanent.",
         "isLegendary": false,
@@ -7443,6 +8150,9 @@
         "captureRate": 4,
         "type1": "grass",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/460-mega.png"
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -7462,6 +8172,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -7481,6 +8192,7 @@
         "captureRate": 4,
         "type1": "dark",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 11,
         "rateType": "common"
@@ -7500,6 +8212,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -7519,6 +8232,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -7538,6 +8252,7 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7557,6 +8272,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7576,6 +8292,7 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -7583,7 +8300,7 @@
     {
         "id": 27,
         "name": "Sabelette",
-        "img": "img/pokemon/027.png",
+        "img": "img/pokemon/27.png",
         "generation": 1,
         "displayText": "Il vit sur des terres arides épargnées\npar la pluie. Il se roule en boule pour\nse protéger.",
         "isLegendary": false,
@@ -7595,6 +8312,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -7602,7 +8320,7 @@
     {
         "id": 28,
         "name": "Sablaireau",
-        "img": "img/pokemon/028.png",
+        "img": "img/pokemon/28.png",
         "generation": 1,
         "displayText": "Il se met en boule pour percuter\nl’ennemi. Ses épines aiguisées\nfont beaucoup de dégâts.",
         "isLegendary": false,
@@ -7614,6 +8332,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7633,6 +8352,7 @@
         "captureRate": 12,
         "type1": "steel",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -7652,6 +8372,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7659,7 +8380,7 @@
     {
         "id": 306,
         "name": "Galeking",
-        "img": "img/pokemon/306_f2.png",
+        "img": "img/pokemon/306.png",
         "generation": 3,
         "displayText": "Il creuse des galeries à travers la\npierre avec ses cornes d’acier pour\ntrouver le fer qu’il apprécie.",
         "isLegendary": false,
@@ -7671,6 +8392,9 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/306-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7690,6 +8414,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -7709,6 +8434,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -7716,7 +8442,7 @@
     {
         "id": 248,
         "name": "Tyranocif",
-        "img": "img/pokemon/248_f2.png",
+        "img": "img/pokemon/248.png",
         "generation": 2,
         "displayText": "Lorsqu’il est en colère, il abat des\nmontagnes et enterre des fleuves.\nOn doit alors modifier les cartes.",
         "isLegendary": false,
@@ -7728,6 +8454,9 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/248-mega.png"
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7747,6 +8476,7 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -7766,6 +8496,7 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "steel",
+        "variants": [],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -7785,6 +8516,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -7804,6 +8536,7 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7811,7 +8544,7 @@
     {
         "id": 21,
         "name": "Piafabec",
-        "img": "img/pokemon/021.png",
+        "img": "img/pokemon/21.png",
         "generation": 1,
         "displayText": "Il est incapable de voler à haute altitude.\nIl se déplace très vite pour protéger\nson territoire.",
         "isLegendary": false,
@@ -7823,6 +8556,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -7830,7 +8564,7 @@
     {
         "id": 22,
         "name": "Rapasdepic",
-        "img": "img/pokemon/022.png",
+        "img": "img/pokemon/22.png",
         "generation": 1,
         "displayText": "Il a assez d’énergie pour voler\ntoute la journée avec ses grandes\nailes. Il frappe de son bec acéré.",
         "isLegendary": false,
@@ -7842,6 +8576,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7861,6 +8596,7 @@
         "captureRate": 2,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -7880,6 +8616,7 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -7899,6 +8636,7 @@
         "captureRate": 13,
         "type1": "flying",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 104,
         "rateType": "common"
@@ -7918,6 +8656,7 @@
         "captureRate": 3,
         "type1": "flying",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -7937,6 +8676,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 11,
         "rateType": "common"
@@ -7956,6 +8696,7 @@
         "captureRate": 2,
         "type1": "ground",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -7975,6 +8716,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -7994,6 +8736,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -8013,6 +8756,7 @@
         "captureRate": 12,
         "type1": "normal",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -8020,7 +8764,7 @@
     {
         "id": 39,
         "name": "Rondoudou",
-        "img": "img/pokemon/039.png",
+        "img": "img/pokemon/39.png",
         "generation": 1,
         "displayText": "Lorsqu’il roule ses grands yeux\nronds, il entonne une berceuse\nqui endort son auditoire.",
         "isLegendary": false,
@@ -8032,6 +8776,7 @@
         "captureRate": 12,
         "type1": "normal",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -8039,7 +8784,7 @@
     {
         "id": 40,
         "name": "Grodoudou",
-        "img": "img/pokemon/040.png",
+        "img": "img/pokemon/40.png",
         "generation": 1,
         "displayText": "Sa fourrure est d’une douceur\nincomparable au toucher. Il \npeut gonfler en aspirant de l’air.",
         "isLegendary": false,
@@ -8051,6 +8796,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -8070,6 +8816,7 @@
         "captureRate": 15,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -8077,7 +8824,7 @@
     {
         "id": 354,
         "name": "Branette",
-        "img": "img/pokemon/354_f2.png",
+        "img": "img/pokemon/354.png",
         "generation": 3,
         "displayText": "Une poupée mue par la tristesse qui\nla ronge depuis qu’on l’a délaissée.\nElle recherche son propriétaire.",
         "isLegendary": false,
@@ -8089,6 +8836,9 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/354-mega.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8108,6 +8858,7 @@
         "captureRate": 5,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -8127,6 +8878,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8146,6 +8898,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -8165,6 +8918,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 17,
         "rateType": "common"
@@ -8184,6 +8938,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -8203,6 +8958,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby"
@@ -8222,6 +8978,7 @@
         "captureRate": 5,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -8241,6 +8998,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -8260,6 +9018,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 22,
         "rateType": "common"
@@ -8279,6 +9038,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -8298,6 +9058,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8317,6 +9078,7 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -8336,6 +9098,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8343,7 +9106,7 @@
     {
         "id": 212,
         "name": "Cizayox",
-        "img": "img/pokemon/212_f2.png",
+        "img": "img/pokemon/212.png",
         "generation": 2,
         "displayText": "Les yeux sur ses pinces servent à\nintimider l’ennemi avant de passer\nà l’attaque.",
         "isLegendary": false,
@@ -8355,6 +9118,9 @@
         "captureRate": 2,
         "type1": "bug",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/212-mega.png"
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -8374,6 +9140,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8393,6 +9160,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -8400,7 +9168,7 @@
     {
         "id": 334,
         "name": "Altaria",
-        "img": "img/pokemon/334_f2.png",
+        "img": "img/pokemon/334.png",
         "generation": 3,
         "displayText": "Il aime enlacer ses amis dans ses\nailes cotonneuses et ronronner.",
         "isLegendary": false,
@@ -8412,6 +9180,9 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/334-mega.png"
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8431,6 +9202,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8450,6 +9222,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8469,6 +9242,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8488,6 +9262,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8507,6 +9282,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8526,6 +9302,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8545,6 +9322,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8564,6 +9342,7 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Kalos",
         "rate": 2,
         "rateType": "legendary"
@@ -8583,6 +9362,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "flying",
+        "variants": [],
         "region": "Kalos",
         "rate": 2,
         "rateType": "legendary"
@@ -8602,6 +9382,10 @@
         "captureRate": 1,
         "type1": "dragon",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/718-10.png",
+            "img/pokemon/718-100.png"
+        ],
         "region": "Kalos",
         "rate": 2,
         "rateType": "legendary"
@@ -8609,7 +9393,7 @@
     {
         "id": 719,
         "name": "Diancie",
-        "img": "img/pokemon/719_f2.png",
+        "img": "img/pokemon/719.png",
         "generation": 6,
         "displayText": "Ce Pokémon est une mutation spontanée de Strassie.\nSon corps rose et luisant est d’une beauté\nincomparable.",
         "isLegendary": false,
@@ -8621,6 +9405,9 @@
         "captureRate": 1,
         "type1": "rock",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/719-mega.png"
+        ],
         "region": "Kalos",
         "rate": 1,
         "rateType": "mythical"
@@ -8640,6 +9427,9 @@
         "captureRate": 1,
         "type1": "psychic",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/720-unbound.png"
+        ],
         "region": "Kalos",
         "rate": 1,
         "rateType": "mythical"
@@ -8659,6 +9449,7 @@
         "captureRate": 1,
         "type1": "fire",
         "type2": "water",
+        "variants": [],
         "region": "Kalos",
         "rate": 1,
         "rateType": "mythical"
@@ -8666,7 +9457,7 @@
     {
         "id": 150,
         "name": "Mewtwo",
-        "img": "img/pokemon/150_f2.png",
+        "img": "img/pokemon/150.png",
         "generation": 1,
         "displayText": "Un Pokémon conçu en réorganisant\nles gènes de Mew. On raconte qu’il\ns’agit du Pokémon le plus féroce.",
         "isLegendary": true,
@@ -8678,8 +9469,308 @@
         "captureRate": 1,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/150-mega-x.png",
+            "img/pokemon/150-mega-y.png"
+        ],
         "region": "Kalos",
         "rate": 0,
+        "rateType": "legendary"
+    },
+    {
+        "id": 252,
+        "name": "Arcko",
+        "img": "img/pokemon/252.png",
+        "generation": 3,
+        "displayText": "Ses plantes de pieds sont couvertes\nd’épines lui permettant de marcher\nau mur et au plafond.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "chain": "130",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "grass",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 30,
+        "rateType": "starter"
+    },
+    {
+        "id": 253,
+        "name": "Massko",
+        "img": "img/pokemon/253.png",
+        "generation": 3,
+        "displayText": "Il vit dans les jungles denses.\nIl saute de branche en branche\npour approcher de sa proie.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "chain": "130",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "grass",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 15,
+        "rateType": "starter"
+    },
+    {
+        "id": 254,
+        "name": "Jungko",
+        "img": "img/pokemon/254.png",
+        "generation": 3,
+        "displayText": "Les feuilles sur ses bras peuvent\ntrancher des troncs épais. C’est\nle meilleur combattant des jungles.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "chain": "130",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "dragon",
+        "variants": [
+            "img/pokemon/254-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 5,
+        "rateType": "starter"
+    },
+    {
+        "id": 255,
+        "name": "Poussifeu",
+        "img": "img/pokemon/255.png",
+        "generation": 3,
+        "displayText": "Ses câlins réchauffent car il renferme\nune fournaise. Il envoie des boules de\nfeu à 1 000 °C.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "chain": "131",
+        "captureRate": 3,
+        "type1": "fire",
+        "type2": "fire",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 30,
+        "rateType": "starter"
+    },
+    {
+        "id": 256,
+        "name": "Galifeu",
+        "img": "img/pokemon/256.png",
+        "generation": 3,
+        "displayText": "Ce maître du coup de pied peut donner\n10 coups par seconde. Ses cris aigus\nintimident l’ennemi.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "chain": "131",
+        "captureRate": 3,
+        "type1": "fire",
+        "type2": "fighting",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 15,
+        "rateType": "starter"
+    },
+    {
+        "id": 257,
+        "name": "Braségali",
+        "img": "img/pokemon/257.png",
+        "generation": 3,
+        "displayText": "Des flammes fusent de ses\npoignets et ses coups brûlent\nl’ennemi.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "chain": "131",
+        "captureRate": 3,
+        "type1": "fire",
+        "type2": "fighting",
+        "variants": [
+            "img/pokemon/257-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 5,
+        "rateType": "starter"
+    },
+    {
+        "id": 258,
+        "name": "Gobou",
+        "img": "img/pokemon/258.png",
+        "generation": 3,
+        "displayText": "Il analyse le courant grâce à la\nnageoire sur sa tête. Il est assez\nfort pour soulever des rochers.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "chain": "132",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 30,
+        "rateType": "starter"
+    },
+    {
+        "id": 259,
+        "name": "Flobio",
+        "img": "img/pokemon/259.png",
+        "generation": 3,
+        "displayText": "Ses jambes robustes lui donnent\nun bon appui, même dans la boue.\nIl dort enfoui dans la saleté.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "chain": "132",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "ground",
+        "variants": [],
+        "region": "Kalos",
+        "rate": 15,
+        "rateType": "starter"
+    },
+    {
+        "id": 260,
+        "name": "Laggron",
+        "img": "img/pokemon/260.png",
+        "generation": 3,
+        "displayText": "Il peut traîner un grand bateau en\nnageant. Il assomme l’ennemi d’un\ngrand coup de ses bras épais.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "chain": "132",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "ground",
+        "variants": [
+            "img/pokemon/260-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 5,
+        "rateType": "starter"
+    },
+    {
+        "id": 380,
+        "name": "Latias",
+        "img": "img/pokemon/380.png",
+        "generation": 3,
+        "displayText": "Son corps est recouvert d’un \nduvet qui reflète la lumière\net le rend invisible.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "196",
+        "captureRate": 1,
+        "type1": "dragon",
+        "type2": "psychic",
+        "variants": [
+            "img/pokemon/380-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 381,
+        "name": "Latios",
+        "img": "img/pokemon/381.png",
+        "generation": 3,
+        "displayText": "Un Pokémon très intelligent. Il\npeut voler plus vite qu’un avion à\nréaction en repliant ses ailes.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "197",
+        "captureRate": 1,
+        "type1": "dragon",
+        "type2": "psychic",
+        "variants": [
+            "img/pokemon/381-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 382,
+        "name": "Kyogre",
+        "img": "img/pokemon/382.png",
+        "generation": 3,
+        "displayText": "On dit qu’il a fait monter les eaux\nen causant des pluies diluviennes.\nIl somnolait dans une fosse marine.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "198",
+        "captureRate": 1,
+        "type1": "water",
+        "type2": "water",
+        "variants": [
+            "img/pokemon/382-primal.png"
+        ],
+        "region": "Kalos",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 383,
+        "name": "Groudon",
+        "img": "img/pokemon/383.png",
+        "generation": 3,
+        "displayText": "Il dormait dans le magma souterrain\ndepuis sa lutte féroce contre\nKyogre, il y a longtemps de cela.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "199",
+        "captureRate": 1,
+        "type1": "ground",
+        "type2": "ground",
+        "variants": [
+            "img/pokemon/383-primal.png"
+        ],
+        "region": "Kalos",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 384,
+        "name": "Rayquaza",
+        "img": "img/pokemon/384.png",
+        "generation": 3,
+        "displayText": "Il vit dans la couche d’ozone, au\ndessus des nuages. Il est invisible\ndepuis le sol.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "200",
+        "captureRate": 3,
+        "type1": "dragon",
+        "type2": "flying",
+        "variants": [
+            "img/pokemon/384-mega.png"
+        ],
+        "region": "Kalos",
+        "rate": 2,
         "rateType": "legendary"
     }
 ]

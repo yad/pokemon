@@ -14,6 +14,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "starter"
@@ -33,6 +34,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "starter"
@@ -51,7 +53,10 @@
         "chain": "130",
         "captureRate": 3,
         "type1": "grass",
-        "type2": "grass",
+        "type2": "dragon",
+        "variants": [
+            "img/pokemon/254-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 5,
         "rateType": "starter"
@@ -71,6 +76,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "starter"
@@ -90,6 +96,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "starter"
@@ -109,6 +116,9 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/257-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 5,
         "rateType": "starter"
@@ -128,6 +138,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "starter"
@@ -147,6 +158,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "starter"
@@ -166,6 +178,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/260-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 5,
         "rateType": "starter"
@@ -185,6 +200,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -204,6 +220,7 @@
         "captureRate": 9,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 63,
         "rateType": "common"
@@ -223,6 +240,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -242,6 +260,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -261,6 +280,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -280,6 +300,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -299,6 +320,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -318,6 +340,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -337,6 +360,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -356,6 +380,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -375,6 +400,7 @@
         "captureRate": 8,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -394,6 +420,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -413,6 +440,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -432,6 +460,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -451,6 +480,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -470,6 +500,7 @@
         "captureRate": 14,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -489,6 +520,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -508,6 +540,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -527,6 +560,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -546,6 +580,7 @@
         "captureRate": 16,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 128,
         "rateType": "common"
@@ -565,6 +600,7 @@
         "captureRate": 8,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -583,7 +619,10 @@
         "chain": "140",
         "captureRate": 3,
         "type1": "psychic",
-        "type2": "psychic",
+        "type2": "fairy",
+        "variants": [
+            "img/pokemon/282-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -603,6 +642,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -622,6 +662,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -641,6 +682,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -660,6 +702,7 @@
         "captureRate": 6,
         "type1": "grass",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -679,6 +722,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -698,6 +742,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -717,6 +762,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -724,7 +770,7 @@
     {
         "id": 63,
         "name": "Abra",
-        "img": "img/pokemon/063.png",
+        "img": "img/pokemon/63.png",
         "generation": 1,
         "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
@@ -736,6 +782,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 38,
         "rateType": "common"
@@ -743,7 +790,7 @@
     {
         "id": 64,
         "name": "Kadabra",
-        "img": "img/pokemon/064.png",
+        "img": "img/pokemon/64.png",
         "generation": 1,
         "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
@@ -755,6 +802,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 17,
         "rateType": "common"
@@ -762,7 +810,7 @@
     {
         "id": 65,
         "name": "Alakazam",
-        "img": "img/pokemon/065.png",
+        "img": "img/pokemon/65.png",
         "generation": 1,
         "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
@@ -774,6 +822,9 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/65-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 4,
         "rateType": "common"
@@ -793,6 +844,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -812,6 +864,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -831,6 +884,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "ghost",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -850,6 +904,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -869,6 +924,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -888,6 +944,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -907,6 +964,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 96,
         "rateType": "common"
@@ -926,6 +984,7 @@
         "captureRate": 14,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 98,
         "rateType": "common"
@@ -945,6 +1004,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 40,
         "rateType": "common"
@@ -964,6 +1024,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -983,6 +1044,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 46,
         "rateType": "common"
@@ -1001,7 +1063,10 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "flying",
+        "type2": "dark",
+        "variants": [
+            "img/pokemon/130-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 7,
         "rateType": "common"
@@ -1021,6 +1086,7 @@
         "captureRate": 10,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -1040,6 +1106,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -1059,6 +1126,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "baby"
@@ -1066,7 +1134,7 @@
     {
         "id": 74,
         "name": "Racaillou",
-        "img": "img/pokemon/074.png",
+        "img": "img/pokemon/74.png",
         "generation": 1,
         "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
@@ -1078,6 +1146,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 46,
         "rateType": "common"
@@ -1085,7 +1154,7 @@
     {
         "id": 75,
         "name": "Gravalanch",
-        "img": "img/pokemon/075.png",
+        "img": "img/pokemon/75.png",
         "generation": 1,
         "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
@@ -1097,6 +1166,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 19,
         "rateType": "common"
@@ -1104,7 +1174,7 @@
     {
         "id": 76,
         "name": "Grolem",
-        "img": "img/pokemon/076.png",
+        "img": "img/pokemon/76.png",
         "generation": 1,
         "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
@@ -1116,6 +1186,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -1135,6 +1206,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -1154,6 +1226,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -1173,6 +1246,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -1180,7 +1254,7 @@
     {
         "id": 41,
         "name": "Nosferapti",
-        "img": "img/pokemon/041.png",
+        "img": "img/pokemon/41.png",
         "generation": 1,
         "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
@@ -1192,6 +1266,7 @@
         "captureRate": 17,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 46,
         "rateType": "common"
@@ -1199,7 +1274,7 @@
     {
         "id": 42,
         "name": "Nosferalto",
-        "img": "img/pokemon/042.png",
+        "img": "img/pokemon/42.png",
         "generation": 1,
         "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
@@ -1211,6 +1286,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 14,
         "rateType": "common"
@@ -1230,6 +1306,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 6,
         "rateType": "common"
@@ -1237,7 +1314,7 @@
     {
         "id": 72,
         "name": "Tentacool",
-        "img": "img/pokemon/072.png",
+        "img": "img/pokemon/72.png",
         "generation": 1,
         "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
@@ -1249,6 +1326,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1256,7 +1334,7 @@
     {
         "id": 73,
         "name": "Tentacruel",
-        "img": "img/pokemon/073.png",
+        "img": "img/pokemon/73.png",
         "generation": 1,
         "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
@@ -1268,6 +1346,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -1287,6 +1366,9 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/302-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -1305,7 +1387,10 @@
         "chain": "150",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "steel",
+        "type2": "fairy",
+        "variants": [
+            "img/pokemon/303-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -1325,6 +1410,7 @@
         "captureRate": 12,
         "type1": "steel",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 96,
         "rateType": "common"
@@ -1344,6 +1430,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -1362,7 +1449,10 @@
         "chain": "151",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "rock",
+        "type2": "steel",
+        "variants": [
+            "img/pokemon/306-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -1370,7 +1460,7 @@
     {
         "id": 66,
         "name": "Machoc",
-        "img": "img/pokemon/066.png",
+        "img": "img/pokemon/66.png",
         "generation": 1,
         "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
@@ -1382,6 +1472,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 32,
         "rateType": "common"
@@ -1389,7 +1480,7 @@
     {
         "id": 67,
         "name": "Machopeur",
-        "img": "img/pokemon/067.png",
+        "img": "img/pokemon/67.png",
         "generation": 1,
         "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
@@ -1401,6 +1492,7 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Hoenn",
         "rate": 14,
         "rateType": "common"
@@ -1408,7 +1500,7 @@
     {
         "id": 68,
         "name": "Mackogneur",
-        "img": "img/pokemon/068.png",
+        "img": "img/pokemon/68.png",
         "generation": 1,
         "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
@@ -1420,6 +1512,9 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/68-gmax.png"
+        ],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -1439,6 +1534,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 96,
         "rateType": "common"
@@ -1458,6 +1554,9 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/308-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -1477,6 +1576,7 @@
         "captureRate": 8,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 64,
         "rateType": "common"
@@ -1496,6 +1596,9 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/310-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -1515,6 +1618,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -1534,6 +1638,7 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -1541,7 +1646,7 @@
     {
         "id": 81,
         "name": "Magnéti",
-        "img": "img/pokemon/081.png",
+        "img": "img/pokemon/81.png",
         "generation": 1,
         "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
@@ -1553,6 +1658,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1560,7 +1666,7 @@
     {
         "id": 82,
         "name": "Magnéton",
-        "img": "img/pokemon/082.png",
+        "img": "img/pokemon/82.png",
         "generation": 1,
         "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
@@ -1572,6 +1678,7 @@
         "captureRate": 4,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -1591,6 +1698,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1610,6 +1718,7 @@
         "captureRate": 4,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -1629,6 +1738,7 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 80,
         "rateType": "common"
@@ -1648,6 +1758,7 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 80,
         "rateType": "common"
@@ -1655,7 +1766,7 @@
     {
         "id": 43,
         "name": "Mystherbe",
-        "img": "img/pokemon/043.png",
+        "img": "img/pokemon/43.png",
         "generation": 1,
         "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
@@ -1667,6 +1778,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 46,
         "rateType": "common"
@@ -1674,7 +1786,7 @@
     {
         "id": 44,
         "name": "Ortide",
-        "img": "img/pokemon/044.png",
+        "img": "img/pokemon/44.png",
         "generation": 1,
         "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
@@ -1686,6 +1798,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 19,
         "rateType": "common"
@@ -1693,7 +1806,7 @@
     {
         "id": 45,
         "name": "Rafflesia",
-        "img": "img/pokemon/045.png",
+        "img": "img/pokemon/45.png",
         "generation": 1,
         "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
@@ -1705,6 +1818,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -1724,6 +1838,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -1731,7 +1846,7 @@
     {
         "id": 84,
         "name": "Doduo",
-        "img": "img/pokemon/084.png",
+        "img": "img/pokemon/84.png",
         "generation": 1,
         "displayText": "Ses deux cerveaux semblent\ncommuniquer leurs émotions\ngrâce à un lien télépathique.",
         "isLegendary": false,
@@ -1743,6 +1858,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1750,7 +1866,7 @@
     {
         "id": 85,
         "name": "Dodrio",
-        "img": "img/pokemon/085.png",
+        "img": "img/pokemon/85.png",
         "generation": 1,
         "displayText": "Quand Doduo connaît cette étrange\névolution, l’une de ses têtes se\ndédouble. Il atteint les 60 km/h.",
         "isLegendary": false,
@@ -1762,6 +1878,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 7,
         "rateType": "common"
@@ -1781,6 +1898,7 @@
         "captureRate": 10,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -1800,6 +1918,7 @@
         "captureRate": 15,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 120,
         "rateType": "common"
@@ -1819,6 +1938,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1838,6 +1958,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 120,
         "rateType": "common"
@@ -1857,6 +1978,9 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/319-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -1876,6 +2000,7 @@
         "captureRate": 9,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 72,
         "rateType": "common"
@@ -1895,6 +2020,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -1914,6 +2040,7 @@
         "captureRate": 17,
         "type1": "fire",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -1933,6 +2060,9 @@
         "captureRate": 10,
         "type1": "fire",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/323-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 70,
         "rateType": "common"
@@ -1952,6 +2082,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -1971,6 +2102,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -1990,6 +2122,7 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Hoenn",
         "rate": 48,
         "rateType": "common"
@@ -1997,7 +2130,7 @@
     {
         "id": 88,
         "name": "Tadmorv",
-        "img": "img/pokemon/088.png",
+        "img": "img/pokemon/88.png",
         "generation": 1,
         "displayText": "Il est né d’un torrent de boue\nexposé aux rayons X de la lune.\nIl vit dans les ordures.",
         "isLegendary": false,
@@ -2009,6 +2142,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -2016,7 +2150,7 @@
     {
         "id": 89,
         "name": "Grotadmorv",
-        "img": "img/pokemon/089.png",
+        "img": "img/pokemon/89.png",
         "generation": 1,
         "displayText": "Son corps exsude un fluide toxique\nqui tue instantanément les plantes\net les arbres au contact.",
         "isLegendary": false,
@@ -2028,6 +2162,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -2047,6 +2182,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -2066,6 +2202,7 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -2085,6 +2222,7 @@
         "captureRate": 17,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2104,6 +2242,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -2111,7 +2250,7 @@
     {
         "id": 27,
         "name": "Sabelette",
-        "img": "img/pokemon/027.png",
+        "img": "img/pokemon/27.png",
         "generation": 1,
         "displayText": "Il vit sur des terres arides épargnées\npar la pluie. Il se roule en boule pour\nse protéger.",
         "isLegendary": false,
@@ -2123,6 +2262,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 46,
         "rateType": "common"
@@ -2130,7 +2270,7 @@
     {
         "id": 28,
         "name": "Sablaireau",
-        "img": "img/pokemon/028.png",
+        "img": "img/pokemon/28.png",
         "generation": 1,
         "displayText": "Il se met en boule pour percuter\nl’ennemi. Ses épines aiguisées\nfont beaucoup de dégâts.",
         "isLegendary": false,
@@ -2142,6 +2282,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 14,
         "rateType": "common"
@@ -2161,6 +2302,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2180,6 +2322,7 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 6,
         "rateType": "common"
@@ -2199,6 +2342,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2218,6 +2362,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -2237,6 +2382,7 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -2256,6 +2402,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -2275,6 +2422,7 @@
         "captureRate": 4,
         "type1": "grass",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -2294,6 +2442,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2312,7 +2461,10 @@
         "chain": "168",
         "captureRate": 3,
         "type1": "dragon",
-        "type2": "flying",
+        "type2": "fairy",
+        "variants": [
+            "img/pokemon/334-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -2332,6 +2484,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 48,
         "rateType": "common"
@@ -2351,6 +2504,7 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Hoenn",
         "rate": 48,
         "rateType": "common"
@@ -2370,6 +2524,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -2389,6 +2544,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -2408,6 +2564,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -2427,6 +2584,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -2446,6 +2604,7 @@
         "captureRate": 14,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -2465,6 +2624,7 @@
         "captureRate": 11,
         "type1": "water",
         "type2": "dark",
+        "variants": [],
         "region": "Hoenn",
         "rate": 77,
         "rateType": "common"
@@ -2484,6 +2644,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2503,6 +2664,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -2522,6 +2684,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -2541,6 +2704,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "grass",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -2560,6 +2724,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -2579,6 +2744,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "bug",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -2598,6 +2764,7 @@
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -2605,7 +2772,7 @@
     {
         "id": 39,
         "name": "Rondoudou",
-        "img": "img/pokemon/039.png",
+        "img": "img/pokemon/39.png",
         "generation": 1,
         "displayText": "Lorsqu’il roule ses grands yeux\nronds, il entonne une berceuse\nqui endort son auditoire.",
         "isLegendary": false,
@@ -2617,6 +2784,7 @@
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -2624,7 +2792,7 @@
     {
         "id": 40,
         "name": "Grodoudou",
-        "img": "img/pokemon/040.png",
+        "img": "img/pokemon/40.png",
         "generation": 1,
         "displayText": "Sa fourrure est d’une douceur\nincomparable au toucher. Il \npeut gonfler en aspirant de l’air.",
         "isLegendary": false,
@@ -2636,6 +2804,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "baby"
@@ -2655,6 +2824,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -2674,6 +2844,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -2693,6 +2864,11 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/351-rainy.png",
+            "img/pokemon/351-snowy.png",
+            "img/pokemon/351-sunny.png"
+        ],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -2712,6 +2888,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 40,
         "rateType": "common"
@@ -2731,6 +2908,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -2750,6 +2928,7 @@
         "captureRate": 14,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -2769,6 +2948,7 @@
         "captureRate": 15,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Hoenn",
         "rate": 120,
         "rateType": "common"
@@ -2788,6 +2968,9 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/354-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -2807,6 +2990,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -2826,6 +3010,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Hoenn",
         "rate": 42,
         "rateType": "common"
@@ -2845,6 +3030,7 @@
         "captureRate": 14,
         "type1": "grass",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 112,
         "rateType": "common"
@@ -2864,6 +3050,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -2883,6 +3070,9 @@
         "captureRate": 2,
         "type1": "dark",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/359-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 16,
         "rateType": "common"
@@ -2890,7 +3080,7 @@
     {
         "id": 37,
         "name": "Goupix",
-        "img": "img/pokemon/037.png",
+        "img": "img/pokemon/37.png",
         "generation": 1,
         "displayText": "Il envoie des boules de feu. Avec\nl’âge, ses six queues en forment de\nnouvelles. ",
         "isLegendary": false,
@@ -2902,6 +3092,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -2909,7 +3100,7 @@
     {
         "id": 38,
         "name": "Feunard",
-        "img": "img/pokemon/038.png",
+        "img": "img/pokemon/38.png",
         "generation": 1,
         "displayText": "On raconte que ses neuf queues\ndétiennent un pouvoir mystique.\nIl peut vivre pendant mille ans.",
         "isLegendary": false,
@@ -2921,6 +3112,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -2940,6 +3132,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -2947,7 +3140,7 @@
     {
         "id": 25,
         "name": "Pikachu",
-        "img": "img/pokemon/025.png",
+        "img": "img/pokemon/25.png",
         "generation": 1,
         "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
@@ -2959,6 +3152,14 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/25-gmax.png",
+            "img/pokemon/25-belle.png",
+            "img/pokemon/25-libre.png",
+            "img/pokemon/25-phd.png",
+            "img/pokemon/25-pop-star.png",
+            "img/pokemon/25-rock-star.png"
+        ],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -2966,7 +3167,7 @@
     {
         "id": 26,
         "name": "Raichu",
-        "img": "img/pokemon/026.png",
+        "img": "img/pokemon/26.png",
         "generation": 1,
         "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
@@ -2978,6 +3179,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 15,
         "rateType": "baby"
@@ -2985,7 +3187,7 @@
     {
         "id": 54,
         "name": "Psykokwak",
-        "img": "img/pokemon/054.png",
+        "img": "img/pokemon/54.png",
         "generation": 1,
         "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
@@ -2997,6 +3199,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -3004,7 +3207,7 @@
     {
         "id": 55,
         "name": "Akwakwak",
-        "img": "img/pokemon/055.png",
+        "img": "img/pokemon/55.png",
         "generation": 1,
         "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
@@ -3016,6 +3219,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -3035,6 +3239,7 @@
         "captureRate": 9,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby"
@@ -3054,6 +3259,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby"
@@ -3073,6 +3279,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -3092,6 +3299,7 @@
         "captureRate": 5,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -3111,6 +3319,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 11,
         "rateType": "common"
@@ -3130,6 +3339,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 22,
         "rateType": "common"
@@ -3149,6 +3359,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -3167,7 +3378,10 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "bug",
+        "type2": "flying",
+        "variants": [
+            "img/pokemon/127-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 8,
         "rateType": "common"
@@ -3187,6 +3401,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/214-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 8,
         "rateType": "common"
@@ -3206,6 +3423,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 22,
         "rateType": "common"
@@ -3225,6 +3443,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 10,
         "rateType": "common"
@@ -3244,6 +3463,7 @@
         "captureRate": 13,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Hoenn",
         "rate": 104,
         "rateType": "common"
@@ -3263,6 +3483,9 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/362-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -3282,6 +3505,7 @@
         "captureRate": 17,
         "type1": "ice",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -3301,6 +3525,7 @@
         "captureRate": 8,
         "type1": "ice",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common"
@@ -3320,6 +3545,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -3339,6 +3565,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common"
@@ -3358,6 +3585,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -3377,6 +3605,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 28,
         "rateType": "common"
@@ -3396,6 +3625,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 16,
         "rateType": "common"
@@ -3415,6 +3645,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 11,
         "rateType": "common"
@@ -3434,6 +3665,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common"
@@ -3453,6 +3685,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -3472,6 +3705,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 120,
         "rateType": "common"
@@ -3491,6 +3725,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 40,
         "rateType": "common"
@@ -3510,6 +3745,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common"
@@ -3529,6 +3765,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dragon",
+        "variants": [],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -3548,6 +3785,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Hoenn",
         "rate": 24,
         "rateType": "common"
@@ -3567,6 +3805,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Hoenn",
         "rate": 21,
         "rateType": "common"
@@ -3586,6 +3825,9 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/373-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 9,
         "rateType": "common"
@@ -3605,6 +3847,7 @@
         "captureRate": 1,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 8,
         "rateType": "common"
@@ -3624,6 +3867,7 @@
         "captureRate": 1,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 7,
         "rateType": "common"
@@ -3643,6 +3887,9 @@
         "captureRate": 1,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/376-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 3,
         "rateType": "common"
@@ -3662,6 +3909,7 @@
         "captureRate": 1,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3681,6 +3929,7 @@
         "captureRate": 1,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3700,6 +3949,7 @@
         "captureRate": 1,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3719,6 +3969,9 @@
         "captureRate": 1,
         "type1": "dragon",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/380-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3738,6 +3991,9 @@
         "captureRate": 1,
         "type1": "dragon",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/381-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3757,6 +4013,9 @@
         "captureRate": 1,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/382-primal.png"
+        ],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3776,6 +4035,9 @@
         "captureRate": 1,
         "type1": "ground",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/383-primal.png"
+        ],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3795,6 +4057,9 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/384-mega.png"
+        ],
         "region": "Hoenn",
         "rate": 2,
         "rateType": "legendary"
@@ -3814,6 +4079,7 @@
         "captureRate": 1,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [],
         "region": "Hoenn",
         "rate": 1,
         "rateType": "mythical"
@@ -3833,6 +4099,11 @@
         "captureRate": 1,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/386-attack.png",
+            "img/pokemon/386-defense.png",
+            "img/pokemon/386-speed.png"
+        ],
         "region": "Hoenn",
         "rate": 1,
         "rateType": "mythical"

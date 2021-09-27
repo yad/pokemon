@@ -716,555 +716,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/001.png",
+        "url": "/img/pokemon/1.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/002.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/003.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/003_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/003_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/004.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/005.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/006.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/006_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/006_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/006_f4.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/007.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/008.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/009.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/009_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/009_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/010.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/011.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/012.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/012_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/013.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/014.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/015.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/015_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/016.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/017.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/018.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/018_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/019.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/019_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/020.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/020_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/021.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/022.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/023.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/024.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/025.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/025_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/026.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/026_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/027.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/027_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/028.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/028_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/029.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/030.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/031.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/032.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/033.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/034.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/035.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/036.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/037.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/037_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/038.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/038_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/039.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/040.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/041.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/042.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/043.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/044.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/045.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/046.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/047.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/048.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/049.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/050.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/050_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/051.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/051_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/052.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/052_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/052_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/053.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/053_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/054.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/055.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/056.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/057.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/058.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/059.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/060.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/061.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/062.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/063.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/064.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/065.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/065_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/066.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/067.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/068.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/068_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/069.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/070.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/071.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/072.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/073.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/074.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/074_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/075.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/075_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/076.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/076_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/077.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/077_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/078.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/078_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/079.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/079_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/080.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/080_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/080_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/081.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/082.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/083.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/083_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/084.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/085.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/086.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/087.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/088.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/088_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/089.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/089_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/090.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/091.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/092.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/093.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/094.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/094_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/094_f3.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/095.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/096.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/097.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/098.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/099.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/099_f2.png",
+        "url": "/img/pokemon/10.png",
         "revision": null
     },
     {
@@ -1280,11 +736,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/103.png",
+        "url": "/img/pokemon/103-alola.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/103_f2.png",
+        "url": "/img/pokemon/103.png",
         "revision": null
     },
     {
@@ -1292,11 +748,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/105.png",
+        "url": "/img/pokemon/105-alola.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/105_f2.png",
+        "url": "/img/pokemon/105.png",
         "revision": null
     },
     {
@@ -1316,11 +772,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/110.png",
+        "url": "/img/pokemon/11.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/110_f2.png",
+        "url": "/img/pokemon/110-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/110.png",
         "revision": null
     },
     {
@@ -1340,11 +800,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/115.png",
+        "url": "/img/pokemon/115-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/115_f2.png",
+        "url": "/img/pokemon/115.png",
         "revision": null
     },
     {
@@ -1364,6 +824,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/12-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/12.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/120.png",
         "revision": null
     },
@@ -1372,11 +840,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/122.png",
+        "url": "/img/pokemon/122-galar.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/122_f2.png",
+        "url": "/img/pokemon/122.png",
         "revision": null
     },
     {
@@ -1396,11 +864,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/127.png",
+        "url": "/img/pokemon/127-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/127_f2.png",
+        "url": "/img/pokemon/127.png",
         "revision": null
     },
     {
@@ -1412,11 +880,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/13.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/130-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/130.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/130_f2.png",
+        "url": "/img/pokemon/131-gmax.png",
         "revision": null
     },
     {
@@ -1424,19 +900,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/131_f2.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/132.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/133.png",
+        "url": "/img/pokemon/133-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/133_f2.png",
+        "url": "/img/pokemon/133.png",
         "revision": null
     },
     {
@@ -1464,6 +936,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/14.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/140.png",
         "revision": null
     },
@@ -1472,11 +948,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/142-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/142.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/142_f2.png",
+        "url": "/img/pokemon/143-gmax.png",
         "revision": null
     },
     {
@@ -1484,7 +964,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/143_f2.png",
+        "url": "/img/pokemon/144-galar.png",
         "revision": null
     },
     {
@@ -1492,7 +972,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/144_f2.png",
+        "url": "/img/pokemon/145-galar.png",
         "revision": null
     },
     {
@@ -1500,15 +980,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/145_f2.png",
+        "url": "/img/pokemon/146-galar.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/146.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/146_f2.png",
         "revision": null
     },
     {
@@ -1524,15 +1000,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/15-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/15.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/150-mega-x.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/150-mega-y.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/150.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/150_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/150_f3.png",
         "revision": null
     },
     {
@@ -1569,6 +1053,10 @@
     },
     {
         "url": "/img/pokemon/159.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/16.png",
         "revision": null
     },
     {
@@ -1612,6 +1100,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/17.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/170.png",
         "revision": null
     },
@@ -1652,15 +1144,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/18-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/18.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/180.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/181.png",
+        "url": "/img/pokemon/181-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/181_f2.png",
+        "url": "/img/pokemon/181.png",
         "revision": null
     },
     {
@@ -1693,6 +1193,14 @@
     },
     {
         "url": "/img/pokemon/189.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/19-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/19.png",
         "revision": null
     },
     {
@@ -1732,11 +1240,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/199-galar.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/199.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/199_f2.png",
+        "url": "/img/pokemon/2.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/20-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/20.png",
         "revision": null
     },
     {
@@ -1772,15 +1292,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/208-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/208.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/208_f2.png",
+        "url": "/img/pokemon/209.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/209.png",
+        "url": "/img/pokemon/21.png",
         "revision": null
     },
     {
@@ -1792,11 +1316,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/212.png",
+        "url": "/img/pokemon/212-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/212_f2.png",
+        "url": "/img/pokemon/212.png",
         "revision": null
     },
     {
@@ -1804,11 +1328,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/214.png",
+        "url": "/img/pokemon/214-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/214_f2.png",
+        "url": "/img/pokemon/214.png",
         "revision": null
     },
     {
@@ -1832,6 +1356,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/22.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/220.png",
         "revision": null
     },
@@ -1840,11 +1368,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/222.png",
+        "url": "/img/pokemon/222-galar.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/222_f2.png",
+        "url": "/img/pokemon/222.png",
         "revision": null
     },
     {
@@ -1872,11 +1400,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/229-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/229.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/229_f2.png",
+        "url": "/img/pokemon/23.png",
         "revision": null
     },
     {
@@ -1920,6 +1452,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/24.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/240.png",
         "revision": null
     },
@@ -1952,15 +1488,47 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/248-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/248.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/248_f2.png",
+        "url": "/img/pokemon/249.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/249.png",
+        "url": "/img/pokemon/25-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-belle.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-libre.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-phd.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-pop-star.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25-rock-star.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/25.png",
         "revision": null
     },
     {
@@ -1980,11 +1548,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/254.png",
+        "url": "/img/pokemon/254-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/254_f2.png",
+        "url": "/img/pokemon/254.png",
         "revision": null
     },
     {
@@ -1996,11 +1564,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/257.png",
+        "url": "/img/pokemon/257-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/257_f2.png",
+        "url": "/img/pokemon/257.png",
         "revision": null
     },
     {
@@ -2012,11 +1580,19 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/260.png",
+        "url": "/img/pokemon/26-alola.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/260_f2.png",
+        "url": "/img/pokemon/26.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/260-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/260.png",
         "revision": null
     },
     {
@@ -2028,19 +1604,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/263-galar.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/263.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/263_f2.png",
+        "url": "/img/pokemon/264-galar.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/264.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/264_f2.png",
         "revision": null
     },
     {
@@ -2061,6 +1637,14 @@
     },
     {
         "url": "/img/pokemon/269.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/27-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/27.png",
         "revision": null
     },
     {
@@ -2104,6 +1688,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/28-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/28.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/280.png",
         "revision": null
     },
@@ -2112,11 +1704,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/282.png",
+        "url": "/img/pokemon/282-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/282_f2.png",
+        "url": "/img/pokemon/282.png",
         "revision": null
     },
     {
@@ -2145,6 +1737,10 @@
     },
     {
         "url": "/img/pokemon/289.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/29.png",
         "revision": null
     },
     {
@@ -2188,6 +1784,22 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/3-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/3-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/3.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/30.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/300.png",
         "revision": null
     },
@@ -2196,19 +1808,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/302-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/302.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/302_f2.png",
+        "url": "/img/pokemon/303-mega.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/303.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/303_f2.png",
         "revision": null
     },
     {
@@ -2220,11 +1832,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/306.png",
+        "url": "/img/pokemon/306-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/306_f2.png",
+        "url": "/img/pokemon/306.png",
         "revision": null
     },
     {
@@ -2232,11 +1844,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/308.png",
+        "url": "/img/pokemon/308-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/308_f2.png",
+        "url": "/img/pokemon/308.png",
         "revision": null
     },
     {
@@ -2244,11 +1856,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/310.png",
+        "url": "/img/pokemon/31.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/310_f2.png",
+        "url": "/img/pokemon/310-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/310.png",
         "revision": null
     },
     {
@@ -2284,11 +1900,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/319-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/319.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/319_f2.png",
+        "url": "/img/pokemon/32.png",
         "revision": null
     },
     {
@@ -2304,11 +1924,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/323.png",
+        "url": "/img/pokemon/323-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/323_f2.png",
+        "url": "/img/pokemon/323.png",
         "revision": null
     },
     {
@@ -2336,6 +1956,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/33.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/330.png",
         "revision": null
     },
@@ -2352,11 +1976,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/334.png",
+        "url": "/img/pokemon/334-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/334_f2.png",
+        "url": "/img/pokemon/334.png",
         "revision": null
     },
     {
@@ -2377,6 +2001,10 @@
     },
     {
         "url": "/img/pokemon/339.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/34.png",
         "revision": null
     },
     {
@@ -2420,19 +2048,27 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/35.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/350.png",
         "revision": null
     },
     {
+        "url": "/img/pokemon/351-rainy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/351-snowy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/351-sunny.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/351.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/351_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/351_f3.png",
         "revision": null
     },
     {
@@ -2444,11 +2080,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/354.png",
+        "url": "/img/pokemon/354-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/354_f2.png",
+        "url": "/img/pokemon/354.png",
         "revision": null
     },
     {
@@ -2468,11 +2104,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/359-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/359.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/359_f2.png",
+        "url": "/img/pokemon/36.png",
         "revision": null
     },
     {
@@ -2484,11 +2124,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/362.png",
+        "url": "/img/pokemon/362-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/362_f2.png",
+        "url": "/img/pokemon/362.png",
         "revision": null
     },
     {
@@ -2520,6 +2160,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/37-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/37.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/370.png",
         "revision": null
     },
@@ -2532,11 +2180,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/373.png",
+        "url": "/img/pokemon/373-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/373_f2.png",
+        "url": "/img/pokemon/373.png",
         "revision": null
     },
     {
@@ -2548,11 +2196,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/376.png",
+        "url": "/img/pokemon/376-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/376_f2.png",
+        "url": "/img/pokemon/376.png",
         "revision": null
     },
     {
@@ -2568,11 +2216,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/38-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/38.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/380-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/380.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/380_f2.png",
+        "url": "/img/pokemon/381-mega.png",
         "revision": null
     },
     {
@@ -2580,7 +2240,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/381_f2.png",
+        "url": "/img/pokemon/382-primal.png",
         "revision": null
     },
     {
@@ -2588,7 +2248,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/382_f2.png",
+        "url": "/img/pokemon/383-primal.png",
         "revision": null
     },
     {
@@ -2596,7 +2256,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/383_f2.png",
+        "url": "/img/pokemon/384-mega.png",
         "revision": null
     },
     {
@@ -2604,23 +2264,23 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/384_f2.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/385.png",
         "revision": null
     },
     {
+        "url": "/img/pokemon/386-attack.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/386-defense.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/386-speed.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/386.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/386_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/386_f3.png",
         "revision": null
     },
     {
@@ -2633,6 +2293,10 @@
     },
     {
         "url": "/img/pokemon/389.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/39.png",
         "revision": null
     },
     {
@@ -2676,6 +2340,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/4.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/40.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/400.png",
         "revision": null
     },
@@ -2716,6 +2388,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/41.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/410.png",
         "revision": null
     },
@@ -2724,27 +2400,27 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/412-sandy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/412-trash.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/412.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/412_f2.png",
+        "url": "/img/pokemon/413-sandy.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/412_f3.png",
+        "url": "/img/pokemon/413-trash.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/413.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/413_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/413_f3.png",
         "revision": null
     },
     {
@@ -2772,7 +2448,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/42.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/420.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/421-overcast.png",
         "revision": null
     },
     {
@@ -2780,7 +2464,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/421_f2.png",
+        "url": "/img/pokemon/422-west.png",
         "revision": null
     },
     {
@@ -2788,15 +2472,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/422_f2.png",
+        "url": "/img/pokemon/423-west.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/423.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/423_f2.png",
         "revision": null
     },
     {
@@ -2816,15 +2496,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/428-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/428.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/428_f2.png",
+        "url": "/img/pokemon/429.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/429.png",
+        "url": "/img/pokemon/43.png",
         "revision": null
     },
     {
@@ -2868,6 +2552,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/44.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/440.png",
         "revision": null
     },
@@ -2888,11 +2576,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/445.png",
+        "url": "/img/pokemon/445-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/445_f2.png",
+        "url": "/img/pokemon/445.png",
         "revision": null
     },
     {
@@ -2904,15 +2592,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/448-mega.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/448.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/448_f2.png",
+        "url": "/img/pokemon/449.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/449.png",
+        "url": "/img/pokemon/45.png",
         "revision": null
     },
     {
@@ -2956,11 +2648,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/460.png",
+        "url": "/img/pokemon/46.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/460_f2.png",
+        "url": "/img/pokemon/460-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/460.png",
         "revision": null
     },
     {
@@ -3000,6 +2696,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/47.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/470.png",
         "revision": null
     },
@@ -3020,11 +2720,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/475.png",
+        "url": "/img/pokemon/475-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/475_f2.png",
+        "url": "/img/pokemon/475.png",
         "revision": null
     },
     {
@@ -3040,15 +2740,31 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/479-fan.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/479-frost.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/479-heat.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/479-mow.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/479-wash.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/479.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/479_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/479_f3.png",
+        "url": "/img/pokemon/48.png",
         "revision": null
     },
     {
@@ -3080,11 +2796,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/487.png",
+        "url": "/img/pokemon/487-origin.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/487_f2.png",
+        "url": "/img/pokemon/487.png",
         "revision": null
     },
     {
@@ -3096,6 +2812,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/49.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/490.png",
         "revision": null
     },
@@ -3104,23 +2824,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/492-sky.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/492.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/492_f2.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/493.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/493_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/493_f3.png",
         "revision": null
     },
     {
@@ -3145,6 +2857,18 @@
     },
     {
         "url": "/img/pokemon/499.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/5.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/50-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/50.png",
         "revision": null
     },
     {
@@ -3188,6 +2912,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/51-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/51.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/510.png",
         "revision": null
     },
@@ -3228,15 +2960,31 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/52-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/52-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/52-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/52.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/520.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/521.png",
+        "url": "/img/pokemon/521-female.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/521_f2.png",
+        "url": "/img/pokemon/521.png",
         "revision": null
     },
     {
@@ -3272,15 +3020,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/53-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/53.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/530.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/531.png",
+        "url": "/img/pokemon/531-mega.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/531_f2.png",
+        "url": "/img/pokemon/531.png",
         "revision": null
     },
     {
@@ -3313,6 +3069,10 @@
     },
     {
         "url": "/img/pokemon/539.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/54.png",
         "revision": null
     },
     {
@@ -3356,11 +3116,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/550.png",
+        "url": "/img/pokemon/55.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/550_f2.png",
+        "url": "/img/pokemon/550-blue-striped.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/550.png",
         "revision": null
     },
     {
@@ -3376,19 +3140,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/554-galar.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/554.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/554_f2.png",
+        "url": "/img/pokemon/555-galar.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/555.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/555_f2.png",
         "revision": null
     },
     {
@@ -3408,6 +3172,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/56.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/560.png",
         "revision": null
     },
@@ -3416,11 +3184,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/562.png",
+        "url": "/img/pokemon/562-galar.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/562_f2.png",
+        "url": "/img/pokemon/562.png",
         "revision": null
     },
     {
@@ -3448,11 +3216,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/569-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/569.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/569_f2.png",
+        "url": "/img/pokemon/57.png",
         "revision": null
     },
     {
@@ -3496,6 +3268,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/58.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/580.png",
         "revision": null
     },
@@ -3516,27 +3292,35 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/585-autumn.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/585-summer.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/585-winter.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/585.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/585_f2.png",
+        "url": "/img/pokemon/586-autumn.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/585_f3.png",
+        "url": "/img/pokemon/586-summer.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/586-winter.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/586.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/586_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/586_f3.png",
         "revision": null
     },
     {
@@ -3552,6 +3336,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/59.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/590.png",
         "revision": null
     },
@@ -3560,19 +3348,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/592-female.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/592.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/592_f2.png",
+        "url": "/img/pokemon/593-female.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/593.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/593_f2.png",
         "revision": null
     },
     {
@@ -3597,6 +3385,26 @@
     },
     {
         "url": "/img/pokemon/599.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/6-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/6-mega-x.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/6-mega-y.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/6.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/60.png",
         "revision": null
     },
     {
@@ -3640,6 +3448,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/61.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/610.png",
         "revision": null
     },
@@ -3672,15 +3484,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/618-galar.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/618.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/618_f2.png",
+        "url": "/img/pokemon/619.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/619.png",
+        "url": "/img/pokemon/62.png",
         "revision": null
     },
     {
@@ -3724,6 +3540,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/63.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/630.png",
         "revision": null
     },
@@ -3764,7 +3584,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/64.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/640.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/641-therian.png",
         "revision": null
     },
     {
@@ -3772,7 +3600,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/641_f2.png",
+        "url": "/img/pokemon/642-therian.png",
         "revision": null
     },
     {
@@ -3780,15 +3608,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/642_f2.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/643.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/643_f2.png",
         "revision": null
     },
     {
@@ -3796,7 +3616,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/644_f2.png",
+        "url": "/img/pokemon/645-therian.png",
         "revision": null
     },
     {
@@ -3804,7 +3624,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/645_f2.png",
+        "url": "/img/pokemon/646-black.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/646-white.png",
         "revision": null
     },
     {
@@ -3812,11 +3636,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/646_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/646_f3.png",
+        "url": "/img/pokemon/647-resolute.png",
         "revision": null
     },
     {
@@ -3824,7 +3644,7 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/647_f2.png",
+        "url": "/img/pokemon/648-pirouette.png",
         "revision": null
     },
     {
@@ -3832,11 +3652,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/648_f2.png",
+        "url": "/img/pokemon/649.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/649.png",
+        "url": "/img/pokemon/65-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/65.png",
         "revision": null
     },
     {
@@ -3872,15 +3696,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/658-sacha.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/658.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/658_f2.png",
+        "url": "/img/pokemon/659.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/659.png",
+        "url": "/img/pokemon/66.png",
         "revision": null
     },
     {
@@ -3908,15 +3736,87 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/666-archipelago.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-continental.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-elegant.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-fancy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-garden.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-high-plains.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-icy-snow.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-jungle.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-marine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-meadow.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-modern.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-monsoon.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-ocean.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-poke-ball.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-polar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-river.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-sandstorm.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-savanna.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-sun.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/666-tundra.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/666.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/666_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/666_f3.png",
         "revision": null
     },
     {
@@ -3924,15 +3824,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/668-female.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/668.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/668_f2.png",
+        "url": "/img/pokemon/669.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/669.png",
+        "url": "/img/pokemon/67.png",
         "revision": null
     },
     {
@@ -3960,15 +3864,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/676-diamond.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/676-heart.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/676-star.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/676.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/676_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/676_f3.png",
         "revision": null
     },
     {
@@ -3976,11 +3884,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/678.png",
+        "url": "/img/pokemon/678-female.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/678_f2.png",
+        "url": "/img/pokemon/678.png",
         "revision": null
     },
     {
@@ -3988,15 +3896,27 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/68-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/68.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/680.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/681.png",
+        "url": "/img/pokemon/681-blade.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/681_f2.png",
+        "url": "/img/pokemon/681-shield.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/681.png",
         "revision": null
     },
     {
@@ -4029,6 +3949,10 @@
     },
     {
         "url": "/img/pokemon/689.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/69.png",
         "revision": null
     },
     {
@@ -4072,6 +3996,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/7.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/70.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/700.png",
         "revision": null
     },
@@ -4112,27 +4044,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/71.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/710.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/710_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/710_f3.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/711.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/711_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/711_f3.png",
         "revision": null
     },
     {
@@ -4160,15 +4080,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/718-10.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/718-100.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/718.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/718_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/718_f3.png",
+        "url": "/img/pokemon/719-mega.png",
         "revision": null
     },
     {
@@ -4176,15 +4100,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/719_f2.png",
+        "url": "/img/pokemon/72.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/720-unbound.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/720.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/720_f2.png",
         "revision": null
     },
     {
@@ -4221,6 +4145,10 @@
     },
     {
         "url": "/img/pokemon/729.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/73.png",
         "revision": null
     },
     {
@@ -4264,19 +4192,31 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/74-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/74.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/740.png",
         "revision": null
     },
     {
+        "url": "/img/pokemon/741-buyo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/741-hula.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/741-pompom.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/741.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/741_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/741_f3.png",
         "revision": null
     },
     {
@@ -4292,23 +4232,23 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/745-dusk.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/745-midnight.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/745.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/745_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/745_f3.png",
+        "url": "/img/pokemon/746-school.png",
         "revision": null
     },
     {
         "url": "/img/pokemon/746.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/746_f2.png",
         "revision": null
     },
     {
@@ -4321,6 +4261,14 @@
     },
     {
         "url": "/img/pokemon/749.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/75-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/75.png",
         "revision": null
     },
     {
@@ -4364,6 +4312,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/76-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/76.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/760.png",
         "revision": null
     },
@@ -4404,6 +4360,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/77-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/77.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/770.png",
         "revision": null
     },
@@ -4420,11 +4384,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/774.png",
+        "url": "/img/pokemon/774-core.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/774_f2.png",
+        "url": "/img/pokemon/774.png",
         "revision": null
     },
     {
@@ -4445,6 +4409,14 @@
     },
     {
         "url": "/img/pokemon/779.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/78-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/78.png",
         "revision": null
     },
     {
@@ -4488,6 +4460,14 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/79-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/79.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/790.png",
         "revision": null
     },
@@ -4528,15 +4508,35 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/8.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/80-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/80-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/80.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/800-dawnwings.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/800-duskmane.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/800-ultra.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/800.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/800_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/800_f3.png",
         "revision": null
     },
     {
@@ -4572,11 +4572,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/809-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/809.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/809_f2.png",
+        "url": "/img/pokemon/81.png",
         "revision": null
     },
     {
@@ -4588,11 +4592,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/812.png",
+        "url": "/img/pokemon/812-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/812_f2.png",
+        "url": "/img/pokemon/812.png",
         "revision": null
     },
     {
@@ -4604,11 +4608,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/815.png",
+        "url": "/img/pokemon/815-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/815_f2.png",
+        "url": "/img/pokemon/815.png",
         "revision": null
     },
     {
@@ -4620,15 +4624,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/818-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/818.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/818_f2.png",
+        "url": "/img/pokemon/819.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/819.png",
+        "url": "/img/pokemon/82.png",
         "revision": null
     },
     {
@@ -4644,11 +4652,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/823.png",
+        "url": "/img/pokemon/823-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/823_f2.png",
+        "url": "/img/pokemon/823.png",
         "revision": null
     },
     {
@@ -4660,11 +4668,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/826.png",
+        "url": "/img/pokemon/826-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/826_f2.png",
+        "url": "/img/pokemon/826.png",
         "revision": null
     },
     {
@@ -4677,6 +4685,14 @@
     },
     {
         "url": "/img/pokemon/829.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/83-galar.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/83.png",
         "revision": null
     },
     {
@@ -4696,11 +4712,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/834.png",
+        "url": "/img/pokemon/834-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/834_f2.png",
+        "url": "/img/pokemon/834.png",
         "revision": null
     },
     {
@@ -4720,11 +4736,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/839-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/839.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/839_f2.png",
+        "url": "/img/pokemon/84.png",
         "revision": null
     },
     {
@@ -4732,11 +4752,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/841-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/841.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/841_f2.png",
+        "url": "/img/pokemon/842-gmax.png",
         "revision": null
     },
     {
@@ -4744,19 +4768,15 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/842_f2.png",
-        "revision": null
-    },
-    {
         "url": "/img/pokemon/843.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/844.png",
+        "url": "/img/pokemon/844-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/844_f2.png",
+        "url": "/img/pokemon/844.png",
         "revision": null
     },
     {
@@ -4776,15 +4796,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/849-amped.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/849-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/849.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/849_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/849_f3.png",
+        "url": "/img/pokemon/85.png",
         "revision": null
     },
     {
@@ -4792,11 +4816,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/851.png",
+        "url": "/img/pokemon/851-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/851_f2.png",
+        "url": "/img/pokemon/851.png",
         "revision": null
     },
     {
@@ -4824,11 +4848,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/858.png",
+        "url": "/img/pokemon/858-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/858_f2.png",
+        "url": "/img/pokemon/858.png",
         "revision": null
     },
     {
@@ -4836,15 +4860,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/86.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/860.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/861.png",
+        "url": "/img/pokemon/861-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/861_f2.png",
+        "url": "/img/pokemon/861.png",
         "revision": null
     },
     {
@@ -4876,11 +4904,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/869-gmax.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/869.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/869_f2.png",
+        "url": "/img/pokemon/87.png",
         "revision": null
     },
     {
@@ -4908,11 +4940,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/876-female.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/876.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/876_f2.png",
+        "url": "/img/pokemon/877-angry.png",
         "revision": null
     },
     {
@@ -4920,11 +4956,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/877_f2.png",
+        "url": "/img/pokemon/878.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/878.png",
+        "url": "/img/pokemon/879-gmax.png",
         "revision": null
     },
     {
@@ -4932,7 +4968,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/879_f2.png",
+        "url": "/img/pokemon/88-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/88.png",
         "revision": null
     },
     {
@@ -4952,11 +4992,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/884.png",
+        "url": "/img/pokemon/884-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/884_f2.png",
+        "url": "/img/pokemon/884.png",
         "revision": null
     },
     {
@@ -4972,11 +5012,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/888-crownedsword.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/888.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/888_f2.png",
+        "url": "/img/pokemon/889-crownedshield.png",
         "revision": null
     },
     {
@@ -4984,7 +5028,11 @@
         "revision": null
     },
     {
-        "url": "/img/pokemon/889_f2.png",
+        "url": "/img/pokemon/89-alola.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/89.png",
         "revision": null
     },
     {
@@ -4996,15 +5044,19 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/892-gmax-rapidstrike.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/892-gmax-singlestrike.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/892-rapidstrike.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/892.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/892_f2.png",
-        "revision": null
-    },
-    {
-        "url": "/img/pokemon/892_f3.png",
         "revision": null
     },
     {
@@ -5028,15 +5080,79 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/898-ice.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/898-shadow.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/898.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/898_f2.png",
+        "url": "/img/pokemon/9-gmax.png",
         "revision": null
     },
     {
-        "url": "/img/pokemon/898_f3.png",
+        "url": "/img/pokemon/9-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/9.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/90.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/91.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/92.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/93.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/94-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/94-mega.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/94.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/95.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/96.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/97.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/98.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/99-gmax.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/99.png",
         "revision": null
     },
     {

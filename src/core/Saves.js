@@ -13,7 +13,7 @@ const loadFromStorage = () => {
 
 const getSave = (profile) => {
     const allSaves = loadFromStorage();
-    return allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}};
+    return allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []};
 };
 
 const saveTrainerData = (profile, key, value) => {
@@ -29,6 +29,7 @@ const saveTrainerData = (profile, key, value) => {
 const saveTrainerCaught = (profile, trainerCaught) => saveTrainerData(profile, "caught", trainerCaught);
 const saveTrainerPokedex = (profile, trainerPokedex) => saveTrainerData(profile, "pokedex", trainerPokedex);
 const saveTrainerSettings = (profile, trainerSettings) => saveTrainerData(profile, "settings", trainerSettings);
+const saveTrainerVariants = (profile, trainerVariants) => saveTrainerData(profile, "variants", trainerVariants);
 
 const allProfiles = [
     "chase",
@@ -99,4 +100,4 @@ const resetSave = (profile) => {
     localStorage.setItem(SAVE_NAME, data);
 };
 
-export {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, resetSave};
+export {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave};

@@ -7,6 +7,8 @@ const regionsData = require("../api-data/data/api/v2/region/");
 const typesData = require("../api-data/data/api/v2/type/");
 const badges = require("./Badges.json");
 
+const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" + f);
+
 const result = {};
 
 const allRegions = {};
@@ -45,7 +47,7 @@ const getSpecieInfo = (url) => {
     const displayText = (flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text;
 
     const generation = species.generation && Number.parseInt(species.generation.url.split("/")[4], 10);
-    const img = `img/pokemon/${id.toString().padStart(3, '0')}.png`;
+    const img = `img/pokemon/${id}.png`;
 
     let form = 1;
     let chain = null;
@@ -128,7 +130,9 @@ const getVarietyForRegion = (url, region) => {
     // textes selon la région
     // getStatus
     // créer une méta idVariant ?
+    // types différents selon le visuel
     const variety = getTypes(useTypes);
+    variety.variants = [];
 
     varieties
         .filter(({is_default}) => !is_default)
@@ -138,22 +142,74 @@ const getVarietyForRegion = (url, region) => {
             const variant = require(`../api-data/data/api/v2/pokemon/${variantId}`);
             const {type1, type2} = getTypes(variant.types);
 
-            if (varietyName.includes("-mega") && region === "kalos") {
-                variety.img = `img/pokemon/${id.toString().padStart(3, '0')}_f2.png`;
+            if (varietyName.includes("-mega")) {
                 variety.type1 = type1;
                 variety.type2 = type2;
+
+                const variants = ([6, 150].includes(id) ?
+                    [`img/pokemon/${id}-mega-x.png`, `img/pokemon/${id}-mega-y.png`] :
+                    [`img/pokemon/${id}-mega.png`]);
+
+                variety.variants = Array.from(new Set([...variety.variants, ...variants]));
             } else if (varietyName.includes("-alola") && region === "alola") {
-                variety.img = `img/pokemon/${id.toString().padStart(3, '0')}_f2.png`;
+                variety.img = `img/pokemon/${id}-alola.png`;
                 variety.type1 = type1;
                 variety.type2 = type2;
-            } else if (varietyName.includes("-gmax") && region === "galar") {
-                variety.img = `img/pokemon/${id.toString().padStart(3, '0')}_f2.png`;
+            } else if (varietyName.includes("-gmax")) {
                 variety.type1 = type1;
                 variety.type2 = type2;
+
+                const variants = ([892].includes(id) ?
+                    [`img/pokemon/${id}-gmax-singlestrike.png`, `img/pokemon/${id}-gmax-rapidstrike.png`] :
+                    [`img/pokemon/${id}-gmax.png`]);
+
+                variety.variants = Array.from(new Set([...variety.variants, ...variants]));
             } else {
                 // console.log(varietyName);
             }
-        })
+
+            if (variety.img) {
+                fs.access("./public/" + variety.img, fs.F_OK, (err) => {
+                    if (err) {
+                        console.log(variety.img);
+                    }
+                })
+            }
+
+            if (variety.variants) {
+                variety.variants.forEach((variant) => {
+                    fs.access("./public/" + variant, fs.F_OK, (err) => {
+                        if (err) {
+                            console.log(variant);
+                        }
+                    })
+                })
+            }
+        });
+
+    if (region === "galar") {
+        if ([110, 122, 144, 145, 146, 199, 222, 263, 264, 52, 554, 555, 562, 618, 77, 78, 79, 80, 83].includes(id)) {
+            variety.img = `img/pokemon/${id}-galar.png`;
+        } else if ([3, 9, 809].includes(id)) {
+            variety.variants = [`img/pokemon/${id}-gmax.png`];
+        }
+    }
+
+    images.forEach(file => {
+        if (file.includes("/" + id + "-")) {
+            if (["-mega", "-alola", "-gmax", "-galar"].some(pattern => file.includes(pattern))) {
+                return;
+            }
+            if (!variety.variants.includes(file)) {
+                variety.variants.push(file);
+            }
+        }
+    });
+
+    // Pikachu
+    // if (id === 25) {
+    //     variety.variants.push(...["img/pokemon/25-belle.png", "img/pokemon/25-libre.png", "img/pokemon/25-phd.png", "img/pokemon/25-pop-star.png", "img/pokemon/25-rock-star.png"])
+    // }
 
     return variety;
 }
@@ -186,7 +242,7 @@ const calcRates = (generationId, pokemon) => {
     if (isStarter) {
         const rates = [-1, 30, 15, 5, 3];
         return {
-            rate: generation === generationId ? rates[form] : 0,
+            rate: (generation === generationId) ? rates[form] : 0,
             rateType: "starter"
         }
     }
@@ -264,11 +320,60 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
     }
 });
 
+[
+    {
+        region: "Kalos",
+        pokemon: [
+            252, 253, 254,
+            255, 256, 257,
+            258, 259, 260,
+            322, 323,
+            361, 362,
+            374, 375, 376,
+            380, 381,
+            382, 383, 384,
+            427, 428
+        ]
+    },
+    {
+        region: "Galar",
+        pokemon: [
+            144, 145, 146,
+            79, 80, 199
+        ]
+    },
+    {
+        region: "Galar",
+        pokemon: [
+            1, 2, 3,
+            7, 8, 9,
+            808, 809
+        ]
+    }
+].forEach(({region, pokemon}) => pokemon.forEach((id) => {
+    const pokemonSpeciesUrl = "/api/v2/pokemon-species/" + id + "/";
+    const specieInfo = getSpecieInfo(pokemonSpeciesUrl);
+    const [regionId, regionName] = Object.entries(allRegions).find((infoRegion) => infoRegion[1] === region);
+
+    missingPokemon.push({
+        ...specieInfo,
+        ...getVarietyForRegion(pokemonSpeciesUrl, regionId),
+        "region": regionName,
+        ...calcRates(specieInfo.generation, specieInfo)
+    });
+}));
+
 missingPokemon.forEach(pokemon => {
     const pokedexRegion = result[pokemon.region];
     const previousPokemon = pokedexRegion.find(({id}) => id === (pokemon.id - 1));
     if (!previousPokemon) {
-        console.log("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
+        const nextPokemon = pokedexRegion.find(({id}) => id === (pokemon.id + 1));
+        if (!nextPokemon) {
+            console.warn("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
+            pokedexRegion.push(pokemon);
+        } else {
+            console.log(nextPokemon)
+        }
     } else {
         const index = pokedexRegion.indexOf(previousPokemon) + 1;
         pokedexRegion.splice(index, 0, pokemon);
@@ -297,6 +402,43 @@ Object.values(result).forEach((data) => {
             console.log("Missing evolution form info", chain);
         }
     });
+});
+
+images.forEach(file => {
+    let found = false;
+    Object.values(result).forEach((data) => {
+        Object.values(data).forEach((pokemon) => {
+            if (pokemon.img === file || pokemon.variants.includes(file)) {
+                found = true;
+                return;
+            }
+        });
+
+        if (found) {
+            return;
+        }
+    });
+
+    if (!found) {
+        if (file.includes("/25-")) {
+            // OK Pikachu !
+            console.log(file);
+        } else if (file.includes("-galar")) {
+            // Missing pkmn here
+            console.log(file);
+        } else if (file.includes("-gmax")) {
+            // OK !
+            console.log(file);
+        } else if (file.includes("-alola")) {
+            // OK !
+            console.log(file);
+        } else if (file.includes("-mega")) {
+            // OK !
+            console.log(file);
+        } else {
+            console.log(file);
+        }
+    }
 });
 
 const index = {

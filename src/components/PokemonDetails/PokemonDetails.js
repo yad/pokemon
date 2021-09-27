@@ -77,7 +77,7 @@ const useStyles = makeStyles(() => ({
     }
 }));
 
-const PokemonDetails = ({pokemon, uuids, region, action}) => {
+const PokemonDetails = ({pokemon, uuids, variants, region, action}) => {
   const classes = useStyles(pokemon);
 
   const value = JSON.stringify({
@@ -107,6 +107,26 @@ const PokemonDetails = ({pokemon, uuids, region, action}) => {
                     </CardContent>
                 </Card>
             </Button>
+            {variants.map((variant) => (
+                <Button key={variant} className={classes.button} onClick={action}>
+                    <Card className={classes.card}>
+                        <CardMedia
+                            className={classes.cardMedia}
+                            image={variant}
+                            title=""
+                            alt=""
+                        />
+                        <CardContent className={classes.cardContent}>
+                            <Typography variant="h4" component="h2">
+                                {pokemon.name}
+                            </Typography>
+                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                                {pokemon.displayText}
+                            </Typography>
+                        </CardContent>
+                    </Card>
+                </Button>))
+            }
             <Button className={classes.button} onClick={action}>
                 <Card className={classes.cardQrCode}>
                     <CardContent>

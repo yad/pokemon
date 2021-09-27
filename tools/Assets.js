@@ -4,13 +4,13 @@ const files = [];
 
 const replaceAll = (str, find, replace) => str.replace(new RegExp(find, 'g'), replace);
 
-const throughDirectory = (Directory) => {
-    fs.readdirSync(Directory).forEach(File => {
-        const Absolute = Path.join(Directory, File);
-        if (fs.statSync(Absolute).isDirectory()) {
-            throughDirectory(Absolute);
+const throughDirectory = (dir) => {
+    fs.readdirSync(dir).forEach(file => {
+        const absolutePath = Path.join(dir, file);
+        if (fs.statSync(absolutePath).isDirectory()) {
+            throughDirectory(absolutePath);
         } else {
-            files.push(Absolute);
+            files.push(absolutePath);
         }
     });
 }

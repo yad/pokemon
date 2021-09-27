@@ -14,6 +14,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "starter"
@@ -33,6 +34,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "starter"
@@ -40,7 +42,7 @@
     {
         "id": 812,
         "name": "Gorythmic",
-        "img": "img/pokemon/812_f2.png",
+        "img": "img/pokemon/812.png",
         "generation": 8,
         "displayText": "Grâce au pouvoir du Gigamax, sa souche\ns’est développée pour devenir une véritable\nforêt d’instruments de percussion.",
         "isLegendary": false,
@@ -52,6 +54,9 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [
+            "img/pokemon/812-gmax.png"
+        ],
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -71,6 +76,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "starter"
@@ -90,6 +96,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "starter"
@@ -97,7 +104,7 @@
     {
         "id": 815,
         "name": "Pyrobut",
-        "img": "img/pokemon/815_f2.png",
+        "img": "img/pokemon/815.png",
         "generation": 8,
         "displayText": "Grâce au pouvoir du Gigamax, ses ballons de feu\ndépassent parfois les 100 mètres de diamètre.",
         "isLegendary": false,
@@ -109,6 +116,9 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [
+            "img/pokemon/815-gmax.png"
+        ],
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -128,6 +138,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "starter"
@@ -147,6 +158,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "starter"
@@ -154,7 +166,7 @@
     {
         "id": 818,
         "name": "Lézargus",
-        "img": "img/pokemon/818_f2.png",
+        "img": "img/pokemon/818.png",
         "generation": 8,
         "displayText": "Il a plus d’un tour dans son sac : il peut tirer\ndes gerbes d’eau du bout de ses doigts et planer\ndans les airs grâce à ses membranes dorsales.",
         "isLegendary": false,
@@ -166,6 +178,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/818-gmax.png"
+        ],
         "region": "Galar",
         "rate": 5,
         "rateType": "starter"
@@ -185,6 +200,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -204,6 +220,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -211,7 +228,7 @@
     {
         "id": 826,
         "name": "Astronelle",
-        "img": "img/pokemon/826_f2.png",
+        "img": "img/pokemon/826.png",
         "generation": 8,
         "displayText": "Il est renommé pour son intelligence.\nSon gros cerveau est un indicateur de la puissance\nde ses pouvoirs psychiques.",
         "isLegendary": false,
@@ -223,6 +240,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/826-gmax.png"
+        ],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -230,7 +250,7 @@
     {
         "id": 10,
         "name": "Chenipan",
-        "img": "img/pokemon/010.png",
+        "img": "img/pokemon/10.png",
         "generation": 1,
         "displayText": "Ses antennes rouges libèrent une\npuanteur qui repousse l’ennemi.\nIl grandit par mues régulières.",
         "isLegendary": false,
@@ -242,6 +262,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -249,7 +270,7 @@
     {
         "id": 11,
         "name": "Chrysacier",
-        "img": "img/pokemon/011.png",
+        "img": "img/pokemon/11.png",
         "generation": 1,
         "displayText": "Son corps frêle est protégé par sa\ncarapace d’acier. Il encaisse les\ncoups durs en attendant d’évoluer.",
         "isLegendary": false,
@@ -261,6 +282,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -268,7 +290,7 @@
     {
         "id": 12,
         "name": "Papilusion",
-        "img": "img/pokemon/012_f2.png",
+        "img": "img/pokemon/12.png",
         "generation": 1,
         "displayText": "Il raffole du nectar des fleurs. Il\nest capable de repérer la plus\npetite quantité de pollen.",
         "isLegendary": false,
@@ -280,6 +302,9 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/12-gmax.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -299,6 +324,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -318,6 +344,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -337,6 +364,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -356,6 +384,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -375,6 +404,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -394,6 +424,7 @@
         "captureRate": 17,
         "type1": "flying",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -413,6 +444,7 @@
         "captureRate": 8,
         "type1": "flying",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -420,7 +452,7 @@
     {
         "id": 823,
         "name": "Corvaillus",
-        "img": "img/pokemon/823_f2.png",
+        "img": "img/pokemon/823.png",
         "generation": 8,
         "displayText": "Grâce au pouvoir du Gigamax, il déclenche\nde terribles ouragans qui emportent tout\nsur leur passage quand il bat des ailes.",
         "isLegendary": false,
@@ -432,6 +464,9 @@
         "captureRate": 3,
         "type1": "flying",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/823-gmax.png"
+        ],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -451,6 +486,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -470,6 +506,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 42,
         "rateType": "common"
@@ -489,6 +526,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -508,6 +546,7 @@
         "captureRate": 8,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -527,6 +566,9 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/521-female.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -546,6 +588,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -565,6 +608,7 @@
         "captureRate": 9,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 63,
         "rateType": "common"
@@ -572,7 +616,7 @@
     {
         "id": 263,
         "name": "Zigzaton",
-        "img": "img/pokemon/263.png",
+        "img": "img/pokemon/263-galar.png",
         "generation": 3,
         "displayText": "Il marche en zigzaguant et n’a\npas son pareil pour trouver des\nobjets dans l’herbe ou sous terre.",
         "isLegendary": false,
@@ -584,6 +628,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -591,7 +636,7 @@
     {
         "id": 264,
         "name": "Linéon",
-        "img": "img/pokemon/264.png",
+        "img": "img/pokemon/264-galar.png",
         "generation": 3,
         "displayText": "Il fonce sur sa proie à plus de 100 km/h.\nMais il ne peut pas dévier sa course\net loupe souvent sa cible.",
         "isLegendary": false,
@@ -603,6 +648,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -622,6 +668,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -641,6 +688,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -660,6 +708,7 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 63,
         "rateType": "common"
@@ -679,6 +728,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -698,6 +748,7 @@
         "captureRate": 8,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -717,6 +768,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -736,6 +788,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -755,6 +808,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -774,6 +828,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -793,6 +848,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -800,7 +856,7 @@
     {
         "id": 834,
         "name": "Torgamord",
-        "img": "img/pokemon/834_f2.png",
+        "img": "img/pokemon/834.png",
         "generation": 8,
         "displayText": "De nature très violente, il mord fermement\nses proies avec sa mâchoire, assez puissante\npour broyer une barre de fer.",
         "isLegendary": false,
@@ -812,6 +868,9 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "rock",
+        "variants": [
+            "img/pokemon/834-gmax.png"
+        ],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -831,6 +890,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -850,6 +910,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -869,6 +930,7 @@
         "captureRate": 17,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -888,6 +950,7 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -907,6 +970,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -926,6 +990,7 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -945,6 +1010,7 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -964,6 +1030,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -983,6 +1050,7 @@
         "captureRate": 16,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 43,
         "rateType": "common"
@@ -1002,6 +1070,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -1021,6 +1090,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -1028,7 +1098,7 @@
     {
         "id": 43,
         "name": "Mystherbe",
-        "img": "img/pokemon/043.png",
+        "img": "img/pokemon/43.png",
         "generation": 1,
         "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
@@ -1040,6 +1110,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -1047,7 +1118,7 @@
     {
         "id": 44,
         "name": "Ortide",
-        "img": "img/pokemon/044.png",
+        "img": "img/pokemon/44.png",
         "generation": 1,
         "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
@@ -1059,6 +1130,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -1066,7 +1138,7 @@
     {
         "id": 45,
         "name": "Rafflesia",
-        "img": "img/pokemon/045.png",
+        "img": "img/pokemon/45.png",
         "generation": 1,
         "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
@@ -1078,6 +1150,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -1097,6 +1170,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -1116,6 +1190,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -1135,6 +1210,7 @@
         "captureRate": 10,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -1154,6 +1230,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "baby"
@@ -1173,6 +1250,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1192,6 +1270,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -1211,6 +1290,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1230,6 +1310,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1249,6 +1330,7 @@
         "captureRate": 8,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -1268,6 +1350,9 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/310-mega.png"
+        ],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -1275,7 +1360,7 @@
     {
         "id": 37,
         "name": "Goupix",
-        "img": "img/pokemon/037.png",
+        "img": "img/pokemon/37.png",
         "generation": 1,
         "displayText": "Il envoie des boules de feu. Avec\nl’âge, ses six queues en forment de\nnouvelles. ",
         "isLegendary": false,
@@ -1287,6 +1372,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1294,7 +1380,7 @@
     {
         "id": 38,
         "name": "Feunard",
-        "img": "img/pokemon/038.png",
+        "img": "img/pokemon/38.png",
         "generation": 1,
         "displayText": "On raconte que ses neuf queues\ndétiennent un pouvoir mystique.\nIl peut vivre pendant mille ans.",
         "isLegendary": false,
@@ -1306,6 +1392,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1313,7 +1400,7 @@
     {
         "id": 58,
         "name": "Caninos",
-        "img": "img/pokemon/058.png",
+        "img": "img/pokemon/58.png",
         "generation": 1,
         "displayText": "Un Pokémon très loyal. Il restera\nimmobile jusqu’à ce que son\nDresseur lui donne un ordre.",
         "isLegendary": false,
@@ -1325,6 +1412,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1332,7 +1420,7 @@
     {
         "id": 59,
         "name": "Arcanin",
-        "img": "img/pokemon/059.png",
+        "img": "img/pokemon/59.png",
         "generation": 1,
         "displayText": "Son port altier et son attitude\nfière ont depuis longtemps\nconquis le cœur des hommes.",
         "isLegendary": false,
@@ -1344,6 +1432,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1363,6 +1452,7 @@
         "captureRate": 17,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -1382,6 +1472,7 @@
         "captureRate": 8,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -1401,6 +1492,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -1420,6 +1512,7 @@
         "captureRate": 15,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -1439,6 +1532,7 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1458,6 +1552,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 4,
         "rateType": "common"
@@ -1477,6 +1572,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -1496,6 +1592,7 @@
         "captureRate": 13,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1515,6 +1612,9 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/362-mega.png"
+        ],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1534,6 +1634,7 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1553,6 +1654,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -1572,6 +1674,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -1591,6 +1694,7 @@
         "captureRate": 13,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1610,6 +1714,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -1629,6 +1734,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1648,6 +1754,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1667,6 +1774,7 @@
         "captureRate": 13,
         "type1": "ground",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1686,6 +1794,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -1705,6 +1814,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1724,6 +1834,7 @@
         "captureRate": 5,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1743,6 +1854,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -1762,6 +1874,7 @@
         "captureRate": 5,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1781,6 +1894,7 @@
         "captureRate": 10,
         "type1": "normal",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 27,
         "rateType": "common"
@@ -1800,6 +1914,7 @@
         "captureRate": 5,
         "type1": "normal",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -1819,6 +1934,7 @@
         "captureRate": 8,
         "type1": "grass",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -1838,6 +1954,9 @@
         "captureRate": 4,
         "type1": "grass",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/460-mega.png"
+        ],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -1845,7 +1964,7 @@
     {
         "id": 98,
         "name": "Krabby",
-        "img": "img/pokemon/098.png",
+        "img": "img/pokemon/98.png",
         "generation": 1,
         "displayText": "Il creuse son terrier sur des plages\nsablonneuses. Ses pinces repoussent\nsi on les brise.",
         "isLegendary": false,
@@ -1857,6 +1976,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -1864,7 +1984,7 @@
     {
         "id": 99,
         "name": "Krabboss",
-        "img": "img/pokemon/099_f2.png",
+        "img": "img/pokemon/99.png",
         "generation": 1,
         "displayText": "Sa grande pince possède une puissance\nde 10 000 chevaux. Son poids la rend\ndifficile à manier.",
         "isLegendary": false,
@@ -1876,6 +1996,9 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/99-gmax.png"
+        ],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -1895,6 +2018,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -1914,6 +2038,7 @@
         "captureRate": 6,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -1933,6 +2058,7 @@
         "captureRate": 14,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -1952,6 +2078,7 @@
         "captureRate": 11,
         "type1": "water",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 26,
         "rateType": "common"
@@ -1971,6 +2098,7 @@
         "captureRate": 17,
         "type1": "bug",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -1990,6 +2118,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -2009,6 +2138,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -2028,6 +2158,7 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -2047,6 +2178,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -2066,6 +2198,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -2085,6 +2218,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -2104,6 +2238,7 @@
         "captureRate": 15,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -2123,6 +2258,7 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -2142,6 +2278,7 @@
         "captureRate": 9,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -2161,6 +2298,7 @@
         "captureRate": 4,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2180,6 +2318,7 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "common"
@@ -2199,6 +2338,7 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -2218,6 +2358,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -2237,6 +2378,7 @@
         "captureRate": 17,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -2256,6 +2398,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -2275,6 +2418,7 @@
         "captureRate": 16,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 43,
         "rateType": "common"
@@ -2294,6 +2438,7 @@
         "captureRate": 8,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -2313,6 +2458,9 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/282-mega.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2332,6 +2480,9 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/475-mega.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2351,6 +2502,7 @@
         "captureRate": 9,
         "type1": "ghost",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -2370,6 +2522,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2389,6 +2542,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 104,
         "rateType": "common"
@@ -2408,6 +2562,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2427,6 +2582,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2446,6 +2602,9 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "grass",
+        "variants": [
+            "img/pokemon/421-overcast.png"
+        ],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -2465,6 +2624,7 @@
         "captureRate": 15,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -2484,6 +2644,7 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2503,6 +2664,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -2522,6 +2684,7 @@
         "captureRate": 8,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -2541,6 +2704,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2560,6 +2724,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2579,6 +2744,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -2598,6 +2764,7 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2605,7 +2772,7 @@
     {
         "id": 66,
         "name": "Machoc",
-        "img": "img/pokemon/066.png",
+        "img": "img/pokemon/66.png",
         "generation": 1,
         "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
@@ -2617,6 +2784,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -2624,7 +2792,7 @@
     {
         "id": 67,
         "name": "Machopeur",
-        "img": "img/pokemon/067.png",
+        "img": "img/pokemon/67.png",
         "generation": 1,
         "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
@@ -2636,6 +2804,7 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -2643,7 +2812,7 @@
     {
         "id": 68,
         "name": "Mackogneur",
-        "img": "img/pokemon/068_f2.png",
+        "img": "img/pokemon/68.png",
         "generation": 1,
         "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
@@ -2655,6 +2824,9 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/68-gmax.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2662,7 +2834,7 @@
     {
         "id": 92,
         "name": "Fantominus",
-        "img": "img/pokemon/092.png",
+        "img": "img/pokemon/92.png",
         "generation": 1,
         "displayText": "Son corps composé de gaz toxique\npourrait asphyxier n’importe qui\nen quelques secondes.",
         "isLegendary": false,
@@ -2674,6 +2846,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2681,7 +2854,7 @@
     {
         "id": 93,
         "name": "Spectrum",
-        "img": "img/pokemon/093.png",
+        "img": "img/pokemon/93.png",
         "generation": 1,
         "displayText": "Il adore se tapir dans l’ombre et\nfaire frissonner ses proies en leur\ntouchant l’épaule.",
         "isLegendary": false,
@@ -2693,6 +2866,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -2700,7 +2874,7 @@
     {
         "id": 94,
         "name": "Ectoplasma",
-        "img": "img/pokemon/094_f2.png",
+        "img": "img/pokemon/94.png",
         "generation": 1,
         "displayText": "Si vous croisez un regard\ninquiétant qui perce la nuit,\nc’est sûrement un Ectoplasma.",
         "isLegendary": false,
@@ -2712,6 +2886,10 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/94-mega.png",
+            "img/pokemon/94-gmax.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -2731,6 +2909,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -2749,7 +2928,10 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "flying",
+        "type2": "dark",
+        "variants": [
+            "img/pokemon/130-mega.png"
+        ],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -2769,6 +2951,7 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -2788,6 +2971,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2807,6 +2991,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2826,6 +3011,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -2833,7 +3019,7 @@
     {
         "id": 90,
         "name": "Kokiyas",
-        "img": "img/pokemon/090.png",
+        "img": "img/pokemon/90.png",
         "generation": 1,
         "displayText": "Il nage à reculons en ouvrant et en\nrefermant ses deux coquilles. Il\nlaisse traîner sa large langue.",
         "isLegendary": false,
@@ -2845,6 +3031,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2852,7 +3039,7 @@
     {
         "id": 91,
         "name": "Crustabri",
-        "img": "img/pokemon/091.png",
+        "img": "img/pokemon/91.png",
         "generation": 1,
         "displayText": "Il se défend en fermant sa coquille\net projette des piquants qui\nrepoussent ses agresseurs.",
         "isLegendary": false,
@@ -2864,6 +3051,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2883,6 +3071,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -2902,6 +3091,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -2921,6 +3111,9 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/550-blue-striped.png"
+        ],
         "region": "Galar",
         "rate": 6,
         "rateType": "common"
@@ -2940,6 +3133,9 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/746-school.png"
+        ],
         "region": "Galar",
         "rate": 11,
         "rateType": "common"
@@ -2959,6 +3155,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 11,
         "rateType": "common"
@@ -2978,6 +3175,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -2985,7 +3183,7 @@
     {
         "id": 569,
         "name": "Miasmax",
-        "img": "img/pokemon/569_f2.png",
+        "img": "img/pokemon/569.png",
         "generation": 5,
         "displayText": "Il étrangle ses ennemis avec son bras\ndroit et les achève avec le gaz puant et\nempoisonné qu’il exhale par la bouche.",
         "isLegendary": false,
@@ -2997,6 +3195,9 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/569-gmax.png"
+        ],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -3016,6 +3217,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 104,
         "rateType": "common"
@@ -3023,7 +3225,7 @@
     {
         "id": 851,
         "name": "Scolocendre",
-        "img": "img/pokemon/851_f2.png",
+        "img": "img/pokemon/851.png",
         "generation": 8,
         "displayText": "Quand il génère de la chaleur, sa température\nest d’environ 800 °C. Il se sert de son corps\ncomme d’un fouet pour sauter sur ses ennemis.",
         "isLegendary": false,
@@ -3035,6 +3237,9 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "bug",
+        "variants": [
+            "img/pokemon/851-gmax.png"
+        ],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3054,6 +3259,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -3073,6 +3279,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -3080,7 +3287,7 @@
     {
         "id": 839,
         "name": "Monthracite",
-        "img": "img/pokemon/839_f2.png",
+        "img": "img/pokemon/839.png",
         "generation": 8,
         "displayText": "Il est d’une nature paisible, mais si les humains\ntentent de piller ses mines, il enrage et brûle\ntout avec des flammes à 1 500 °C.",
         "isLegendary": false,
@@ -3092,6 +3299,9 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "fire",
+        "variants": [
+            "img/pokemon/839-gmax.png"
+        ],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -3099,7 +3309,7 @@
     {
         "id": 50,
         "name": "Taupiqueur",
-        "img": "img/pokemon/050.png",
+        "img": "img/pokemon/50.png",
         "generation": 1,
         "displayText": "Un Pokémon qui vit sous terre.\nHabitué aux souterrains, il fuit la\nlumière du jour.",
         "isLegendary": false,
@@ -3111,6 +3321,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -3118,7 +3329,7 @@
     {
         "id": 51,
         "name": "Triopikeur",
-        "img": "img/pokemon/051.png",
+        "img": "img/pokemon/51.png",
         "generation": 1,
         "displayText": "Ses trois têtes creusent le sol à\ntour de rôle. Il peut atteindre des\nprofondeurs de 100 kilomètres.",
         "isLegendary": false,
@@ -3130,6 +3341,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -3149,6 +3361,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -3168,6 +3381,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -3187,6 +3401,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -3206,6 +3421,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -3225,6 +3441,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -3244,6 +3461,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -3263,6 +3481,7 @@
         "captureRate": 6,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -3282,6 +3501,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -3301,6 +3521,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3320,6 +3541,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3339,6 +3561,7 @@
         "captureRate": 13,
         "type1": "flying",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3358,6 +3581,7 @@
         "captureRate": 3,
         "type1": "flying",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3365,7 +3589,7 @@
     {
         "id": 95,
         "name": "Onix",
-        "img": "img/pokemon/095.png",
+        "img": "img/pokemon/95.png",
         "generation": 1,
         "displayText": "Il se nourrit des pierres qu’il\nrencontre en creusant le sol.\nIl peut creuser à 80 km/h!",
         "isLegendary": false,
@@ -3377,6 +3601,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -3396,6 +3621,9 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/208-mega.png"
+        ],
         "region": "Galar",
         "rate": 5,
         "rateType": "common"
@@ -3415,6 +3643,7 @@
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -3434,6 +3663,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 28,
         "rateType": "common"
@@ -3441,7 +3671,7 @@
     {
         "id": 52,
         "name": "Miaouss",
-        "img": "img/pokemon/052_f2.png",
+        "img": "img/pokemon/52-galar.png",
         "generation": 1,
         "displayText": "Son regard s’anime à la vue\nd’un objet brillant. C’est un\nPokémon nocturne.",
         "isLegendary": false,
@@ -3453,6 +3683,9 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/52-gmax.png"
+        ],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -3472,6 +3705,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 42,
         "rateType": "common"
@@ -3479,7 +3713,7 @@
     {
         "id": 53,
         "name": "Persian",
-        "img": "img/pokemon/053.png",
+        "img": "img/pokemon/53.png",
         "generation": 1,
         "displayText": "Un Pokémon très snob. La taille du\njoyau qui orne son front alimente\nbien des débats parmi ses fans.",
         "isLegendary": false,
@@ -3491,6 +3725,7 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -3510,6 +3745,7 @@
         "captureRate": 14,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 112,
         "rateType": "common"
@@ -3517,7 +3753,7 @@
     {
         "id": 869,
         "name": "Charmilly",
-        "img": "img/pokemon/869_f2.png",
+        "img": "img/pokemon/869.png",
         "generation": 8,
         "displayText": "Au moment d’évoluer, les cellules de son corps\nont été secouées, ce qui lui a donné une saveur\nacide.",
         "isLegendary": false,
@@ -3529,6 +3765,9 @@
         "captureRate": 7,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/869-gmax.png"
+        ],
         "region": "Galar",
         "rate": 49,
         "rateType": "common"
@@ -3548,6 +3787,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3567,6 +3807,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -3586,6 +3827,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -3605,6 +3847,7 @@
         "captureRate": 6,
         "type1": "grass",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -3624,6 +3867,7 @@
         "captureRate": 8,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -3643,6 +3887,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -3662,6 +3907,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -3669,7 +3915,7 @@
     {
         "id": 25,
         "name": "Pikachu",
-        "img": "img/pokemon/025_f2.png",
+        "img": "img/pokemon/25.png",
         "generation": 1,
         "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
@@ -3681,6 +3927,14 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
+        "variants": [
+            "img/pokemon/25-gmax.png",
+            "img/pokemon/25-belle.png",
+            "img/pokemon/25-libre.png",
+            "img/pokemon/25-phd.png",
+            "img/pokemon/25-pop-star.png",
+            "img/pokemon/25-rock-star.png"
+        ],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -3688,7 +3942,7 @@
     {
         "id": 26,
         "name": "Raichu",
-        "img": "img/pokemon/026.png",
+        "img": "img/pokemon/26.png",
         "generation": 1,
         "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
@@ -3700,6 +3954,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "baby"
@@ -3707,7 +3962,7 @@
     {
         "id": 133,
         "name": "Évoli",
-        "img": "img/pokemon/133_f2.png",
+        "img": "img/pokemon/133.png",
         "generation": 1,
         "displayText": "Son ADN particulier lui permet de\ns’adapter très rapidement à son\nenvironnement.",
         "isLegendary": false,
@@ -3719,6 +3974,9 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/133-gmax.png"
+        ],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -3738,6 +3996,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3757,6 +4016,7 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3776,6 +4036,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3795,6 +4056,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3814,6 +4076,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3833,6 +4096,7 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3852,6 +4116,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3871,6 +4136,7 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -3890,6 +4156,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -3897,7 +4164,7 @@
     {
         "id": 841,
         "name": "Pomdrapi",
-        "img": "img/pokemon/841_f2.png",
+        "img": "img/pokemon/841.png",
         "generation": 8,
         "displayText": "Il a évolué après avoir mangé une pomme acide.\nIl concentre dans ses joues un liquide si corrosif\nqu’il peut provoquer des brûlures.",
         "isLegendary": false,
@@ -3909,6 +4176,9 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "dragon",
+        "variants": [
+            "img/pokemon/841-gmax.png"
+        ],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -3916,7 +4186,7 @@
     {
         "id": 842,
         "name": "Dratatin",
-        "img": "img/pokemon/842_f2.png",
+        "img": "img/pokemon/842.png",
         "generation": 8,
         "displayText": "Il a évolué après avoir mangé une pomme sucrée.\nIl attire ses proies, les Pokémon Insecte,\nen dégageant un parfum mielleux.",
         "isLegendary": false,
@@ -3928,6 +4198,9 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "dragon",
+        "variants": [
+            "img/pokemon/842-gmax.png"
+        ],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -3947,6 +4220,7 @@
         "captureRate": 13,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -3966,6 +4240,9 @@
         "captureRate": 5,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [
+            "img/pokemon/678-female.png"
+        ],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -3985,6 +4262,7 @@
         "captureRate": 14,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -4004,6 +4282,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -4023,6 +4302,7 @@
         "captureRate": 14,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -4042,6 +4322,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -4061,6 +4342,7 @@
         "captureRate": 14,
         "type1": "water",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -4080,6 +4362,7 @@
         "captureRate": 7,
         "type1": "water",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 17,
         "rateType": "common"
@@ -4099,6 +4382,7 @@
         "captureRate": 9,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -4118,6 +4402,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -4125,7 +4410,7 @@
     {
         "id": 83,
         "name": "Canarticho",
-        "img": "img/pokemon/083.png",
+        "img": "img/pokemon/83-galar.png",
         "generation": 1,
         "displayText": "Il ne peut pas vivre sans son\nlégume, c’est pourquoi il le\nprotégera au péril de sa vie.",
         "isLegendary": false,
@@ -4137,6 +4422,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -4156,6 +4442,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -4175,6 +4462,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4194,6 +4482,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -4213,6 +4502,7 @@
         "captureRate": 10,
         "type1": "poison",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 27,
         "rateType": "common"
@@ -4232,6 +4522,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -4251,6 +4542,7 @@
         "captureRate": 12,
         "type1": "dark",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -4270,6 +4562,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -4277,7 +4570,7 @@
     {
         "id": 618,
         "name": "Limonde",
-        "img": "img/pokemon/618.png",
+        "img": "img/pokemon/618-galar.png",
         "generation": 5,
         "displayText": "Sa peau est si dure qu’il peut se faire\npiétiner par un sumo sans rien sentir.\nIl sourit en émettant de l’électricité.",
         "isLegendary": false,
@@ -4289,6 +4582,7 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -4308,6 +4602,7 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4327,6 +4622,7 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4346,6 +4642,7 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -4365,6 +4662,9 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
+        "variants": [
+            "img/pokemon/422-west.png"
+        ],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4384,6 +4684,9 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/423-west.png"
+        ],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -4403,6 +4706,7 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 16,
         "rateType": "common"
@@ -4422,6 +4726,7 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -4441,6 +4746,7 @@
         "captureRate": 8,
         "type1": "rock",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -4460,6 +4766,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -4467,7 +4774,7 @@
     {
         "id": 222,
         "name": "Corayon",
-        "img": "img/pokemon/222.png",
+        "img": "img/pokemon/222-galar.png",
         "generation": 2,
         "displayText": "On en trouve beaucoup dans les mers\nclaires du sud. On dirait qu’il ne peut\npas vivre en eau polluée.",
         "isLegendary": false,
@@ -4479,6 +4786,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 11,
         "rateType": "common"
@@ -4498,6 +4806,7 @@
         "captureRate": 2,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -4517,6 +4826,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -4536,6 +4846,7 @@
         "captureRate": 8,
         "type1": "dark",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -4543,7 +4854,7 @@
     {
         "id": 861,
         "name": "Angoliath",
-        "img": "img/pokemon/861_f2.png",
+        "img": "img/pokemon/861.png",
         "generation": 8,
         "displayText": "Il enroule ses cheveux autour de son corps pour\naugmenter sa masse musculaire, ce qui lui donne\nassez de force pour enserrer un Mackogneur.",
         "isLegendary": false,
@@ -4555,6 +4866,9 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/861-gmax.png"
+        ],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -4574,6 +4888,7 @@
         "captureRate": 16,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 128,
         "rateType": "common"
@@ -4593,6 +4908,7 @@
         "captureRate": 8,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -4600,7 +4916,7 @@
     {
         "id": 858,
         "name": "Sorcilence",
-        "img": "img/pokemon/858_f2.png",
+        "img": "img/pokemon/858.png",
         "generation": 8,
         "displayText": "Il est capable de capter les émotions d’êtres\nvivants situés à une distance de 50 km.\nS’il ressent de l’animosité, il passe à l’attaque.",
         "isLegendary": false,
@@ -4612,6 +4928,9 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/858-gmax.png"
+        ],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -4631,6 +4950,7 @@
         "captureRate": 8,
         "type1": "poison",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -4650,6 +4970,7 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -4669,6 +4990,7 @@
         "captureRate": 8,
         "type1": "dark",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -4688,6 +5010,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -4707,6 +5030,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -4726,6 +5050,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -4745,6 +5070,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4752,7 +5078,7 @@
     {
         "id": 110,
         "name": "Smogogo",
-        "img": "img/pokemon/110.png",
+        "img": "img/pokemon/110-galar.png",
         "generation": 1,
         "displayText": "Il grandit en absorbant les gaz des\ndétritus. Des triplés existent, bien\nqu’ils soient fort rares.",
         "isLegendary": false,
@@ -4764,6 +5090,7 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -4783,6 +5110,7 @@
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -4802,6 +5130,7 @@
         "captureRate": 5,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -4821,6 +5150,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -4828,7 +5158,7 @@
     {
         "id": 35,
         "name": "Mélofée",
-        "img": "img/pokemon/035.png",
+        "img": "img/pokemon/35.png",
         "generation": 1,
         "displayText": "On dit que ceux qui voient danser\nun groupe de Mélofée sous la pleine\nlune connaîtront un grand bonheur.",
         "isLegendary": false,
@@ -4840,6 +5170,7 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -4847,7 +5178,7 @@
     {
         "id": 36,
         "name": "Mélodelfe",
-        "img": "img/pokemon/036.png",
+        "img": "img/pokemon/36.png",
         "generation": 1,
         "displayText": "Il est très farouche et se laisse\nrarement approcher. De plus, il\ndétecte les sons à plus d’1 km.",
         "isLegendary": false,
@@ -4859,6 +5190,7 @@
         "captureRate": 2,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "baby"
@@ -4878,6 +5210,7 @@
         "captureRate": 13,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -4897,6 +5230,7 @@
         "captureRate": 5,
         "type1": "fairy",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -4916,6 +5250,7 @@
         "captureRate": 2,
         "type1": "fairy",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "baby"
@@ -4935,6 +5270,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -4942,7 +5278,7 @@
     {
         "id": 143,
         "name": "Ronflex",
-        "img": "img/pokemon/143_f2.png",
+        "img": "img/pokemon/143.png",
         "generation": 1,
         "displayText": "Une fois le ventre plein, il est trop\namorphe pour lever le petit doigt.\nSautez sur son ventre!",
         "isLegendary": false,
@@ -4954,9 +5290,72 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/143-gmax.png"
+        ],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
+    },
+    {
+        "id": 144,
+        "name": "Artikodin",
+        "img": "img/pokemon/144-galar.png",
+        "generation": 1,
+        "displayText": "Un Pokémon Oiseau légendaire.\nIl peut provoquer des blizzards\nen gelant l’humidité de l’air.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "73",
+        "captureRate": 1,
+        "type1": "ice",
+        "type2": "flying",
+        "variants": [],
+        "region": "Galar",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 145,
+        "name": "Électhor",
+        "img": "img/pokemon/145-galar.png",
+        "generation": 1,
+        "displayText": "Un Pokémon Oiseau légendaire dont\non dit qu’il vit dans les nuages\nd’orage. Il contrôle la foudre.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "74",
+        "captureRate": 1,
+        "type1": "electric",
+        "type2": "flying",
+        "variants": [],
+        "region": "Galar",
+        "rate": 2,
+        "rateType": "legendary"
+    },
+    {
+        "id": 146,
+        "name": "Sulfura",
+        "img": "img/pokemon/146-galar.png",
+        "generation": 1,
+        "displayText": "L’un des Pokémon Oiseaux légendaires.\nOn dit que sa venue annonce l’arrivée\ndu printemps.",
+        "isLegendary": true,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "75",
+        "captureRate": 1,
+        "type1": "fire",
+        "type2": "flying",
+        "variants": [],
+        "region": "Galar",
+        "rate": 2,
+        "rateType": "legendary"
     },
     {
         "id": 546,
@@ -4973,6 +5372,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -4992,6 +5392,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -5011,6 +5412,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -5030,6 +5432,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5049,6 +5452,7 @@
         "captureRate": 2,
         "type1": "ground",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "common"
@@ -5068,6 +5472,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -5087,6 +5492,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 17,
         "rateType": "common"
@@ -5106,6 +5512,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 4,
         "rateType": "common"
@@ -5125,6 +5532,7 @@
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -5144,6 +5552,7 @@
         "captureRate": 7,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 17,
         "rateType": "common"
@@ -5163,6 +5572,7 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 4,
         "rateType": "common"
@@ -5182,6 +5592,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -5201,6 +5612,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -5220,6 +5632,7 @@
         "captureRate": 14,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 38,
         "rateType": "common"
@@ -5239,6 +5652,7 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -5258,6 +5672,7 @@
         "captureRate": 17,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -5277,6 +5692,7 @@
         "captureRate": 6,
         "type1": "psychic",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -5296,6 +5712,7 @@
         "captureRate": 8,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -5315,6 +5732,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5334,6 +5752,7 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5353,6 +5772,7 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5372,6 +5792,7 @@
         "captureRate": 13,
         "type1": "dark",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5391,6 +5812,7 @@
         "captureRate": 4,
         "type1": "dark",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5410,6 +5832,7 @@
         "captureRate": 8,
         "type1": "poison",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -5429,6 +5852,7 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "dark",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -5448,6 +5872,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5467,6 +5892,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -5486,6 +5912,7 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -5505,6 +5932,7 @@
         "captureRate": 13,
         "type1": "dark",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5524,6 +5952,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -5543,6 +5972,7 @@
         "captureRate": 4,
         "type1": "dark",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 11,
         "rateType": "common"
@@ -5562,6 +5992,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -5581,6 +6012,9 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/302-mega.png"
+        ],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -5600,6 +6034,9 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/303-mega.png"
+        ],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -5619,6 +6056,7 @@
         "captureRate": 17,
         "type1": "grass",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -5638,6 +6076,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -5657,6 +6096,7 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -5676,6 +6116,9 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/448-mega.png"
+        ],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -5695,6 +6138,7 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 16,
         "rateType": "common"
@@ -5714,6 +6158,7 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -5733,6 +6178,7 @@
         "captureRate": 13,
         "type1": "steel",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 104,
         "rateType": "common"
@@ -5740,7 +6186,7 @@
     {
         "id": 879,
         "name": "Pachyradjah",
-        "img": "img/pokemon/879_f2.png",
+        "img": "img/pokemon/879.png",
         "generation": 8,
         "displayText": "Lorsqu’il propulse l’énergie qu’il a accumulée\ndans sa trompe, les montagnes s’envolent,\ndéfigurant à jamais le paysage.",
         "isLegendary": false,
@@ -5752,6 +6198,9 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "steel",
+        "variants": [
+            "img/pokemon/879-gmax.png"
+        ],
         "region": "Galar",
         "rate": 42,
         "rateType": "common"
@@ -5771,6 +6220,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -5790,6 +6240,9 @@
         "captureRate": 13,
         "type1": "water",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/592-female.png"
+        ],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5809,6 +6262,9 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/593-female.png"
+        ],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5828,6 +6284,7 @@
         "captureRate": 13,
         "type1": "poison",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -5847,6 +6304,7 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -5866,6 +6324,7 @@
         "captureRate": 3,
         "type1": "flying",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -5885,6 +6344,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "poison",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -5892,7 +6352,7 @@
     {
         "id": 849,
         "name": "Salarsen",
-        "img": "img/pokemon/849_f2.png",
+        "img": "img/pokemon/849.png",
         "generation": 8,
         "displayText": "Il peut libérer des décharges électriques\nde 15 000 volts. Il sous-estime souvent\nses adversaires, quels qu’ils soient.",
         "isLegendary": false,
@@ -5904,6 +6364,10 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "poison",
+        "variants": [
+            "img/pokemon/849-gmax.png",
+            "img/pokemon/849-amped.png"
+        ],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -5923,6 +6387,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -5930,7 +6395,7 @@
     {
         "id": 844,
         "name": "Dunaconda",
-        "img": "img/pokemon/844_f2.png",
+        "img": "img/pokemon/844.png",
         "generation": 8,
         "displayText": "Il peut expulser 100 kg de sable de ses narines\nen compressant tout son corps. Quand il est\nà court de sable, il a tendance à se dérober.",
         "isLegendary": false,
@@ -5942,6 +6407,9 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "ground",
+        "variants": [
+            "img/pokemon/844-gmax.png"
+        ],
         "region": "Galar",
         "rate": 56,
         "rateType": "common"
@@ -5961,6 +6429,7 @@
         "captureRate": 10,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 27,
         "rateType": "common"
@@ -5980,6 +6449,7 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -5999,6 +6469,7 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 16,
         "rateType": "common"
@@ -6018,6 +6489,7 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 16,
         "rateType": "common"
@@ -6037,6 +6509,7 @@
         "captureRate": 13,
         "type1": "electric",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6056,6 +6529,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -6075,6 +6549,7 @@
         "captureRate": 7,
         "type1": "fighting",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -6094,6 +6569,7 @@
         "captureRate": 17,
         "type1": "ground",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 46,
         "rateType": "common"
@@ -6113,6 +6589,7 @@
         "captureRate": 8,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 19,
         "rateType": "common"
@@ -6132,6 +6609,7 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -6151,6 +6629,7 @@
         "captureRate": 5,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -6170,6 +6649,7 @@
         "captureRate": 4,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -6189,6 +6669,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -6196,7 +6677,7 @@
     {
         "id": 562,
         "name": "Tutafeh",
-        "img": "img/pokemon/562.png",
+        "img": "img/pokemon/562-galar.png",
         "generation": 5,
         "displayText": "Le motif de son masque est son visage\nquand il était humain. Parfois, il le\nregarde et se met à pleurer.",
         "isLegendary": false,
@@ -6208,6 +6689,7 @@
         "captureRate": 13,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6227,6 +6709,7 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 42,
         "rateType": "common"
@@ -6246,6 +6729,7 @@
         "captureRate": 6,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -6265,6 +6749,7 @@
         "captureRate": 12,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -6284,6 +6769,7 @@
         "captureRate": 6,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -6303,6 +6789,10 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/681-blade.png",
+            "img/pokemon/681-shield.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -6310,7 +6800,7 @@
     {
         "id": 77,
         "name": "Ponyta",
-        "img": "img/pokemon/077.png",
+        "img": "img/pokemon/77-galar.png",
         "generation": 1,
         "displayText": "Chancelantes à la naissance, ses\npattes deviennent très vite sûres\net solides à force de galoper.",
         "isLegendary": false,
@@ -6322,6 +6812,7 @@
         "captureRate": 13,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6329,7 +6820,7 @@
     {
         "id": 78,
         "name": "Galopa",
-        "img": "img/pokemon/078.png",
+        "img": "img/pokemon/78-galar.png",
         "generation": 1,
         "displayText": "Au grand galop, sa crinière de feu\ndisperse au vent une myriade\nd’étincelles ardentes.",
         "isLegendary": false,
@@ -6341,8 +6832,51 @@
         "captureRate": 4,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
+        "rateType": "common"
+    },
+    {
+        "id": 79,
+        "name": "Ramoloss",
+        "img": "img/pokemon/79-galar.png",
+        "generation": 1,
+        "displayText": "Bien que lent, c’est un pêcheur\nadroit qui utilise sa queue. Elle\nest insensible aux morsures.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "33",
+        "captureRate": 13,
+        "type1": "water",
+        "type2": "psychic",
+        "variants": [],
+        "region": "Galar",
+        "rate": 104,
+        "rateType": "common"
+    },
+    {
+        "id": 80,
+        "name": "Flagadoss",
+        "img": "img/pokemon/80-galar.png",
+        "generation": 1,
+        "displayText": "Ce grand benêt connaît des éclairs\nde lucidité lorsque le Kokiyas de sa\nqueue se met à mordre.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "33",
+        "captureRate": 5,
+        "type1": "water",
+        "type2": "psychic",
+        "variants": [
+            "img/pokemon/80-mega.png"
+        ],
+        "region": "Galar",
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6360,6 +6894,7 @@
         "captureRate": 8,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 64,
         "rateType": "common"
@@ -6379,6 +6914,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 28,
         "rateType": "common"
@@ -6398,6 +6934,9 @@
         "captureRate": 2,
         "type1": "psychic",
         "type2": "normal",
+        "variants": [
+            "img/pokemon/876-female.png"
+        ],
         "region": "Galar",
         "rate": 16,
         "rateType": "common"
@@ -6417,6 +6956,7 @@
         "captureRate": 8,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -6436,6 +6976,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -6455,6 +6996,7 @@
         "captureRate": 13,
         "type1": "grass",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6474,6 +7016,7 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 12,
         "rateType": "common"
@@ -6493,6 +7036,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6512,6 +7056,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6531,6 +7076,9 @@
         "captureRate": 12,
         "type1": "electric",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/877-angry.png"
+        ],
         "region": "Galar",
         "rate": 96,
         "rateType": "common"
@@ -6550,6 +7098,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -6569,6 +7118,7 @@
         "captureRate": 5,
         "type1": "normal",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -6588,6 +7138,7 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -6607,6 +7158,7 @@
         "captureRate": 12,
         "type1": "electric",
         "type2": "steel",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -6626,6 +7178,7 @@
         "captureRate": 13,
         "type1": "ice",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 104,
         "rateType": "common"
@@ -6645,6 +7198,7 @@
         "captureRate": 5,
         "type1": "ice",
         "type2": "bug",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6664,6 +7218,7 @@
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 96,
         "rateType": "common"
@@ -6683,6 +7238,7 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -6702,6 +7258,7 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 40,
         "rateType": "common"
@@ -6721,6 +7278,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -6740,6 +7298,7 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -6759,6 +7318,7 @@
         "captureRate": 9,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -6778,6 +7338,7 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -6797,6 +7358,7 @@
         "captureRate": 13,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 35,
         "rateType": "common"
@@ -6816,6 +7378,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -6835,6 +7398,7 @@
         "captureRate": 2,
         "type1": "ghost",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 6,
         "rateType": "common"
@@ -6842,7 +7406,7 @@
     {
         "id": 131,
         "name": "Lokhlass",
-        "img": "img/pokemon/131_f2.png",
+        "img": "img/pokemon/131.png",
         "generation": 1,
         "displayText": "Il aime naviguer en portant des\nhumains et des Pokémon sur son\ndos. Il comprend le langage humain.",
         "isLegendary": false,
@@ -6854,6 +7418,9 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ice",
+        "variants": [
+            "img/pokemon/131-gmax.png"
+        ],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6873,6 +7440,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6892,6 +7460,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -6911,6 +7480,7 @@
         "captureRate": 10,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 30,
         "rateType": "baby"
@@ -6918,7 +7488,7 @@
     {
         "id": 122,
         "name": "M. Mime",
-        "img": "img/pokemon/122.png",
+        "img": "img/pokemon/122-galar.png",
         "generation": 1,
         "displayText": "En modifiant les molécules de l’air\ndu bout de ses doigts, il parvient\nà créer un mur invisible devant lui.",
         "isLegendary": false,
@@ -6930,6 +7500,7 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -6949,6 +7520,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",
+        "variants": [],
         "region": "Galar",
         "rate": 15,
         "rateType": "baby"
@@ -6956,7 +7528,7 @@
     {
         "id": 554,
         "name": "Darumarond",
-        "img": "img/pokemon/554.png",
+        "img": "img/pokemon/554-galar.png",
         "generation": 5,
         "displayText": "Quand le feu brûle dans son corps,\nil est tout excité et court partout.\nQuand le feu s’apaise, il s’endort.",
         "isLegendary": false,
@@ -6968,6 +7540,7 @@
         "captureRate": 8,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 22,
         "rateType": "common"
@@ -6975,7 +7548,7 @@
     {
         "id": 555,
         "name": "Darumacho",
-        "img": "img/pokemon/555.png",
+        "img": "img/pokemon/555-galar.png",
         "generation": 5,
         "displayText": "Il entretient des flammes à 1 400 °C\ndans son corps. De quoi détruire un\ncamion-benne d’un coup de poing!",
         "isLegendary": false,
@@ -6987,6 +7560,7 @@
         "captureRate": 4,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 10,
         "rateType": "common"
@@ -7006,6 +7580,7 @@
         "captureRate": 4,
         "type1": "rock",
         "type2": "rock",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -7025,6 +7600,7 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 32,
         "rateType": "common"
@@ -7032,7 +7608,7 @@
     {
         "id": 884,
         "name": "Duralugon",
-        "img": "img/pokemon/884_f2.png",
+        "img": "img/pokemon/884.png",
         "generation": 8,
         "displayText": "Il est devenu aussi immense qu’un gratte-ciel.\nL’énergie qui afflue dans son corps le fait briller\npar endroits.",
         "isLegendary": false,
@@ -7044,6 +7620,9 @@
         "captureRate": 3,
         "type1": "steel",
         "type2": "dragon",
+        "variants": [
+            "img/pokemon/884-gmax.png"
+        ],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7063,6 +7642,13 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "ghost",
+        "variants": [
+            "img/pokemon/479-fan.png",
+            "img/pokemon/479-frost.png",
+            "img/pokemon/479-heat.png",
+            "img/pokemon/479-mow.png",
+            "img/pokemon/479-wash.png"
+        ],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7082,6 +7668,7 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7101,6 +7688,7 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7120,6 +7708,7 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7139,6 +7728,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7158,6 +7748,7 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7165,7 +7756,7 @@
     {
         "id": 4,
         "name": "Salamèche",
-        "img": "img/pokemon/004.png",
+        "img": "img/pokemon/4.png",
         "generation": 1,
         "displayText": "La flamme de sa queue symbolise sa\nvitalité. Elle est intense quand il\nest en bonne santé.",
         "isLegendary": false,
@@ -7177,6 +7768,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 0,
         "rateType": "starter"
@@ -7184,7 +7776,7 @@
     {
         "id": 5,
         "name": "Reptincel",
-        "img": "img/pokemon/005.png",
+        "img": "img/pokemon/5.png",
         "generation": 1,
         "displayText": "La nuit, la queue ardente du Reptincel\nbrille comme une étoile dans son\nrepaire montagneux.",
         "isLegendary": false,
@@ -7196,6 +7788,7 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
+        "variants": [],
         "region": "Galar",
         "rate": 0,
         "rateType": "starter"
@@ -7203,7 +7796,7 @@
     {
         "id": 6,
         "name": "Dracaufeu",
-        "img": "img/pokemon/006_f2.png",
+        "img": "img/pokemon/6.png",
         "generation": 1,
         "displayText": "On raconte que la flamme du\nDracaufeu s’intensifie après\nun combat difficile.",
         "isLegendary": false,
@@ -7215,8 +7808,75 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "flying",
+        "variants": [
+            "img/pokemon/6-mega-x.png",
+            "img/pokemon/6-mega-y.png",
+            "img/pokemon/6-gmax.png"
+        ],
         "region": "Galar",
         "rate": 0,
+        "rateType": "starter"
+    },
+    {
+        "id": 7,
+        "name": "Carapuce",
+        "img": "img/pokemon/7.png",
+        "generation": 1,
+        "displayText": "Il se réfugie dans sa carapace\net réplique en éclaboussant\nl’ennemi à la première occasion.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "chain": "3",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
+        "variants": [],
+        "region": "Galar",
+        "rate": 30,
+        "rateType": "starter"
+    },
+    {
+        "id": 8,
+        "name": "Carabaffe",
+        "img": "img/pokemon/8.png",
+        "generation": 1,
+        "displayText": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "chain": "3",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
+        "variants": [],
+        "region": "Galar",
+        "rate": 15,
+        "rateType": "starter"
+    },
+    {
+        "id": 9,
+        "name": "Tortank",
+        "img": "img/pokemon/9.png",
+        "generation": 1,
+        "displayText": "Les trombes d’eau projetées par\nles canons de sa carapace peuvent\npercer le métal le plus résistant.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "chain": "3",
+        "captureRate": 3,
+        "type1": "water",
+        "type2": "water",
+        "variants": [
+            "img/pokemon/9-gmax.png"
+        ],
+        "region": "Galar",
+        "rate": 5,
         "rateType": "starter"
     },
     {
@@ -7234,6 +7894,7 @@
         "captureRate": 1,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7253,6 +7914,7 @@
         "captureRate": 1,
         "type1": "normal",
         "type2": "normal",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7272,6 +7934,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7291,6 +7954,7 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -7310,6 +7974,9 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "dark",
+        "variants": [
+            "img/pokemon/248-mega.png"
+        ],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7329,6 +7996,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7348,6 +8016,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -7367,6 +8036,7 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7386,6 +8056,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7405,6 +8076,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -7424,6 +8096,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7443,6 +8116,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 8,
         "rateType": "common"
@@ -7462,6 +8136,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 7,
         "rateType": "common"
@@ -7481,6 +8156,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 3,
         "rateType": "common"
@@ -7500,6 +8176,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 24,
         "rateType": "common"
@@ -7519,6 +8196,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 21,
         "rateType": "common"
@@ -7538,6 +8216,7 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 9,
         "rateType": "common"
@@ -7557,6 +8236,9 @@
         "captureRate": 1,
         "type1": "fairy",
         "type2": "fairy",
+        "variants": [
+            "img/pokemon/888-crownedsword.png"
+        ],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7576,6 +8258,9 @@
         "captureRate": 1,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [
+            "img/pokemon/889-crownedshield.png"
+        ],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7595,6 +8280,7 @@
         "captureRate": 17,
         "type1": "poison",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7614,6 +8300,7 @@
         "captureRate": 1,
         "type1": "fighting",
         "type2": "fighting",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7621,7 +8308,7 @@
     {
         "id": 892,
         "name": "Shifours",
-        "img": "img/pokemon/892_f2.png",
+        "img": "img/pokemon/892.png",
         "generation": 8,
         "displayText": "Adepte des techniques pouvant mettre K.O.\nen un seul coup, il se jette sur son adversaire\net le frappe de son poing robuste.",
         "isLegendary": true,
@@ -7633,6 +8320,11 @@
         "captureRate": 1,
         "type1": "fighting",
         "type2": "water",
+        "variants": [
+            "img/pokemon/892-gmax-singlestrike.png",
+            "img/pokemon/892-gmax-rapidstrike.png",
+            "img/pokemon/892-rapidstrike.png"
+        ],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7652,6 +8344,7 @@
         "captureRate": 1,
         "type1": "dark",
         "type2": "grass",
+        "variants": [],
         "region": "Galar",
         "rate": 1,
         "rateType": "mythical"
@@ -7670,6 +8363,7 @@
         "captureRate": 1,
         "type1": "electric",
         "type2": "electric",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7688,6 +8382,7 @@
         "captureRate": 1,
         "type1": "dragon",
         "type2": "dragon",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7706,6 +8401,7 @@
         "captureRate": 1,
         "type1": "ice",
         "type2": "ice",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7724,6 +8420,7 @@
         "captureRate": 1,
         "type1": "ghost",
         "type2": "ghost",
+        "variants": [],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
@@ -7742,8 +8439,136 @@
         "captureRate": 1,
         "type1": "psychic",
         "type2": "grass",
+        "variants": [
+            "img/pokemon/898-ice.png",
+            "img/pokemon/898-shadow.png"
+        ],
         "region": "Galar",
         "rate": 2,
         "rateType": "legendary"
+    },
+    {
+        "id": 199,
+        "name": "Roigada",
+        "img": "img/pokemon/199-galar.png",
+        "generation": 2,
+        "displayText": "La morsure de Kokiyas a fait de lui\nun génie dont l’intelligence rivalise\navec celle d’un prix Nobel.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "33",
+        "captureRate": 5,
+        "type1": "water",
+        "type2": "psychic",
+        "variants": [],
+        "region": "Galar",
+        "rate": 35,
+        "rateType": "common"
+    },
+    {
+        "id": 1,
+        "name": "Bulbizarre",
+        "img": "img/pokemon/1.png",
+        "generation": 1,
+        "displayText": "Au matin de sa vie, la graine sur\nson dos lui fournit les éléments\ndont il a besoin pour grandir.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 1,
+        "chain": "1",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "poison",
+        "variants": [],
+        "region": "Galar",
+        "rate": 30,
+        "rateType": "starter"
+    },
+    {
+        "id": 2,
+        "name": "Herbizarre",
+        "img": "img/pokemon/2.png",
+        "generation": 1,
+        "displayText": "Lorsque le bourgeon sur son dos\néclot, il répand un doux parfum\npour célébrer sa floraison.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 2,
+        "chain": "1",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "poison",
+        "variants": [],
+        "region": "Galar",
+        "rate": 15,
+        "rateType": "starter"
+    },
+    {
+        "id": 3,
+        "name": "Florizarre",
+        "img": "img/pokemon/3.png",
+        "generation": 1,
+        "displayText": "Le parfum de sa fleur se fait plus\npénétrant les lendemains de pluie.\nCela appâte les autres Pokémon.",
+        "isLegendary": false,
+        "isMythical": false,
+        "isBaby": false,
+        "isStarter": true,
+        "form": 3,
+        "chain": "1",
+        "captureRate": 3,
+        "type1": "grass",
+        "type2": "poison",
+        "variants": [
+            "img/pokemon/3-gmax.png"
+        ],
+        "region": "Galar",
+        "rate": 5,
+        "rateType": "starter"
+    },
+    {
+        "id": 808,
+        "name": "Meltan",
+        "img": "img/pokemon/808.png",
+        "generation": 7,
+        "displayText": "Ce Pokémon fait fondre le fer et les autres\nmétaux contenus dans le sol pour les intégrer\nà son corps composé d’acier fondu.",
+        "isLegendary": false,
+        "isMythical": true,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 1,
+        "chain": "428",
+        "captureRate": 1,
+        "type1": "steel",
+        "type2": "steel",
+        "variants": [],
+        "region": "Galar",
+        "rate": 1,
+        "rateType": "mythical"
+    },
+    {
+        "id": 809,
+        "name": "Melmetal",
+        "img": "img/pokemon/809.png",
+        "generation": 7,
+        "displayText": "Autrefois vénéré pour son aptitude à produire\ndu fer, ce Pokémon a mystérieusement ressuscité\naprès 3 000 ans.",
+        "isLegendary": false,
+        "isMythical": true,
+        "isBaby": false,
+        "isStarter": false,
+        "form": 2,
+        "chain": "428",
+        "captureRate": 1,
+        "type1": "steel",
+        "type2": "steel",
+        "variants": [
+            "img/pokemon/809-gmax.png"
+        ],
+        "region": "Galar",
+        "rate": 1,
+        "rateType": "mythical"
     }
 ]
