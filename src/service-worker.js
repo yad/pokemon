@@ -187,7 +187,7 @@ const handleNotifications = () => {
     const { baseUrl, storage } = context;
     const allSaves = JSON.parse(storage);
 
-    const trainer = getLastSaveProfile();
+    const trainer = getLastSaveProfile(allSaves);
     const save = allSaves[trainer] || {};
     const loadTrainerCaught = save.caught || {};
     const loadTrainerPokedex = save.pokedex || {};

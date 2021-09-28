@@ -11,13 +11,9 @@ const loadFromStorage = () => {
     return JSON.parse(data);
 }
 
-const getSave = (profile) => {
-    const allSaves = loadFromStorage();
-    return allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []};
-};
+const getSave = (profile, allSaves = loadFromStorage()) => allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []};
 
-const saveTrainerData = (profile, key, value) => {
-    const allSaves = loadFromStorage();
+const saveTrainerData = (profile, key, value, allSaves = loadFromStorage()) => {
     allSaves[profile] = {
         ...allSaves[profile],
         [key]: value
@@ -62,8 +58,7 @@ const allProfiles = [
     "gloria",
 ]
 
-const getProfiles = () => {
-    const allSaves = loadFromStorage();
+const getProfiles = (allSaves = loadFromStorage()) => {
     const savedProfiles = Object.entries(allSaves).map(([name, {caught = {}}]) => {
         const uniquePokemon = new Set();
         Object.values(caught).forEach(region => {
@@ -93,15 +88,13 @@ const getProfiles = () => {
     ].sort((a, b) => b.count - a.count);
 };
 
-const resetSave = (profile) => {
-    const allSaves = loadFromStorage();
+const resetSave = (profile, allSaves = loadFromStorage()) => {
     delete allSaves[profile];
     const data = JSON.stringify(allSaves);
     localStorage.setItem(SAVE_NAME, data);
 };
 
-const getLastSaveProfile = () => {
-    const allSaves = loadFromStorage();
+const getLastSaveProfile = (allSaves = loadFromStorage()) => {
     const trainers = Object.entries(allSaves).
       map(([name, { settings = {} }]) => ({ name, "lastSave": settings.lastSave })).
       filter(({ lastSave }) => lastSave).
