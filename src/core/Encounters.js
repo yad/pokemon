@@ -151,7 +151,6 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
 
     // Alternates rare skins : Pikachu
     const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) && !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
-    console.log(rares.length)
     if (rares.length && Math.floor(random() * (100 / raresRates)) === 0) {
         if (!variant.mod) {
             variant.img = rares[Math.floor(random() * rares.length)];
@@ -164,7 +163,6 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
         !trainerUnlockedUltimateEvolutions.some(mod => img.includes(mod)) &&
         !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += variants.length;
-    console.log(variants.length, variants)
     if (variants.length) {
         if (!variant.mod) {
             variant.img = variants[Math.floor(random() * (variants.length + 1))] || pokemon.img;
