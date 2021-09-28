@@ -209,9 +209,10 @@ const handleNotifications = () => {
       }
     });
 
-    const uncaughtPokemon = encounters.filter(({ status, evolveInfo }) =>
+    const uncaughtPokemon = encounters.filter(({ status, evolveInfo, img }) =>
       status !== "caught" ||
-      evolveInfo.regionChainEvolution.some(({status}) => status !== "caught")
+      evolveInfo.regionChainEvolution.some(({status}) => status !== "caught") ||
+      (img.includes("-") && !loadTrainerVariants.includes(img))
     );
 
     self.registration.getNotifications().then(notifications => {
