@@ -137,6 +137,11 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
         }
     });
 
+    const trainerUltimateEvolutions = [
+        ...trainerUnlockedUltimateEvolutions,
+        ...trainerLockedUltimateEvolutions
+    ];
+
     const random = seedrandom(pokemon.uuid);
 
     // Mega / gigamax
@@ -150,7 +155,9 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
     }
 
     // Alternates rare skins : Pikachu
-    const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) && !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
+    const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) &&
+        !trainerUltimateEvolutions.some(mod => img.includes(mod)));
+    variant.availableVariants += rares.length;
     if (rares.length && Math.floor(random() * (100 / raresRates)) === 0) {
         if (!variant.mod) {
             variant.img = rares[Math.floor(random() * rares.length)];
@@ -160,8 +167,7 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
 
     // Other same rate as main appearance
     const variants = pokemon.variants.filter((img) => !rareSkins.includes(pokemon.id) &&
-        !trainerUnlockedUltimateEvolutions.some(mod => img.includes(mod)) &&
-        !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
+        !trainerUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += variants.length;
     if (variants.length) {
         if (!variant.mod) {

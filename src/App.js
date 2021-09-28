@@ -532,8 +532,12 @@ const App = () => {
       }
       case "default": {
         const lastSaveTrainer = getLastSaveProfile();
-        loadTrainer(lastSaveTrainer);
-        return null;
+        if (lastSaveTrainer) {
+          loadTrainer(lastSaveTrainer);
+          return null;
+        }
+
+        return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>);
       }
       default: {
         return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>);

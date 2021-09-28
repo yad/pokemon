@@ -58,7 +58,7 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
-    margin: "7px",
+    margin: "7px 7px 7px 0px",
     animation: `$bounce 2s infinite linear`,
   },
   "@keyframes bounce": {
