@@ -4,9 +4,8 @@ const getConfig = () => {
         caughtRate: 100,
         escapeRate: 70,
         evolveCaughtRate: 5,
-        maxDisplayPokemon: 100,
-        regionUnlockerRate: 10,
-        radarUnlockerRate: 50,
+        maxDisplayPokemon: 10,
+        regionUnlockerRate: 0,
         fastCaught: true,
     };
 
@@ -17,7 +16,7 @@ const getConfig = () => {
         evolveCaughtRate: 5,
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,
-        radarUnlockerRate: 50,
+        radarUnlockerRate: 80,
         ultimateEvolutions: {
             Kalos: ["-mega", "-primal"],
             Galar: ["-gmax"],

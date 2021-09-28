@@ -25,7 +25,7 @@ const useStyles = makeStyles(() => ({
             flexDirection: 'column',
             width: "100%",
             color: "#FFFFFF",
-            height: "90vh",
+            height: "87vh",
             background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
         }
     },
@@ -37,7 +37,7 @@ const useStyles = makeStyles(() => ({
             flexDirection: 'column',
             width: "100%",
             color: "#FFFFFF",
-            height: "90vh",
+            height: "87vh",
             background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
             alignItems: "center",
         }
@@ -45,6 +45,7 @@ const useStyles = makeStyles(() => ({
     cardMedia: {
         backgroundSize: "contain",
         backgroundPosition: "top",
+        margin: "16px",
         height: "60vh",
         animation: `$bounce 2s infinite linear`,
     },

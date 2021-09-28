@@ -26,23 +26,6 @@ import {
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
 
-const useStyles = makeStyles(() => ({
-  wrapper: {
-    backgroundImage: "url('img/placeholder.jpg')",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat",
-    backgroundAttachment: "fixed",
-    backgroundSize: "cover",
-    height: "100%",
-    minHeight: "100vh",
-    paddingBottom: "86px"
-  },
-  cardGrid: {
-    display: 'flex',
-    paddingTop: 0
-  },
-}));
-
 const routes = {
   "default": { "page": "trainers" },
   "encounters": { "page": "encounters" },
@@ -55,10 +38,24 @@ const routes = {
   "noMorePokemons": { "id": "noMorePokemons", "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
 };
 
+const useStyles = makeStyles(() => ({
+  wrapper: ({route}) => ({
+    backgroundImage: "url('img/placeholder.jpg')",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    backgroundAttachment: "fixed",
+    backgroundSize: "cover",
+    height: "100%",
+    minHeight: "100vh",
+    paddingBottom: route.page === routes.encounters.page ? "86px" : "0px"
+  }),
+  cardGrid: {
+    display: 'flex',
+    paddingTop: 0
+  },
+}));
+
 const App = () => {
-
-  const classes = useStyles();
-
   const { maxCaughtTries, caughtRate } = getConfig();
 
   const trainers = getProfiles();
@@ -73,6 +70,8 @@ const App = () => {
   const [route, setRoute] = React.useState(routes.default);
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
   const [lastUUID, setLastUUID] = React.useState("-1");
+
+  const classes = useStyles({route});
 
   const addRegionCaught = (region, uuid, pokemon) => {
     const newTrainerAllCaught = _.cloneDeep(trainerAllCaught);

@@ -9,7 +9,7 @@ const getSeed = (today, i) => {
     currDate.setMinutes(currDate.getMinutes() - i);
     const date = [
         currDate.getDate(),
-        currDate.getMonth()+1,
+        currDate.getMonth() + 1,
         currDate.getFullYear(),
         currDate.getHours(),
         currDate.getMinutes(),
@@ -25,7 +25,7 @@ const getStatus = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && train
 const getCount = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && trainerStatsPokedex[id].count) || 0;
 
 const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
-    const {evolveCaughtRate} = getConfig();
+    const { evolveCaughtRate } = getConfig();
     const count = getCount(trainerStatsPokedex, pokemon.id);
 
     const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
@@ -87,7 +87,7 @@ const getTrainerPokedex = (pokedex, trainerStatsPokedex) => {
 const getLastUuid = () => getSeed(new Date(), 0).seed.toString();
 
 const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
-    const [{region}] = pokedex;
+    const [{ region }] = pokedex;
     const uuid = seed.toString();
 
     let cachePokemon = getCacheForRegion(region)[uuid];
@@ -122,7 +122,7 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
         return variant;
     }
 
-    const {ultimateEvolutions, rareSkins, ultimatesRate, raresRates} = getConfig();
+    const { ultimateEvolutions, rareSkins, ultimatesRate, raresRates } = getConfig();
 
     variant.caughtVariants = trainerVariants.filter(trainerVariant => trainerVariant.includes(`/${pokemon.id}-`)).length;
 
@@ -149,23 +149,26 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
         }
     }
 
-    // Pikachu
+    // Alternates rare skins : Pikachu
     const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) && !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
-    variant.availableVariants += rares.length;
+    console.log(rares.length)
     if (rares.length && Math.floor(random() * (100 / raresRates)) === 0) {
         if (!variant.mod) {
             variant.img = rares[Math.floor(random() * rares.length)];
-            variant.mod = "rares";
+            variant.mod = "skins";
         }
     }
 
-    // N skins
-    const variants = pokemon.variants.filter((img) => !rareSkins.includes(pokemon.id) && !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
+    // Other same rate as main appearance
+    const variants = pokemon.variants.filter((img) => !rareSkins.includes(pokemon.id) &&
+        !trainerUnlockedUltimateEvolutions.some(mod => img.includes(mod)) &&
+        !trainerLockedUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += variants.length;
+    console.log(variants.length, variants)
     if (variants.length) {
         if (!variant.mod) {
             variant.img = variants[Math.floor(random() * (variants.length + 1))] || pokemon.img;
-            variant.mod = "variants";
+            variant.mod = "other";
         }
     }
 
@@ -179,7 +182,7 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
 
     const trainerRegionCaught = trainerAllCaught[currentRegion] || {};
 
-    const {maxDisplayPokemon} = getConfig();
+    const { maxDisplayPokemon } = getConfig();
     const ratesPokemons = getSumRatesPokemons(pokedex);
 
     const selectedPokemon = [];
@@ -187,7 +190,7 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
     const today = new Date();
 
     for (let i = 0; i < maxDisplayPokemon; i++) {
-        const {seed} = getSeed(today, i);
+        const { seed } = getSeed(today, i);
         const uuid = seed.toString();
 
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
@@ -215,7 +218,7 @@ const getNextLegendariesEncounters = (pokedex, limit) => {
     const pokemons = [];
     let i = 0;
     do {
-        const {seed, date} = getSeed(today, -i);
+        const { seed, date } = getSeed(today, -i);
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
         i += 1;
 
@@ -234,7 +237,7 @@ const getNextLegendariesEncounters = (pokedex, limit) => {
 const getPokedexRarity = (pokedex) => {
     const ratesPokemons = getSumRatesPokemons(pokedex);
     return pokedex.map(pokemon => {
-        const rarity = ratesPokemons.pokemons.find(({id}) => id === pokemon.id);
+        const rarity = ratesPokemons.pokemons.find(({ id }) => id === pokemon.id);
         return {
             ...pokemon,
             "status": "view",
@@ -267,4 +270,4 @@ const getAllTrainerUuidForId = (trainerAllCaught, pokemonId) => Object.values(tr
         filter(([, pokemon]) => pokemon.id === pokemonId).
         map(([uuid]) => uuid));
 
-export {getLastUuid, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve, getAllTrainerUuidForId};
+export { getLastUuid, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve, getAllTrainerUuidForId };

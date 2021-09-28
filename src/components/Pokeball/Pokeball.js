@@ -56,7 +56,7 @@ const useStyles = makeStyles(() => {
 
   const buildPokemonClasses = (chance, successStatus) => ({
     position: "absolute",
-    top: "200px",
+    top: "216px",
     left: "60%",
     height: "250px",
     width: "250px",
@@ -140,11 +140,11 @@ const useStyles = makeStyles(() => {
       "100%": { top: 0, transform: "rotate(360deg)" },
     },
     "@keyframes combat": {
-      "0%":   { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
+      "0%":   { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
       "25%":  { transform: "translate(-40%,-60%)" },
       "50%":  { transform: "translate(-50%,-60%)" },
       "75%":  { transform: "translate(-60%,-60%)" },
-      "100%": { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
+      "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes enter-pokeball": {
       "0%": { transform: "translate(-50%,-50%)" },
@@ -153,16 +153,16 @@ const useStyles = makeStyles(() => {
     },
     "@keyframes pokemon-loose": {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
-      "10%":   { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
-      "25%":  { transform: "translate(-40%,-60%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
-      "50%":  { transform: "translate(-50%,-60%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
-      "75%":  { transform: "translate(-60%,-60%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
-      "100%": { transform: "translate(-50%,-50%)", "top": "200px", "left": "60%", "height": "250px", "width": "250px" },
+      "10%":   { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "25%":  { transform: "translate(-40%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "50%":  { transform: "translate(-50%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "75%":  { transform: "translate(-60%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes pokemon-escaped": {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
       "10%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "250px", "width": "250px" },
-      "100%": { transform: "translate(-50%,-50%)", "top": "200px", "left": "1000%", "height": "250px", "width": "250px" },
+      "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "1000%", "height": "250px", "width": "250px" },
     },
     "@keyframes pokemon-win": {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },

@@ -32,6 +32,7 @@ const useStyles = makeStyles(() => ({
     cardMedia: {
         backgroundSize: "contain",
         backgroundPosition: "top",
+        margin: "16px",
         height: "80vh",
         animation: `$bounce 2s infinite linear`,
     },
