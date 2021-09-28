@@ -11,7 +11,7 @@ import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
 import assets from "./assets.json";
-import { getTrainerRegions, getPokedex, generateEncounters, isRegionRadarUnlocked } from "./core";
+import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked } from "./core";
 
 clientsClaim();
 
@@ -186,12 +186,8 @@ const handleNotifications = () => {
   interval = setInterval(() => {
     const { baseUrl, storage } = context;
     const allSaves = JSON.parse(storage);
-    const trainers = Object.entries(allSaves).
-      map(([name, { settings = {} }]) => ({ name, "lastSave": settings.lastSave })).
-      filter(({ lastSave }) => lastSave).
-      sort((a, b) => b.lastSave - a.lastSave);
 
-    const trainer = (trainers[0] && trainers[0].name) || "";
+    const trainer = getLastSaveProfile();
     const save = allSaves[trainer] || {};
     const loadTrainerCaught = save.caught || {};
     const loadTrainerPokedex = save.pokedex || {};

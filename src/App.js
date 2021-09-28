@@ -19,7 +19,7 @@ import { useFilePicker } from 'use-file-picker';
 
 import {
   getConfig, getProfiles,
-  getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
+  getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
   getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
   generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
@@ -27,7 +27,7 @@ import {
 } from "./core";
 
 const routes = {
-  "default": { "page": "trainers" },
+  "profiles": { "page": "profiles" },
   "encounters": { "page": "encounters" },
   "pokedex": { "page": "pokedex" },
   "rewards": { "page": "rewards" },
@@ -36,6 +36,7 @@ const routes = {
   "rarity": { "page": "rarity" },
   "pokamera": { "page": "pokamera" },
   "noMorePokemons": { "id": "noMorePokemons", "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
+  "default": { "page": "default" }
 };
 
 const useStyles = makeStyles(() => ({
@@ -222,7 +223,7 @@ const App = () => {
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
     { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
     { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
-    { label: "Profiles", img: "profiles", action: () => setRoute(routes.default) },
+    { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
     { label: "Pokéradar", img: "pokeradar", action: () => {
       const regionRadarUnlocked = isRegionRadarUnlocked(trainerStatsPokedex, settings.region);
       return regionRadarUnlocked.result
@@ -485,48 +486,53 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "pokeball": {
-        return <Pokeball key={route.retry} chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />;
+        return (<Pokeball key={route.retry} chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
       }
       case "evolve": {
         const save = saveRegionCaught(settings.region, route.evolvePokemon.uuid, route.evolvePokemon);
-        return <Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region)} />;
+        return (<Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region)} />);
       }
       case "pokedex": {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "maps": {
         const action = (region) => {
           changeRegion(region);
           home(trainerAllCaught, trainerStatsPokedex, trainerVariants, region)
         };
-        return withContainer(<Map regions={regions} action={action}></Map>)
+        return withContainer(<Map regions={regions} action={action}></Map>);
       }
       case "rewards": {
         const badges = getBadgesForRegion(pokedex, trainerStatsPokedex, settings.region);
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>);
       }
       case "encounters": {
         const config = { key: "uuid", displayMode: "adventure" };
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>);
       }
       case "pokeradar": {
         const legendaries = getNextLegendariesEncounters(pokedex, 5);
         const config = { key: "date", displayMode: "pokeradar" };
-        return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>);
       }
       case "pokamera": {
-        return withContainer(<Pokamera onScan={onScan}></Pokamera>)
+        return withContainer(<Pokamera onScan={onScan}></Pokamera>);
       }
       case "rarity": {
         const rarities = getPokedexRarity(pokedex);
         const config = { key: "id", displayMode: "rarity" };
-        return withContainer(<PokemonList displayedPokemons={rarities} config={config}></PokemonList>)
+        return withContainer(<PokemonList displayedPokemons={rarities} config={config}></PokemonList>);
+      }
+      case "default": {
+        const lastSaveTrainer = getLastSaveProfile();
+        loadTrainer(lastSaveTrainer);
+        return null;
       }
       default: {
-        return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>)
+        return withContainer(<ProfilesList trainers={trainers} action={loadTrainer}></ProfilesList>);
       }
     }
   }
