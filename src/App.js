@@ -1,8 +1,9 @@
 import _ from "lodash";
+import gitInfo from 'react-git-info/macro';
+
 import React, { useEffect } from 'react';
 import { makeStyles } from '@material-ui/core/styles';
 import Container from '@material-ui/core/Container';
-
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Pokeball from "./components/Pokeball";
@@ -218,6 +219,9 @@ const App = () => {
     ]
   };
 
+  const commitDate = new Date(gitInfo().commit.date);
+  const version = `${commitDate.toLocaleDateString([], {day: "2-digit", month: "2-digit", year: "2-digit"})} ${commitDate.toLocaleTimeString([], {timeStyle: 'short'})}`;
+
   const menu = [
     { label: "Aventure", img: "adventure", action: () => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region) },
     { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
@@ -239,7 +243,7 @@ const App = () => {
     { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
     { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
     { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
-    { label: "Cache", img: "assets", action: () => setRoute(routes.assets) },
+    { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) }
   ];
 
   const renderMenu = () => {

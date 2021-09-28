@@ -61,6 +61,7 @@
     ]
   },
   "devDependencies": {
-    "react-app-rewired": "^2.1.8"
+    "react-app-rewired": "^2.1.8",
+    "react-git-info": "^2.0.0"
   }
 }
