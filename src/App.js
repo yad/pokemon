@@ -282,7 +282,8 @@ const App = () => {
   const changeRegion = (region) => {
     const newSettings = {
       ...settings,
-      region
+      region,
+      "lastSave": Date.now()
     };
     setSettings(newSettings);
     saveTrainerSettings(trainer, newSettings);
@@ -466,7 +467,7 @@ const App = () => {
 
     const region = loadTrainerSettings.region || getTrainerRegions(loadTrainerPokedex)[0];
     setSettings({
-      ...settings,
+      ...loadTrainerSettings,
       region
     });
 
