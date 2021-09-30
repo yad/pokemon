@@ -226,7 +226,7 @@ const getNextLegendariesEncounters = (pokedex, limit) => {
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
         i += 1;
 
-        if (pokemon.rate <= 2) {
+        if (pokemon.isLegendary || pokemon.isMythical) {
             pokemons.push({
                 date,
                 ...pokemon,
