@@ -78,15 +78,14 @@ const useStyles = makeStyles(() => ({
     }
 }));
 
-const PokemonDetails = ({pokemon, uuids, variants, region, action}) => {
+const PokemonDetails = ({pokemon, variants, region, action}) => {
   const classes = useStyles(pokemon);
 
   const useVariants = variants.filter(variant => variant !== pokemon.img);
 
   const value = JSON.stringify({
       id: pokemon.id,
-      region,
-      uuids
+      region
   });
 
   return (

@@ -22,7 +22,7 @@ import {
   getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
   getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
-  generateEncounters, getNextLegendariesEncounters, getPokedexRarity, getAllTrainerUuidForId,
+  generateEncounters, getNextLegendariesEncounters, getPokedexRarity,
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
 
@@ -434,12 +434,12 @@ const App = () => {
     setRoute({ "page": "pokeball", pokemon, savePokemon, save, successStatus, chance, action, retry });
   };
 
-  const onScan = (scanId, region, scanUuids) => {
+  const onScan = (scanId, region) => {
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
     changeRegion(region);
     launchPokeball({
       ...scanPokemon,
-      "uuid": scanUuids[0]
+      "uuid": scanId
     }, 100);
   };
 
@@ -492,9 +492,8 @@ const App = () => {
   const render = () => {
     switch (route.page) {
       case "pokemonDetails": {
-        const uuids = getAllTrainerUuidForId(trainerAllCaught, route.pokemon.id);
         const variants = route.pokemon.variants.filter((variant) => trainerVariants.includes(variant));
-        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} uuids={uuids} variants={variants} action={route.action}></PokemonDetails>);
+        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} variants={variants} action={route.action}></PokemonDetails>);
       }
       case "character": {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)

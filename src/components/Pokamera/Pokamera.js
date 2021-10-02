@@ -60,10 +60,10 @@ const Pokamera = ({onScan}) => {
 
   const handleScan = (data) => {
     if (data) {
-      const {id, region, uuids} = JSON.parse(data);
-      if (id && region && uuids) {
+      const {id, region} = JSON.parse(data);
+      if (id && region) {
         setState(data);
-        onScan(id, region, uuids);
+        onScan(id, region);
       }
     }
   };
