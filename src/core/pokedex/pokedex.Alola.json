@@ -375,7 +375,12 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
-            "img/pokemon/12-gmax.png"
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/pokemon/12-gmax.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -495,9 +500,14 @@
         "chain": "220",
         "captureRate": 4,
         "type1": "normal",
-        "type2": "fighting",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/428-mega.png"
+            {
+                "name": "Méga-Lockpin",
+                "img": "img/pokemon/428-mega.png",
+                "type1": "normal",
+                "type2": "fighting"
+            }
         ],
         "region": "Alola",
         "rate": 10,
@@ -599,9 +609,21 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/676-diamond.png",
-            "img/pokemon/676-heart.png",
-            "img/pokemon/676-star.png"
+            {
+                "img": "img/pokemon/676-diamond.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/676-heart.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/676-star.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 30,
@@ -643,12 +665,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Alola",
         "rate": 45,
@@ -870,7 +917,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/143-gmax.png"
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 45,
@@ -912,7 +964,12 @@
         "type1": "water",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/80-mega.png"
+            {
+                "name": "Méga-Flagadoss",
+                "img": "img/pokemon/80-mega.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
         ],
         "region": "Alola",
         "rate": 12,
@@ -1034,7 +1091,12 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/65-mega.png"
+            {
+                "name": "Méga-Alakazam",
+                "img": "img/pokemon/65-mega.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Alola",
         "rate": 4,
@@ -1053,10 +1115,15 @@
         "form": 1,
         "chain": "22",
         "captureRate": 17,
-        "type1": "normal",
-        "type2": "normal",
+        "type1": "dark",
+        "type2": "dark",
         "variants": [
-            "img/pokemon/52-gmax.png"
+            {
+                "name": "Miaouss Gigamax",
+                "img": "img/pokemon/52-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 46,
@@ -1518,8 +1585,18 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [
-            "img/pokemon/94-mega.png",
-            "img/pokemon/94-gmax.png"
+            {
+                "name": "Méga-Ectoplasma",
+                "img": "img/pokemon/94-mega.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/pokemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -1961,9 +2038,21 @@
         "type1": "fire",
         "type2": "flying",
         "variants": [
-            "img/pokemon/741-buyo.png",
-            "img/pokemon/741-hula.png",
-            "img/pokemon/741-pompom.png"
+            {
+                "img": "img/pokemon/741-buyo.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/741-hula.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/741-pompom.png",
+                "type1": "fire",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 24,
@@ -2263,9 +2352,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Alola",
         "rate": 7,
@@ -2407,7 +2501,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -2509,7 +2608,12 @@
         "type1": "dark",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/302-mega.png"
+            {
+                "name": "Méga-Ténéfix",
+                "img": "img/pokemon/302-mega.png",
+                "type1": "dark",
+                "type2": "ghost"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -2531,7 +2635,12 @@
         "type1": "steel",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/303-mega.png"
+            {
+                "name": "Méga-Mysdibule",
+                "img": "img/pokemon/303-mega.png",
+                "type1": "steel",
+                "type2": "fairy"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -2573,8 +2682,16 @@
         "type1": "rock",
         "type2": "rock",
         "variants": [
-            "img/pokemon/745-dusk.png",
-            "img/pokemon/745-midnight.png"
+            {
+                "img": "img/pokemon/745-dusk.png",
+                "type1": "rock",
+                "type2": "rock"
+            },
+            {
+                "img": "img/pokemon/745-midnight.png",
+                "type1": "rock",
+                "type2": "rock"
+            }
         ],
         "region": "Alola",
         "rate": 42,
@@ -2696,7 +2813,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/746-school.png"
+            {
+                "img": "img/pokemon/746-school.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Alola",
         "rate": 32,
@@ -3018,7 +3139,12 @@
         "type1": "dragon",
         "type2": "flying",
         "variants": [
-            "img/pokemon/373-mega.png"
+            {
+                "name": "Méga-Drattak",
+                "img": "img/pokemon/373-mega.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -3100,7 +3226,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -3320,9 +3451,14 @@
         "chain": "89",
         "captureRate": 3,
         "type1": "electric",
-        "type2": "dragon",
+        "type2": "electric",
         "variants": [
-            "img/pokemon/181-mega.png"
+            {
+                "name": "Méga-Pharamp",
+                "img": "img/pokemon/181-mega.png",
+                "type1": "electric",
+                "type2": "dragon"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -3804,7 +3940,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/550-blue-striped.png"
+            {
+                "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Alola",
         "rate": 6,
@@ -4026,7 +4166,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/115-mega.png"
+            {
+                "name": "Méga-Kangourex",
+                "img": "img/pokemon/115-mega.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -4266,9 +4411,14 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "flying",
+        "type2": "bug",
         "variants": [
-            "img/pokemon/127-mega.png"
+            {
+                "name": "Méga-Scarabrute",
+                "img": "img/pokemon/127-mega.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -4450,9 +4600,21 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/351-rainy.png",
-            "img/pokemon/351-snowy.png",
-            "img/pokemon/351-sunny.png"
+            {
+                "img": "img/pokemon/351-rainy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-snowy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-sunny.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -5034,7 +5196,12 @@
         "type1": "rock",
         "type2": "dark",
         "variants": [
-            "img/pokemon/248-mega.png"
+            {
+                "name": "Méga-Tyranocif",
+                "img": "img/pokemon/248-mega.png",
+                "type1": "rock",
+                "type2": "dark"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -5316,8 +5483,16 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
-            "img/pokemon/718-10.png",
-            "img/pokemon/718-100.png"
+            {
+                "img": "img/pokemon/718-10.png",
+                "type1": "dragon",
+                "type2": "ground"
+            },
+            {
+                "img": "img/pokemon/718-100.png",
+                "type1": "dragon",
+                "type2": "ground"
+            }
         ],
         "region": "Alola",
         "rate": 0,
@@ -5359,7 +5534,12 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [
-            "img/pokemon/569-gmax.png"
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/pokemon/569-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
         ],
         "region": "Alola",
         "rate": 10,
@@ -5601,7 +5781,11 @@
         "type1": "rock",
         "type2": "flying",
         "variants": [
-            "img/pokemon/774-core.png"
+            {
+                "img": "img/pokemon/774-core.png",
+                "type1": "rock",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 16,
@@ -5663,7 +5847,12 @@
         "type1": "steel",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/376-mega.png"
+            {
+                "name": "Méga-Métalosse",
+                "img": "img/pokemon/376-mega.png",
+                "type1": "steel",
+                "type2": "psychic"
+            }
         ],
         "region": "Alola",
         "rate": 1,
@@ -5865,7 +6054,12 @@
         "type1": "dark",
         "type2": "fire",
         "variants": [
-            "img/pokemon/229-mega.png"
+            {
+                "name": "Méga-Démolosse",
+                "img": "img/pokemon/229-mega.png",
+                "type1": "dark",
+                "type2": "fire"
+            }
         ],
         "region": "Alola",
         "rate": 7,
@@ -5947,7 +6141,12 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/310-mega.png"
+            {
+                "name": "Méga-Élecsprint",
+                "img": "img/pokemon/310-mega.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Alola",
         "rate": 7,
@@ -6249,7 +6448,12 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
-            "img/pokemon/445-mega.png"
+            {
+                "name": "Méga-Carchacrok",
+                "img": "img/pokemon/445-mega.png",
+                "type1": "dragon",
+                "type2": "ground"
+            }
         ],
         "region": "Alola",
         "rate": 3,
@@ -6411,7 +6615,12 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/354-mega.png"
+            {
+                "name": "Méga-Branette",
+                "img": "img/pokemon/354-mega.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            }
         ],
         "region": "Alola",
         "rate": 7,
@@ -6433,7 +6642,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/592-female.png"
+            {
+                "img": "img/pokemon/592-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Alola",
         "rate": 35,
@@ -6455,7 +6668,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/593-female.png"
+            {
+                "img": "img/pokemon/593-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Alola",
         "rate": 10,
@@ -6517,7 +6734,12 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [
-            "img/pokemon/359-mega.png"
+            {
+                "name": "Méga-Absol",
+                "img": "img/pokemon/359-mega.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
         ],
         "region": "Alola",
         "rate": 6,
@@ -6559,7 +6781,12 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
-            "img/pokemon/362-mega.png"
+            {
+                "name": "Méga-Oniglali",
+                "img": "img/pokemon/362-mega.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
         ],
         "region": "Alola",
         "rate": 12,
@@ -6901,7 +7128,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/422-west.png"
+            {
+                "img": "img/pokemon/422-west.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Alola",
         "rate": 35,
@@ -6923,7 +7154,11 @@
         "type1": "water",
         "type2": "ground",
         "variants": [
-            "img/pokemon/423-west.png"
+            {
+                "img": "img/pokemon/423-west.png",
+                "type1": "water",
+                "type2": "ground"
+            }
         ],
         "region": "Alola",
         "rate": 12,
@@ -7005,7 +7240,12 @@
         "type1": "water",
         "type2": "dark",
         "variants": [
-            "img/pokemon/319-mega.png"
+            {
+                "name": "Méga-Sharpedo",
+                "img": "img/pokemon/319-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Alola",
         "rate": 10,
@@ -7147,7 +7387,12 @@
         "type1": "water",
         "type2": "ice",
         "variants": [
-            "img/pokemon/131-gmax.png"
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/pokemon/131-gmax.png",
+                "type1": "water",
+                "type2": "ice"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -7409,7 +7654,12 @@
         "type1": "bug",
         "type2": "steel",
         "variants": [
-            "img/pokemon/212-mega.png"
+            {
+                "name": "Méga-Cizayox",
+                "img": "img/pokemon/212-mega.png",
+                "type1": "bug",
+                "type2": "steel"
+            }
         ],
         "region": "Alola",
         "rate": 5,
@@ -7431,7 +7681,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -7513,7 +7768,11 @@
         "type1": "fire",
         "type2": "normal",
         "variants": [
-            "img/pokemon/668-female.png"
+            {
+                "img": "img/pokemon/668-female.png",
+                "type1": "fire",
+                "type2": "normal"
+            }
         ],
         "region": "Alola",
         "rate": 12,
@@ -7655,7 +7914,12 @@
         "type1": "fighting",
         "type2": "steel",
         "variants": [
-            "img/pokemon/448-mega.png"
+            {
+                "name": "Méga-Lucario",
+                "img": "img/pokemon/448-mega.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
         ],
         "region": "Alola",
         "rate": 45,
@@ -7737,7 +8001,12 @@
         "type1": "rock",
         "type2": "flying",
         "variants": [
-            "img/pokemon/142-mega.png"
+            {
+                "name": "Méga-Ptéra",
+                "img": "img/pokemon/142-mega.png",
+                "type1": "rock",
+                "type2": "flying"
+            }
         ],
         "region": "Alola",
         "rate": 8,
@@ -8099,9 +8368,21 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/800-dawnwings.png",
-            "img/pokemon/800-duskmane.png",
-            "img/pokemon/800-ultra.png"
+            {
+                "img": "img/pokemon/800-dawnwings.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/800-duskmane.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/800-ultra.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Alola",
         "rate": 2,
@@ -8203,7 +8484,12 @@
         "type1": "steel",
         "type2": "steel",
         "variants": [
-            "img/pokemon/809-gmax.png"
+            {
+                "name": "Melmetal Gigamax",
+                "img": "img/pokemon/809-gmax.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Alola",
         "rate": 1,

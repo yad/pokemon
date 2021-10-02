@@ -1,0 +1,97 @@
+[
+    {
+        "id": 52,
+        "type1": "steel",
+        "type2": "steel"
+    },
+    {
+        "id": 77,
+        "type1": "psychic",
+        "type2": "psychic"
+    },
+    {
+        "id": 78,
+        "type1": "psychic",
+        "type2": "fairy"
+    },
+    {
+        "id": 79,
+        "type1": "psychic",
+        "type2": "psychic"
+    },
+    {
+        "id": 80,
+        "type1": "poison",
+        "type2": "psychic"
+    },
+    {
+        "id": 83,
+        "type1": "fighting",
+        "type2": "fighting"
+    },
+    {
+        "id": 110,
+        "type1": "poison",
+        "type2": "fairy"
+    },
+    {
+        "id": 122,
+        "type1": "ice",
+        "type2": "psychic"
+    },
+    {
+        "id": 144,
+        "type1": "psychic",
+        "type2": "flying"
+    },
+    {
+        "id": 145,
+        "type1": "fighting",
+        "type2": "flying"
+    },
+    {
+        "id": 146,
+        "type1": "dark",
+        "type2": "flying"
+    },
+    {
+        "id": 199,
+        "type1": "poison",
+        "type2": "psychic"
+    },
+    {
+        "id": 222,
+        "type1": "ghost",
+        "type2": "ghost"
+    },
+    {
+        "id": 263,
+        "type1": "dark",
+        "type2": "normal"
+    },
+    {
+        "id": 264,
+        "type1": "dark",
+        "type2": "normal"
+    },
+    {
+        "id": 554,
+        "type1": "ice",
+        "type2": "ice"
+    },
+    {
+        "id": 555,
+        "type1": "ice",
+        "type2": "ice"
+    },
+    {
+        "id": 562,
+        "type1": "ground",
+        "type2": "ghost"
+    },
+    {
+        "id": 618,
+        "type1": "ground",
+        "type2": "steel"
+    }
+]

@@ -9,6 +9,8 @@ const badges = require("./Badges.json");
 
 const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" + f);
 
+const galar = require("./Galar");
+
 const result = {};
 
 const allRegions = {};
@@ -104,7 +106,7 @@ const getTypes = types => {
     }
 }
 
-const getVarietyForRegion = (url, region) => {
+const getVarietyForRegion = (url, region, name) => {
     const species = require(`../api-data/data${url}`);
     const {id, varieties} = species;
 
@@ -119,18 +121,13 @@ const getVarietyForRegion = (url, region) => {
         const pastTypesGenerationId = pastTypes[0].generation.url.split('/')[4];
         const generationId = Object.keys(allRegions).indexOf(region) + 1;
 
-
         if(generationId <= pastTypesGenerationId) {
             useTypes = pastTypes[0].types;
         }
     }
 
     // TODO :
-    // multiple variety / région (dracaufeu méga)
     // textes selon la région
-    // getStatus
-    // créer une méta idVariant ?
-    // types différents selon le visuel
     const variety = getTypes(useTypes);
     variety.variants = [];
 
@@ -138,32 +135,42 @@ const getVarietyForRegion = (url, region) => {
         .filter(({is_default}) => !is_default)
         .forEach(({pokemon}) => {
             const varietyName = pokemon.name;
+            const varietyParts = varietyName.split("-");
+            varietyParts.shift(); // remove first part
+            const varietySuffix = varietyParts.join("-");
             const variantId = pokemon.url.split('/')[4];
             const variant = require(`../api-data/data/api/v2/pokemon/${variantId}`);
             const {type1, type2} = getTypes(variant.types);
 
             if (varietyName.includes("-mega")) {
-                variety.type1 = type1;
-                variety.type2 = type2;
+                const suffix = varietyName.includes("-mega-x") ?
+                    " X" : varietyName.includes("-mega-y") ? " Y" : "";
 
-                const variants = ([6, 150].includes(id) ?
-                    [`img/pokemon/${id}-mega-x.png`, `img/pokemon/${id}-mega-y.png`] :
-                    [`img/pokemon/${id}-mega.png`]);
+                const variant = {
+                    name: `Méga-${name}${suffix}`,
+                    img: `img/pokemon/${id}-${varietySuffix}.png`,
+                    type1,
+                    type2
+                }
 
-                variety.variants = Array.from(new Set([...variety.variants, ...variants]));
+                if (!variety.variants.some(({img}) => img === variant.img)) {
+                    variety.variants.push(variant);
+                }
             } else if (varietyName.includes("-alola") && region === "alola") {
                 variety.img = `img/pokemon/${id}-alola.png`;
                 variety.type1 = type1;
                 variety.type2 = type2;
             } else if (varietyName.includes("-gmax")) {
-                variety.type1 = type1;
-                variety.type2 = type2;
+                const variant = {
+                    name: `${name} Gigamax`,
+                    img: `img/pokemon/${id}-${varietySuffix}.png`,
+                    type1,
+                    type2
+                }
 
-                const variants = ([892].includes(id) ?
-                    [`img/pokemon/${id}-gmax-singlestrike.png`, `img/pokemon/${id}-gmax-rapidstrike.png`] :
-                    [`img/pokemon/${id}-gmax.png`]);
-
-                variety.variants = Array.from(new Set([...variety.variants, ...variants]));
+                if (!variety.variants.some(({img}) => img === variant.img)) {
+                    variety.variants.push(variant);
+                }
             } else {
                 // console.log(varietyName);
             }
@@ -171,16 +178,16 @@ const getVarietyForRegion = (url, region) => {
             if (variety.img) {
                 fs.access("./public/" + variety.img, fs.F_OK, (err) => {
                     if (err) {
-                        console.log(variety.img);
+                        console.log("!img:", variety.img);
                     }
                 })
             }
 
             if (variety.variants) {
-                variety.variants.forEach((variant) => {
-                    fs.access("./public/" + variant, fs.F_OK, (err) => {
+                variety.variants.forEach(({img}) => {
+                    fs.access("./public/" + img, fs.F_OK, (err) => {
                         if (err) {
-                            console.log(variant);
+                            console.log("!variants:", img);
                         }
                     })
                 })
@@ -188,10 +195,17 @@ const getVarietyForRegion = (url, region) => {
         });
 
     if (region === "galar") {
-        if ([110, 122, 144, 145, 146, 199, 222, 263, 264, 52, 554, 555, 562, 618, 77, 78, 79, 80, 83].includes(id)) {
+        const pokemonGalar = galar.find(pokemon => pokemon.id === id)
+        if (pokemonGalar) {
             variety.img = `img/pokemon/${id}-galar.png`;
+            Object.assign(variety, pokemonGalar);
         } else if ([3, 9, 809].includes(id)) {
-            variety.variants = [`img/pokemon/${id}-gmax.png`];
+            variety.variants = [{
+                "name": variety.name,
+                "img": `img/pokemon/${id}-gmax.png`,
+                "type1": variety.type1,
+                "type2": variety.type2,
+            }];
         }
     }
 
@@ -201,15 +215,15 @@ const getVarietyForRegion = (url, region) => {
                 return;
             }
             if (!variety.variants.includes(file)) {
-                variety.variants.push(file);
+                variety.variants.push({
+                    "name": variety.name,
+                    "img": file,
+                    "type1": variety.type1,
+                    "type2": variety.type2,
+                });
             }
         }
     });
-
-    // Pikachu
-    // if (id === 25) {
-    //     variety.variants.push(...["img/pokemon/25-belle.png", "img/pokemon/25-libre.png", "img/pokemon/25-phd.png", "img/pokemon/25-pop-star.png", "img/pokemon/25-rock-star.png"])
-    // }
 
     return variety;
 }
@@ -217,6 +231,7 @@ const getVarietyForRegion = (url, region) => {
 const calcRates = (generationId, pokemon) => {
     const {id, name, isLegendary, isMythical, isBaby, isStarter, generation, form, captureRate} = pokemon;
 
+    // TODO Artikodin Galar ??
     if (isMythical) {
         return {
             rate: generation === generationId ? 1 : 0,
@@ -249,7 +264,6 @@ const calcRates = (generationId, pokemon) => {
 
     const rates = [-1, 8, 7, 3, 1];
     const rate = rates[form] * captureRate;
-    // TODO add region variant 100% rate
     return {
         rate: generation === generationId ? rate : Math.ceil(rate / 3),
         rateType: "common"
@@ -269,7 +283,7 @@ pokedexData.results.forEach((pokedex) => {
                 const pokemon = getSpecieInfo(pokemon_species.url);
                 return {
                     ...pokemon,
-                    ...getVarietyForRegion(pokemon_species.url, regionId),
+                    ...getVarietyForRegion(pokemon_species.url, regionId, pokemon.name),
                     "region": regionName,
                     ...calcRates(generationId, pokemon)
                 }
@@ -313,7 +327,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
 
         missingPokemon.push({
             ...specieInfo,
-            ...getVarietyForRegion(pokemon_species.url, regionId),
+            ...getVarietyForRegion(pokemon_species.url, regionId, specieInfo.name),
             "region": regionName,
             ...calcRates(specieInfo.generation, specieInfo)
         });
@@ -357,7 +371,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
 
     missingPokemon.push({
         ...specieInfo,
-        ...getVarietyForRegion(pokemonSpeciesUrl, regionId),
+        ...getVarietyForRegion(pokemonSpeciesUrl, regionId, specieInfo.name),
         "region": regionName,
         ...calcRates(regionId, specieInfo)
     });
@@ -408,7 +422,7 @@ images.forEach(file => {
     let found = false;
     Object.values(result).forEach((data) => {
         Object.values(data).forEach((pokemon) => {
-            if (pokemon.img === file || pokemon.variants.includes(file)) {
+            if (pokemon.img === file || pokemon.variants.map(({img}) => img).includes(file)) {
                 found = true;
                 return;
             }

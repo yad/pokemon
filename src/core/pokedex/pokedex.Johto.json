@@ -235,7 +235,12 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [
-            "img/pokemon/18-mega.png"
+            {
+                "name": "Méga-Roucarnage",
+                "img": "img/pokemon/18-mega.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
         ],
         "region": "Johto",
         "rate": 3,
@@ -437,12 +442,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Johto",
         "rate": 45,
@@ -524,7 +554,12 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
-            "img/pokemon/12-gmax.png"
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/pokemon/12-gmax.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Johto",
         "rate": 3,
@@ -586,7 +621,12 @@
         "type1": "bug",
         "type2": "poison",
         "variants": [
-            "img/pokemon/15-mega.png"
+            {
+                "name": "Méga-Dardargnan",
+                "img": "img/pokemon/15-mega.png",
+                "type1": "bug",
+                "type2": "poison"
+            }
         ],
         "region": "Johto",
         "rate": 3,
@@ -1106,9 +1146,14 @@
         "chain": "89",
         "captureRate": 3,
         "type1": "electric",
-        "type2": "dragon",
+        "type2": "electric",
         "variants": [
-            "img/pokemon/181-mega.png"
+            {
+                "name": "Méga-Pharamp",
+                "img": "img/pokemon/181-mega.png",
+                "type1": "electric",
+                "type2": "dragon"
+            }
         ],
         "region": "Johto",
         "rate": 9,
@@ -1210,8 +1255,18 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [
-            "img/pokemon/94-mega.png",
-            "img/pokemon/94-gmax.png"
+            {
+                "name": "Méga-Ectoplasma",
+                "img": "img/pokemon/94-mega.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/pokemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
+            }
         ],
         "region": "Johto",
         "rate": 3,
@@ -1273,7 +1328,12 @@
         "type1": "steel",
         "type2": "ground",
         "variants": [
-            "img/pokemon/208-mega.png"
+            {
+                "name": "Méga-Steelix",
+                "img": "img/pokemon/208-mega.png",
+                "type1": "steel",
+                "type2": "ground"
+            }
         ],
         "region": "Johto",
         "rate": 14,
@@ -1553,9 +1613,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Johto",
         "rate": 7,
@@ -1637,7 +1702,12 @@
         "type1": "water",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/80-mega.png"
+            {
+                "name": "Méga-Flagadoss",
+                "img": "img/pokemon/80-mega.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
         ],
         "region": "Johto",
         "rate": 12,
@@ -1839,7 +1909,12 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/65-mega.png"
+            {
+                "name": "Méga-Alakazam",
+                "img": "img/pokemon/65-mega.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Johto",
         "rate": 4,
@@ -2241,7 +2316,12 @@
         "type1": "bug",
         "type2": "steel",
         "variants": [
-            "img/pokemon/212-mega.png"
+            {
+                "name": "Méga-Cizayox",
+                "img": "img/pokemon/212-mega.png",
+                "type1": "bug",
+                "type2": "steel"
+            }
         ],
         "region": "Johto",
         "rate": 14,
@@ -2261,9 +2341,14 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "flying",
+        "type2": "bug",
         "variants": [
-            "img/pokemon/127-mega.png"
+            {
+                "name": "Méga-Scarabrute",
+                "img": "img/pokemon/127-mega.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Johto",
         "rate": 8,
@@ -2285,7 +2370,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Johto",
         "rate": 24,
@@ -2747,7 +2837,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/52-gmax.png"
+            {
+                "name": "Miaouss Gigamax",
+                "img": "img/pokemon/52-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Johto",
         "rate": 46,
@@ -2869,7 +2964,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Johto",
         "rate": 3,
@@ -3331,7 +3431,12 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/99-gmax.png"
+            {
+                "name": "Krabboss Gigamax",
+                "img": "img/pokemon/99-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Johto",
         "rate": 10,
@@ -3633,7 +3738,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Johto",
         "rate": 8,
@@ -4135,7 +4245,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/115-mega.png"
+            {
+                "name": "Méga-Kangourex",
+                "img": "img/pokemon/115-mega.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Johto",
         "rate": 8,
@@ -4237,7 +4352,12 @@
         "type1": "dark",
         "type2": "fire",
         "variants": [
-            "img/pokemon/229-mega.png"
+            {
+                "name": "Méga-Démolosse",
+                "img": "img/pokemon/229-mega.png",
+                "type1": "dark",
+                "type2": "fire"
+            }
         ],
         "region": "Johto",
         "rate": 21,
@@ -4419,7 +4539,12 @@
         "type1": "water",
         "type2": "ice",
         "variants": [
-            "img/pokemon/131-gmax.png"
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/pokemon/131-gmax.png",
+                "type1": "water",
+                "type2": "ice"
+            }
         ],
         "region": "Johto",
         "rate": 8,
@@ -4521,7 +4646,12 @@
         "type1": "rock",
         "type2": "flying",
         "variants": [
-            "img/pokemon/142-mega.png"
+            {
+                "name": "Méga-Ptéra",
+                "img": "img/pokemon/142-mega.png",
+                "type1": "rock",
+                "type2": "flying"
+            }
         ],
         "region": "Johto",
         "rate": 8,
@@ -4543,7 +4673,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/143-gmax.png"
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Johto",
         "rate": 45,
@@ -4605,8 +4740,18 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [
-            "img/pokemon/3-mega.png",
-            "img/pokemon/3-gmax.png"
+            {
+                "name": "Méga-Florizarre",
+                "img": "img/pokemon/3-mega.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "name": "Florizarre Gigamax",
+                "img": "img/pokemon/3-gmax.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
         ],
         "region": "Johto",
         "rate": 0,
@@ -4668,9 +4813,24 @@
         "type1": "fire",
         "type2": "flying",
         "variants": [
-            "img/pokemon/6-mega-x.png",
-            "img/pokemon/6-mega-y.png",
-            "img/pokemon/6-gmax.png"
+            {
+                "name": "Méga-Dracaufeu X",
+                "img": "img/pokemon/6-mega-x.png",
+                "type1": "fire",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Dracaufeu Y",
+                "img": "img/pokemon/6-mega-y.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Dracaufeu Gigamax",
+                "img": "img/pokemon/6-gmax.png",
+                "type1": "fire",
+                "type2": "flying"
+            }
         ],
         "region": "Johto",
         "rate": 0,
@@ -4732,8 +4892,18 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/9-mega.png",
-            "img/pokemon/9-gmax.png"
+            {
+                "name": "Méga-Tortank",
+                "img": "img/pokemon/9-mega.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Tortank Gigamax",
+                "img": "img/pokemon/9-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Johto",
         "rate": 0,
@@ -4975,7 +5145,12 @@
         "type1": "rock",
         "type2": "dark",
         "variants": [
-            "img/pokemon/248-mega.png"
+            {
+                "name": "Méga-Tyranocif",
+                "img": "img/pokemon/248-mega.png",
+                "type1": "rock",
+                "type2": "dark"
+            }
         ],
         "region": "Johto",
         "rate": 9,
@@ -5037,8 +5212,18 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/150-mega-x.png",
-            "img/pokemon/150-mega-y.png"
+            {
+                "name": "Méga-Mewtwo X",
+                "img": "img/pokemon/150-mega-x.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Mewtwo Y",
+                "img": "img/pokemon/150-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Johto",
         "rate": 0,

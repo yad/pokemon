@@ -53,9 +53,14 @@
         "chain": "130",
         "captureRate": 3,
         "type1": "grass",
-        "type2": "dragon",
+        "type2": "grass",
         "variants": [
-            "img/pokemon/254-mega.png"
+            {
+                "name": "Méga-Jungko",
+                "img": "img/pokemon/254-mega.png",
+                "type1": "grass",
+                "type2": "dragon"
+            }
         ],
         "region": "Hoenn",
         "rate": 5,
@@ -117,7 +122,12 @@
         "type1": "fire",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/257-mega.png"
+            {
+                "name": "Méga-Braségali",
+                "img": "img/pokemon/257-mega.png",
+                "type1": "fire",
+                "type2": "fighting"
+            }
         ],
         "region": "Hoenn",
         "rate": 5,
@@ -179,7 +189,12 @@
         "type1": "water",
         "type2": "ground",
         "variants": [
-            "img/pokemon/260-mega.png"
+            {
+                "name": "Méga-Laggron",
+                "img": "img/pokemon/260-mega.png",
+                "type1": "water",
+                "type2": "ground"
+            }
         ],
         "region": "Hoenn",
         "rate": 5,
@@ -619,9 +634,14 @@
         "chain": "140",
         "captureRate": 3,
         "type1": "psychic",
-        "type2": "fairy",
+        "type2": "psychic",
         "variants": [
-            "img/pokemon/282-mega.png"
+            {
+                "name": "Méga-Gardevoir",
+                "img": "img/pokemon/282-mega.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
         ],
         "region": "Hoenn",
         "rate": 9,
@@ -823,7 +843,12 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/65-mega.png"
+            {
+                "name": "Méga-Alakazam",
+                "img": "img/pokemon/65-mega.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 4,
@@ -1063,9 +1088,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Hoenn",
         "rate": 7,
@@ -1367,7 +1397,12 @@
         "type1": "dark",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/302-mega.png"
+            {
+                "name": "Méga-Ténéfix",
+                "img": "img/pokemon/302-mega.png",
+                "type1": "dark",
+                "type2": "ghost"
+            }
         ],
         "region": "Hoenn",
         "rate": 24,
@@ -1387,9 +1422,14 @@
         "chain": "150",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "fairy",
+        "type2": "steel",
         "variants": [
-            "img/pokemon/303-mega.png"
+            {
+                "name": "Méga-Mysdibule",
+                "img": "img/pokemon/303-mega.png",
+                "type1": "steel",
+                "type2": "fairy"
+            }
         ],
         "region": "Hoenn",
         "rate": 24,
@@ -1449,9 +1489,14 @@
         "chain": "151",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "steel",
+        "type2": "rock",
         "variants": [
-            "img/pokemon/306-mega.png"
+            {
+                "name": "Méga-Galeking",
+                "img": "img/pokemon/306-mega.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Hoenn",
         "rate": 9,
@@ -1513,7 +1558,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Hoenn",
         "rate": 3,
@@ -1555,7 +1605,12 @@
         "type1": "fighting",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/308-mega.png"
+            {
+                "name": "Méga-Charmina",
+                "img": "img/pokemon/308-mega.png",
+                "type1": "fighting",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 42,
@@ -1597,7 +1652,12 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/310-mega.png"
+            {
+                "name": "Méga-Élecsprint",
+                "img": "img/pokemon/310-mega.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Hoenn",
         "rate": 21,
@@ -1979,7 +2039,12 @@
         "type1": "water",
         "type2": "dark",
         "variants": [
-            "img/pokemon/319-mega.png"
+            {
+                "name": "Méga-Sharpedo",
+                "img": "img/pokemon/319-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Hoenn",
         "rate": 28,
@@ -2061,7 +2126,12 @@
         "type1": "fire",
         "type2": "ground",
         "variants": [
-            "img/pokemon/323-mega.png"
+            {
+                "name": "Méga-Camérupt",
+                "img": "img/pokemon/323-mega.png",
+                "type1": "fire",
+                "type2": "ground"
+            }
         ],
         "region": "Hoenn",
         "rate": 70,
@@ -2461,9 +2531,14 @@
         "chain": "168",
         "captureRate": 3,
         "type1": "dragon",
-        "type2": "fairy",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/334-mega.png"
+            {
+                "name": "Méga-Altaria",
+                "img": "img/pokemon/334-mega.png",
+                "type1": "dragon",
+                "type2": "fairy"
+            }
         ],
         "region": "Hoenn",
         "rate": 21,
@@ -2865,9 +2940,21 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/351-rainy.png",
-            "img/pokemon/351-snowy.png",
-            "img/pokemon/351-sunny.png"
+            {
+                "img": "img/pokemon/351-rainy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-snowy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-sunny.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Hoenn",
         "rate": 24,
@@ -2969,7 +3056,12 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/354-mega.png"
+            {
+                "name": "Méga-Branette",
+                "img": "img/pokemon/354-mega.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            }
         ],
         "region": "Hoenn",
         "rate": 21,
@@ -3071,7 +3163,12 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [
-            "img/pokemon/359-mega.png"
+            {
+                "name": "Méga-Absol",
+                "img": "img/pokemon/359-mega.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
         ],
         "region": "Hoenn",
         "rate": 16,
@@ -3153,12 +3250,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Hoenn",
         "rate": 45,
@@ -3378,9 +3500,14 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "flying",
+        "type2": "bug",
         "variants": [
-            "img/pokemon/127-mega.png"
+            {
+                "name": "Méga-Scarabrute",
+                "img": "img/pokemon/127-mega.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Hoenn",
         "rate": 8,
@@ -3402,7 +3529,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Hoenn",
         "rate": 8,
@@ -3484,7 +3616,12 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
-            "img/pokemon/362-mega.png"
+            {
+                "name": "Méga-Oniglali",
+                "img": "img/pokemon/362-mega.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
         ],
         "region": "Hoenn",
         "rate": 35,
@@ -3826,7 +3963,12 @@
         "type1": "dragon",
         "type2": "flying",
         "variants": [
-            "img/pokemon/373-mega.png"
+            {
+                "name": "Méga-Drattak",
+                "img": "img/pokemon/373-mega.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
         ],
         "region": "Hoenn",
         "rate": 9,
@@ -3888,7 +4030,12 @@
         "type1": "steel",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/376-mega.png"
+            {
+                "name": "Méga-Métalosse",
+                "img": "img/pokemon/376-mega.png",
+                "type1": "steel",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 3,
@@ -3970,7 +4117,12 @@
         "type1": "dragon",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/380-mega.png"
+            {
+                "name": "Méga-Latias",
+                "img": "img/pokemon/380-mega.png",
+                "type1": "dragon",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 2,
@@ -3992,7 +4144,12 @@
         "type1": "dragon",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/381-mega.png"
+            {
+                "name": "Méga-Latios",
+                "img": "img/pokemon/381-mega.png",
+                "type1": "dragon",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 2,
@@ -4014,7 +4171,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/382-primal.png"
+            {
+                "img": "img/pokemon/382-primal.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Hoenn",
         "rate": 2,
@@ -4036,7 +4197,11 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [
-            "img/pokemon/383-primal.png"
+            {
+                "img": "img/pokemon/383-primal.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
         ],
         "region": "Hoenn",
         "rate": 2,
@@ -4058,7 +4223,12 @@
         "type1": "dragon",
         "type2": "flying",
         "variants": [
-            "img/pokemon/384-mega.png"
+            {
+                "name": "Méga-Rayquaza",
+                "img": "img/pokemon/384-mega.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
         ],
         "region": "Hoenn",
         "rate": 2,
@@ -4100,9 +4270,21 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/386-attack.png",
-            "img/pokemon/386-defense.png",
-            "img/pokemon/386-speed.png"
+            {
+                "img": "img/pokemon/386-attack.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/386-defense.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/386-speed.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Hoenn",
         "rate": 1,

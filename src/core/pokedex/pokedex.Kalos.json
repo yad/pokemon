@@ -175,7 +175,11 @@
         "type1": "water",
         "type2": "dark",
         "variants": [
-            "img/pokemon/658-sacha.png"
+            {
+                "img": "img/pokemon/658-sacha.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Kalos",
         "rate": 5,
@@ -377,7 +381,12 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [
-            "img/pokemon/18-mega.png"
+            {
+                "name": "Méga-Roucarnage",
+                "img": "img/pokemon/18-mega.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -439,26 +448,106 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
-            "img/pokemon/666-archipelago.png",
-            "img/pokemon/666-continental.png",
-            "img/pokemon/666-elegant.png",
-            "img/pokemon/666-fancy.png",
-            "img/pokemon/666-garden.png",
-            "img/pokemon/666-high-plains.png",
-            "img/pokemon/666-icy-snow.png",
-            "img/pokemon/666-jungle.png",
-            "img/pokemon/666-marine.png",
-            "img/pokemon/666-meadow.png",
-            "img/pokemon/666-modern.png",
-            "img/pokemon/666-monsoon.png",
-            "img/pokemon/666-ocean.png",
-            "img/pokemon/666-poke-ball.png",
-            "img/pokemon/666-polar.png",
-            "img/pokemon/666-river.png",
-            "img/pokemon/666-sandstorm.png",
-            "img/pokemon/666-savanna.png",
-            "img/pokemon/666-sun.png",
-            "img/pokemon/666-tundra.png"
+            {
+                "img": "img/pokemon/666-archipelago.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-continental.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-elegant.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-fancy.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-garden.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-high-plains.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-icy-snow.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-jungle.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-marine.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-meadow.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-modern.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-monsoon.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-ocean.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-poke-ball.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-polar.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-river.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-sandstorm.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-savanna.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-sun.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/666-tundra.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 9,
@@ -520,7 +609,12 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
-            "img/pokemon/12-gmax.png"
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/pokemon/12-gmax.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -582,7 +676,12 @@
         "type1": "bug",
         "type2": "poison",
         "variants": [
-            "img/pokemon/15-mega.png"
+            {
+                "name": "Méga-Dardargnan",
+                "img": "img/pokemon/15-mega.png",
+                "type1": "bug",
+                "type2": "poison"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -744,12 +843,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Kalos",
         "rate": 45,
@@ -911,8 +1035,16 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [
-            "img/pokemon/412-sandy.png",
-            "img/pokemon/412-trash.png"
+            {
+                "img": "img/pokemon/412-sandy.png",
+                "type1": "bug",
+                "type2": "bug"
+            },
+            {
+                "img": "img/pokemon/412-trash.png",
+                "type1": "bug",
+                "type2": "bug"
+            }
         ],
         "region": "Kalos",
         "rate": 22,
@@ -934,8 +1066,16 @@
         "type1": "bug",
         "type2": "grass",
         "variants": [
-            "img/pokemon/413-sandy.png",
-            "img/pokemon/413-trash.png"
+            {
+                "img": "img/pokemon/413-sandy.png",
+                "type1": "bug",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/413-trash.png",
+                "type1": "bug",
+                "type2": "grass"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -1035,9 +1175,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -1159,7 +1304,12 @@
         "type1": "water",
         "type2": "dark",
         "variants": [
-            "img/pokemon/319-mega.png"
+            {
+                "name": "Méga-Sharpedo",
+                "img": "img/pokemon/319-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Kalos",
         "rate": 10,
@@ -1201,7 +1351,11 @@
         "type1": "fire",
         "type2": "normal",
         "variants": [
-            "img/pokemon/668-female.png"
+            {
+                "img": "img/pokemon/668-female.png",
+                "type1": "fire",
+                "type2": "normal"
+            }
         ],
         "region": "Kalos",
         "rate": 35,
@@ -1303,7 +1457,12 @@
         "type1": "fighting",
         "type2": "steel",
         "variants": [
-            "img/pokemon/448-mega.png"
+            {
+                "name": "Méga-Lucario",
+                "img": "img/pokemon/448-mega.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
         ],
         "region": "Kalos",
         "rate": 45,
@@ -1365,7 +1524,12 @@
         "type1": "psychic",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/282-mega.png"
+            {
+                "name": "Méga-Gardevoir",
+                "img": "img/pokemon/282-mega.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -1387,7 +1551,12 @@
         "type1": "psychic",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/475-mega.png"
+            {
+                "name": "Méga-Gallame",
+                "img": "img/pokemon/475-mega.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -1689,8 +1858,18 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [
-            "img/pokemon/3-mega.png",
-            "img/pokemon/3-gmax.png"
+            {
+                "name": "Méga-Florizarre",
+                "img": "img/pokemon/3-mega.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "name": "Florizarre Gigamax",
+                "img": "img/pokemon/3-gmax.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -1752,9 +1931,24 @@
         "type1": "fire",
         "type2": "flying",
         "variants": [
-            "img/pokemon/6-mega-x.png",
-            "img/pokemon/6-mega-y.png",
-            "img/pokemon/6-gmax.png"
+            {
+                "name": "Méga-Dracaufeu X",
+                "img": "img/pokemon/6-mega-x.png",
+                "type1": "fire",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Dracaufeu Y",
+                "img": "img/pokemon/6-mega-y.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Dracaufeu Gigamax",
+                "img": "img/pokemon/6-gmax.png",
+                "type1": "fire",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -1816,8 +2010,18 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/9-mega.png",
-            "img/pokemon/9-gmax.png"
+            {
+                "name": "Méga-Tortank",
+                "img": "img/pokemon/9-mega.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Tortank Gigamax",
+                "img": "img/pokemon/9-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -1919,9 +2123,21 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/676-diamond.png",
-            "img/pokemon/676-heart.png",
-            "img/pokemon/676-star.png"
+            {
+                "img": "img/pokemon/676-diamond.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/676-heart.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/676-star.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Kalos",
         "rate": 88,
@@ -2143,7 +2359,12 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/65-mega.png"
+            {
+                "name": "Méga-Alakazam",
+                "img": "img/pokemon/65-mega.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 4,
@@ -2365,7 +2586,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/678-female.png"
+            {
+                "img": "img/pokemon/678-female.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 35,
@@ -2447,8 +2672,16 @@
         "type1": "steel",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/681-blade.png",
-            "img/pokemon/681-shield.png"
+            {
+                "img": "img/pokemon/681-blade.png",
+                "type1": "steel",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/681-shield.png",
+                "type1": "steel",
+                "type2": "ghost"
+            }
         ],
         "region": "Kalos",
         "rate": 9,
@@ -2528,9 +2761,14 @@
         "chain": "271",
         "captureRate": 17,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/531-mega.png"
+            {
+                "name": "Méga-Nanméouïe",
+                "img": "img/pokemon/531-mega.png",
+                "type1": "normal",
+                "type2": "fairy"
+            }
         ],
         "region": "Kalos",
         "rate": 46,
@@ -2852,7 +3090,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/143-gmax.png"
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Kalos",
         "rate": 45,
@@ -2954,7 +3197,12 @@
         "type1": "fighting",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/308-mega.png"
+            {
+                "name": "Méga-Charmina",
+                "img": "img/pokemon/308-mega.png",
+                "type1": "fighting",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 14,
@@ -3154,9 +3402,14 @@
         "chain": "220",
         "captureRate": 4,
         "type1": "normal",
-        "type2": "fighting",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/428-mega.png"
+            {
+                "name": "Méga-Lockpin",
+                "img": "img/pokemon/428-mega.png",
+                "type1": "normal",
+                "type2": "fighting"
+            }
         ],
         "region": "Kalos",
         "rate": 10,
@@ -3298,7 +3551,12 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [
-            "img/pokemon/359-mega.png"
+            {
+                "name": "Méga-Absol",
+                "img": "img/pokemon/359-mega.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
         ],
         "region": "Kalos",
         "rate": 6,
@@ -3440,7 +3698,12 @@
         "type1": "dragon",
         "type2": "flying",
         "variants": [
-            "img/pokemon/373-mega.png"
+            {
+                "name": "Méga-Drattak",
+                "img": "img/pokemon/373-mega.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -3502,7 +3765,12 @@
         "type1": "steel",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/376-mega.png"
+            {
+                "name": "Méga-Métalosse",
+                "img": "img/pokemon/376-mega.png",
+                "type1": "steel",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 1,
@@ -3784,7 +4052,12 @@
         "type1": "fire",
         "type2": "ground",
         "variants": [
-            "img/pokemon/323-mega.png"
+            {
+                "name": "Méga-Camérupt",
+                "img": "img/pokemon/323-mega.png",
+                "type1": "fire",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 24,
@@ -4306,7 +4579,12 @@
         "type1": "steel",
         "type2": "ground",
         "variants": [
-            "img/pokemon/208-mega.png"
+            {
+                "name": "Méga-Steelix",
+                "img": "img/pokemon/208-mega.png",
+                "type1": "steel",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 5,
@@ -4408,7 +4686,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -4470,7 +4753,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/115-mega.png"
+            {
+                "name": "Méga-Kangourex",
+                "img": "img/pokemon/115-mega.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -4492,7 +4780,12 @@
         "type1": "steel",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/303-mega.png"
+            {
+                "name": "Méga-Mysdibule",
+                "img": "img/pokemon/303-mega.png",
+                "type1": "steel",
+                "type2": "fairy"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -4594,7 +4887,12 @@
         "type1": "rock",
         "type2": "flying",
         "variants": [
-            "img/pokemon/142-mega.png"
+            {
+                "name": "Méga-Ptéra",
+                "img": "img/pokemon/142-mega.png",
+                "type1": "rock",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -4716,7 +5014,12 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/310-mega.png"
+            {
+                "name": "Méga-Élecsprint",
+                "img": "img/pokemon/310-mega.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -4758,7 +5061,12 @@
         "type1": "dark",
         "type2": "fire",
         "variants": [
-            "img/pokemon/229-mega.png"
+            {
+                "name": "Méga-Démolosse",
+                "img": "img/pokemon/229-mega.png",
+                "type1": "dark",
+                "type2": "fire"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -4780,7 +5088,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -5642,7 +5955,12 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
-            "img/pokemon/362-mega.png"
+            {
+                "name": "Méga-Oniglali",
+                "img": "img/pokemon/362-mega.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
         ],
         "region": "Kalos",
         "rate": 12,
@@ -5744,7 +6062,12 @@
         "type1": "dark",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/302-mega.png"
+            {
+                "name": "Méga-Ténéfix",
+                "img": "img/pokemon/302-mega.png",
+                "type1": "dark",
+                "type2": "ghost"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -5864,9 +6187,14 @@
         "chain": "89",
         "captureRate": 3,
         "type1": "electric",
-        "type2": "dragon",
+        "type2": "electric",
         "variants": [
-            "img/pokemon/181-mega.png"
+            {
+                "name": "Méga-Pharamp",
+                "img": "img/pokemon/181-mega.png",
+                "type1": "electric",
+                "type2": "dragon"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -5886,9 +6214,14 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "flying",
+        "type2": "bug",
         "variants": [
-            "img/pokemon/127-mega.png"
+            {
+                "name": "Méga-Scarabrute",
+                "img": "img/pokemon/127-mega.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -5910,7 +6243,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -5972,7 +6310,12 @@
         "type1": "water",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/80-mega.png"
+            {
+                "name": "Méga-Flagadoss",
+                "img": "img/pokemon/80-mega.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 12,
@@ -6294,7 +6637,12 @@
         "type1": "water",
         "type2": "ice",
         "variants": [
-            "img/pokemon/131-gmax.png"
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/pokemon/131-gmax.png",
+                "type1": "water",
+                "type2": "ice"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -6516,7 +6864,12 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
-            "img/pokemon/445-mega.png"
+            {
+                "name": "Méga-Carchacrok",
+                "img": "img/pokemon/445-mega.png",
+                "type1": "dragon",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -6998,8 +7351,18 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [
-            "img/pokemon/94-mega.png",
-            "img/pokemon/94-gmax.png"
+            {
+                "name": "Méga-Ectoplasma",
+                "img": "img/pokemon/94-mega.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/pokemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -7561,7 +7924,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/550-blue-striped.png"
+            {
+                "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Kalos",
         "rate": 6,
@@ -7723,11 +8090,31 @@
         "type1": "electric",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/479-fan.png",
-            "img/pokemon/479-frost.png",
-            "img/pokemon/479-heat.png",
-            "img/pokemon/479-mow.png",
-            "img/pokemon/479-wash.png"
+            {
+                "img": "img/pokemon/479-fan.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-frost.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-heat.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-mow.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-wash.png",
+                "type1": "electric",
+                "type2": "ghost"
+            }
         ],
         "region": "Kalos",
         "rate": 8,
@@ -7869,7 +8256,12 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [
-            "img/pokemon/569-gmax.png"
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/pokemon/569-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
         ],
         "region": "Kalos",
         "rate": 10,
@@ -8151,7 +8543,12 @@
         "type1": "grass",
         "type2": "ice",
         "variants": [
-            "img/pokemon/460-mega.png"
+            {
+                "name": "Méga-Blizzaroi",
+                "img": "img/pokemon/460-mega.png",
+                "type1": "grass",
+                "type2": "ice"
+            }
         ],
         "region": "Kalos",
         "rate": 10,
@@ -8391,9 +8788,14 @@
         "chain": "151",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "steel",
+        "type2": "rock",
         "variants": [
-            "img/pokemon/306-mega.png"
+            {
+                "name": "Méga-Galeking",
+                "img": "img/pokemon/306-mega.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -8455,7 +8857,12 @@
         "type1": "rock",
         "type2": "dark",
         "variants": [
-            "img/pokemon/248-mega.png"
+            {
+                "name": "Méga-Tyranocif",
+                "img": "img/pokemon/248-mega.png",
+                "type1": "rock",
+                "type2": "dark"
+            }
         ],
         "region": "Kalos",
         "rate": 3,
@@ -8837,7 +9244,12 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/354-mega.png"
+            {
+                "name": "Méga-Branette",
+                "img": "img/pokemon/354-mega.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -9119,7 +9531,12 @@
         "type1": "bug",
         "type2": "steel",
         "variants": [
-            "img/pokemon/212-mega.png"
+            {
+                "name": "Méga-Cizayox",
+                "img": "img/pokemon/212-mega.png",
+                "type1": "bug",
+                "type2": "steel"
+            }
         ],
         "region": "Kalos",
         "rate": 5,
@@ -9179,9 +9596,14 @@
         "chain": "168",
         "captureRate": 3,
         "type1": "dragon",
-        "type2": "fairy",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/334-mega.png"
+            {
+                "name": "Méga-Altaria",
+                "img": "img/pokemon/334-mega.png",
+                "type1": "dragon",
+                "type2": "fairy"
+            }
         ],
         "region": "Kalos",
         "rate": 7,
@@ -9383,8 +9805,16 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
-            "img/pokemon/718-10.png",
-            "img/pokemon/718-100.png"
+            {
+                "img": "img/pokemon/718-10.png",
+                "type1": "dragon",
+                "type2": "ground"
+            },
+            {
+                "img": "img/pokemon/718-100.png",
+                "type1": "dragon",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 2,
@@ -9406,7 +9836,12 @@
         "type1": "rock",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/719-mega.png"
+            {
+                "name": "Méga-Diancie",
+                "img": "img/pokemon/719-mega.png",
+                "type1": "rock",
+                "type2": "fairy"
+            }
         ],
         "region": "Kalos",
         "rate": 1,
@@ -9428,7 +9863,11 @@
         "type1": "psychic",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/720-unbound.png"
+            {
+                "img": "img/pokemon/720-unbound.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            }
         ],
         "region": "Kalos",
         "rate": 1,
@@ -9470,8 +9909,18 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/150-mega-x.png",
-            "img/pokemon/150-mega-y.png"
+            {
+                "name": "Méga-Mewtwo X",
+                "img": "img/pokemon/150-mega-x.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Mewtwo Y",
+                "img": "img/pokemon/150-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9531,9 +9980,14 @@
         "chain": "130",
         "captureRate": 3,
         "type1": "grass",
-        "type2": "dragon",
+        "type2": "grass",
         "variants": [
-            "img/pokemon/254-mega.png"
+            {
+                "name": "Méga-Jungko",
+                "img": "img/pokemon/254-mega.png",
+                "type1": "grass",
+                "type2": "dragon"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9595,7 +10049,12 @@
         "type1": "fire",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/257-mega.png"
+            {
+                "name": "Méga-Braségali",
+                "img": "img/pokemon/257-mega.png",
+                "type1": "fire",
+                "type2": "fighting"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9657,7 +10116,12 @@
         "type1": "water",
         "type2": "ground",
         "variants": [
-            "img/pokemon/260-mega.png"
+            {
+                "name": "Méga-Laggron",
+                "img": "img/pokemon/260-mega.png",
+                "type1": "water",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9679,7 +10143,12 @@
         "type1": "dragon",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/380-mega.png"
+            {
+                "name": "Méga-Latias",
+                "img": "img/pokemon/380-mega.png",
+                "type1": "dragon",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9701,7 +10170,12 @@
         "type1": "dragon",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/381-mega.png"
+            {
+                "name": "Méga-Latios",
+                "img": "img/pokemon/381-mega.png",
+                "type1": "dragon",
+                "type2": "psychic"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9723,7 +10197,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/382-primal.png"
+            {
+                "img": "img/pokemon/382-primal.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9745,7 +10223,11 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [
-            "img/pokemon/383-primal.png"
+            {
+                "img": "img/pokemon/383-primal.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
         ],
         "region": "Kalos",
         "rate": 0,
@@ -9767,7 +10249,12 @@
         "type1": "dragon",
         "type2": "flying",
         "variants": [
-            "img/pokemon/384-mega.png"
+            {
+                "name": "Méga-Rayquaza",
+                "img": "img/pokemon/384-mega.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
         ],
         "region": "Kalos",
         "rate": 0,

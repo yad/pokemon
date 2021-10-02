@@ -335,7 +335,11 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [
-            "img/pokemon/521-female.png"
+            {
+                "img": "img/pokemon/521-female.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
         ],
         "region": "Unys",
         "rate": 9,
@@ -555,9 +559,14 @@
         "chain": "89",
         "captureRate": 3,
         "type1": "electric",
-        "type2": "dragon",
+        "type2": "electric",
         "variants": [
-            "img/pokemon/181-mega.png"
+            {
+                "name": "Méga-Pharamp",
+                "img": "img/pokemon/181-mega.png",
+                "type1": "electric",
+                "type2": "dragon"
+            }
         ],
         "region": "Unys",
         "rate": 3,
@@ -699,7 +708,12 @@
         "type1": "fighting",
         "type2": "steel",
         "variants": [
-            "img/pokemon/448-mega.png"
+            {
+                "name": "Méga-Lucario",
+                "img": "img/pokemon/448-mega.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
         ],
         "region": "Unys",
         "rate": 45,
@@ -739,9 +753,14 @@
         "chain": "271",
         "captureRate": 17,
         "type1": "normal",
-        "type2": "fairy",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/531-mega.png"
+            {
+                "name": "Méga-Nanméouïe",
+                "img": "img/pokemon/531-mega.png",
+                "type1": "normal",
+                "type2": "fairy"
+            }
         ],
         "region": "Unys",
         "rate": 136,
@@ -1463,7 +1482,12 @@
         "type1": "steel",
         "type2": "ground",
         "variants": [
-            "img/pokemon/208-mega.png"
+            {
+                "name": "Méga-Steelix",
+                "img": "img/pokemon/208-mega.png",
+                "type1": "steel",
+                "type2": "ground"
+            }
         ],
         "region": "Unys",
         "rate": 5,
@@ -1643,9 +1667,14 @@
         "chain": "220",
         "captureRate": 4,
         "type1": "normal",
-        "type2": "fighting",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/428-mega.png"
+            {
+                "name": "Méga-Lockpin",
+                "img": "img/pokemon/428-mega.png",
+                "type1": "normal",
+                "type2": "fighting"
+            }
         ],
         "region": "Unys",
         "rate": 10,
@@ -1847,7 +1876,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Unys",
         "rate": 8,
@@ -2109,7 +2143,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/550-blue-striped.png"
+            {
+                "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Unys",
         "rate": 16,
@@ -2151,7 +2189,12 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [
-            "img/pokemon/569-gmax.png"
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/pokemon/569-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
         ],
         "region": "Unys",
         "rate": 28,
@@ -2933,7 +2976,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Unys",
         "rate": 8,
@@ -2953,9 +3001,14 @@
         "chain": "62",
         "captureRate": 3,
         "type1": "bug",
-        "type2": "flying",
+        "type2": "bug",
         "variants": [
-            "img/pokemon/127-mega.png"
+            {
+                "name": "Méga-Scarabrute",
+                "img": "img/pokemon/127-mega.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Unys",
         "rate": 8,
@@ -3217,9 +3270,21 @@
         "type1": "normal",
         "type2": "grass",
         "variants": [
-            "img/pokemon/585-autumn.png",
-            "img/pokemon/585-summer.png",
-            "img/pokemon/585-winter.png"
+            {
+                "img": "img/pokemon/585-autumn.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/585-summer.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/585-winter.png",
+                "type1": "normal",
+                "type2": "grass"
+            }
         ],
         "region": "Unys",
         "rate": 104,
@@ -3241,9 +3306,21 @@
         "type1": "normal",
         "type2": "grass",
         "variants": [
-            "img/pokemon/586-autumn.png",
-            "img/pokemon/586-summer.png",
-            "img/pokemon/586-winter.png"
+            {
+                "img": "img/pokemon/586-autumn.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/586-summer.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/586-winter.png",
+                "type1": "normal",
+                "type2": "grass"
+            }
         ],
         "region": "Unys",
         "rate": 35,
@@ -3305,9 +3382,21 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/351-rainy.png",
-            "img/pokemon/351-snowy.png",
-            "img/pokemon/351-sunny.png"
+            {
+                "img": "img/pokemon/351-rainy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-snowy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-sunny.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Unys",
         "rate": 8,
@@ -3407,9 +3496,14 @@
         "chain": "151",
         "captureRate": 3,
         "type1": "steel",
-        "type2": "steel",
+        "type2": "rock",
         "variants": [
-            "img/pokemon/306-mega.png"
+            {
+                "name": "Méga-Galeking",
+                "img": "img/pokemon/306-mega.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Unys",
         "rate": 3,
@@ -3651,7 +3745,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/592-female.png"
+            {
+                "img": "img/pokemon/592-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Unys",
         "rate": 104,
@@ -3673,7 +3771,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/593-female.png"
+            {
+                "img": "img/pokemon/593-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Unys",
         "rate": 28,
@@ -4015,7 +4117,11 @@
         "type1": "flying",
         "type2": "flying",
         "variants": [
-            "img/pokemon/641-therian.png"
+            {
+                "img": "img/pokemon/641-therian.png",
+                "type1": "flying",
+                "type2": "flying"
+            }
         ],
         "region": "Unys",
         "rate": 2,
@@ -4037,7 +4143,11 @@
         "type1": "electric",
         "type2": "flying",
         "variants": [
-            "img/pokemon/642-therian.png"
+            {
+                "img": "img/pokemon/642-therian.png",
+                "type1": "electric",
+                "type2": "flying"
+            }
         ],
         "region": "Unys",
         "rate": 2,
@@ -4059,7 +4169,11 @@
         "type1": "ground",
         "type2": "flying",
         "variants": [
-            "img/pokemon/645-therian.png"
+            {
+                "img": "img/pokemon/645-therian.png",
+                "type1": "ground",
+                "type2": "flying"
+            }
         ],
         "region": "Unys",
         "rate": 2,
@@ -4161,7 +4275,12 @@
         "type1": "fire",
         "type2": "ground",
         "variants": [
-            "img/pokemon/323-mega.png"
+            {
+                "name": "Méga-Camérupt",
+                "img": "img/pokemon/323-mega.png",
+                "type1": "fire",
+                "type2": "ground"
+            }
         ],
         "region": "Unys",
         "rate": 24,
@@ -4283,7 +4402,12 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/354-mega.png"
+            {
+                "name": "Méga-Branette",
+                "img": "img/pokemon/354-mega.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            }
         ],
         "region": "Unys",
         "rate": 7,
@@ -4385,7 +4509,12 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [
-            "img/pokemon/359-mega.png"
+            {
+                "name": "Méga-Absol",
+                "img": "img/pokemon/359-mega.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
         ],
         "region": "Unys",
         "rate": 6,
@@ -4907,7 +5036,12 @@
         "type1": "water",
         "type2": "ice",
         "variants": [
-            "img/pokemon/131-gmax.png"
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/pokemon/131-gmax.png",
+                "type1": "water",
+                "type2": "ice"
+            }
         ],
         "region": "Unys",
         "rate": 8,
@@ -5007,9 +5141,14 @@
         "chain": "168",
         "captureRate": 3,
         "type1": "dragon",
-        "type2": "fairy",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/334-mega.png"
+            {
+                "name": "Méga-Altaria",
+                "img": "img/pokemon/334-mega.png",
+                "type1": "dragon",
+                "type2": "fairy"
+            }
         ],
         "region": "Unys",
         "rate": 7,
@@ -5351,7 +5490,12 @@
         "type1": "steel",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/376-mega.png"
+            {
+                "name": "Méga-Métalosse",
+                "img": "img/pokemon/376-mega.png",
+                "type1": "steel",
+                "type2": "psychic"
+            }
         ],
         "region": "Unys",
         "rate": 1,
@@ -5953,7 +6097,12 @@
         "type1": "rock",
         "type2": "dark",
         "variants": [
-            "img/pokemon/248-mega.png"
+            {
+                "name": "Méga-Tyranocif",
+                "img": "img/pokemon/248-mega.png",
+                "type1": "rock",
+                "type2": "dark"
+            }
         ],
         "region": "Unys",
         "rate": 3,
@@ -6015,8 +6164,16 @@
         "type1": "dragon",
         "type2": "ice",
         "variants": [
-            "img/pokemon/646-black.png",
-            "img/pokemon/646-white.png"
+            {
+                "img": "img/pokemon/646-black.png",
+                "type1": "dragon",
+                "type2": "ice"
+            },
+            {
+                "img": "img/pokemon/646-white.png",
+                "type1": "dragon",
+                "type2": "ice"
+            }
         ],
         "region": "Unys",
         "rate": 2,
@@ -6038,7 +6195,11 @@
         "type1": "water",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/647-resolute.png"
+            {
+                "img": "img/pokemon/647-resolute.png",
+                "type1": "water",
+                "type2": "fighting"
+            }
         ],
         "region": "Unys",
         "rate": 1,
@@ -6060,7 +6221,11 @@
         "type1": "normal",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/648-pirouette.png"
+            {
+                "img": "img/pokemon/648-pirouette.png",
+                "type1": "normal",
+                "type2": "psychic"
+            }
         ],
         "region": "Unys",
         "rate": 1,

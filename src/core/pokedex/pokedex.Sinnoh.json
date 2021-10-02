@@ -435,7 +435,12 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/65-mega.png"
+            {
+                "name": "Méga-Alakazam",
+                "img": "img/pokemon/65-mega.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Sinnoh",
         "rate": 4,
@@ -475,9 +480,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Sinnoh",
         "rate": 7,
@@ -699,7 +709,12 @@
         "type1": "steel",
         "type2": "ground",
         "variants": [
-            "img/pokemon/208-mega.png"
+            {
+                "name": "Méga-Steelix",
+                "img": "img/pokemon/208-mega.png",
+                "type1": "steel",
+                "type2": "ground"
+            }
         ],
         "region": "Sinnoh",
         "rate": 5,
@@ -841,7 +856,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Sinnoh",
         "rate": 3,
@@ -903,8 +923,16 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [
-            "img/pokemon/412-sandy.png",
-            "img/pokemon/412-trash.png"
+            {
+                "img": "img/pokemon/412-sandy.png",
+                "type1": "bug",
+                "type2": "bug"
+            },
+            {
+                "img": "img/pokemon/412-trash.png",
+                "type1": "bug",
+                "type2": "bug"
+            }
         ],
         "region": "Sinnoh",
         "rate": 64,
@@ -926,8 +954,16 @@
         "type1": "bug",
         "type2": "grass",
         "variants": [
-            "img/pokemon/413-sandy.png",
-            "img/pokemon/413-trash.png"
+            {
+                "img": "img/pokemon/413-sandy.png",
+                "type1": "bug",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/413-trash.png",
+                "type1": "bug",
+                "type2": "grass"
+            }
         ],
         "region": "Sinnoh",
         "rate": 21,
@@ -1189,7 +1225,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [
-            "img/pokemon/421-overcast.png"
+            {
+                "img": "img/pokemon/421-overcast.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
         ],
         "region": "Sinnoh",
         "rate": 35,
@@ -1211,7 +1251,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/422-west.png"
+            {
+                "img": "img/pokemon/422-west.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Sinnoh",
         "rate": 104,
@@ -1233,7 +1277,11 @@
         "type1": "water",
         "type2": "ground",
         "variants": [
-            "img/pokemon/423-west.png"
+            {
+                "img": "img/pokemon/423-west.png",
+                "type1": "water",
+                "type2": "ground"
+            }
         ],
         "region": "Sinnoh",
         "rate": 35,
@@ -1255,7 +1303,12 @@
         "type1": "bug",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/214-mega.png"
+            {
+                "name": "Méga-Scarhino",
+                "img": "img/pokemon/214-mega.png",
+                "type1": "bug",
+                "type2": "fighting"
+            }
         ],
         "region": "Sinnoh",
         "rate": 8,
@@ -1375,9 +1428,14 @@
         "chain": "220",
         "captureRate": 4,
         "type1": "normal",
-        "type2": "fighting",
+        "type2": "normal",
         "variants": [
-            "img/pokemon/428-mega.png"
+            {
+                "name": "Méga-Lockpin",
+                "img": "img/pokemon/428-mega.png",
+                "type1": "normal",
+                "type2": "fighting"
+            }
         ],
         "region": "Sinnoh",
         "rate": 28,
@@ -1439,8 +1497,18 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [
-            "img/pokemon/94-mega.png",
-            "img/pokemon/94-gmax.png"
+            {
+                "name": "Méga-Ectoplasma",
+                "img": "img/pokemon/94-mega.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/pokemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
+            }
         ],
         "region": "Sinnoh",
         "rate": 3,
@@ -1762,7 +1830,12 @@
         "type1": "fighting",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/308-mega.png"
+            {
+                "name": "Méga-Charmina",
+                "img": "img/pokemon/308-mega.png",
+                "type1": "fighting",
+                "type2": "psychic"
+            }
         ],
         "region": "Sinnoh",
         "rate": 14,
@@ -2104,12 +2177,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Sinnoh",
         "rate": 45,
@@ -2251,7 +2349,12 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
-            "img/pokemon/445-mega.png"
+            {
+                "name": "Méga-Carchacrok",
+                "img": "img/pokemon/445-mega.png",
+                "type1": "dragon",
+                "type2": "ground"
+            }
         ],
         "region": "Sinnoh",
         "rate": 9,
@@ -2293,7 +2396,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/143-gmax.png"
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Sinnoh",
         "rate": 45,
@@ -2355,7 +2463,12 @@
         "type1": "fighting",
         "type2": "steel",
         "variants": [
-            "img/pokemon/448-mega.png"
+            {
+                "name": "Méga-Lucario",
+                "img": "img/pokemon/448-mega.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
         ],
         "region": "Sinnoh",
         "rate": 45,
@@ -2897,7 +3010,12 @@
         "type1": "grass",
         "type2": "ice",
         "variants": [
-            "img/pokemon/460-mega.png"
+            {
+                "name": "Méga-Blizzaroi",
+                "img": "img/pokemon/460-mega.png",
+                "type1": "grass",
+                "type2": "ice"
+            }
         ],
         "region": "Sinnoh",
         "rate": 28,
@@ -3139,7 +3257,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [
-            "img/pokemon/492-sky.png"
+            {
+                "img": "img/pokemon/492-sky.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
         ],
         "region": "Sinnoh",
         "rate": 1,
@@ -3181,11 +3303,31 @@
         "type1": "electric",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/479-fan.png",
-            "img/pokemon/479-frost.png",
-            "img/pokemon/479-heat.png",
-            "img/pokemon/479-mow.png",
-            "img/pokemon/479-wash.png"
+            {
+                "img": "img/pokemon/479-fan.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-frost.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-heat.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-mow.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-wash.png",
+                "type1": "electric",
+                "type2": "ghost"
+            }
         ],
         "region": "Sinnoh",
         "rate": 24,
@@ -3325,9 +3467,14 @@
         "chain": "140",
         "captureRate": 3,
         "type1": "psychic",
-        "type2": "fairy",
+        "type2": "psychic",
         "variants": [
-            "img/pokemon/282-mega.png"
+            {
+                "name": "Méga-Gardevoir",
+                "img": "img/pokemon/282-mega.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
         ],
         "region": "Sinnoh",
         "rate": 3,
@@ -3349,7 +3496,12 @@
         "type1": "psychic",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/475-mega.png"
+            {
+                "name": "Méga-Gallame",
+                "img": "img/pokemon/475-mega.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            }
         ],
         "region": "Sinnoh",
         "rate": 9,
@@ -3411,7 +3563,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Sinnoh",
         "rate": 8,
@@ -3591,9 +3748,14 @@
         "chain": "168",
         "captureRate": 3,
         "type1": "dragon",
-        "type2": "fairy",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/334-mega.png"
+            {
+                "name": "Méga-Altaria",
+                "img": "img/pokemon/334-mega.png",
+                "type1": "dragon",
+                "type2": "fairy"
+            }
         ],
         "region": "Sinnoh",
         "rate": 7,
@@ -3695,7 +3857,12 @@
         "type1": "dark",
         "type2": "fire",
         "variants": [
-            "img/pokemon/229-mega.png"
+            {
+                "name": "Méga-Démolosse",
+                "img": "img/pokemon/229-mega.png",
+                "type1": "dark",
+                "type2": "fire"
+            }
         ],
         "region": "Sinnoh",
         "rate": 7,
@@ -4077,7 +4244,12 @@
         "type1": "bug",
         "type2": "steel",
         "variants": [
-            "img/pokemon/212-mega.png"
+            {
+                "name": "Méga-Cizayox",
+                "img": "img/pokemon/212-mega.png",
+                "type1": "bug",
+                "type2": "steel"
+            }
         ],
         "region": "Sinnoh",
         "rate": 5,
@@ -4299,7 +4471,12 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
-            "img/pokemon/362-mega.png"
+            {
+                "name": "Méga-Oniglali",
+                "img": "img/pokemon/362-mega.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
         ],
         "region": "Sinnoh",
         "rate": 12,
@@ -4341,7 +4518,12 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [
-            "img/pokemon/359-mega.png"
+            {
+                "name": "Méga-Absol",
+                "img": "img/pokemon/359-mega.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
         ],
         "region": "Sinnoh",
         "rate": 6,
@@ -4363,7 +4545,11 @@
         "type1": "ghost",
         "type2": "dragon",
         "variants": [
-            "img/pokemon/487-origin.png"
+            {
+                "img": "img/pokemon/487-origin.png",
+                "type1": "ghost",
+                "type2": "dragon"
+            }
         ],
         "region": "Sinnoh",
         "rate": 2,

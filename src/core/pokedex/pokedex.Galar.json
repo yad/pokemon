@@ -55,7 +55,12 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [
-            "img/pokemon/812-gmax.png"
+            {
+                "name": "Gorythmic Gigamax",
+                "img": "img/pokemon/812-gmax.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
         ],
         "region": "Galar",
         "rate": 5,
@@ -117,7 +122,12 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [
-            "img/pokemon/815-gmax.png"
+            {
+                "name": "Pyrobut Gigamax",
+                "img": "img/pokemon/815-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
+            }
         ],
         "region": "Galar",
         "rate": 5,
@@ -179,7 +189,12 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/818-gmax.png"
+            {
+                "name": "Lézargus Gigamax",
+                "img": "img/pokemon/818-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 5,
@@ -241,7 +256,12 @@
         "type1": "bug",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/826-gmax.png"
+            {
+                "name": "Astronelle Gigamax",
+                "img": "img/pokemon/826-gmax.png",
+                "type1": "bug",
+                "type2": "psychic"
+            }
         ],
         "region": "Galar",
         "rate": 9,
@@ -303,7 +323,12 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
-            "img/pokemon/12-gmax.png"
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/pokemon/12-gmax.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -465,7 +490,12 @@
         "type1": "flying",
         "type2": "steel",
         "variants": [
-            "img/pokemon/823-gmax.png"
+            {
+                "name": "Corvaillus Gigamax",
+                "img": "img/pokemon/823-gmax.png",
+                "type1": "flying",
+                "type2": "steel"
+            }
         ],
         "region": "Galar",
         "rate": 9,
@@ -567,7 +597,11 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [
-            "img/pokemon/521-female.png"
+            {
+                "img": "img/pokemon/521-female.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -626,7 +660,7 @@
         "form": 1,
         "chain": "134",
         "captureRate": 17,
-        "type1": "normal",
+        "type1": "dark",
         "type2": "normal",
         "variants": [],
         "region": "Galar",
@@ -646,7 +680,7 @@
         "form": 2,
         "chain": "134",
         "captureRate": 6,
-        "type1": "normal",
+        "type1": "dark",
         "type2": "normal",
         "variants": [],
         "region": "Galar",
@@ -869,7 +903,12 @@
         "type1": "water",
         "type2": "rock",
         "variants": [
-            "img/pokemon/834-gmax.png"
+            {
+                "name": "Torgamord Gigamax",
+                "img": "img/pokemon/834-gmax.png",
+                "type1": "water",
+                "type2": "rock"
+            }
         ],
         "region": "Galar",
         "rate": 35,
@@ -1351,7 +1390,12 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/310-mega.png"
+            {
+                "name": "Méga-Élecsprint",
+                "img": "img/pokemon/310-mega.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Galar",
         "rate": 7,
@@ -1613,7 +1657,12 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
-            "img/pokemon/362-mega.png"
+            {
+                "name": "Méga-Oniglali",
+                "img": "img/pokemon/362-mega.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
         ],
         "region": "Galar",
         "rate": 12,
@@ -1955,7 +2004,12 @@
         "type1": "grass",
         "type2": "ice",
         "variants": [
-            "img/pokemon/460-mega.png"
+            {
+                "name": "Méga-Blizzaroi",
+                "img": "img/pokemon/460-mega.png",
+                "type1": "grass",
+                "type2": "ice"
+            }
         ],
         "region": "Galar",
         "rate": 10,
@@ -1997,7 +2051,12 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/99-gmax.png"
+            {
+                "name": "Krabboss Gigamax",
+                "img": "img/pokemon/99-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 10,
@@ -2459,7 +2518,12 @@
         "type1": "psychic",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/282-mega.png"
+            {
+                "name": "Méga-Gardevoir",
+                "img": "img/pokemon/282-mega.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -2481,7 +2545,12 @@
         "type1": "psychic",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/475-mega.png"
+            {
+                "name": "Méga-Gallame",
+                "img": "img/pokemon/475-mega.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -2603,7 +2672,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [
-            "img/pokemon/421-overcast.png"
+            {
+                "img": "img/pokemon/421-overcast.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
         ],
         "region": "Galar",
         "rate": 12,
@@ -2825,7 +2898,12 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/68-gmax.png"
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/pokemon/68-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -2887,8 +2965,18 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [
-            "img/pokemon/94-mega.png",
-            "img/pokemon/94-gmax.png"
+            {
+                "name": "Méga-Ectoplasma",
+                "img": "img/pokemon/94-mega.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/pokemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -2928,9 +3016,14 @@
         "chain": "64",
         "captureRate": 3,
         "type1": "water",
-        "type2": "dark",
+        "type2": "flying",
         "variants": [
-            "img/pokemon/130-mega.png"
+            {
+                "name": "Méga-Léviator",
+                "img": "img/pokemon/130-mega.png",
+                "type1": "water",
+                "type2": "dark"
+            }
         ],
         "region": "Galar",
         "rate": 7,
@@ -3112,7 +3205,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/550-blue-striped.png"
+            {
+                "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 6,
@@ -3134,7 +3231,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/746-school.png"
+            {
+                "img": "img/pokemon/746-school.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 11,
@@ -3196,7 +3297,12 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [
-            "img/pokemon/569-gmax.png"
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/pokemon/569-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
         ],
         "region": "Galar",
         "rate": 10,
@@ -3238,7 +3344,12 @@
         "type1": "fire",
         "type2": "bug",
         "variants": [
-            "img/pokemon/851-gmax.png"
+            {
+                "name": "Scolocendre Gigamax",
+                "img": "img/pokemon/851-gmax.png",
+                "type1": "fire",
+                "type2": "bug"
+            }
         ],
         "region": "Galar",
         "rate": 35,
@@ -3300,7 +3411,12 @@
         "type1": "rock",
         "type2": "fire",
         "variants": [
-            "img/pokemon/839-gmax.png"
+            {
+                "name": "Monthracite Gigamax",
+                "img": "img/pokemon/839-gmax.png",
+                "type1": "rock",
+                "type2": "fire"
+            }
         ],
         "region": "Galar",
         "rate": 9,
@@ -3622,7 +3738,12 @@
         "type1": "steel",
         "type2": "ground",
         "variants": [
-            "img/pokemon/208-mega.png"
+            {
+                "name": "Méga-Steelix",
+                "img": "img/pokemon/208-mega.png",
+                "type1": "steel",
+                "type2": "ground"
+            }
         ],
         "region": "Galar",
         "rate": 5,
@@ -3681,10 +3802,15 @@
         "form": 1,
         "chain": "22",
         "captureRate": 17,
-        "type1": "normal",
-        "type2": "normal",
+        "type1": "steel",
+        "type2": "steel",
         "variants": [
-            "img/pokemon/52-gmax.png"
+            {
+                "name": "Miaouss Gigamax",
+                "img": "img/pokemon/52-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Galar",
         "rate": 46,
@@ -3766,7 +3892,12 @@
         "type1": "fairy",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/869-gmax.png"
+            {
+                "name": "Charmilly Gigamax",
+                "img": "img/pokemon/869-gmax.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 49,
@@ -3928,12 +4059,37 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            "img/pokemon/25-gmax.png",
-            "img/pokemon/25-belle.png",
-            "img/pokemon/25-libre.png",
-            "img/pokemon/25-phd.png",
-            "img/pokemon/25-pop-star.png",
-            "img/pokemon/25-rock-star.png"
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/pokemon/25-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-belle.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-libre.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-phd.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-pop-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
         ],
         "region": "Galar",
         "rate": 45,
@@ -3975,7 +4131,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/133-gmax.png"
+            {
+                "name": "Évoli Gigamax",
+                "img": "img/pokemon/133-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Galar",
         "rate": 8,
@@ -4177,7 +4338,12 @@
         "type1": "grass",
         "type2": "dragon",
         "variants": [
-            "img/pokemon/841-gmax.png"
+            {
+                "name": "Pomdrapi Gigamax",
+                "img": "img/pokemon/841-gmax.png",
+                "type1": "grass",
+                "type2": "dragon"
+            }
         ],
         "region": "Galar",
         "rate": 21,
@@ -4199,7 +4365,12 @@
         "type1": "grass",
         "type2": "dragon",
         "variants": [
-            "img/pokemon/842-gmax.png"
+            {
+                "name": "Dratatin Gigamax",
+                "img": "img/pokemon/842-gmax.png",
+                "type1": "grass",
+                "type2": "dragon"
+            }
         ],
         "region": "Galar",
         "rate": 21,
@@ -4241,7 +4412,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/678-female.png"
+            {
+                "img": "img/pokemon/678-female.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
         ],
         "region": "Galar",
         "rate": 12,
@@ -4420,8 +4595,8 @@
         "form": 1,
         "chain": "35",
         "captureRate": 3,
-        "type1": "normal",
-        "type2": "flying",
+        "type1": "fighting",
+        "type2": "fighting",
         "variants": [],
         "region": "Galar",
         "rate": 8,
@@ -4581,7 +4756,7 @@
         "chain": "313",
         "captureRate": 5,
         "type1": "ground",
-        "type2": "electric",
+        "type2": "steel",
         "variants": [],
         "region": "Galar",
         "rate": 14,
@@ -4663,7 +4838,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/422-west.png"
+            {
+                "img": "img/pokemon/422-west.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 35,
@@ -4685,7 +4864,11 @@
         "type1": "water",
         "type2": "ground",
         "variants": [
-            "img/pokemon/423-west.png"
+            {
+                "img": "img/pokemon/423-west.png",
+                "type1": "water",
+                "type2": "ground"
+            }
         ],
         "region": "Galar",
         "rate": 12,
@@ -4784,8 +4967,8 @@
         "form": 1,
         "chain": "113",
         "captureRate": 4,
-        "type1": "water",
-        "type2": "rock",
+        "type1": "ghost",
+        "type2": "ghost",
         "variants": [],
         "region": "Galar",
         "rate": 11,
@@ -4867,7 +5050,12 @@
         "type1": "dark",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/861-gmax.png"
+            {
+                "name": "Angoliath Gigamax",
+                "img": "img/pokemon/861-gmax.png",
+                "type1": "dark",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 9,
@@ -4929,7 +5117,12 @@
         "type1": "psychic",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/858-gmax.png"
+            {
+                "name": "Sorcilence Gigamax",
+                "img": "img/pokemon/858-gmax.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 9,
@@ -5089,7 +5282,7 @@
         "chain": "49",
         "captureRate": 4,
         "type1": "poison",
-        "type2": "poison",
+        "type2": "fairy",
         "variants": [],
         "region": "Galar",
         "rate": 10,
@@ -5291,7 +5484,12 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
-            "img/pokemon/143-gmax.png"
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
         ],
         "region": "Galar",
         "rate": 45,
@@ -5310,7 +5508,7 @@
         "form": 1,
         "chain": "73",
         "captureRate": 1,
-        "type1": "ice",
+        "type1": "psychic",
         "type2": "flying",
         "variants": [],
         "region": "Galar",
@@ -5330,7 +5528,7 @@
         "form": 1,
         "chain": "74",
         "captureRate": 1,
-        "type1": "electric",
+        "type1": "fighting",
         "type2": "flying",
         "variants": [],
         "region": "Galar",
@@ -5350,7 +5548,7 @@
         "form": 1,
         "chain": "75",
         "captureRate": 1,
-        "type1": "fire",
+        "type1": "dark",
         "type2": "flying",
         "variants": [],
         "region": "Galar",
@@ -6013,7 +6211,12 @@
         "type1": "dark",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/302-mega.png"
+            {
+                "name": "Méga-Ténéfix",
+                "img": "img/pokemon/302-mega.png",
+                "type1": "dark",
+                "type2": "ghost"
+            }
         ],
         "region": "Galar",
         "rate": 8,
@@ -6035,7 +6238,12 @@
         "type1": "steel",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/303-mega.png"
+            {
+                "name": "Méga-Mysdibule",
+                "img": "img/pokemon/303-mega.png",
+                "type1": "steel",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 8,
@@ -6117,7 +6325,12 @@
         "type1": "fighting",
         "type2": "steel",
         "variants": [
-            "img/pokemon/448-mega.png"
+            {
+                "name": "Méga-Lucario",
+                "img": "img/pokemon/448-mega.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
         ],
         "region": "Galar",
         "rate": 45,
@@ -6199,7 +6412,12 @@
         "type1": "steel",
         "type2": "steel",
         "variants": [
-            "img/pokemon/879-gmax.png"
+            {
+                "name": "Pachyradjah Gigamax",
+                "img": "img/pokemon/879-gmax.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Galar",
         "rate": 42,
@@ -6241,7 +6459,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/592-female.png"
+            {
+                "img": "img/pokemon/592-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Galar",
         "rate": 35,
@@ -6263,7 +6485,11 @@
         "type1": "water",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/593-female.png"
+            {
+                "img": "img/pokemon/593-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
         ],
         "region": "Galar",
         "rate": 10,
@@ -6365,8 +6591,23 @@
         "type1": "electric",
         "type2": "poison",
         "variants": [
-            "img/pokemon/849-gmax.png",
-            "img/pokemon/849-amped.png"
+            {
+                "name": "Salarsen Gigamax",
+                "img": "img/pokemon/849-amped-gmax.png",
+                "type1": "electric",
+                "type2": "poison"
+            },
+            {
+                "name": "Salarsen Gigamax",
+                "img": "img/pokemon/849-low-key-gmax.png",
+                "type1": "electric",
+                "type2": "poison"
+            },
+            {
+                "img": "img/pokemon/849-amped.png",
+                "type1": "electric",
+                "type2": "poison"
+            }
         ],
         "region": "Galar",
         "rate": 21,
@@ -6408,7 +6649,12 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [
-            "img/pokemon/844-gmax.png"
+            {
+                "name": "Dunaconda Gigamax",
+                "img": "img/pokemon/844-gmax.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
         ],
         "region": "Galar",
         "rate": 56,
@@ -6687,7 +6933,7 @@
         "form": 1,
         "chain": "287",
         "captureRate": 13,
-        "type1": "ghost",
+        "type1": "ground",
         "type2": "ghost",
         "variants": [],
         "region": "Galar",
@@ -6790,8 +7036,16 @@
         "type1": "steel",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/681-blade.png",
-            "img/pokemon/681-shield.png"
+            {
+                "img": "img/pokemon/681-blade.png",
+                "type1": "steel",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/681-shield.png",
+                "type1": "steel",
+                "type2": "ghost"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -6810,8 +7064,8 @@
         "form": 1,
         "chain": "32",
         "captureRate": 13,
-        "type1": "fire",
-        "type2": "fire",
+        "type1": "psychic",
+        "type2": "psychic",
         "variants": [],
         "region": "Galar",
         "rate": 35,
@@ -6830,8 +7084,8 @@
         "form": 2,
         "chain": "32",
         "captureRate": 4,
-        "type1": "fire",
-        "type2": "fire",
+        "type1": "psychic",
+        "type2": "fairy",
         "variants": [],
         "region": "Galar",
         "rate": 10,
@@ -6850,7 +7104,7 @@
         "form": 1,
         "chain": "33",
         "captureRate": 13,
-        "type1": "water",
+        "type1": "psychic",
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
@@ -6870,10 +7124,15 @@
         "form": 2,
         "chain": "33",
         "captureRate": 5,
-        "type1": "water",
+        "type1": "poison",
         "type2": "psychic",
         "variants": [
-            "img/pokemon/80-mega.png"
+            {
+                "name": "Méga-Flagadoss",
+                "img": "img/pokemon/80-mega.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
         ],
         "region": "Galar",
         "rate": 12,
@@ -6935,7 +7194,11 @@
         "type1": "psychic",
         "type2": "normal",
         "variants": [
-            "img/pokemon/876-female.png"
+            {
+                "img": "img/pokemon/876-female.png",
+                "type1": "psychic",
+                "type2": "normal"
+            }
         ],
         "region": "Galar",
         "rate": 16,
@@ -7077,7 +7340,11 @@
         "type1": "electric",
         "type2": "dark",
         "variants": [
-            "img/pokemon/877-angry.png"
+            {
+                "img": "img/pokemon/877-angry.png",
+                "type1": "electric",
+                "type2": "dark"
+            }
         ],
         "region": "Galar",
         "rate": 96,
@@ -7419,7 +7686,12 @@
         "type1": "water",
         "type2": "ice",
         "variants": [
-            "img/pokemon/131-gmax.png"
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/pokemon/131-gmax.png",
+                "type1": "water",
+                "type2": "ice"
+            }
         ],
         "region": "Galar",
         "rate": 8,
@@ -7498,8 +7770,8 @@
         "form": 2,
         "chain": "57",
         "captureRate": 3,
-        "type1": "psychic",
-        "type2": "fairy",
+        "type1": "ice",
+        "type2": "psychic",
         "variants": [],
         "region": "Galar",
         "rate": 45,
@@ -7538,8 +7810,8 @@
         "form": 1,
         "chain": "282",
         "captureRate": 8,
-        "type1": "fire",
-        "type2": "fire",
+        "type1": "ice",
+        "type2": "ice",
         "variants": [],
         "region": "Galar",
         "rate": 22,
@@ -7558,8 +7830,8 @@
         "form": 2,
         "chain": "282",
         "captureRate": 4,
-        "type1": "fire",
-        "type2": "fire",
+        "type1": "ice",
+        "type2": "ice",
         "variants": [],
         "region": "Galar",
         "rate": 10,
@@ -7621,7 +7893,12 @@
         "type1": "steel",
         "type2": "dragon",
         "variants": [
-            "img/pokemon/884-gmax.png"
+            {
+                "name": "Duralugon Gigamax",
+                "img": "img/pokemon/884-gmax.png",
+                "type1": "steel",
+                "type2": "dragon"
+            }
         ],
         "region": "Galar",
         "rate": 24,
@@ -7643,11 +7920,31 @@
         "type1": "electric",
         "type2": "ghost",
         "variants": [
-            "img/pokemon/479-fan.png",
-            "img/pokemon/479-frost.png",
-            "img/pokemon/479-heat.png",
-            "img/pokemon/479-mow.png",
-            "img/pokemon/479-wash.png"
+            {
+                "img": "img/pokemon/479-fan.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-frost.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-heat.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-mow.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-wash.png",
+                "type1": "electric",
+                "type2": "ghost"
+            }
         ],
         "region": "Galar",
         "rate": 8,
@@ -7809,9 +8106,24 @@
         "type1": "fire",
         "type2": "flying",
         "variants": [
-            "img/pokemon/6-mega-x.png",
-            "img/pokemon/6-mega-y.png",
-            "img/pokemon/6-gmax.png"
+            {
+                "name": "Méga-Dracaufeu X",
+                "img": "img/pokemon/6-mega-x.png",
+                "type1": "fire",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Dracaufeu Y",
+                "img": "img/pokemon/6-mega-y.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Dracaufeu Gigamax",
+                "img": "img/pokemon/6-gmax.png",
+                "type1": "fire",
+                "type2": "flying"
+            }
         ],
         "region": "Galar",
         "rate": 0,
@@ -7873,7 +8185,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [
-            "img/pokemon/9-gmax.png"
+            {
+                "img": "img/pokemon/9-gmax.png",
+                "type1": "water",
+                "type2": "water"
+            }
         ],
         "region": "Galar",
         "rate": 0,
@@ -7975,7 +8291,12 @@
         "type1": "rock",
         "type2": "dark",
         "variants": [
-            "img/pokemon/248-mega.png"
+            {
+                "name": "Méga-Tyranocif",
+                "img": "img/pokemon/248-mega.png",
+                "type1": "rock",
+                "type2": "dark"
+            }
         ],
         "region": "Galar",
         "rate": 3,
@@ -8237,7 +8558,11 @@
         "type1": "fairy",
         "type2": "fairy",
         "variants": [
-            "img/pokemon/888-crownedsword.png"
+            {
+                "img": "img/pokemon/888-crownedsword.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
         ],
         "region": "Galar",
         "rate": 2,
@@ -8259,7 +8584,11 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [
-            "img/pokemon/889-crownedshield.png"
+            {
+                "img": "img/pokemon/889-crownedshield.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
         ],
         "region": "Galar",
         "rate": 2,
@@ -8319,11 +8648,25 @@
         "chain": "469",
         "captureRate": 1,
         "type1": "fighting",
-        "type2": "water",
+        "type2": "dark",
         "variants": [
-            "img/pokemon/892-gmax-singlestrike.png",
-            "img/pokemon/892-gmax-rapidstrike.png",
-            "img/pokemon/892-rapidstrike.png"
+            {
+                "name": "Shifours Gigamax",
+                "img": "img/pokemon/892-single-strike-gmax.png",
+                "type1": "fighting",
+                "type2": "dark"
+            },
+            {
+                "name": "Shifours Gigamax",
+                "img": "img/pokemon/892-rapid-strike-gmax.png",
+                "type1": "fighting",
+                "type2": "water"
+            },
+            {
+                "img": "img/pokemon/892-rapid-strike.png",
+                "type1": "fighting",
+                "type2": "dark"
+            }
         ],
         "region": "Galar",
         "rate": 2,
@@ -8440,8 +8783,16 @@
         "type1": "psychic",
         "type2": "grass",
         "variants": [
-            "img/pokemon/898-ice.png",
-            "img/pokemon/898-shadow.png"
+            {
+                "img": "img/pokemon/898-ice.png",
+                "type1": "psychic",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/898-shadow.png",
+                "type1": "psychic",
+                "type2": "grass"
+            }
         ],
         "region": "Galar",
         "rate": 2,
@@ -8460,7 +8811,7 @@
         "form": 2,
         "chain": "33",
         "captureRate": 5,
-        "type1": "water",
+        "type1": "poison",
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
@@ -8523,7 +8874,11 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [
-            "img/pokemon/3-gmax.png"
+            {
+                "img": "img/pokemon/3-gmax.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
         ],
         "region": "Galar",
         "rate": 0,
@@ -8565,7 +8920,11 @@
         "type1": "steel",
         "type2": "steel",
         "variants": [
-            "img/pokemon/809-gmax.png"
+            {
+                "img": "img/pokemon/809-gmax.png",
+                "type1": "steel",
+                "type2": "steel"
+            }
         ],
         "region": "Galar",
         "rate": 0,

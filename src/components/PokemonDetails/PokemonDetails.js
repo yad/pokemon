@@ -6,10 +6,23 @@ import Card from '@material-ui/core/Card';
 import CardMedia from '@material-ui/core/CardMedia';
 import CardContent from '@material-ui/core/CardContent';
 import Typography from '@material-ui/core/Typography';
-import {getColor} from "../../core";
+import { getColor } from "../../core";
 import QrCode from "../QrCode"
 
-const useStyles = makeStyles(() => ({
+const buildCard = (type1, type2) => {
+    const color1 = getColor(type1);
+    const color2 = getColor(type2);
+    return {
+        display: 'flex',
+        flexDirection: 'column',
+        width: "100%",
+        color: "#FFFFFF",
+        height: "87vh",
+        background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
+    }
+};
+
+const useStyles = (pokemon, variants) => makeStyles(() => ({
     grid: {
         marginTop: 5,
         padding: "0!important",
@@ -17,19 +30,12 @@ const useStyles = makeStyles(() => ({
     button: {
         width: '100%',
     },
-    card: ({type1, type2}) => {
-        const color1 = getColor(type1);
-        const color2 = getColor(type2);
-        return {
-            display: 'flex',
-            flexDirection: 'column',
-            width: "100%",
-            color: "#FFFFFF",
-            height: "87vh",
-            background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
-        }
-    },
-    cardQrCode: ({type1, type2}) => {
+    card: ({ type1, type2 }) => buildCard(type1, type2),
+    ...variants.reduce((acc, curr, index) => {
+        acc[`card${index}`] = buildCard(curr.type1, curr.type2);
+        return acc;
+    }, {}),
+    cardQrCode: ({ type1, type2 }) => {
         const color1 = getColor(type1);
         const color2 = getColor(type2);
         return {
@@ -57,10 +63,10 @@ const useStyles = makeStyles(() => ({
         height: "50%",
     },
     "@keyframes bounce": {
-        "0%":   { transform: "translateY(0)" },
-        "25%":  { transform: "translateY(-5px)" },
-        "50%":  { transform: "translateY(-0px)" },
-        "75%":  { transform: "translateY(5px)" },
+        "0%": { transform: "translateY(0)" },
+        "25%": { transform: "translateY(-5px)" },
+        "50%": { transform: "translateY(-0px)" },
+        "75%": { transform: "translateY(5px)" },
         "100%": { transform: "translateY(0)" },
     },
     cardContent: {
@@ -76,45 +82,26 @@ const useStyles = makeStyles(() => ({
     typographyBody: {
         margin: "35px"
     }
-}));
+}))(pokemon);
 
-const PokemonDetails = ({pokemon, variants, region, action}) => {
-  const classes = useStyles(pokemon);
+const PokemonDetails = ({ pokemon, variants, region, action }) => {
+    const useVariants = variants.filter(({ img }) => img !== pokemon.img);
 
-  const useVariants = variants.filter(variant => variant !== pokemon.img);
+    const classes = useStyles(pokemon, useVariants);
 
-  const value = JSON.stringify({
-      id: pokemon.id,
-      region
-  });
+    const value = JSON.stringify({
+        id: pokemon.id,
+        region
+    });
 
-  return (
-    <Grid className={classes.grid} container spacing={4}>
-        <Grid item className={classes.grid} xs={12} sm={12} md={12}>
-            <Button className={classes.button} onClick={action}>
-                <Card className={classes.card}>
-                    <CardMedia
-                        className={classes.cardMedia}
-                        image={pokemon.img}
-                        title=""
-                        alt=""
-                    />
-                    <CardContent className={classes.cardContent}>
-                        <Typography variant="h4" component="h2">
-                            {pokemon.name}
-                        </Typography>
-                        <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                            {pokemon.displayText}
-                        </Typography>
-                    </CardContent>
-                </Card>
-            </Button>
-            {useVariants.map((variant) => (
-                <Button key={variant} className={classes.button} onClick={action}>
+    return (
+        <Grid className={classes.grid} container spacing={4}>
+            <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+                <Button className={classes.button} onClick={action}>
                     <Card className={classes.card}>
                         <CardMedia
                             className={classes.cardMedia}
-                            image={variant}
+                            image={pokemon.img}
                             title=""
                             alt=""
                         />
@@ -127,26 +114,45 @@ const PokemonDetails = ({pokemon, variants, region, action}) => {
                             </Typography>
                         </CardContent>
                     </Card>
-                </Button>))
-            }
-            <Button className={classes.button} onClick={action}>
-                <Card className={classes.cardQrCode}>
-                    <CardContent>
-                        <Typography variant="h4" component="h2">
-                            Code Pokamera
-                        </Typography>
-                    </CardContent>
-                    <QrCode className={classes.qrcode} text={value}></QrCode>
-                    <CardContent>
-                        <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                            Partage ce Pokémon à un(e) ami(e), il lui suffit de passer ce code au Pokamera !
-                        </Typography>
-                    </CardContent>
-                </Card>
-            </Button>
+                </Button>
+                {useVariants.map((variant, index) => (
+                    <Button key={variant.img} className={classes.button} onClick={action}>
+                        <Card className={classes[`card${index}`]}>
+                            <CardMedia
+                                className={classes.cardMedia}
+                                image={variant.img}
+                                title=""
+                                alt=""
+                            />
+                            <CardContent className={classes.cardContent}>
+                                <Typography variant="h4" component="h2">
+                                    {variant.name}
+                                </Typography>
+                                <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                                    {pokemon.displayText}
+                                </Typography>
+                            </CardContent>
+                        </Card>
+                    </Button>))
+                }
+                <Button className={classes.button} onClick={action}>
+                    <Card className={classes.cardQrCode}>
+                        <CardContent>
+                            <Typography variant="h4" component="h2">
+                                Code Pokamera
+                            </Typography>
+                        </CardContent>
+                        <QrCode className={classes.qrcode} text={value}></QrCode>
+                        <CardContent>
+                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                                Partage ce Pokémon à un(e) ami(e), il lui suffit de passer ce code au Pokamera !
+                            </Typography>
+                        </CardContent>
+                    </Card>
+                </Button>
+            </Grid>
         </Grid>
-    </Grid>
-  );
+    );
 }
 
 

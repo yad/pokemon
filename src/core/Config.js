@@ -7,6 +7,7 @@ const getConfig = () => {
         maxDisplayPokemon: 10,
         regionUnlockerRate: 0,
         fastCaught: true,
+        ultimatesRate: 90,
     };
 
     const config = {

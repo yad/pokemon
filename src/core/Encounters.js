@@ -145,33 +145,36 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
     const random = seedrandom(pokemon.uuid);
 
     // Mega / gigamax
-    const ultimates = pokemon.variants.filter((img) => trainerUnlockedUltimateEvolutions.some(mod => img.includes(mod)));
+    const ultimates = pokemon.variants.filter(({img}) => trainerUnlockedUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += ultimates.length;
     if (ultimates.length && Math.floor(random() * (100 / ultimatesRate)) === 0) {
         if (!variant.mod) {
-            variant.img = ultimates[Math.floor(random() * ultimates.length)];
+            Object.assign(variant, ultimates[Math.floor(random() * ultimates.length)]);
             variant.mod = "ultimates";
         }
     }
 
     // Alternates rare skins : Pikachu
-    const rares = pokemon.variants.filter((img) => rareSkins.includes(pokemon.id) &&
+    const rares = pokemon.variants.filter(({img}) => rareSkins.includes(pokemon.id) &&
         !trainerUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += rares.length;
     if (rares.length && Math.floor(random() * (100 / raresRates)) === 0) {
         if (!variant.mod) {
-            variant.img = rares[Math.floor(random() * rares.length)];
+            Object.assign(variant, rares[Math.floor(random() * rares.length)]);
             variant.mod = "skins";
         }
     }
 
     // Other same rate as main appearance
-    const variants = pokemon.variants.filter((img) => !rareSkins.includes(pokemon.id) &&
+    const variants = pokemon.variants.filter(({img}) => !rareSkins.includes(pokemon.id) &&
         !trainerUltimateEvolutions.some(mod => img.includes(mod)));
     variant.availableVariants += variants.length;
     if (variants.length) {
         if (!variant.mod) {
-            variant.img = variants[Math.floor(random() * (variants.length + 1))] || pokemon.img;
+            const useVariant = variants[Math.floor(random() * (variants.length + 1))];
+            if (useVariant) {
+                Object.assign(variant, useVariant);
+            }
             variant.mod = "other";
         }
     }

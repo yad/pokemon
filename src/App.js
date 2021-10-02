@@ -492,7 +492,7 @@ const App = () => {
   const render = () => {
     switch (route.page) {
       case "pokemonDetails": {
-        const variants = route.pokemon.variants.filter((variant) => trainerVariants.includes(variant));
+        const variants = route.pokemon.variants.filter(({img}) => trainerVariants.includes(img));
         return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} variants={variants} action={route.action}></PokemonDetails>);
       }
       case "character": {
