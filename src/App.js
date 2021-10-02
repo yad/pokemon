@@ -1,4 +1,3 @@
-import _ from "lodash";
 import gitInfo from 'react-git-info/macro';
 
 import React, { useEffect } from 'react';
@@ -75,10 +74,7 @@ const App = () => {
 
   const classes = useStyles({route});
 
-  const addRegionCaught = (region, uuid, pokemon) => {
-    const newTrainerAllCaught = _.cloneDeep(trainerAllCaught);
-    const newTrainerStatsPokedex = _.cloneDeep(trainerStatsPokedex);
-
+  const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon) => {
     if (!newTrainerAllCaught[region]) {
       newTrainerAllCaught[region] = {};
     }
@@ -107,19 +103,25 @@ const App = () => {
     return { newTrainerAllCaught, newTrainerStatsPokedex };
   };
 
-  const [openFileSelector, { filesContent }] = useFilePicker({
+  const [openFileSelector, { filesContent, loading }] = useFilePicker({
     accept: '.json',
   });
 
-  if (filesContent.length === 1) {
+  if (filesContent.length === 1 && !loading) {
     try {
       const data = JSON.parse(filesContent[0].content);
       if (data.caught) {
+        let newTrainerAllCaught = trainerAllCaught;
+        let newTrainerStatsPokedex = trainerStatsPokedex;
         Object.entries(data.caught).forEach(([region, caught]) => Object.entries(caught).forEach(([uuid, pokemon]) => {
-          const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(region, uuid, pokemon);
-          saveTrainerCaught(trainer, newTrainerAllCaught);
-          saveTrainerPokedex(trainer, newTrainerStatsPokedex);
+          const result = addRegionCaught(newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon);
+          // eslint-disable-next-line prefer-destructuring
+          newTrainerAllCaught = result.newTrainerAllCaught;
+          // eslint-disable-next-line prefer-destructuring
+          newTrainerStatsPokedex = result.newTrainerStatsPokedex;
         }));
+        saveTrainerCaught(trainer, newTrainerAllCaught);
+        saveTrainerPokedex(trainer, newTrainerStatsPokedex);
         document.location.reload();
       }
     } catch (error) {
@@ -133,7 +135,7 @@ const App = () => {
       "lastSave": Date.now()
     };
 
-    const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(region, uuid, pokemon);
+    const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(trainerAllCaught, trainerStatsPokedex, region, uuid, pokemon);
     saveTrainerSettings(trainer, newSettings);
     saveTrainerCaught(trainer, newTrainerAllCaught);
     saveTrainerPokedex(trainer, newTrainerStatsPokedex);
