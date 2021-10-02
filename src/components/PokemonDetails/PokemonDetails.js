@@ -81,6 +81,8 @@ const useStyles = makeStyles(() => ({
 const PokemonDetails = ({pokemon, uuids, variants, region, action}) => {
   const classes = useStyles(pokemon);
 
+  const useVariants = variants.filter(variant => variant !== pokemon.img);
+
   const value = JSON.stringify({
       id: pokemon.id,
       region,
@@ -108,7 +110,7 @@ const PokemonDetails = ({pokemon, uuids, variants, region, action}) => {
                     </CardContent>
                 </Card>
             </Button>
-            {variants.map((variant) => (
+            {useVariants.map((variant) => (
                 <Button key={variant} className={classes.button} onClick={action}>
                     <Card className={classes.card}>
                         <CardMedia
