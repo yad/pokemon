@@ -110,6 +110,7 @@ const App = () => {
   if (filesContent.length === 1 && !loading) {
     try {
       const data = JSON.parse(filesContent[0].content);
+
       if (data.caught) {
         let newTrainerAllCaught = trainerAllCaught;
         let newTrainerStatsPokedex = trainerStatsPokedex;
@@ -122,8 +123,14 @@ const App = () => {
         }));
         saveTrainerCaught(trainer, newTrainerAllCaught);
         saveTrainerPokedex(trainer, newTrainerStatsPokedex);
-        document.location.reload();
       }
+
+      if (data.variants) {
+        const newTrainerVariants = Array.from(new Set([...trainerVariants, ...data.variants]));
+        saveTrainerVariants(trainer, newTrainerVariants);
+      }
+
+      document.location.reload();
     } catch (error) {
       console.log(error)
     }
