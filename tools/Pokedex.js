@@ -359,7 +359,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
         ...specieInfo,
         ...getVarietyForRegion(pokemonSpeciesUrl, regionId),
         "region": regionName,
-        ...calcRates(specieInfo.generation, specieInfo)
+        ...calcRates(regionId, specieInfo)
     });
 }));
 

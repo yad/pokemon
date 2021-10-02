@@ -5314,7 +5314,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Galar",
-        "rate": 2,
+        "rate": 0,
         "rateType": "legendary"
     },
     {
@@ -5334,7 +5334,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Galar",
-        "rate": 2,
+        "rate": 0,
         "rateType": "legendary"
     },
     {
@@ -5354,7 +5354,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Galar",
-        "rate": 2,
+        "rate": 0,
         "rateType": "legendary"
     },
     {
@@ -6854,7 +6854,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
-        "rate": 104,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -6876,7 +6876,7 @@
             "img/pokemon/80-mega.png"
         ],
         "region": "Galar",
-        "rate": 35,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -7834,7 +7834,7 @@
         "type2": "water",
         "variants": [],
         "region": "Galar",
-        "rate": 30,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -7854,7 +7854,7 @@
         "type2": "water",
         "variants": [],
         "region": "Galar",
-        "rate": 15,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -7876,7 +7876,7 @@
             "img/pokemon/9-gmax.png"
         ],
         "region": "Galar",
-        "rate": 5,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -8464,7 +8464,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
-        "rate": 35,
+        "rate": 12,
         "rateType": "common"
     },
     {
@@ -8484,7 +8484,7 @@
         "type2": "poison",
         "variants": [],
         "region": "Galar",
-        "rate": 30,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -8504,7 +8504,7 @@
         "type2": "poison",
         "variants": [],
         "region": "Galar",
-        "rate": 15,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -8526,7 +8526,7 @@
             "img/pokemon/3-gmax.png"
         ],
         "region": "Galar",
-        "rate": 5,
+        "rate": 0,
         "rateType": "starter"
     },
     {
@@ -8546,7 +8546,7 @@
         "type2": "steel",
         "variants": [],
         "region": "Galar",
-        "rate": 1,
+        "rate": 0,
         "rateType": "mythical"
     },
     {
@@ -8568,7 +8568,7 @@
             "img/pokemon/809-gmax.png"
         ],
         "region": "Galar",
-        "rate": 1,
+        "rate": 0,
         "rateType": "mythical"
     }
 ]
