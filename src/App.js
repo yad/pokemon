@@ -148,7 +148,7 @@ const App = () => {
     saveTrainerPokedex(trainer, newTrainerStatsPokedex);
 
     let newTrainerVariants = trainerVariants;
-    if (pokemon.img.includes("-") && pokemon.variants.includes(pokemon.img)) {
+    if (pokemon.img.includes("-")) {
       newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]))
       saveTrainerVariants(trainer, newTrainerVariants);
     }
