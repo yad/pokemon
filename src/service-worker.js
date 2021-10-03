@@ -223,16 +223,17 @@ const handleNotifications = () => {
     });
 
     uncaughtPokemon.forEach(({ name, img, uuid, region }) => {
-      if (!displayedNotifications.includes(uuid)) {
+      const key = `${region}/${uuid}`;
+      if (!displayedNotifications.includes(key)) {
         self.registration.showNotification(
           name.toUpperCase(), {
           "body": `${trainer.toUpperCase()} ${region}`,
           "icon": `${baseUrl}/${img}`,
           "requireInteraction": true,
           "silent": false,
-          "tag": `${region}/${uuid}`,
+          "tag": key,
         });
-        displayedNotifications.push(uuid);
+        displayedNotifications.push(key);
       }
     })
   }, 1000);
