@@ -2056,7 +2056,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/351-foggy.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/351-rainy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/351-sand.png",
         "revision": null
     },
     {
@@ -3397,6 +3405,10 @@
     },
     {
         "url": "/img/pokemon/6-mega-y.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/6-mega-z.png",
         "revision": null
     },
     {

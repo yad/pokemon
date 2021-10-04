@@ -3383,7 +3383,17 @@
         "type2": "normal",
         "variants": [
             {
+                "img": "img/pokemon/351-foggy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
                 "img": "img/pokemon/351-rainy.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "img": "img/pokemon/351-sand.png",
                 "type1": "normal",
                 "type2": "normal"
             },
