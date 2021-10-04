@@ -2422,7 +2422,143 @@
         "captureRate": 15,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/201-b.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-c.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-d.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-e.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-f.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-g.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-h.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-i.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-j.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-k.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-l.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-m.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-n.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-o.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-p.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-q.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-r.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-s.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-t.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-u.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-v.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-w.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-x.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-z.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-~e.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/201-~q.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Sinnoh",
         "rate": 40,
         "rateType": "common"
