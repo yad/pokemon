@@ -842,32 +842,7 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "normal",
-        "variants": [
-            {
-                "name": "Méga-Linéon X",
-                "img": "img/fakemon/264-galar-mega-x.png",
-                "type1": "dark",
-                "type2": "fighting"
-            },
-            {
-                "name": "Méga-Linéon Y",
-                "img": "img/fakemon/264-galar-mega-y.png",
-                "type1": "dark",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Linéon X",
-                "img": "img/fakemon/264-mega-x.png",
-                "type1": "normal",
-                "type2": "ground"
-            },
-            {
-                "name": "Méga-Linéon Y",
-                "img": "img/fakemon/264-mega-y.png",
-                "type1": "normal",
-                "type2": "normal"
-            }
-        ],
+        "variants": [],
         "region": "Galar",
         "rate": 14,
         "rateType": "common"
@@ -1835,18 +1810,6 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [
-            {
-                "name": "Méga-Feunard X",
-                "img": "img/fakemon/38-alola-mega-x.png",
-                "type1": "ice",
-                "type2": "fire"
-            },
-            {
-                "name": "Méga-Feunard Y",
-                "img": "img/fakemon/38-alola-mega-y.png",
-                "type1": "ice",
-                "type2": "fairy"
-            },
             {
                 "name": "Méga-Feunard X",
                 "img": "img/fakemon/38-mega-x.png",
@@ -4443,18 +4406,6 @@
         "variants": [
             {
                 "name": "Méga-Triopikeur X",
-                "img": "img/fakemon/51-alola-mega-x.png",
-                "type1": "ground",
-                "type2": "rock"
-            },
-            {
-                "name": "Méga-Triopikeur Y",
-                "img": "img/fakemon/51-alola-mega-y.png",
-                "type1": "ground",
-                "type2": "steel"
-            },
-            {
-                "name": "Méga-Triopikeur X",
                 "img": "img/fakemon/51-mega-x.png",
                 "type1": "ground",
                 "type2": "fairy"
@@ -4959,18 +4910,6 @@
         "variants": [
             {
                 "name": "Méga-Persian X",
-                "img": "img/fakemon/53-alola-mega-x.png",
-                "type1": "dark",
-                "type2": "ice"
-            },
-            {
-                "name": "Méga-Persian Y",
-                "img": "img/fakemon/53-alola-mega-y.png",
-                "type1": "dark",
-                "type2": "dark"
-            },
-            {
-                "name": "Méga-Persian X",
                 "img": "img/fakemon/53-mega-x.png",
                 "type1": "fire",
                 "type2": "fire"
@@ -5292,18 +5231,6 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            {
-                "name": "Méga-Raichu X",
-                "img": "img/fakemon/26-alola-mega-x.png",
-                "type1": "electric",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Raichu Y",
-                "img": "img/fakemon/26-alola-mega-y.png",
-                "type1": "electric",
-                "type2": "psychic"
-            },
             {
                 "name": "Méga-Raichu X",
                 "img": "img/fakemon/26-mega-x.png",
@@ -6222,19 +6149,7 @@
         "variants": [
             {
                 "name": "Méga-Limonde X",
-                "img": "img/fakemon/618-mega-x.png",
-                "type1": "ground",
-                "type2": "water"
-            },
-            {
-                "name": "Méga-Limonde Y",
-                "img": "img/fakemon/618-mega-y.png",
-                "type1": "ground",
-                "type2": "electric"
-            },
-            {
-                "name": "Méga-Limonde Z",
-                "img": "img/fakemon/618-mega-z.png",
+                "img": "img/fakemon/618-galar-mega-x.png",
                 "type1": "ground",
                 "type2": "steel"
             }
@@ -6520,20 +6435,7 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "ghost",
-        "variants": [
-            {
-                "name": "Méga-Corayon X",
-                "img": "img/fakemon/222-mega-x.png",
-                "type1": "water",
-                "type2": "ice"
-            },
-            {
-                "name": "Méga-Corayon Y",
-                "img": "img/fakemon/222-mega-y.png",
-                "type1": "water",
-                "type2": "water"
-            }
-        ],
+        "variants": [],
         "region": "Galar",
         "rate": 11,
         "rateType": "common"
@@ -6942,18 +6844,6 @@
                 "img": "img/fakemon/110-galar-mega-x.png",
                 "type1": "poison",
                 "type2": "fairy"
-            },
-            {
-                "name": "Méga-Smogogo X",
-                "img": "img/fakemon/110-mega-x.png",
-                "type1": "poison",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-Smogogo Y",
-                "img": "img/fakemon/110-mega-y.png",
-                "type1": "poison",
-                "type2": "poison"
             }
         ],
         "region": "Galar",
@@ -7245,18 +7135,6 @@
                 "img": "img/fakemon/144-galar-mega-y.png",
                 "type1": "psychic",
                 "type2": "ice"
-            },
-            {
-                "name": "Méga-Artikodin X",
-                "img": "img/fakemon/144-mega-x.png",
-                "type1": "ice",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Artikodin Y",
-                "img": "img/fakemon/144-mega-y.png",
-                "type1": "ice",
-                "type2": "ice"
             }
         ],
         "region": "Galar",
@@ -7290,18 +7168,6 @@
                 "img": "img/fakemon/145-galar-mega-y.png",
                 "type1": "fighting",
                 "type2": "electric"
-            },
-            {
-                "name": "Méga-Électhor X",
-                "img": "img/fakemon/145-mega-x.png",
-                "type1": "electric",
-                "type2": "dark"
-            },
-            {
-                "name": "Méga-Électhor Y",
-                "img": "img/fakemon/145-mega-y.png",
-                "type1": "electric",
-                "type2": "steel"
             }
         ],
         "region": "Galar",
@@ -7335,18 +7201,6 @@
                 "img": "img/fakemon/146-galar-mega-y.png",
                 "type1": "dark",
                 "type2": "flying"
-            },
-            {
-                "name": "Méga-Sulfura X",
-                "img": "img/fakemon/146-mega-x.png",
-                "type1": "fire",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-Sulfura Y",
-                "img": "img/fakemon/146-mega-y.png",
-                "type1": "fire",
-                "type2": "fire"
             }
         ],
         "region": "Galar",
@@ -9364,18 +9218,6 @@
                 "img": "img/fakemon/78-galar-mega-x.png",
                 "type1": "psychic",
                 "type2": "fairy"
-            },
-            {
-                "name": "Méga-Galopa X",
-                "img": "img/fakemon/78-mega-x.png",
-                "type1": "fire",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Galopa Y",
-                "img": "img/fakemon/78-mega-y.png",
-                "type1": "fire",
-                "type2": "flying"
             }
         ],
         "region": "Galar",
@@ -9423,18 +9265,6 @@
                 "img": "img/fakemon/80-galar-mega-x.png",
                 "type1": "poison",
                 "type2": "psychic"
-            },
-            {
-                "name": "Méga-Flagadoss X",
-                "img": "img/fakemon/80-mega-x.png",
-                "type1": "water",
-                "type2": "psychic"
-            },
-            {
-                "name": "Méga-Flagadoss Y",
-                "img": "img/fakemon/80-mega-y.png",
-                "type1": "water",
-                "type2": "steel"
             }
         ],
         "region": "Galar",
@@ -10357,20 +10187,7 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",
-        "variants": [
-            {
-                "name": "Méga-M. Mime X",
-                "img": "img/fakemon/122-mega-x.png",
-                "type1": "psychic",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-M. Mime Y",
-                "img": "img/fakemon/122-mega-y.png",
-                "type1": "psychic",
-                "type2": "fairy"
-            }
-        ],
+        "variants": [],
         "region": "Galar",
         "rate": 45,
         "rateType": "baby"
@@ -10455,18 +10272,6 @@
                 "img": "img/fakemon/555-galar-mega-y.png",
                 "type1": "ice",
                 "type2": "ice"
-            },
-            {
-                "name": "Méga-Darumacho X",
-                "img": "img/fakemon/555-mega-x.png",
-                "type1": "fire",
-                "type2": "dark"
-            },
-            {
-                "name": "Méga-Darumacho Y",
-                "img": "img/fakemon/555-mega-y.png",
-                "type1": "fire",
-                "type2": "fire"
             }
         ],
         "region": "Galar",
@@ -11788,14 +11593,8 @@
         "variants": [
             {
                 "name": "Méga-Roigada X",
-                "img": "img/fakemon/199-mega-x.png",
-                "type1": "water",
-                "type2": "steel"
-            },
-            {
-                "name": "Méga-Roigada Y",
-                "img": "img/fakemon/199-mega-y.png",
-                "type1": "water",
+                "img": "img/fakemon/199-galar-mega-x.png",
+                "type1": "poison",
                 "type2": "psychic"
             }
         ],

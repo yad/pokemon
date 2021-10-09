@@ -831,18 +831,6 @@
         "variants": [
             {
                 "name": "Méga-Grolem X",
-                "img": "img/fakemon/76-alola-mega-x.png",
-                "type1": "rock",
-                "type2": "psychic"
-            },
-            {
-                "name": "Méga-Grolem Y",
-                "img": "img/fakemon/76-alola-mega-y.png",
-                "type1": "rock",
-                "type2": "electric"
-            },
-            {
-                "name": "Méga-Grolem X",
                 "img": "img/fakemon/76-mega-x.png",
                 "type1": "rock",
                 "type2": "fire"
@@ -2429,12 +2417,6 @@
         "variants": [
             {
                 "name": "Méga-Galopa X",
-                "img": "img/fakemon/78-galar-mega-x.png",
-                "type1": "psychic",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Galopa X",
                 "img": "img/fakemon/78-mega-x.png",
                 "type1": "fire",
                 "type2": "fairy"
@@ -2823,18 +2805,6 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [
-            {
-                "name": "Méga-Raichu X",
-                "img": "img/fakemon/26-alola-mega-x.png",
-                "type1": "electric",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Raichu Y",
-                "img": "img/fakemon/26-alola-mega-y.png",
-                "type1": "electric",
-                "type2": "psychic"
-            },
             {
                 "name": "Méga-Raichu X",
                 "img": "img/fakemon/26-mega-x.png",

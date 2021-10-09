@@ -217,6 +217,19 @@ const getVarietyForRegion = (url, region, name) => {
     }
 
     mega.filter(custom => custom.id === id).forEach(custom => {
+        if (variety.img) {
+            const [noExt] = variety.img.split(".");
+            const baseImg = noExt.split("/").pop();
+            if (!custom.img.includes(baseImg)) {
+                return;
+            }
+        }
+
+        const [, variantRegion] = custom.img.split("-");
+        if (Object.keys(allRegions).includes(variantRegion) && variantRegion !== region) {
+            return;
+        }
+
         variety.variants.push({
             "name": custom.name,
             "img": custom.img,

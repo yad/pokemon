@@ -409,18 +409,6 @@
                 "img": "img/fakemon/20-alola-mega-y.png",
                 "type1": "dark",
                 "type2": "normal"
-            },
-            {
-                "name": "Méga-Rattatac X",
-                "img": "img/fakemon/20-mega-x.png",
-                "type1": "normal",
-                "type2": "fighting"
-            },
-            {
-                "name": "Méga-Rattatac Y",
-                "img": "img/fakemon/20-mega-y.png",
-                "type1": "normal",
-                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -918,18 +906,6 @@
                 "img": "img/fakemon/26-alola-mega-y.png",
                 "type1": "electric",
                 "type2": "psychic"
-            },
-            {
-                "name": "Méga-Raichu X",
-                "img": "img/fakemon/26-mega-x.png",
-                "type1": "electric",
-                "type2": "ground"
-            },
-            {
-                "name": "Méga-Raichu Y",
-                "img": "img/fakemon/26-mega-y.png",
-                "type1": "electric",
-                "type2": "electric"
             }
         ],
         "region": "Alola",
@@ -1232,12 +1208,6 @@
         "variants": [
             {
                 "name": "Méga-Flagadoss X",
-                "img": "img/fakemon/80-galar-mega-x.png",
-                "type1": "poison",
-                "type2": "psychic"
-            },
-            {
-                "name": "Méga-Flagadoss X",
                 "img": "img/fakemon/80-mega-x.png",
                 "type1": "water",
                 "type2": "psychic"
@@ -1466,18 +1436,6 @@
                 "img": "img/fakemon/53-alola-mega-y.png",
                 "type1": "dark",
                 "type2": "dark"
-            },
-            {
-                "name": "Méga-Persian X",
-                "img": "img/fakemon/53-mega-x.png",
-                "type1": "fire",
-                "type2": "fire"
-            },
-            {
-                "name": "Méga-Persian Y",
-                "img": "img/fakemon/53-mega-y.png",
-                "type1": "normal",
-                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -1604,18 +1562,6 @@
                 "img": "img/fakemon/89-alola-mega-y.png",
                 "type1": "poison",
                 "type2": "dark"
-            },
-            {
-                "name": "Méga-Grotadmorv X",
-                "img": "img/fakemon/89-mega-x.png",
-                "type1": "poison",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-Grotadmorv Y",
-                "img": "img/fakemon/89-mega-y.png",
-                "type1": "poison",
-                "type2": "poison"
             }
         ],
         "region": "Alola",
@@ -2364,18 +2310,6 @@
                 "img": "img/fakemon/51-alola-mega-y.png",
                 "type1": "ground",
                 "type2": "steel"
-            },
-            {
-                "name": "Méga-Triopikeur X",
-                "img": "img/fakemon/51-mega-x.png",
-                "type1": "ground",
-                "type2": "fairy"
-            },
-            {
-                "name": "Méga-Triopikeur Y",
-                "img": "img/fakemon/51-mega-y.png",
-                "type1": "ground",
-                "type2": "ground"
             }
         ],
         "region": "Alola",
@@ -5519,18 +5453,6 @@
                 "img": "img/fakemon/105-alola-mega-y.png",
                 "type1": "fire",
                 "type2": "ghost"
-            },
-            {
-                "name": "Méga-Ossatueur X",
-                "img": "img/fakemon/105-mega-x.png",
-                "type1": "ground",
-                "type2": "dragon"
-            },
-            {
-                "name": "Méga-Ossatueur Y",
-                "img": "img/fakemon/105-mega-y.png",
-                "type1": "ground",
-                "type2": "ground"
             }
         ],
         "region": "Alola",
@@ -8344,18 +8266,6 @@
                 "img": "img/fakemon/76-alola-mega-y.png",
                 "type1": "rock",
                 "type2": "electric"
-            },
-            {
-                "name": "Méga-Grolem X",
-                "img": "img/fakemon/76-mega-x.png",
-                "type1": "rock",
-                "type2": "fire"
-            },
-            {
-                "name": "Méga-Grolem Y",
-                "img": "img/fakemon/76-mega-y.png",
-                "type1": "rock",
-                "type2": "ground"
             }
         ],
         "region": "Alola",
@@ -9167,18 +9077,6 @@
                 "img": "img/fakemon/28-alola-mega-y.png",
                 "type1": "ice",
                 "type2": "steel"
-            },
-            {
-                "name": "Méga-Sablaireau X",
-                "img": "img/fakemon/28-mega-x.png",
-                "type1": "ground",
-                "type2": "steel"
-            },
-            {
-                "name": "Méga-Sablaireau Y",
-                "img": "img/fakemon/28-mega-y.png",
-                "type1": "ground",
-                "type2": "ground"
             }
         ],
         "region": "Alola",
@@ -9232,18 +9130,6 @@
                 "img": "img/fakemon/38-alola-mega-y.png",
                 "type1": "ice",
                 "type2": "fairy"
-            },
-            {
-                "name": "Méga-Feunard X",
-                "img": "img/fakemon/38-mega-x.png",
-                "type1": "fire",
-                "type2": "fighting"
-            },
-            {
-                "name": "Méga-Feunard Y",
-                "img": "img/fakemon/38-mega-y.png",
-                "type1": "fire",
-                "type2": "fire"
             }
         ],
         "region": "Alola",
@@ -9949,18 +9835,6 @@
                 "img": "img/fakemon/103-alola-mega-y.png",
                 "type1": "grass",
                 "type2": "dragon"
-            },
-            {
-                "name": "Méga-Noadkoko X",
-                "img": "img/fakemon/103-mega-x.png",
-                "type1": "grass",
-                "type2": "water"
-            },
-            {
-                "name": "Méga-Noadkoko Y",
-                "img": "img/fakemon/103-mega-y.png",
-                "type1": "grass",
-                "type2": "psychic"
             }
         ],
         "region": "Alola",

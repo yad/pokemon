@@ -820,6 +820,13 @@
     },
     {
         "id": 199,
+        "img": "img/fakemon/199-galar-mega-x.png",
+        "type1": "poison",
+        "type2": "psychic",
+        "name": "Méga-Roigada X"
+    },
+    {
+        "id": 199,
         "img": "img/fakemon/199-mega-x.png",
         "type1": "water",
         "type2": "steel",
@@ -1440,20 +1447,6 @@
         "type1": "dark",
         "type2": "dark",
         "name": "Méga-Grahyèna Y"
-    },
-    {
-        "id": 264,
-        "img": "img/fakemon/264-galar-mega-x.png",
-        "type1": "dark",
-        "type2": "fighting",
-        "name": "Méga-Linéon X"
-    },
-    {
-        "id": 264,
-        "img": "img/fakemon/264-galar-mega-y.png",
-        "type1": "dark",
-        "type2": "normal",
-        "name": "Méga-Linéon Y"
     },
     {
         "id": 264,
@@ -4614,6 +4607,13 @@
     },
     {
         "id": 618,
+        "img": "img/fakemon/618-galar-mega-x.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Limonde X"
+    },
+    {
+        "id": 618,
         "img": "img/fakemon/618-mega-x.png",
         "type1": "ground",
         "type2": "water",
@@ -4625,13 +4625,6 @@
         "type1": "ground",
         "type2": "electric",
         "name": "Méga-Limonde Y"
-    },
-    {
-        "id": 618,
-        "img": "img/fakemon/618-mega-z.png",
-        "type1": "ground",
-        "type2": "steel",
-        "name": "Méga-Limonde Z"
     },
     {
         "id": 62,
