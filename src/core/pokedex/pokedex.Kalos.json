@@ -54,7 +54,26 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Blindépique X",
+                "img": "img/fakemon/652-mega-x.png",
+                "type1": "grass",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Blindépique Y",
+                "img": "img/fakemon/652-mega-y.png",
+                "type1": "grass",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Blindépique Z",
+                "img": "img/fakemon/652-mega-z.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "starter"
@@ -114,7 +133,26 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Goupelin X",
+                "img": "img/fakemon/655-mega-x.png",
+                "type1": "fire",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Goupelin Y",
+                "img": "img/fakemon/655-mega-y.png",
+                "type1": "fire",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Goupelin Z",
+                "img": "img/fakemon/655-mega-z.png",
+                "type1": "fire",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "starter"
@@ -176,6 +214,24 @@
         "type2": "dark",
         "variants": [
             {
+                "name": "Méga-Amphinobi X",
+                "img": "img/fakemon/658-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Amphinobi Y",
+                "img": "img/fakemon/658-mega-y.png",
+                "type1": "water",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Amphinobi Z",
+                "img": "img/fakemon/658-mega-z.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
                 "img": "img/pokemon/658-sacha.png",
                 "type1": "water",
                 "type2": "dark"
@@ -220,7 +276,20 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Excavarenne X",
+                "img": "img/fakemon/660-mega-x.png",
+                "type1": "normal",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Excavarenne Y",
+                "img": "img/fakemon/660-mega-y.png",
+                "type1": "normal",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 63,
         "rateType": "common"
@@ -260,7 +329,32 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Linéon X",
+                "img": "img/fakemon/264-galar-mega-x.png",
+                "type1": "dark",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Linéon Y",
+                "img": "img/fakemon/264-galar-mega-y.png",
+                "type1": "dark",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Linéon X",
+                "img": "img/fakemon/264-mega-x.png",
+                "type1": "normal",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Linéon Y",
+                "img": "img/fakemon/264-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -320,7 +414,20 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Flambusard X",
+                "img": "img/fakemon/663-mega-x.png",
+                "type1": "fire",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Flambusard Y",
+                "img": "img/fakemon/663-mega-y.png",
+                "type1": "fire",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -382,9 +489,15 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Roucarnage",
-                "img": "img/pokemon/18-mega.png",
+                "name": "Méga-Roucarnage X",
+                "img": "img/fakemon/18-mega-x.png",
                 "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Roucarnage Y",
+                "img": "img/fakemon/18-mega-y.png",
+                "type1": "dark",
                 "type2": "flying"
             }
         ],
@@ -448,6 +561,18 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [
+            {
+                "name": "Méga-Prismillon X",
+                "img": "img/fakemon/666-mega-x.png",
+                "type1": "bug",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Prismillon Y",
+                "img": "img/fakemon/666-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
             {
                 "img": "img/pokemon/666-archipelago.png",
                 "type1": "bug",
@@ -614,6 +739,18 @@
                 "img": "img/pokemon/12-gmax.png",
                 "type1": "bug",
                 "type2": "flying"
+            },
+            {
+                "name": "Méga-Papilusion X",
+                "img": "img/fakemon/12-mega-x.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Papilusion Y",
+                "img": "img/fakemon/12-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
             }
         ],
         "region": "Kalos",
@@ -677,10 +814,16 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Dardargnan",
-                "img": "img/pokemon/15-mega.png",
+                "name": "Méga-Dardargnan X",
+                "img": "img/fakemon/15-mega-x.png",
                 "type1": "bug",
                 "type2": "poison"
+            },
+            {
+                "name": "Méga-Dardargnan Y",
+                "img": "img/fakemon/15-mega-y.png",
+                "type1": "bug",
+                "type2": "electric"
             }
         ],
         "region": "Kalos",
@@ -722,7 +865,20 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Feuiloutan X",
+                "img": "img/fakemon/512-mega-x.png",
+                "type1": "grass",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Feuiloutan Y",
+                "img": "img/fakemon/512-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -762,7 +918,20 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Flamoutan X",
+                "img": "img/fakemon/514-mega-x.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Flamoutan Y",
+                "img": "img/fakemon/514-mega-y.png",
+                "type1": "fire",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -802,7 +971,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Flotoutan X",
+                "img": "img/fakemon/516-mega-x.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Flotoutan Y",
+                "img": "img/fakemon/516-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -894,7 +1076,32 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Raichu X",
+                "img": "img/fakemon/26-alola-mega-x.png",
+                "type1": "electric",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Raichu Y",
+                "img": "img/fakemon/26-alola-mega-y.png",
+                "type1": "electric",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Raichu X",
+                "img": "img/fakemon/26-mega-x.png",
+                "type1": "electric",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Raichu Y",
+                "img": "img/fakemon/26-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -934,7 +1141,20 @@
         "captureRate": 9,
         "type1": "normal",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Castorno X",
+                "img": "img/fakemon/400-mega-x.png",
+                "type1": "rock",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Castorno Y",
+                "img": "img/fakemon/400-mega-y.png",
+                "type1": "normal",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -954,7 +1174,20 @@
         "captureRate": 13,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Insolourdo X",
+                "img": "img/fakemon/206-mega-x.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Insolourdo Y",
+                "img": "img/fakemon/206-mega-y.png",
+                "type1": "normal",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -1014,7 +1247,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Azumarill X",
+                "img": "img/fakemon/184-mega-x.png",
+                "type1": "water",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Azumarill Y",
+                "img": "img/fakemon/184-mega-y.png",
+                "type1": "water",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -1096,7 +1342,20 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Papilord X",
+                "img": "img/fakemon/414-mega-x.png",
+                "type1": "bug",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Papilord Y",
+                "img": "img/fakemon/414-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -1136,7 +1395,20 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Maskadra X",
+                "img": "img/fakemon/284-mega-x.png",
+                "type1": "bug",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Maskadra Y",
+                "img": "img/fakemon/284-mega-y.png",
+                "type1": "bug",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -1178,10 +1450,16 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Léviator",
-                "img": "img/pokemon/130-mega.png",
+                "name": "Méga-Léviator X",
+                "img": "img/fakemon/130-mega-x.png",
                 "type1": "water",
                 "type2": "dark"
+            },
+            {
+                "name": "Méga-Léviator Y",
+                "img": "img/fakemon/130-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
             }
         ],
         "region": "Kalos",
@@ -1223,7 +1501,20 @@
         "captureRate": 11,
         "type1": "water",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Colhomard X",
+                "img": "img/fakemon/342-mega-x.png",
+                "type1": "water",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Colhomard Y",
+                "img": "img/fakemon/342-mega-y.png",
+                "type1": "water",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 26,
         "rateType": "common"
@@ -1263,7 +1554,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Poissoroy X",
+                "img": "img/fakemon/119-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Poissoroy Y",
+                "img": "img/fakemon/119-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1305,10 +1609,16 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Sharpedo",
-                "img": "img/pokemon/319-mega.png",
+                "name": "Méga-Sharpedo X",
+                "img": "img/fakemon/319-mega-x.png",
                 "type1": "water",
                 "type2": "dark"
+            },
+            {
+                "name": "Méga-Sharpedo Y",
+                "img": "img/fakemon/319-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
             }
         ],
         "region": "Kalos",
@@ -1351,6 +1661,30 @@
         "type1": "fire",
         "type2": "normal",
         "variants": [
+            {
+                "name": "Méga-Némélios X",
+                "img": "img/fakemon/668-female-mega-x.png",
+                "type1": "fire",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Némélios Y",
+                "img": "img/fakemon/668-female-mega-y.png",
+                "type1": "fire",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Némélios X",
+                "img": "img/fakemon/668-mega-x.png",
+                "type1": "fire",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Némélios Y",
+                "img": "img/fakemon/668-mega-y.png",
+                "type1": "fire",
+                "type2": "electric"
+            },
             {
                 "img": "img/pokemon/668-female.png",
                 "type1": "fire",
@@ -1396,7 +1730,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Akwakwak X",
+                "img": "img/fakemon/55-mega-x.png",
+                "type1": "water",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Akwakwak Y",
+                "img": "img/fakemon/55-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -1458,10 +1805,16 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Lucario",
-                "img": "img/pokemon/448-mega.png",
+                "name": "Méga-Lucario X",
+                "img": "img/fakemon/448-mega-x.png",
                 "type1": "fighting",
                 "type2": "steel"
+            },
+            {
+                "name": "Méga-Lucario Y",
+                "img": "img/fakemon/448-mega-y.png",
+                "type1": "fighting",
+                "type2": "electric"
             }
         ],
         "region": "Kalos",
@@ -1525,10 +1878,16 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Méga-Gardevoir",
-                "img": "img/pokemon/282-mega.png",
+                "name": "Méga-Gardevoir X",
+                "img": "img/fakemon/282-mega-x.png",
                 "type1": "psychic",
                 "type2": "fairy"
+            },
+            {
+                "name": "Méga-Gardevoir Y",
+                "img": "img/fakemon/282-mega-y.png",
+                "type1": "psychic",
+                "type2": "ghost"
             }
         ],
         "region": "Kalos",
@@ -1552,10 +1911,16 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Gallame",
-                "img": "img/pokemon/475-mega.png",
+                "name": "Méga-Gallame X",
+                "img": "img/fakemon/475-mega-x.png",
                 "type1": "psychic",
                 "type2": "fighting"
+            },
+            {
+                "name": "Méga-Gallame Y",
+                "img": "img/fakemon/475-mega-y.png",
+                "type1": "psychic",
+                "type2": "grass"
             }
         ],
         "region": "Kalos",
@@ -1617,7 +1982,20 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Florges X",
+                "img": "img/fakemon/671-mega-x.png",
+                "type1": "fairy",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Florges Y",
+                "img": "img/fakemon/671-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -1657,7 +2035,20 @@
         "captureRate": 10,
         "type1": "grass",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rosélia X",
+                "img": "img/fakemon/315-mega-x.png",
+                "type1": "grass",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Rosélia Y",
+                "img": "img/fakemon/315-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -1677,7 +2068,20 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Roserade X",
+                "img": "img/fakemon/407-mega-x.png",
+                "type1": "grass",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Roserade Y",
+                "img": "img/fakemon/407-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -1717,7 +2121,20 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Coxyclaque X",
+                "img": "img/fakemon/166-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Coxyclaque Y",
+                "img": "img/fakemon/166-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -1757,7 +2174,20 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Apireine X",
+                "img": "img/fakemon/416-mega-x.png",
+                "type1": "bug",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Apireine Y",
+                "img": "img/fakemon/416-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -1797,7 +2227,20 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Delcatty X",
+                "img": "img/fakemon/301-mega-x.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Delcatty Y",
+                "img": "img/fakemon/301-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -1859,16 +2302,28 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Florizarre",
-                "img": "img/pokemon/3-mega.png",
-                "type1": "grass",
-                "type2": "poison"
-            },
-            {
                 "name": "Florizarre Gigamax",
                 "img": "img/pokemon/3-gmax.png",
                 "type1": "grass",
                 "type2": "poison"
+            },
+            {
+                "name": "Méga-Florizarre X",
+                "img": "img/fakemon/3-mega-x.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Florizarre Y",
+                "img": "img/fakemon/3-mega-y.png",
+                "type1": "grass",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Florizarre Z",
+                "img": "img/fakemon/3-mega-z.png",
+                "type1": "grass",
+                "type2": "ice"
             }
         ],
         "region": "Kalos",
@@ -1932,22 +2387,28 @@
         "type2": "flying",
         "variants": [
             {
+                "name": "Dracaufeu Gigamax",
+                "img": "img/pokemon/6-gmax.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
                 "name": "Méga-Dracaufeu X",
-                "img": "img/pokemon/6-mega-x.png",
+                "img": "img/fakemon/6-mega-x.png",
                 "type1": "fire",
                 "type2": "dragon"
             },
             {
                 "name": "Méga-Dracaufeu Y",
-                "img": "img/pokemon/6-mega-y.png",
+                "img": "img/fakemon/6-mega-y.png",
                 "type1": "fire",
                 "type2": "flying"
             },
             {
-                "name": "Dracaufeu Gigamax",
-                "img": "img/pokemon/6-gmax.png",
+                "name": "Méga-Dracaufeu Z",
+                "img": "img/fakemon/6-mega-z.png",
                 "type1": "fire",
-                "type2": "flying"
+                "type2": "psychic"
             }
         ],
         "region": "Kalos",
@@ -2011,16 +2472,28 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Tortank",
-                "img": "img/pokemon/9-mega.png",
-                "type1": "water",
-                "type2": "water"
-            },
-            {
                 "name": "Tortank Gigamax",
                 "img": "img/pokemon/9-gmax.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Méga-Tortank X",
+                "img": "img/fakemon/9-mega-x.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Tortank Y",
+                "img": "img/fakemon/9-mega-y.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Tortank Z",
+                "img": "img/fakemon/9-mega-z.png",
+                "type1": "water",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -2062,7 +2535,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Chevroum X",
+                "img": "img/fakemon/673-mega-x.png",
+                "type1": "grass",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Chevroum Y",
+                "img": "img/fakemon/673-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -2102,7 +2588,20 @@
         "captureRate": 5,
         "type1": "fighting",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Pandarbare X",
+                "img": "img/fakemon/675-mega-x.png",
+                "type1": "fighting",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Pandarbare Y",
+                "img": "img/fakemon/675-mega-y.png",
+                "type1": "fighting",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -2123,6 +2622,18 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [
+            {
+                "name": "Méga-Couafarel X",
+                "img": "img/fakemon/676-mega-x.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Couafarel Y",
+                "img": "img/fakemon/676-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
             {
                 "img": "img/pokemon/676-diamond.png",
                 "type1": "normal",
@@ -2178,7 +2689,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Dodrio X",
+                "img": "img/fakemon/85-mega-x.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Dodrio Y",
+                "img": "img/fakemon/85-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2198,7 +2722,20 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Posipi X",
+                "img": "img/fakemon/311-mega-x.png",
+                "type1": "electric",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Posipi Y",
+                "img": "img/fakemon/311-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -2218,7 +2755,20 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Négapi X",
+                "img": "img/fakemon/312-mega-x.png",
+                "type1": "electric",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Négapi Y",
+                "img": "img/fakemon/312-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -2258,7 +2808,20 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Avaltout X",
+                "img": "img/fakemon/317-mega-x.png",
+                "type1": "poison",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Avaltout Y",
+                "img": "img/fakemon/317-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -2298,7 +2861,20 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Baggaïd X",
+                "img": "img/fakemon/560-mega-x.png",
+                "type1": "dark",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Baggaïd Y",
+                "img": "img/fakemon/560-mega-y.png",
+                "type1": "dark",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2360,10 +2936,16 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Alakazam",
-                "img": "img/pokemon/65-mega.png",
+                "name": "Méga-Alakazam X",
+                "img": "img/fakemon/65-mega-x.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Alakazam Y",
+                "img": "img/fakemon/65-mega-y.png",
+                "type1": "psychic",
+                "type2": "fire"
             }
         ],
         "region": "Kalos",
@@ -2425,7 +3007,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rafflesia X",
+                "img": "img/fakemon/45-mega-x.png",
+                "type1": "grass",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Rafflesia Y",
+                "img": "img/fakemon/45-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2445,7 +3040,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Joliflor X",
+                "img": "img/fakemon/182-mega-x.png",
+                "type1": "grass",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Joliflor Y",
+                "img": "img/fakemon/182-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2485,7 +3093,20 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Fouinar X",
+                "img": "img/fakemon/162-mega-x.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Fouinar Y",
+                "img": "img/fakemon/162-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -2525,7 +3146,20 @@
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Ninjask X",
+                "img": "img/fakemon/291-mega-x.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Ninjask Y",
+                "img": "img/fakemon/291-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common"
@@ -2545,7 +3179,20 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "ghost",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Munja X",
+                "img": "img/fakemon/292-mega-x.png",
+                "type1": "bug",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Munja Y",
+                "img": "img/fakemon/292-mega-y.png",
+                "type1": "bug",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2587,6 +3234,30 @@
         "type2": "psychic",
         "variants": [
             {
+                "name": "Méga-Mistigrix X",
+                "img": "img/fakemon/678-female-mega-x.png",
+                "type1": "psychic",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Mistigrix Y",
+                "img": "img/fakemon/678-female-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Mistigrix X",
+                "img": "img/fakemon/678-mega-x.png",
+                "type1": "psychic",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Mistigrix Y",
+                "img": "img/fakemon/678-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
                 "img": "img/pokemon/678-female.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -2611,7 +3282,20 @@
         "captureRate": 14,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Kecleon X",
+                "img": "img/fakemon/352-mega-x.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Kecleon Y",
+                "img": "img/fakemon/352-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -2672,6 +3356,18 @@
         "type1": "steel",
         "type2": "ghost",
         "variants": [
+            {
+                "name": "Méga-Exagide X",
+                "img": "img/fakemon/681-mega-x.png",
+                "type1": "steel",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Exagide Y",
+                "img": "img/fakemon/681-mega-y.png",
+                "type1": "steel",
+                "type2": "ghost"
+            },
             {
                 "img": "img/pokemon/681-blade.png",
                 "type1": "steel",
@@ -2742,7 +3438,20 @@
         "captureRate": 3,
         "type1": "bug",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Brutapode X",
+                "img": "img/fakemon/545-mega-x.png",
+                "type1": "bug",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Brutapode Y",
+                "img": "img/fakemon/545-mega-y.png",
+                "type1": "bug",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -2764,10 +3473,16 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Nanméouïe",
-                "img": "img/pokemon/531-mega.png",
+                "name": "Méga-Nanméouïe X",
+                "img": "img/fakemon/531-mega-x.png",
                 "type1": "normal",
                 "type2": "fairy"
+            },
+            {
+                "name": "Méga-Nanméouïe Y",
+                "img": "img/fakemon/531-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
             }
         ],
         "region": "Kalos",
@@ -2789,7 +3504,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Queulorior X",
+                "img": "img/fakemon/235-mega-x.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Queulorior Y",
+                "img": "img/fakemon/235-mega-y.png",
+                "type1": "normal",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -2829,7 +3557,20 @@
         "captureRate": 5,
         "type1": "poison",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Coatox X",
+                "img": "img/fakemon/454-mega-x.png",
+                "type1": "poison",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Coatox Y",
+                "img": "img/fakemon/454-mega-y.png",
+                "type1": "poison",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -2869,7 +3610,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lakmécygne X",
+                "img": "img/fakemon/581-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Lakmécygne Y",
+                "img": "img/fakemon/581-mega-y.png",
+                "type1": "water",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -2909,7 +3663,20 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Cocotine X",
+                "img": "img/fakemon/683-mega-x.png",
+                "type1": "fairy",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Cocotine Y",
+                "img": "img/fakemon/683-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 70,
         "rateType": "common"
@@ -2949,7 +3716,20 @@
         "captureRate": 10,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Cupcanaille X",
+                "img": "img/fakemon/685-mega-x.png",
+                "type1": "fairy",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Cupcanaille Y",
+                "img": "img/fakemon/685-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 70,
         "rateType": "common"
@@ -2969,7 +3749,20 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Muciole X",
+                "img": "img/fakemon/313-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Muciole Y",
+                "img": "img/fakemon/313-mega-y.png",
+                "type1": "bug",
+                "type2": "bug"
+            }
+        ],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -2989,7 +3782,20 @@
         "captureRate": 10,
         "type1": "bug",
         "type2": "bug",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lumivole X",
+                "img": "img/fakemon/314-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Lumivole Y",
+                "img": "img/fakemon/314-mega-y.png",
+                "type1": "bug",
+                "type2": "bug"
+            }
+        ],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common"
@@ -3049,7 +3855,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Cotovol X",
+                "img": "img/fakemon/189-mega-x.png",
+                "type1": "grass",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Cotovol Y",
+                "img": "img/fakemon/189-mega-y.png",
+                "type1": "grass",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3093,6 +3912,18 @@
             {
                 "name": "Ronflex Gigamax",
                 "img": "img/pokemon/143-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Ronflex X",
+                "img": "img/fakemon/143-mega-x.png",
+                "type1": "ground",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Ronflex Y",
+                "img": "img/fakemon/143-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -3156,7 +3987,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Brouhabam X",
+                "img": "img/fakemon/295-mega-x.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Brouhabam Y",
+                "img": "img/fakemon/295-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3198,10 +4042,16 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Charmina",
-                "img": "img/pokemon/308-mega.png",
+                "name": "Méga-Charmina X",
+                "img": "img/fakemon/308-mega-x.png",
                 "type1": "fighting",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Charmina Y",
+                "img": "img/fakemon/308-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "region": "Kalos",
@@ -3263,7 +4113,20 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Nostenfer X",
+                "img": "img/fakemon/169-mega-x.png",
+                "type1": "dragon",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Nostenfer Y",
+                "img": "img/fakemon/169-mega-y.png",
+                "type1": "poison",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -3323,7 +4186,20 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tranchodon X",
+                "img": "img/fakemon/612-mega-x.png",
+                "type1": "dragon",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Tranchodon Y",
+                "img": "img/fakemon/612-mega-y.png",
+                "type1": "dragon",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -3363,7 +4239,20 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Grodrive X",
+                "img": "img/fakemon/426-mega-x.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Grodrive Y",
+                "img": "img/fakemon/426-mega-y.png",
+                "type1": "ghost",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3405,10 +4294,16 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Lockpin",
-                "img": "img/pokemon/428-mega.png",
+                "name": "Méga-Lockpin X",
+                "img": "img/fakemon/428-mega-x.png",
                 "type1": "normal",
                 "type2": "fighting"
+            },
+            {
+                "name": "Méga-Lockpin Y",
+                "img": "img/fakemon/428-mega-y.png",
+                "type1": "normal",
+                "type2": "fairy"
             }
         ],
         "region": "Kalos",
@@ -3450,7 +4345,20 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Shaofouine X",
+                "img": "img/fakemon/620-mega-x.png",
+                "type1": "fighting",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Shaofouine Y",
+                "img": "img/fakemon/620-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3470,7 +4378,20 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Mangriff X",
+                "img": "img/fakemon/335-mega-x.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Mangriff Y",
+                "img": "img/fakemon/335-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -3490,7 +4411,20 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Séviper X",
+                "img": "img/fakemon/336-mega-x.png",
+                "type1": "electric",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Séviper Y",
+                "img": "img/fakemon/336-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -3530,7 +4464,20 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Groret X",
+                "img": "img/fakemon/326-mega-x.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Groret Y",
+                "img": "img/fakemon/326-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -3552,10 +4499,16 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Absol",
-                "img": "img/pokemon/359-mega.png",
+                "name": "Méga-Absol X",
+                "img": "img/fakemon/359-mega-x.png",
                 "type1": "dark",
                 "type2": "dark"
+            },
+            {
+                "name": "Méga-Absol Y",
+                "img": "img/fakemon/359-mega-y.png",
+                "type1": "dark",
+                "type2": "flying"
             }
         ],
         "region": "Kalos",
@@ -3597,7 +4550,20 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Sepiatroce X",
+                "img": "img/fakemon/687-mega-x.png",
+                "type1": "dark",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Sepiatroce Y",
+                "img": "img/fakemon/687-mega-y.png",
+                "type1": "dark",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 42,
         "rateType": "common"
@@ -3617,7 +4583,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Séléroc X",
+                "img": "img/fakemon/337-mega-x.png",
+                "type1": "rock",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Séléroc Y",
+                "img": "img/fakemon/337-mega-y.png",
+                "type1": "rock",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3637,7 +4616,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Solaroc X",
+                "img": "img/fakemon/338-mega-x.png",
+                "type1": "rock",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Solaroc Y",
+                "img": "img/fakemon/338-mega-y.png",
+                "type1": "rock",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -3699,10 +4691,16 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Drattak",
-                "img": "img/pokemon/373-mega.png",
+                "name": "Méga-Drattak X",
+                "img": "img/fakemon/373-mega-x.png",
                 "type1": "dragon",
                 "type2": "flying"
+            },
+            {
+                "name": "Méga-Drattak Y",
+                "img": "img/fakemon/373-mega-y.png",
+                "type1": "dragon",
+                "type2": "fire"
             }
         ],
         "region": "Kalos",
@@ -3766,10 +4764,16 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Métalosse",
-                "img": "img/pokemon/376-mega.png",
+                "name": "Méga-Métalosse X",
+                "img": "img/fakemon/376-mega-x.png",
                 "type1": "steel",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Métalosse Y",
+                "img": "img/fakemon/376-mega-y.png",
+                "type1": "steel",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -3811,7 +4815,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Bekipan X",
+                "img": "img/fakemon/279-mega-x.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Bekipan Y",
+                "img": "img/fakemon/279-mega-y.png",
+                "type1": "water",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3851,7 +4868,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Hélédelle X",
+                "img": "img/fakemon/277-mega-x.png",
+                "type1": "dark",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Hélédelle Y",
+                "img": "img/fakemon/277-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -3891,7 +4921,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Golgopathe X",
+                "img": "img/fakemon/689-mega-x.png",
+                "type1": "rock",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Golgopathe Y",
+                "img": "img/fakemon/689-mega-y.png",
+                "type1": "rock",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -3931,7 +4974,20 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Crabaraque X",
+                "img": "img/fakemon/558-mega-x.png",
+                "type1": "bug",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Crabaraque Y",
+                "img": "img/fakemon/558-mega-y.png",
+                "type1": "bug",
+                "type2": "rock"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -3971,7 +5027,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tentacruel X",
+                "img": "img/fakemon/73-mega-x.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Tentacruel Y",
+                "img": "img/fakemon/73-mega-y.png",
+                "type1": "water",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4011,7 +5080,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Wailord X",
+                "img": "img/fakemon/321-mega-x.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Wailord Y",
+                "img": "img/fakemon/321-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4053,10 +5135,16 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Camérupt",
-                "img": "img/pokemon/323-mega.png",
+                "name": "Méga-Camérupt X",
+                "img": "img/fakemon/323-mega-x.png",
                 "type1": "fire",
                 "type2": "ground"
+            },
+            {
+                "name": "Méga-Camérupt Y",
+                "img": "img/fakemon/323-mega-y.png",
+                "type1": "fire",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -4078,7 +5166,20 @@
         "captureRate": 15,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lovdisc X",
+                "img": "img/fakemon/370-mega-x.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Lovdisc Y",
+                "img": "img/fakemon/370-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -4118,7 +5219,20 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Kravarech X",
+                "img": "img/fakemon/691-mega-x.png",
+                "type1": "poison",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Kravarech Y",
+                "img": "img/fakemon/691-mega-y.png",
+                "type1": "poison",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -4158,7 +5272,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Gamblast X",
+                "img": "img/fakemon/693-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Gamblast Y",
+                "img": "img/fakemon/693-mega-y.png",
+                "type1": "water",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -4198,7 +5325,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Staross X",
+                "img": "img/fakemon/121-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Staross Y",
+                "img": "img/fakemon/121-mega-y.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4238,7 +5378,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Crustabri X",
+                "img": "img/fakemon/91-mega-x.png",
+                "type1": "water",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Crustabri Y",
+                "img": "img/fakemon/91-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4258,7 +5411,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Qwilfish X",
+                "img": "img/fakemon/211-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Qwilfish Y",
+                "img": "img/fakemon/211-mega-y.png",
+                "type1": "water",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -4318,7 +5484,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Hyporoi X",
+                "img": "img/fakemon/230-mega-x.png",
+                "type1": "water",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Hyporoi Y",
+                "img": "img/fakemon/230-mega-y.png",
+                "type1": "water",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -4338,7 +5517,20 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Relicanth X",
+                "img": "img/fakemon/369-mega-x.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Relicanth Y",
+                "img": "img/fakemon/369-mega-y.png",
+                "type1": "water",
+                "type2": "rock"
+            }
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -4398,7 +5590,20 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Crocorible X",
+                "img": "img/fakemon/553-mega-x.png",
+                "type1": "ground",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Crocorible Y",
+                "img": "img/fakemon/553-mega-y.png",
+                "type1": "ground",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -4438,7 +5643,14 @@
         "captureRate": 5,
         "type1": "electric",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Iguolta X",
+                "img": "img/fakemon/695-mega-x.png",
+                "type1": "electric",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -4478,7 +5690,20 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Hippodocus X",
+                "img": "img/fakemon/450-mega-x.png",
+                "type1": "ground",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Hippodocus Y",
+                "img": "img/fakemon/450-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -4538,7 +5763,20 @@
         "captureRate": 2,
         "type1": "ground",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rhinastoc X",
+                "img": "img/fakemon/464-mega-x.png",
+                "type1": "ground",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Rhinastoc Y",
+                "img": "img/fakemon/464-mega-y.png",
+                "type1": "ground",
+                "type2": "rock"
+            }
+        ],
         "region": "Kalos",
         "rate": 2,
         "rateType": "common"
@@ -4580,10 +5818,16 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Steelix",
-                "img": "img/pokemon/208-mega.png",
+                "name": "Méga-Steelix X",
+                "img": "img/fakemon/208-mega-x.png",
                 "type1": "steel",
                 "type2": "ground"
+            },
+            {
+                "name": "Méga-Steelix Y",
+                "img": "img/fakemon/208-mega-y.png",
+                "type1": "steel",
+                "type2": "psychic"
             }
         ],
         "region": "Kalos",
@@ -4625,7 +5869,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rhinolove X",
+                "img": "img/fakemon/528-mega-x.png",
+                "type1": "psychic",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Rhinolove Y",
+                "img": "img/fakemon/528-mega-y.png",
+                "type1": "psychic",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -4691,6 +5948,18 @@
                 "img": "img/pokemon/68-gmax.png",
                 "type1": "fighting",
                 "type2": "fighting"
+            },
+            {
+                "name": "Méga-Mackogneur X",
+                "img": "img/fakemon/68-mega-x.png",
+                "type1": "fighting",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Mackogneur Y",
+                "img": "img/fakemon/68-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "region": "Kalos",
@@ -4732,7 +6001,32 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Ossatueur X",
+                "img": "img/fakemon/105-alola-mega-x.png",
+                "type1": "fire",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Ossatueur Y",
+                "img": "img/fakemon/105-alola-mega-y.png",
+                "type1": "fire",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Ossatueur X",
+                "img": "img/fakemon/105-mega-x.png",
+                "type1": "ground",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Ossatueur Y",
+                "img": "img/fakemon/105-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -4754,10 +6048,16 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Kangourex",
-                "img": "img/pokemon/115-mega.png",
+                "name": "Méga-Kangourex X",
+                "img": "img/fakemon/115-mega-x.png",
                 "type1": "normal",
                 "type2": "normal"
+            },
+            {
+                "name": "Méga-Kangourex Y",
+                "img": "img/fakemon/115-mega-y.png",
+                "type1": "rock",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -4781,10 +6081,16 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Méga-Mysdibule",
-                "img": "img/pokemon/303-mega.png",
+                "name": "Méga-Mysdibule X",
+                "img": "img/fakemon/303-mega-x.png",
                 "type1": "steel",
                 "type2": "fairy"
+            },
+            {
+                "name": "Méga-Mysdibule Y",
+                "img": "img/fakemon/303-mega-y.png",
+                "type1": "steel",
+                "type2": "ghost"
             }
         ],
         "region": "Kalos",
@@ -4826,7 +6132,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rexillius X",
+                "img": "img/fakemon/697-mega-x.png",
+                "type1": "rock",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Rexillius Y",
+                "img": "img/fakemon/697-mega-y.png",
+                "type1": "rock",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -4866,7 +6185,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Dragmara X",
+                "img": "img/fakemon/699-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Dragmara Y",
+                "img": "img/fakemon/699-mega-y.png",
+                "type1": "rock",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -4888,10 +6220,16 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Ptéra",
-                "img": "img/pokemon/142-mega.png",
+                "name": "Méga-Ptéra X",
+                "img": "img/fakemon/142-mega-x.png",
                 "type1": "rock",
                 "type2": "flying"
+            },
+            {
+                "name": "Méga-Ptéra Y",
+                "img": "img/fakemon/142-mega-y.png",
+                "type1": "rock",
+                "type2": "dragon"
             }
         ],
         "region": "Kalos",
@@ -4933,7 +6271,20 @@
         "captureRate": 6,
         "type1": "grass",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Noacier X",
+                "img": "img/fakemon/598-mega-x.png",
+                "type1": "grass",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Noacier Y",
+                "img": "img/fakemon/598-mega-y.png",
+                "type1": "grass",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -4973,7 +6324,20 @@
         "captureRate": 5,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Granbull X",
+                "img": "img/fakemon/210-mega-x.png",
+                "type1": "fairy",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Granbull Y",
+                "img": "img/fakemon/210-mega-y.png",
+                "type1": "fairy",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -5015,10 +6379,16 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Élecsprint",
-                "img": "img/pokemon/310-mega.png",
+                "name": "Méga-Élecsprint X",
+                "img": "img/fakemon/310-mega-x.png",
                 "type1": "electric",
                 "type2": "electric"
+            },
+            {
+                "name": "Méga-Élecsprint Y",
+                "img": "img/fakemon/310-mega-y.png",
+                "type1": "electric",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
@@ -5062,9 +6432,15 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Méga-Démolosse",
-                "img": "img/pokemon/229-mega.png",
+                "name": "Méga-Démolosse X",
+                "img": "img/fakemon/229-mega-x.png",
                 "type1": "dark",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Démolosse Y",
+                "img": "img/fakemon/229-mega-y.png",
+                "type1": "ghost",
                 "type2": "fire"
             }
         ],
@@ -5114,7 +6490,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Aquali X",
+                "img": "img/fakemon/134-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Aquali Y",
+                "img": "img/fakemon/134-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5134,7 +6523,20 @@
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Voltali X",
+                "img": "img/fakemon/135-mega-x.png",
+                "type1": "electric",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Voltali Y",
+                "img": "img/fakemon/135-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5154,7 +6556,20 @@
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Pyroli X",
+                "img": "img/fakemon/136-mega-x.png",
+                "type1": "fire",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Pyroli Y",
+                "img": "img/fakemon/136-mega-y.png",
+                "type1": "fire",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5174,7 +6589,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Mentali X",
+                "img": "img/fakemon/196-mega-x.png",
+                "type1": "psychic",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Mentali Y",
+                "img": "img/fakemon/196-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5194,7 +6622,20 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Noctali X",
+                "img": "img/fakemon/197-mega-x.png",
+                "type1": "dark",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Noctali Y",
+                "img": "img/fakemon/197-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5214,7 +6655,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Phyllali X",
+                "img": "img/fakemon/470-mega-x.png",
+                "type1": "grass",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Phyllali Y",
+                "img": "img/fakemon/470-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5234,7 +6688,20 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Givrali X",
+                "img": "img/fakemon/471-mega-x.png",
+                "type1": "ice",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Givrali Y",
+                "img": "img/fakemon/471-mega-y.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -5254,7 +6721,20 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Nymphali X",
+                "img": "img/fakemon/700-mega-x.png",
+                "type1": "fairy",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Nymphali Y",
+                "img": "img/fakemon/700-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -5274,7 +6754,20 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Emolga X",
+                "img": "img/fakemon/587-mega-x.png",
+                "type1": "electric",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Emolga Y",
+                "img": "img/fakemon/587-mega-y.png",
+                "type1": "electric",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -5314,7 +6807,20 @@
         "captureRate": 2,
         "type1": "bug",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Yanmega X",
+                "img": "img/fakemon/469-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Yanmega Y",
+                "img": "img/fakemon/469-mega-y.png",
+                "type1": "bug",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -5334,7 +6840,20 @@
         "captureRate": 7,
         "type1": "fighting",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Brutalibré X",
+                "img": "img/fakemon/701-mega-x.png",
+                "type1": "fighting",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Brutalibré Y",
+                "img": "img/fakemon/701-mega-y.png",
+                "type1": "fighting",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 56,
         "rateType": "common"
@@ -5354,7 +6873,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Cryptéro X",
+                "img": "img/fakemon/561-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Cryptéro Y",
+                "img": "img/fakemon/561-mega-y.png",
+                "type1": "psychic",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5394,7 +6926,20 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ghost",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Golemastoc X",
+                "img": "img/fakemon/623-mega-x.png",
+                "type1": "ground",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Golemastoc Y",
+                "img": "img/fakemon/623-mega-y.png",
+                "type1": "ground",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -5434,7 +6979,20 @@
         "captureRate": 4,
         "type1": "rock",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tarinorme X",
+                "img": "img/fakemon/476-mega-x.png",
+                "type1": "grass",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Tarinorme Y",
+                "img": "img/fakemon/476-mega-y.png",
+                "type1": "rock",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -5474,7 +7032,20 @@
         "captureRate": 14,
         "type1": "fighting",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Hariyama X",
+                "img": "img/fakemon/297-mega-x.png",
+                "type1": "fighting",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Hariyama Y",
+                "img": "img/fakemon/297-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 33,
         "rateType": "common"
@@ -5494,7 +7065,20 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Judokrak X",
+                "img": "img/fakemon/538-mega-x.png",
+                "type1": "fighting",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Judokrak Y",
+                "img": "img/fakemon/538-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5514,7 +7098,20 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Karaclée X",
+                "img": "img/fakemon/539-mega-x.png",
+                "type1": "fighting",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Karaclée Y",
+                "img": "img/fakemon/539-mega-y.png",
+                "type1": "fighting",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -5574,7 +7171,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Étouraptor X",
+                "img": "img/fakemon/398-mega-x.png",
+                "type1": "dark",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Étouraptor Y",
+                "img": "img/fakemon/398-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5614,7 +7224,20 @@
         "captureRate": 4,
         "type1": "poison",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Moufflair X",
+                "img": "img/fakemon/435-mega-x.png",
+                "type1": "poison",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Moufflair Y",
+                "img": "img/fakemon/435-mega-y.png",
+                "type1": "poison",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -5674,7 +7297,20 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Nidoqueen X",
+                "img": "img/fakemon/31-mega-x.png",
+                "type1": "flying",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Nidoqueen Y",
+                "img": "img/fakemon/31-mega-y.png",
+                "type1": "poison",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5734,7 +7370,20 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Nidoking X",
+                "img": "img/fakemon/34-mega-x.png",
+                "type1": "flying",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Nidoking Y",
+                "img": "img/fakemon/34-mega-y.png",
+                "type1": "poison",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -5754,7 +7403,20 @@
         "captureRate": 12,
         "type1": "electric",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Dedenne X",
+                "img": "img/fakemon/702-mega-x.png",
+                "type1": "electric",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Dedenne Y",
+                "img": "img/fakemon/702-mega-y.png",
+                "type1": "electric",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 96,
         "rateType": "common"
@@ -5794,7 +7456,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Éoko X",
+                "img": "img/fakemon/358-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Éoko Y",
+                "img": "img/fakemon/358-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -5834,7 +7509,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-M. Mime X",
+                "img": "img/fakemon/122-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-M. Mime Y",
+                "img": "img/fakemon/122-mega-y.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -5894,7 +7582,20 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Symbios X",
+                "img": "img/fakemon/579-mega-x.png",
+                "type1": "psychic",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Symbios Y",
+                "img": "img/fakemon/579-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -5956,10 +7657,16 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Oniglali",
-                "img": "img/pokemon/362-mega.png",
+                "name": "Méga-Oniglali X",
+                "img": "img/fakemon/362-mega-x.png",
                 "type1": "ice",
                 "type2": "ice"
+            },
+            {
+                "name": "Méga-Oniglali Y",
+                "img": "img/fakemon/362-mega-y.png",
+                "type1": "ice",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
@@ -5981,7 +7688,20 @@
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Qulbutoké X",
+                "img": "img/fakemon/202-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Qulbutoké Y",
+                "img": "img/fakemon/202-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -6041,7 +7761,20 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Gigalithe X",
+                "img": "img/fakemon/526-mega-x.png",
+                "type1": "rock",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Gigalithe Y",
+                "img": "img/fakemon/526-mega-y.png",
+                "type1": "rock",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6063,10 +7796,16 @@
         "type2": "ghost",
         "variants": [
             {
-                "name": "Méga-Ténéfix",
-                "img": "img/pokemon/302-mega.png",
+                "name": "Méga-Ténéfix X",
+                "img": "img/fakemon/302-mega-x.png",
                 "type1": "dark",
                 "type2": "ghost"
+            },
+            {
+                "name": "Méga-Ténéfix Y",
+                "img": "img/fakemon/302-mega-y.png",
+                "type1": "dark",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -6088,7 +7827,20 @@
         "captureRate": 4,
         "type1": "rock",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Strassie X",
+                "img": "img/fakemon/703-mega-x.png",
+                "type1": "rock",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Strassie Y",
+                "img": "img/fakemon/703-mega-y.png",
+                "type1": "rock",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common"
@@ -6108,7 +7860,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tauros X",
+                "img": "img/fakemon/128-mega-x.png",
+                "type1": "rock",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Tauros Y",
+                "img": "img/fakemon/128-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -6128,7 +7893,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Écrémeuh X",
+                "img": "img/fakemon/241-mega-x.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Écrémeuh Y",
+                "img": "img/fakemon/241-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -6190,10 +7968,16 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Pharamp",
-                "img": "img/pokemon/181-mega.png",
+                "name": "Méga-Pharamp X",
+                "img": "img/fakemon/181-mega-x.png",
                 "type1": "electric",
                 "type2": "dragon"
+            },
+            {
+                "name": "Méga-Pharamp Y",
+                "img": "img/fakemon/181-mega-y.png",
+                "type1": "electric",
+                "type2": "ghost"
             }
         ],
         "region": "Kalos",
@@ -6217,10 +8001,16 @@
         "type2": "bug",
         "variants": [
             {
-                "name": "Méga-Scarabrute",
-                "img": "img/pokemon/127-mega.png",
+                "name": "Méga-Scarabrute X",
+                "img": "img/fakemon/127-mega-x.png",
                 "type1": "bug",
                 "type2": "flying"
+            },
+            {
+                "name": "Méga-Scarabrute Y",
+                "img": "img/fakemon/127-mega-y.png",
+                "type1": "bug",
+                "type2": "grass"
             }
         ],
         "region": "Kalos",
@@ -6244,10 +8034,16 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Scarhino",
-                "img": "img/pokemon/214-mega.png",
+                "name": "Méga-Scarhino X",
+                "img": "img/fakemon/214-mega-x.png",
                 "type1": "bug",
                 "type2": "fighting"
+            },
+            {
+                "name": "Méga-Scarhino Y",
+                "img": "img/fakemon/214-mega-y.png",
+                "type1": "bug",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
@@ -6269,7 +8065,20 @@
         "captureRate": 14,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Pachirisu X",
+                "img": "img/fakemon/417-mega-x.png",
+                "type1": "electric",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Pachirisu Y",
+                "img": "img/fakemon/417-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -6311,10 +8120,22 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Flagadoss",
-                "img": "img/pokemon/80-mega.png",
+                "name": "Méga-Flagadoss X",
+                "img": "img/fakemon/80-galar-mega-x.png",
+                "type1": "poison",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Flagadoss X",
+                "img": "img/fakemon/80-mega-x.png",
                 "type1": "water",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Flagadoss Y",
+                "img": "img/fakemon/80-mega-y.png",
+                "type1": "water",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
@@ -6336,7 +8157,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Roigada X",
+                "img": "img/fakemon/199-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Roigada Y",
+                "img": "img/fakemon/199-mega-y.png",
+                "type1": "water",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6376,7 +8210,32 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Noadkoko X",
+                "img": "img/fakemon/103-alola-mega-x.png",
+                "type1": "grass",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Noadkoko Y",
+                "img": "img/fakemon/103-alola-mega-y.png",
+                "type1": "grass",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Noadkoko X",
+                "img": "img/fakemon/103-mega-x.png",
+                "type1": "grass",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Noadkoko Y",
+                "img": "img/fakemon/103-mega-y.png",
+                "type1": "grass",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -6396,7 +8255,20 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Pijako X",
+                "img": "img/fakemon/441-mega-x.png",
+                "type1": "normal",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Pijako Y",
+                "img": "img/fakemon/441-mega-y.png",
+                "type1": "normal",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -6436,7 +8308,20 @@
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Démanta X",
+                "img": "img/fakemon/226-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Démanta Y",
+                "img": "img/fakemon/226-mega-y.png",
+                "type1": "water",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -6476,7 +8361,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Serpang X",
+                "img": "img/fakemon/367-mega-x.png",
+                "type1": "water",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Serpang Y",
+                "img": "img/fakemon/367-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -6496,7 +8394,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rosabyss X",
+                "img": "img/fakemon/368-mega-x.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Rosabyss Y",
+                "img": "img/fakemon/368-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -6536,7 +8447,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Octillery X",
+                "img": "img/fakemon/224-mega-x.png",
+                "type1": "water",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Octillery Y",
+                "img": "img/fakemon/224-mega-y.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6556,7 +8480,20 @@
         "captureRate": 4,
         "type1": "water",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Corayon X",
+                "img": "img/fakemon/222-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Corayon Y",
+                "img": "img/fakemon/222-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 11,
         "rateType": "common"
@@ -6596,7 +8533,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lanturn X",
+                "img": "img/fakemon/171-mega-x.png",
+                "type1": "water",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Lanturn Y",
+                "img": "img/fakemon/171-mega-y.png",
+                "type1": "water",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6616,7 +8566,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Mamanbo X",
+                "img": "img/fakemon/594-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Mamanbo Y",
+                "img": "img/fakemon/594-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -6642,6 +8605,18 @@
                 "img": "img/pokemon/131-gmax.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Méga-Lokhlass X",
+                "img": "img/fakemon/131-mega-x.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Lokhlass Y",
+                "img": "img/fakemon/131-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
             }
         ],
         "region": "Kalos",
@@ -6663,7 +8638,32 @@
         "captureRate": 1,
         "type1": "ice",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Artikodin X",
+                "img": "img/fakemon/144-galar-mega-x.png",
+                "type1": "psychic",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Artikodin Y",
+                "img": "img/fakemon/144-galar-mega-y.png",
+                "type1": "psychic",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Artikodin X",
+                "img": "img/fakemon/144-mega-x.png",
+                "type1": "ice",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Artikodin Y",
+                "img": "img/fakemon/144-mega-y.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -6683,7 +8683,32 @@
         "captureRate": 1,
         "type1": "electric",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Électhor X",
+                "img": "img/fakemon/145-galar-mega-x.png",
+                "type1": "fighting",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Électhor Y",
+                "img": "img/fakemon/145-galar-mega-y.png",
+                "type1": "fighting",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Électhor X",
+                "img": "img/fakemon/145-mega-x.png",
+                "type1": "electric",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Électhor Y",
+                "img": "img/fakemon/145-mega-y.png",
+                "type1": "electric",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -6703,7 +8728,32 @@
         "captureRate": 1,
         "type1": "fire",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Sulfura X",
+                "img": "img/fakemon/146-galar-mega-x.png",
+                "type1": "dark",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Sulfura Y",
+                "img": "img/fakemon/146-galar-mega-y.png",
+                "type1": "dark",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Sulfura X",
+                "img": "img/fakemon/146-mega-x.png",
+                "type1": "fire",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Sulfura Y",
+                "img": "img/fakemon/146-mega-y.png",
+                "type1": "fire",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 0,
         "rateType": "legendary"
@@ -6743,7 +8793,32 @@
         "captureRate": 4,
         "type1": "ground",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Triopikeur X",
+                "img": "img/fakemon/51-alola-mega-x.png",
+                "type1": "ground",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Triopikeur Y",
+                "img": "img/fakemon/51-alola-mega-y.png",
+                "type1": "ground",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Triopikeur X",
+                "img": "img/fakemon/51-mega-x.png",
+                "type1": "ground",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Triopikeur Y",
+                "img": "img/fakemon/51-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -6803,7 +8878,20 @@
         "captureRate": 3,
         "type1": "ground",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Libégon X",
+                "img": "img/fakemon/330-mega-x.png",
+                "type1": "grass",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Libégon Y",
+                "img": "img/fakemon/330-mega-y.png",
+                "type1": "ground",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6865,10 +8953,16 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Carchacrok",
-                "img": "img/pokemon/445-mega.png",
+                "name": "Méga-Carchacrok X",
+                "img": "img/fakemon/445-mega-x.png",
                 "type1": "dragon",
                 "type2": "ground"
+            },
+            {
+                "name": "Méga-Carchacrok Y",
+                "img": "img/fakemon/445-mega-y.png",
+                "type1": "dragon",
+                "type2": "fighting"
             }
         ],
         "region": "Kalos",
@@ -6930,7 +9024,32 @@
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Grolem X",
+                "img": "img/fakemon/76-alola-mega-x.png",
+                "type1": "rock",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Grolem Y",
+                "img": "img/fakemon/76-alola-mega-y.png",
+                "type1": "rock",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Grolem X",
+                "img": "img/fakemon/76-mega-x.png",
+                "type1": "rock",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Grolem Y",
+                "img": "img/fakemon/76-mega-y.png",
+                "type1": "rock",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -6970,7 +9089,20 @@
         "captureRate": 5,
         "type1": "fire",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Volcaropod X",
+                "img": "img/fakemon/219-mega-x.png",
+                "type1": "fire",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Volcaropod Y",
+                "img": "img/fakemon/219-mega-y.png",
+                "type1": "fire",
+                "type2": "rock"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -6990,7 +9122,20 @@
         "captureRate": 13,
         "type1": "bug",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Caratroc X",
+                "img": "img/fakemon/213-mega-x.png",
+                "type1": "bug",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Caratroc Y",
+                "img": "img/fakemon/213-mega-y.png",
+                "type1": "bug",
+                "type2": "rock"
+            }
+        ],
         "region": "Kalos",
         "rate": 35,
         "rateType": "common"
@@ -7030,7 +9175,20 @@
         "captureRate": 3,
         "type1": "poison",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Drascore X",
+                "img": "img/fakemon/452-mega-x.png",
+                "type1": "poison",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Drascore Y",
+                "img": "img/fakemon/452-mega-y.png",
+                "type1": "poison",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -7070,7 +9228,20 @@
         "captureRate": 6,
         "type1": "water",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Maraiste X",
+                "img": "img/fakemon/195-mega-x.png",
+                "type1": "water",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Maraiste Y",
+                "img": "img/fakemon/195-mega-y.png",
+                "type1": "water",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7130,7 +9301,20 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Muplodocus X",
+                "img": "img/fakemon/706-mega-x.png",
+                "type1": "dragon",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Muplodocus Y",
+                "img": "img/fakemon/706-mega-y.png",
+                "type1": "dragon",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 9,
         "rateType": "common"
@@ -7170,7 +9354,20 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lançargot X",
+                "img": "img/fakemon/589-mega-x.png",
+                "type1": "bug",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Lançargot Y",
+                "img": "img/fakemon/589-mega-y.png",
+                "type1": "bug",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7210,7 +9407,20 @@
         "captureRate": 5,
         "type1": "bug",
         "type2": "bug",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Limaspeed X",
+                "img": "img/fakemon/617-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Limaspeed Y",
+                "img": "img/fakemon/617-mega-y.png",
+                "type1": "bug",
+                "type2": "bug"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7270,7 +9480,20 @@
         "captureRate": 3,
         "type1": "grass",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Empiflor X",
+                "img": "img/fakemon/71-mega-x.png",
+                "type1": "grass",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Empiflor Y",
+                "img": "img/fakemon/71-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7290,7 +9513,20 @@
         "captureRate": 14,
         "type1": "grass",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Vortente X",
+                "img": "img/fakemon/455-mega-x.png",
+                "type1": "grass",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Vortente Y",
+                "img": "img/fakemon/455-mega-y.png",
+                "type1": "grass",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 38,
         "rateType": "common"
@@ -7352,16 +9588,22 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Ectoplasma",
-                "img": "img/pokemon/94-mega.png",
-                "type1": "ghost",
-                "type2": "poison"
-            },
-            {
                 "name": "Ectoplasma Gigamax",
                 "img": "img/pokemon/94-gmax.png",
                 "type1": "ghost",
                 "type2": "poison"
+            },
+            {
+                "name": "Méga-Ectoplasma X",
+                "img": "img/fakemon/94-mega-x.png",
+                "type1": "ghost",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Ectoplasma Y",
+                "img": "img/fakemon/94-mega-y.png",
+                "type1": "ghost",
+                "type2": "fire"
             }
         ],
         "region": "Kalos",
@@ -7423,7 +9665,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tartard X",
+                "img": "img/fakemon/62-mega-x.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Tartard Y",
+                "img": "img/fakemon/62-mega-y.png",
+                "type1": "water",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7443,7 +9698,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Tarpaud X",
+                "img": "img/fakemon/186-mega-x.png",
+                "type1": "water",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Tarpaud Y",
+                "img": "img/fakemon/186-mega-y.png",
+                "type1": "water",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7483,7 +9751,20 @@
         "captureRate": 6,
         "type1": "poison",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Arbok X",
+                "img": "img/fakemon/24-mega-x.png",
+                "type1": "poison",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Arbok Y",
+                "img": "img/fakemon/24-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7503,7 +9784,26 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Limonde X",
+                "img": "img/fakemon/618-mega-x.png",
+                "type1": "ground",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Limonde Y",
+                "img": "img/fakemon/618-mega-y.png",
+                "type1": "ground",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Limonde Z",
+                "img": "img/fakemon/618-mega-z.png",
+                "type1": "ground",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7543,7 +9843,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Barbicha X",
+                "img": "img/fakemon/340-mega-x.png",
+                "type1": "water",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Barbicha Y",
+                "img": "img/fakemon/340-mega-y.png",
+                "type1": "water",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7583,7 +9896,20 @@
         "captureRate": 6,
         "type1": "dark",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Léopardus X",
+                "img": "img/fakemon/510-mega-x.png",
+                "type1": "dark",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Léopardus Y",
+                "img": "img/fakemon/510-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -7623,7 +9949,20 @@
         "captureRate": 9,
         "type1": "dark",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Grahyèna X",
+                "img": "img/fakemon/262-mega-x.png",
+                "type1": "dark",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Grahyèna Y",
+                "img": "img/fakemon/262-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -7663,7 +10002,20 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Miradar X",
+                "img": "img/fakemon/505-mega-x.png",
+                "type1": "normal",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Miradar Y",
+                "img": "img/fakemon/505-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -7703,7 +10055,20 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Scalproie X",
+                "img": "img/fakemon/625-mega-x.png",
+                "type1": "dark",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Scalproie Y",
+                "img": "img/fakemon/625-mega-y.png",
+                "type1": "dark",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -7723,7 +10088,20 @@
         "captureRate": 5,
         "type1": "steel",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Trousselin X",
+                "img": "img/fakemon/707-mega-x.png",
+                "type1": "steel",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Trousselin Y",
+                "img": "img/fakemon/707-mega-y.png",
+                "type1": "steel",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common"
@@ -7763,7 +10141,20 @@
         "captureRate": 2,
         "type1": "dark",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Corboss X",
+                "img": "img/fakemon/430-mega-x.png",
+                "type1": "dark",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Corboss Y",
+                "img": "img/fakemon/430-mega-y.png",
+                "type1": "dark",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -7803,7 +10194,20 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Gaulet X",
+                "img": "img/fakemon/591-mega-x.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Gaulet Y",
+                "img": "img/fakemon/591-mega-y.png",
+                "type1": "grass",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7863,7 +10267,20 @@
         "captureRate": 3,
         "type1": "water",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Ludicolo X",
+                "img": "img/fakemon/272-mega-x.png",
+                "type1": "water",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Ludicolo Y",
+                "img": "img/fakemon/272-mega-y.png",
+                "type1": "water",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -7903,7 +10320,20 @@
         "captureRate": 5,
         "type1": "water",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Mustéflott X",
+                "img": "img/fakemon/419-mega-x.png",
+                "type1": "water",
+                "type2": "ground"
+            },
+            {
+                "name": "Méga-Mustéflott Y",
+                "img": "img/fakemon/419-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 12,
         "rateType": "common"
@@ -7924,6 +10354,30 @@
         "type1": "water",
         "type2": "water",
         "variants": [
+            {
+                "name": "Méga-Bargantua X",
+                "img": "img/fakemon/550-blue-striped-mega-x.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Bargantua Y",
+                "img": "img/fakemon/550-blue-striped-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Bargantua X",
+                "img": "img/fakemon/550-mega-x.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Bargantua Y",
+                "img": "img/fakemon/550-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            },
             {
                 "img": "img/pokemon/550-blue-striped.png",
                 "type1": "water",
@@ -7969,7 +10423,20 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Desséliande X",
+                "img": "img/fakemon/709-mega-x.png",
+                "type1": "fighting",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Desséliande Y",
+                "img": "img/fakemon/709-mega-y.png",
+                "type1": "ghost",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -8009,7 +10476,20 @@
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Banshitrouye X",
+                "img": "img/fakemon/711-mega-x.png",
+                "type1": "ghost",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Banshitrouye Y",
+                "img": "img/fakemon/711-mega-y.png",
+                "type1": "ghost",
+                "type2": "grass"
+            }
+        ],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -8069,7 +10549,20 @@
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lugulabre X",
+                "img": "img/fakemon/609-mega-x.png",
+                "type1": "ghost",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Lugulabre Y",
+                "img": "img/fakemon/609-mega-y.png",
+                "type1": "ghost",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8090,6 +10583,18 @@
         "type1": "electric",
         "type2": "ghost",
         "variants": [
+            {
+                "name": "Méga-Motisma X",
+                "img": "img/fakemon/479-mega-x.png",
+                "type1": "electric",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Motisma Y",
+                "img": "img/fakemon/479-mega-y.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
             {
                 "img": "img/pokemon/479-fan.png",
                 "type1": "electric",
@@ -8175,7 +10680,20 @@
         "captureRate": 2,
         "type1": "electric",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Magnézone X",
+                "img": "img/fakemon/462-mega-x.png",
+                "type1": "electric",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Magnézone Y",
+                "img": "img/fakemon/462-mega-y.png",
+                "type1": "electric",
+                "type2": "steel"
+            }
+        ],
         "region": "Kalos",
         "rate": 2,
         "rateType": "common"
@@ -8215,7 +10733,20 @@
         "captureRate": 4,
         "type1": "electric",
         "type2": "electric",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Électrode X",
+                "img": "img/fakemon/101-mega-x.png",
+                "type1": "electric",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Électrode Y",
+                "img": "img/fakemon/101-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -8259,6 +10790,18 @@
             {
                 "name": "Miasmax Gigamax",
                 "img": "img/pokemon/569-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Miasmax X",
+                "img": "img/fakemon/569-mega-x.png",
+                "type1": "poison",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Miasmax Y",
+                "img": "img/fakemon/569-mega-y.png",
                 "type1": "poison",
                 "type2": "poison"
             }
@@ -8322,7 +10865,20 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Mammochon X",
+                "img": "img/fakemon/473-mega-x.png",
+                "type1": "ice",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Mammochon Y",
+                "img": "img/fakemon/473-mega-y.png",
+                "type1": "ice",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -8362,7 +10918,20 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Séracrawl X",
+                "img": "img/fakemon/713-mega-x.png",
+                "type1": "ice",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Séracrawl Y",
+                "img": "img/fakemon/713-mega-y.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 28,
         "rateType": "common"
@@ -8402,7 +10971,20 @@
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Polagriffe X",
+                "img": "img/fakemon/614-mega-x.png",
+                "type1": "ice",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Polagriffe Y",
+                "img": "img/fakemon/614-mega-y.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -8442,7 +11024,20 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Lippoutou X",
+                "img": "img/fakemon/124-mega-x.png",
+                "type1": "ice",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Lippoutou Y",
+                "img": "img/fakemon/124-mega-y.png",
+                "type1": "ice",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -8502,7 +11097,20 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Sorbouboul X",
+                "img": "img/fakemon/584-mega-x.png",
+                "type1": "ice",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Sorbouboul Y",
+                "img": "img/fakemon/584-mega-y.png",
+                "type1": "ice",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8544,10 +11152,16 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Blizzaroi",
-                "img": "img/pokemon/460-mega.png",
+                "name": "Méga-Blizzaroi X",
+                "img": "img/fakemon/460-mega-x.png",
                 "type1": "grass",
                 "type2": "ice"
+            },
+            {
+                "name": "Méga-Blizzaroi Y",
+                "img": "img/fakemon/460-mega-y.png",
+                "type1": "grass",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -8569,7 +11183,20 @@
         "captureRate": 3,
         "type1": "ice",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Cadoizo X",
+                "img": "img/fakemon/225-mega-x.png",
+                "type1": "ice",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Cadoizo Y",
+                "img": "img/fakemon/225-mega-y.png",
+                "type1": "ice",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -8609,7 +11236,26 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Dimoret X",
+                "img": "img/fakemon/461-mega-x.png",
+                "type1": "dark",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Dimoret Y",
+                "img": "img/fakemon/461-mega-y.png",
+                "type1": "dark",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Dimoret Z",
+                "img": "img/fakemon/461-mega-z.png",
+                "type1": "dark",
+                "type2": "ice"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -8669,7 +11315,20 @@
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Bétochef X",
+                "img": "img/fakemon/534-mega-x.png",
+                "type1": "fighting",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Bétochef Y",
+                "img": "img/fakemon/534-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -8689,7 +11348,20 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Chartor X",
+                "img": "img/fakemon/324-mega-x.png",
+                "type1": "fire",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Chartor Y",
+                "img": "img/fakemon/324-mega-y.png",
+                "type1": "fire",
+                "type2": "fire"
+            }
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -8729,7 +11401,32 @@
         "captureRate": 6,
         "type1": "ground",
         "type2": "ground",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Sablaireau X",
+                "img": "img/fakemon/28-alola-mega-x.png",
+                "type1": "ice",
+                "type2": "water"
+            },
+            {
+                "name": "Méga-Sablaireau Y",
+                "img": "img/fakemon/28-alola-mega-y.png",
+                "type1": "ice",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Sablaireau X",
+                "img": "img/fakemon/28-mega-x.png",
+                "type1": "ground",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Sablaireau Y",
+                "img": "img/fakemon/28-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -8791,8 +11488,14 @@
         "type2": "rock",
         "variants": [
             {
-                "name": "Méga-Galeking",
-                "img": "img/pokemon/306-mega.png",
+                "name": "Méga-Galeking X",
+                "img": "img/fakemon/306-mega-x.png",
+                "type1": "steel",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Galeking Y",
+                "img": "img/fakemon/306-mega-y.png",
                 "type1": "steel",
                 "type2": "steel"
             }
@@ -8858,10 +11561,16 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Tyranocif",
-                "img": "img/pokemon/248-mega.png",
+                "name": "Méga-Tyranocif X",
+                "img": "img/fakemon/248-mega-x.png",
                 "type1": "rock",
                 "type2": "dark"
+            },
+            {
+                "name": "Méga-Tyranocif Y",
+                "img": "img/fakemon/248-mega-y.png",
+                "type1": "rock",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
@@ -8883,7 +11592,20 @@
         "captureRate": 6,
         "type1": "fire",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Aflamanoir X",
+                "img": "img/fakemon/631-mega-x.png",
+                "type1": "fire",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Aflamanoir Y",
+                "img": "img/fakemon/631-mega-y.png",
+                "type1": "fire",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -8903,7 +11625,20 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "steel",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Fermite X",
+                "img": "img/fakemon/632-mega-x.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Fermite Y",
+                "img": "img/fakemon/632-mega-y.png",
+                "type1": "fire",
+                "type2": "ground"
+            }
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common"
@@ -8943,7 +11678,20 @@
         "captureRate": 6,
         "type1": "bug",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Migalos X",
+                "img": "img/fakemon/168-mega-x.png",
+                "type1": "bug",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Migalos Y",
+                "img": "img/fakemon/168-mega-y.png",
+                "type1": "bug",
+                "type2": "poison"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -8983,7 +11731,20 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Rapasdepic X",
+                "img": "img/fakemon/22-mega-x.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Rapasdepic Y",
+                "img": "img/fakemon/22-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -9003,7 +11764,20 @@
         "captureRate": 2,
         "type1": "ice",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Hexagel X",
+                "img": "img/fakemon/615-mega-x.png",
+                "type1": "ice",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Hexagel Y",
+                "img": "img/fakemon/615-mega-y.png",
+                "type1": "ice",
+                "type2": "ghost"
+            }
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -9023,7 +11797,20 @@
         "captureRate": 2,
         "type1": "steel",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Airmure X",
+                "img": "img/fakemon/227-mega-x.png",
+                "type1": "steel",
+                "type2": "dark"
+            },
+            {
+                "name": "Méga-Airmure Y",
+                "img": "img/fakemon/227-mega-y.png",
+                "type1": "steel",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common"
@@ -9063,7 +11850,20 @@
         "captureRate": 3,
         "type1": "flying",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Bruyverne X",
+                "img": "img/fakemon/715-mega-x.png",
+                "type1": "flying",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Bruyverne Y",
+                "img": "img/fakemon/715-mega-y.png",
+                "type1": "flying",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common"
@@ -9103,7 +11903,20 @@
         "captureRate": 2,
         "type1": "ground",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Scorvol X",
+                "img": "img/fakemon/472-mega-x.png",
+                "type1": "ground",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Scorvol Y",
+                "img": "img/fakemon/472-mega-y.png",
+                "type1": "ground",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -9143,7 +11956,20 @@
         "captureRate": 6,
         "type1": "normal",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Noarfang X",
+                "img": "img/fakemon/164-mega-x.png",
+                "type1": "dark",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Noarfang Y",
+                "img": "img/fakemon/164-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common"
@@ -9203,7 +12029,20 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Grodoudou X",
+                "img": "img/fakemon/40-mega-x.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Grodoudou Y",
+                "img": "img/fakemon/40-mega-y.png",
+                "type1": "normal",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby"
@@ -9245,10 +12084,16 @@
         "type2": "ghost",
         "variants": [
             {
-                "name": "Méga-Branette",
-                "img": "img/pokemon/354-mega.png",
+                "name": "Méga-Branette X",
+                "img": "img/fakemon/354-mega-x.png",
                 "type1": "ghost",
                 "type2": "ghost"
+            },
+            {
+                "name": "Méga-Branette Y",
+                "img": "img/fakemon/354-mega-y.png",
+                "type1": "ghost",
+                "type2": "ice"
             }
         ],
         "region": "Kalos",
@@ -9290,7 +12135,20 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Zoroark X",
+                "img": "img/fakemon/571-mega-x.png",
+                "type1": "dark",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Zoroark Y",
+                "img": "img/fakemon/571-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            }
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common"
@@ -9350,7 +12208,20 @@
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Sidérella X",
+                "img": "img/fakemon/576-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Sidérella Y",
+                "img": "img/fakemon/576-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            }
+        ],
         "region": "Kalos",
         "rate": 4,
         "rateType": "common"
@@ -9390,7 +12261,20 @@
         "captureRate": 5,
         "type1": "rock",
         "type2": "rock",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Simularbre X",
+                "img": "img/fakemon/185-mega-x.png",
+                "type1": "rock",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Simularbre Y",
+                "img": "img/fakemon/185-mega-y.png",
+                "type1": "rock",
+                "type2": "fighting"
+            }
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby"
@@ -9410,7 +12294,20 @@
         "captureRate": 17,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Spinda X",
+                "img": "img/fakemon/327-mega-x.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Spinda Y",
+                "img": "img/fakemon/327-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common"
@@ -9450,7 +12347,20 @@
         "captureRate": 4,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Ursaring X",
+                "img": "img/fakemon/217-mega-x.png",
+                "type1": "normal",
+                "type2": "fighting"
+            },
+            {
+                "name": "Méga-Ursaring Y",
+                "img": "img/fakemon/217-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common"
@@ -9490,7 +12400,20 @@
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Coudlangue X",
+                "img": "img/fakemon/463-mega-x.png",
+                "type1": "normal",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Coudlangue Y",
+                "img": "img/fakemon/463-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 5,
         "rateType": "common"
@@ -9532,10 +12455,16 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Cizayox",
-                "img": "img/pokemon/212-mega.png",
+                "name": "Méga-Cizayox X",
+                "img": "img/fakemon/212-mega-x.png",
                 "type1": "bug",
                 "type2": "steel"
+            },
+            {
+                "name": "Méga-Cizayox Y",
+                "img": "img/fakemon/212-mega-y.png",
+                "type1": "bug",
+                "type2": "poison"
             }
         ],
         "region": "Kalos",
@@ -9557,7 +12486,20 @@
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Métamorph X",
+                "img": "img/fakemon/132-mega-x.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Métamorph Y",
+                "img": "img/fakemon/132-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -9599,10 +12541,16 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Altaria",
-                "img": "img/pokemon/334-mega.png",
+                "name": "Méga-Altaria X",
+                "img": "img/fakemon/334-mega-x.png",
                 "type1": "dragon",
                 "type2": "fairy"
+            },
+            {
+                "name": "Méga-Altaria Y",
+                "img": "img/fakemon/334-mega-y.png",
+                "type1": "dragon",
+                "type2": "psychic"
             }
         ],
         "region": "Kalos",
@@ -9624,7 +12572,20 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Drakkarmin X",
+                "img": "img/fakemon/621-mega-x.png",
+                "type1": "dragon",
+                "type2": "rock"
+            },
+            {
+                "name": "Méga-Drakkarmin Y",
+                "img": "img/fakemon/621-mega-y.png",
+                "type1": "dragon",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common"
@@ -9684,7 +12645,20 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "dragon",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Trioxhydre X",
+                "img": "img/fakemon/635-mega-x.png",
+                "type1": "ghost",
+                "type2": "dragon"
+            },
+            {
+                "name": "Méga-Trioxhydre Y",
+                "img": "img/fakemon/635-mega-y.png",
+                "type1": "dark",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -9744,7 +12718,20 @@
         "captureRate": 3,
         "type1": "dragon",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Dracolosse X",
+                "img": "img/fakemon/149-mega-x.png",
+                "type1": "dragon",
+                "type2": "fairy"
+            },
+            {
+                "name": "Méga-Dracolosse Y",
+                "img": "img/fakemon/149-mega-y.png",
+                "type1": "dragon",
+                "type2": "flying"
+            }
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common"
@@ -9764,7 +12751,20 @@
         "captureRate": 3,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Xerneas X",
+                "img": "img/fakemon/716-mega-x.png",
+                "type1": "fairy",
+                "type2": "grass"
+            },
+            {
+                "name": "Méga-Xerneas Y",
+                "img": "img/fakemon/716-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "region": "Kalos",
         "rate": 2,
         "rateType": "legendary"
@@ -9784,7 +12784,20 @@
         "captureRate": 3,
         "type1": "dark",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Yveltal X",
+                "img": "img/fakemon/717-mega-x.png",
+                "type1": "dark",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Yveltal Y",
+                "img": "img/fakemon/717-mega-y.png",
+                "type1": "dark",
+                "type2": "dragon"
+            }
+        ],
         "region": "Kalos",
         "rate": 2,
         "rateType": "legendary"
@@ -9805,6 +12818,18 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [
+            {
+                "name": "Méga-Zygarde X",
+                "img": "img/fakemon/718-mega-x.png",
+                "type1": "dragon",
+                "type2": "electric"
+            },
+            {
+                "name": "Méga-Zygarde Y",
+                "img": "img/fakemon/718-mega-y.png",
+                "type1": "dragon",
+                "type2": "steel"
+            },
             {
                 "img": "img/pokemon/718-10.png",
                 "type1": "dragon",
@@ -9837,10 +12862,16 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Méga-Diancie",
-                "img": "img/pokemon/719-mega.png",
+                "name": "Méga-Diancie X",
+                "img": "img/fakemon/719-mega-x.png",
                 "type1": "rock",
                 "type2": "fairy"
+            },
+            {
+                "name": "Méga-Diancie Y",
+                "img": "img/fakemon/719-mega-y.png",
+                "type1": "rock",
+                "type2": "flying"
             }
         ],
         "region": "Kalos",
@@ -9863,6 +12894,18 @@
         "type1": "psychic",
         "type2": "ghost",
         "variants": [
+            {
+                "name": "Méga-Hoopa X",
+                "img": "img/fakemon/720-mega-x.png",
+                "type1": "psychic",
+                "type2": "fire"
+            },
+            {
+                "name": "Méga-Hoopa Y",
+                "img": "img/fakemon/720-mega-y.png",
+                "type1": "psychic",
+                "type2": "dark"
+            },
             {
                 "img": "img/pokemon/720-unbound.png",
                 "type1": "psychic",
@@ -9888,7 +12931,20 @@
         "captureRate": 1,
         "type1": "fire",
         "type2": "water",
-        "variants": [],
+        "variants": [
+            {
+                "name": "Méga-Volcanion X",
+                "img": "img/fakemon/721-mega-x.png",
+                "type1": "fire",
+                "type2": "steel"
+            },
+            {
+                "name": "Méga-Volcanion Y",
+                "img": "img/fakemon/721-mega-y.png",
+                "type1": "fire",
+                "type2": "water"
+            }
+        ],
         "region": "Kalos",
         "rate": 1,
         "rateType": "mythical"
@@ -9910,16 +12966,10 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Mewtwo X",
-                "img": "img/pokemon/150-mega-x.png",
+                "name": "Méga-Mewtwo Z",
+                "img": "img/fakemon/150-mega-z.png",
                 "type1": "psychic",
-                "type2": "fighting"
-            },
-            {
-                "name": "Méga-Mewtwo Y",
-                "img": "img/pokemon/150-mega-y.png",
-                "type1": "psychic",
-                "type2": "psychic"
+                "type2": "dark"
             }
         ],
         "region": "Kalos",
@@ -9983,10 +13033,22 @@
         "type2": "grass",
         "variants": [
             {
-                "name": "Méga-Jungko",
-                "img": "img/pokemon/254-mega.png",
+                "name": "Méga-Jungko X",
+                "img": "img/fakemon/254-mega-x.png",
                 "type1": "grass",
                 "type2": "dragon"
+            },
+            {
+                "name": "Méga-Jungko Y",
+                "img": "img/fakemon/254-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "name": "Méga-Jungko Z",
+                "img": "img/fakemon/254-mega-z.png",
+                "type1": "grass",
+                "type2": "fighting"
             }
         ],
         "region": "Kalos",
@@ -10050,10 +13112,22 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Braségali",
-                "img": "img/pokemon/257-mega.png",
+                "name": "Méga-Braségali X",
+                "img": "img/fakemon/257-mega-x.png",
                 "type1": "fire",
                 "type2": "fighting"
+            },
+            {
+                "name": "Méga-Braségali Y",
+                "img": "img/fakemon/257-mega-y.png",
+                "type1": "fire",
+                "type2": "flying"
+            },
+            {
+                "name": "Méga-Braségali Z",
+                "img": "img/fakemon/257-mega-z.png",
+                "type1": "fire",
+                "type2": "psychic"
             }
         ],
         "region": "Kalos",
@@ -10117,10 +13191,22 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Laggron",
-                "img": "img/pokemon/260-mega.png",
+                "name": "Méga-Laggron X",
+                "img": "img/fakemon/260-mega-x.png",
                 "type1": "water",
                 "type2": "ground"
+            },
+            {
+                "name": "Méga-Laggron Y",
+                "img": "img/fakemon/260-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Méga-Laggron Z",
+                "img": "img/fakemon/260-mega-z.png",
+                "type1": "water",
+                "type2": "rock"
             }
         ],
         "region": "Kalos",
@@ -10144,10 +13230,16 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Latias",
-                "img": "img/pokemon/380-mega.png",
+                "name": "Méga-Latias X",
+                "img": "img/fakemon/380-mega-x.png",
                 "type1": "dragon",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Latias Y",
+                "img": "img/fakemon/380-mega-y.png",
+                "type1": "dragon",
+                "type2": "fire"
             }
         ],
         "region": "Kalos",
@@ -10171,10 +13263,16 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Latios",
-                "img": "img/pokemon/381-mega.png",
+                "name": "Méga-Latios X",
+                "img": "img/fakemon/381-mega-x.png",
                 "type1": "dragon",
                 "type2": "psychic"
+            },
+            {
+                "name": "Méga-Latios Y",
+                "img": "img/fakemon/381-mega-y.png",
+                "type1": "dragon",
+                "type2": "water"
             }
         ],
         "region": "Kalos",
@@ -10197,6 +13295,12 @@
         "type1": "water",
         "type2": "water",
         "variants": [
+            {
+                "name": "Méga-Kyogre X",
+                "img": "img/fakemon/382-mega-x.png",
+                "type1": "water",
+                "type2": "steel"
+            },
             {
                 "img": "img/pokemon/382-primal.png",
                 "type1": "water",
@@ -10224,6 +13328,12 @@
         "type2": "ground",
         "variants": [
             {
+                "name": "Méga-Groudon X",
+                "img": "img/fakemon/383-mega-x.png",
+                "type1": "ground",
+                "type2": "fire"
+            },
+            {
                 "img": "img/pokemon/383-primal.png",
                 "type1": "ground",
                 "type2": "ground"
@@ -10250,10 +13360,16 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Rayquaza",
-                "img": "img/pokemon/384-mega.png",
+                "name": "Méga-Rayquaza X",
+                "img": "img/fakemon/384-mega-x.png",
                 "type1": "dragon",
                 "type2": "flying"
+            },
+            {
+                "name": "Méga-Rayquaza Y",
+                "img": "img/fakemon/384-mega-y.png",
+                "type1": "dragon",
+                "type2": "steel"
             }
         ],
         "region": "Kalos",
