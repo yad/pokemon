@@ -824,7 +824,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Galar",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -844,7 +844,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Galar",
-        "rate": 14,
+        "rate": 42,
         "rateType": "common"
     },
     {
@@ -4856,7 +4856,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -5936,7 +5936,7 @@
         "type2": "fighting",
         "variants": [],
         "region": "Galar",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -6155,7 +6155,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 14,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -6437,7 +6437,7 @@
         "type2": "ghost",
         "variants": [],
         "region": "Galar",
-        "rate": 11,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -6847,7 +6847,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -7138,7 +7138,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 0,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -7171,7 +7171,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 0,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -7204,7 +7204,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 0,
+        "rate": 2,
         "rateType": "legendary"
     },
     {
@@ -9025,7 +9025,7 @@
         "type2": "ghost",
         "variants": [],
         "region": "Galar",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -9194,7 +9194,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -9221,7 +9221,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -9241,7 +9241,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Galar",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -9268,7 +9268,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -10242,7 +10242,7 @@
         "type2": "ice",
         "variants": [],
         "region": "Galar",
-        "rate": 22,
+        "rate": 64,
         "rateType": "common"
     },
     {
@@ -10275,7 +10275,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -11599,7 +11599,7 @@
             }
         ],
         "region": "Galar",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {

@@ -379,7 +379,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Alola",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -412,7 +412,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 21,
+        "rate": 63,
         "rateType": "common"
     },
     {
@@ -1406,7 +1406,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -1439,7 +1439,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 14,
+        "rate": 42,
         "rateType": "common"
     },
     {
@@ -1532,7 +1532,7 @@
         "type2": "dark",
         "variants": [],
         "region": "Alola",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -1565,7 +1565,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2280,7 +2280,7 @@
         "type2": "steel",
         "variants": [],
         "region": "Alola",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -2313,7 +2313,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -5456,7 +5456,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -8216,7 +8216,7 @@
         "type2": "electric",
         "variants": [],
         "region": "Alola",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -8236,7 +8236,7 @@
         "type2": "electric",
         "variants": [],
         "region": "Alola",
-        "rate": 19,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -8269,7 +8269,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 3,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -9047,7 +9047,7 @@
         "type2": "steel",
         "variants": [],
         "region": "Alola",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -9080,7 +9080,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 14,
+        "rate": 42,
         "rateType": "common"
     },
     {
@@ -9100,7 +9100,7 @@
         "type2": "ice",
         "variants": [],
         "region": "Alola",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -9133,7 +9133,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -9838,7 +9838,7 @@
             }
         ],
         "region": "Alola",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {

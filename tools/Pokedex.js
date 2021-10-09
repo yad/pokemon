@@ -259,19 +259,23 @@ const getVarietyForRegion = (url, region, name) => {
 }
 
 const calcRates = (generationId, pokemon) => {
-    const {id, name, isLegendary, isMythical, isBaby, isStarter, generation, form, captureRate} = pokemon;
+    const {id, name, isLegendary, isMythical, isBaby, isStarter, generation, form, captureRate, img} = pokemon;
 
-    // TODO Artikodin Galar ??
+    let useMaxRate = generation === generationId;
+    if (img.includes("galar") || img.includes("alola")) {
+        useMaxRate = true;
+    }
+
     if (isMythical) {
         return {
-            rate: generation === generationId ? 1 : 0,
+            rate: useMaxRate ? 1 : 0,
             rateType: "mythical"
         }
     }
 
     if (isLegendary) {
         return {
-            rate: generation === generationId ? 2 : 0,
+            rate: useMaxRate ? 2 : 0,
             rateType: "legendary"
         }
     }
@@ -287,7 +291,7 @@ const calcRates = (generationId, pokemon) => {
     if (isStarter) {
         const rates = [-1, 30, 15, 5, 3];
         return {
-            rate: (generation === generationId) ? rates[form] : 0,
+            rate: useMaxRate ? rates[form] : 0,
             rateType: "starter"
         }
     }
@@ -295,7 +299,7 @@ const calcRates = (generationId, pokemon) => {
     const rates = [-1, 8, 7, 3, 1];
     const rate = rates[form] * captureRate;
     return {
-        rate: generation === generationId ? rate : Math.ceil(rate / 3),
+        rate: useMaxRate ? rate : Math.ceil(rate / 3),
         rateType: "common"
     }
 }
@@ -310,13 +314,17 @@ pokedexData.results.forEach((pokedex) => {
             const generationId = Object.values(allRegions).indexOf(regionName) + 1;
 
             const pokemons = details.pokemon_entries.map(({pokemon_species}) => {
-                const pokemon = getSpecieInfo(pokemon_species.url);
-                return {
+                let pokemon = getSpecieInfo(pokemon_species.url);
+                pokemon = {
                     ...pokemon,
                     ...getVarietyForRegion(pokemon_species.url, regionId, pokemon.name),
-                    "region": regionName,
+                    "region": regionName
+                };
+                pokemon = {
+                    ...pokemon,
                     ...calcRates(generationId, pokemon)
-                }
+                };
+                return pokemon;
             });
 
             if (!result[regionName]) {
@@ -355,19 +363,23 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
         const specieInfo = getSpecieInfo(pokemon_species.url)
         const [regionId, regionName] = Object.entries(allRegions)[specieInfo.generation - 1];
 
-        missingPokemon.push({
+        let pokemon = {
             ...specieInfo,
             ...getVarietyForRegion(pokemon_species.url, regionId, specieInfo.name),
-            "region": regionName,
-            ...calcRates(specieInfo.generation, specieInfo)
-        });
+            "region": regionName
+        };
+        pokemon = {
+            ...pokemon,
+            ...calcRates(pokemon.generation, pokemon)
+        };
+        missingPokemon.push(pokemon);
     }
 });
 
 [
     {
         region: "Kalos",
-        pokemon: [
+        pokemonIds: [
             252, 253, 254,
             255, 256, 257,
             258, 259, 260,
@@ -381,30 +393,34 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
     },
     {
         region: "Galar",
-        pokemon: [
+        pokemonIds: [
             144, 145, 146,
             79, 80, 199
         ]
     },
     {
         region: "Galar",
-        pokemon: [
+        pokemonIds: [
             1, 2, 3,
             7, 8, 9,
             808, 809
         ]
     }
-].forEach(({region, pokemon}) => pokemon.forEach((id) => {
+].forEach(({region, pokemonIds}) => pokemonIds.forEach((id) => {
     const pokemonSpeciesUrl = "/api/v2/pokemon-species/" + id + "/";
     const specieInfo = getSpecieInfo(pokemonSpeciesUrl);
     const [regionId, regionName] = Object.entries(allRegions).find((infoRegion) => infoRegion[1] === region);
 
-    missingPokemon.push({
+    let pokemon = {
         ...specieInfo,
         ...getVarietyForRegion(pokemonSpeciesUrl, regionId, specieInfo.name),
-        "region": regionName,
-        ...calcRates(regionId, specieInfo)
-    });
+        "region": regionName
+    };
+    pokemon = {
+        ...pokemon,
+        ...calcRates(regionId, pokemon)
+    };
+    missingPokemon.push(pokemon);
 }));
 
 missingPokemon.forEach(pokemon => {
