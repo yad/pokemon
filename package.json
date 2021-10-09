@@ -37,6 +37,7 @@
   },
   "scripts": {
     "assets": "node ./tools/Assets.js",
+    "custom": "node ./tools/Custom.js",
     "pokedex": "node ./tools/Pokedex.js",
     "eslint": "eslint",
     "start": "react-app-rewired start",

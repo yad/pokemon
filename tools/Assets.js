@@ -1,4 +1,4 @@
-const Path = require("path");
+const path = require("path");
 const fs = require("fs");
 const files = [];
 
@@ -6,7 +6,7 @@ const replaceAll = (str, find, replace) => str.replace(new RegExp(find, 'g'), re
 
 const throughDirectory = (dir) => {
     fs.readdirSync(dir).forEach(file => {
-        const absolutePath = Path.join(dir, file);
+        const absolutePath = path.join(dir, file);
         if (fs.statSync(absolutePath).isDirectory()) {
             throughDirectory(absolutePath);
         } else {

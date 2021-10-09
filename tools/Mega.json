@@ -1,0 +1,7436 @@
+[
+    {
+        "id": 101,
+        "img": "img/fakemon/101-mega-x.png",
+        "type1": "electric",
+        "type2": "rock",
+        "name": "Méga-Électrode X"
+    },
+    {
+        "id": 101,
+        "img": "img/fakemon/101-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Électrode Y"
+    },
+    {
+        "id": 103,
+        "img": "img/fakemon/103-alola-mega-x.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Noadkoko X"
+    },
+    {
+        "id": 103,
+        "img": "img/fakemon/103-alola-mega-y.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Noadkoko Y"
+    },
+    {
+        "id": 103,
+        "img": "img/fakemon/103-mega-x.png",
+        "type1": "grass",
+        "type2": "water",
+        "name": "Méga-Noadkoko X"
+    },
+    {
+        "id": 103,
+        "img": "img/fakemon/103-mega-y.png",
+        "type1": "grass",
+        "type2": "psychic",
+        "name": "Méga-Noadkoko Y"
+    },
+    {
+        "id": 105,
+        "img": "img/fakemon/105-alola-mega-x.png",
+        "type1": "fire",
+        "type2": "dragon",
+        "name": "Méga-Ossatueur X"
+    },
+    {
+        "id": 105,
+        "img": "img/fakemon/105-alola-mega-y.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Ossatueur Y"
+    },
+    {
+        "id": 105,
+        "img": "img/fakemon/105-mega-x.png",
+        "type1": "ground",
+        "type2": "dragon",
+        "name": "Méga-Ossatueur X"
+    },
+    {
+        "id": 105,
+        "img": "img/fakemon/105-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Ossatueur Y"
+    },
+    {
+        "id": 106,
+        "img": "img/fakemon/106-mega-x.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Kicklee X"
+    },
+    {
+        "id": 106,
+        "img": "img/fakemon/106-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Kicklee Y"
+    },
+    {
+        "id": 107,
+        "img": "img/fakemon/107-mega-x.png",
+        "type1": "fighting",
+        "type2": "fairy",
+        "name": "Méga-Tygnon X"
+    },
+    {
+        "id": 107,
+        "img": "img/fakemon/107-mega-y.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Tygnon Y"
+    },
+    {
+        "id": 110,
+        "img": "img/fakemon/110-galar-mega-x.png",
+        "type1": "poison",
+        "type2": "fairy",
+        "name": "Méga-Smogogo X"
+    },
+    {
+        "id": 110,
+        "img": "img/fakemon/110-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Smogogo X"
+    },
+    {
+        "id": 110,
+        "img": "img/fakemon/110-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Smogogo Y"
+    },
+    {
+        "id": 115,
+        "img": "img/fakemon/115-mega-x.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Kangourex X"
+    },
+    {
+        "id": 115,
+        "img": "img/fakemon/115-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Kangourex Y"
+    },
+    {
+        "id": 119,
+        "img": "img/fakemon/119-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Poissoroy X"
+    },
+    {
+        "id": 119,
+        "img": "img/fakemon/119-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Poissoroy Y"
+    },
+    {
+        "id": 12,
+        "img": "img/fakemon/12-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Papilusion X"
+    },
+    {
+        "id": 12,
+        "img": "img/fakemon/12-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Papilusion Y"
+    },
+    {
+        "id": 121,
+        "img": "img/fakemon/121-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Staross X"
+    },
+    {
+        "id": 121,
+        "img": "img/fakemon/121-mega-y.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Staross Y"
+    },
+    {
+        "id": 122,
+        "img": "img/fakemon/122-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-M. Mime X"
+    },
+    {
+        "id": 122,
+        "img": "img/fakemon/122-mega-y.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-M. Mime Y"
+    },
+    {
+        "id": 124,
+        "img": "img/fakemon/124-mega-x.png",
+        "type1": "ice",
+        "type2": "fighting",
+        "name": "Méga-Lippoutou X"
+    },
+    {
+        "id": 124,
+        "img": "img/fakemon/124-mega-y.png",
+        "type1": "ice",
+        "type2": "psychic",
+        "name": "Méga-Lippoutou Y"
+    },
+    {
+        "id": 127,
+        "img": "img/fakemon/127-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Scarabrute X"
+    },
+    {
+        "id": 127,
+        "img": "img/fakemon/127-mega-y.png",
+        "type1": "bug",
+        "type2": "grass",
+        "name": "Méga-Scarabrute Y"
+    },
+    {
+        "id": 128,
+        "img": "img/fakemon/128-mega-x.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Tauros X"
+    },
+    {
+        "id": 128,
+        "img": "img/fakemon/128-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Tauros Y"
+    },
+    {
+        "id": 130,
+        "img": "img/fakemon/130-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Léviator X"
+    },
+    {
+        "id": 130,
+        "img": "img/fakemon/130-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Léviator Y"
+    },
+    {
+        "id": 131,
+        "img": "img/fakemon/131-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Lokhlass X"
+    },
+    {
+        "id": 131,
+        "img": "img/fakemon/131-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Lokhlass Y"
+    },
+    {
+        "id": 132,
+        "img": "img/fakemon/132-mega-x.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Métamorph X"
+    },
+    {
+        "id": 132,
+        "img": "img/fakemon/132-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Métamorph Y"
+    },
+    {
+        "id": 134,
+        "img": "img/fakemon/134-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Aquali X"
+    },
+    {
+        "id": 134,
+        "img": "img/fakemon/134-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Aquali Y"
+    },
+    {
+        "id": 135,
+        "img": "img/fakemon/135-mega-x.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Voltali X"
+    },
+    {
+        "id": 135,
+        "img": "img/fakemon/135-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Voltali Y"
+    },
+    {
+        "id": 136,
+        "img": "img/fakemon/136-mega-x.png",
+        "type1": "fire",
+        "type2": "dragon",
+        "name": "Méga-Pyroli X"
+    },
+    {
+        "id": 136,
+        "img": "img/fakemon/136-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Pyroli Y"
+    },
+    {
+        "id": 139,
+        "img": "img/fakemon/139-mega-x.png",
+        "type1": "rock",
+        "type2": "ghost",
+        "name": "Méga-Amonistar X"
+    },
+    {
+        "id": 139,
+        "img": "img/fakemon/139-mega-y.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Méga-Amonistar Y"
+    },
+    {
+        "id": 141,
+        "img": "img/fakemon/141-mega-x.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Kabutops X"
+    },
+    {
+        "id": 141,
+        "img": "img/fakemon/141-mega-y.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Méga-Kabutops Y"
+    },
+    {
+        "id": 142,
+        "img": "img/fakemon/142-mega-x.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Ptéra X"
+    },
+    {
+        "id": 142,
+        "img": "img/fakemon/142-mega-y.png",
+        "type1": "rock",
+        "type2": "dragon",
+        "name": "Méga-Ptéra Y"
+    },
+    {
+        "id": 143,
+        "img": "img/fakemon/143-mega-x.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Ronflex X"
+    },
+    {
+        "id": 143,
+        "img": "img/fakemon/143-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Ronflex Y"
+    },
+    {
+        "id": 144,
+        "img": "img/fakemon/144-galar-mega-x.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Artikodin X"
+    },
+    {
+        "id": 144,
+        "img": "img/fakemon/144-galar-mega-y.png",
+        "type1": "psychic",
+        "type2": "ice",
+        "name": "Méga-Artikodin Y"
+    },
+    {
+        "id": 144,
+        "img": "img/fakemon/144-mega-x.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Artikodin X"
+    },
+    {
+        "id": 144,
+        "img": "img/fakemon/144-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Artikodin Y"
+    },
+    {
+        "id": 145,
+        "img": "img/fakemon/145-galar-mega-x.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Méga-Électhor X"
+    },
+    {
+        "id": 145,
+        "img": "img/fakemon/145-galar-mega-y.png",
+        "type1": "fighting",
+        "type2": "electric",
+        "name": "Méga-Électhor Y"
+    },
+    {
+        "id": 145,
+        "img": "img/fakemon/145-mega-x.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Électhor X"
+    },
+    {
+        "id": 145,
+        "img": "img/fakemon/145-mega-y.png",
+        "type1": "electric",
+        "type2": "steel",
+        "name": "Méga-Électhor Y"
+    },
+    {
+        "id": 146,
+        "img": "img/fakemon/146-galar-mega-x.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Méga-Sulfura X"
+    },
+    {
+        "id": 146,
+        "img": "img/fakemon/146-galar-mega-y.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Sulfura Y"
+    },
+    {
+        "id": 146,
+        "img": "img/fakemon/146-mega-x.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Sulfura X"
+    },
+    {
+        "id": 146,
+        "img": "img/fakemon/146-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Sulfura Y"
+    },
+    {
+        "id": 149,
+        "img": "img/fakemon/149-mega-x.png",
+        "type1": "dragon",
+        "type2": "fairy",
+        "name": "Méga-Dracolosse X"
+    },
+    {
+        "id": 149,
+        "img": "img/fakemon/149-mega-y.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Méga-Dracolosse Y"
+    },
+    {
+        "id": 15,
+        "img": "img/fakemon/15-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Dardargnan X"
+    },
+    {
+        "id": 15,
+        "img": "img/fakemon/15-mega-y.png",
+        "type1": "bug",
+        "type2": "electric",
+        "name": "Méga-Dardargnan Y"
+    },
+    {
+        "id": 150,
+        "img": "img/fakemon/150-mega-z.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Mewtwo Z"
+    },
+    {
+        "id": 151,
+        "img": "img/fakemon/151-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Mew X"
+    },
+    {
+        "id": 151,
+        "img": "img/fakemon/151-mega-y.png",
+        "type1": "psychic",
+        "type2": "electric",
+        "name": "Méga-Mew Y"
+    },
+    {
+        "id": 154,
+        "img": "img/fakemon/154-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Méganium X"
+    },
+    {
+        "id": 154,
+        "img": "img/fakemon/154-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Méganium Y"
+    },
+    {
+        "id": 154,
+        "img": "img/fakemon/154-mega-z.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Méganium Z"
+    },
+    {
+        "id": 157,
+        "img": "img/fakemon/157-mega-x.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Typhlosion X"
+    },
+    {
+        "id": 157,
+        "img": "img/fakemon/157-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Typhlosion Y"
+    },
+    {
+        "id": 157,
+        "img": "img/fakemon/157-mega-z.png",
+        "type1": "fire",
+        "type2": "fighting",
+        "name": "Méga-Typhlosion Z"
+    },
+    {
+        "id": 160,
+        "img": "img/fakemon/160-mega-x.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Aligatueur X"
+    },
+    {
+        "id": 160,
+        "img": "img/fakemon/160-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Aligatueur Y"
+    },
+    {
+        "id": 160,
+        "img": "img/fakemon/160-mega-z.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Aligatueur Z"
+    },
+    {
+        "id": 162,
+        "img": "img/fakemon/162-mega-x.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Fouinar X"
+    },
+    {
+        "id": 162,
+        "img": "img/fakemon/162-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Fouinar Y"
+    },
+    {
+        "id": 164,
+        "img": "img/fakemon/164-mega-x.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Noarfang X"
+    },
+    {
+        "id": 164,
+        "img": "img/fakemon/164-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Noarfang Y"
+    },
+    {
+        "id": 166,
+        "img": "img/fakemon/166-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Coxyclaque X"
+    },
+    {
+        "id": 166,
+        "img": "img/fakemon/166-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Coxyclaque Y"
+    },
+    {
+        "id": 168,
+        "img": "img/fakemon/168-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Migalos X"
+    },
+    {
+        "id": 168,
+        "img": "img/fakemon/168-mega-y.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Migalos Y"
+    },
+    {
+        "id": 169,
+        "img": "img/fakemon/169-mega-x.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Méga-Nostenfer X"
+    },
+    {
+        "id": 169,
+        "img": "img/fakemon/169-mega-y.png",
+        "type1": "poison",
+        "type2": "flying",
+        "name": "Méga-Nostenfer Y"
+    },
+    {
+        "id": 171,
+        "img": "img/fakemon/171-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Lanturn X"
+    },
+    {
+        "id": 171,
+        "img": "img/fakemon/171-mega-y.png",
+        "type1": "water",
+        "type2": "electric",
+        "name": "Méga-Lanturn Y"
+    },
+    {
+        "id": 178,
+        "img": "img/fakemon/178-mega-x.png",
+        "type1": "psychic",
+        "type2": "steel",
+        "name": "Méga-Xatu X"
+    },
+    {
+        "id": 178,
+        "img": "img/fakemon/178-mega-y.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Xatu Y"
+    },
+    {
+        "id": 18,
+        "img": "img/fakemon/18-mega-x.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Roucarnage X"
+    },
+    {
+        "id": 18,
+        "img": "img/fakemon/18-mega-y.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Roucarnage Y"
+    },
+    {
+        "id": 181,
+        "img": "img/fakemon/181-mega-x.png",
+        "type1": "electric",
+        "type2": "dragon",
+        "name": "Méga-Pharamp X"
+    },
+    {
+        "id": 181,
+        "img": "img/fakemon/181-mega-y.png",
+        "type1": "electric",
+        "type2": "ghost",
+        "name": "Méga-Pharamp Y"
+    },
+    {
+        "id": 182,
+        "img": "img/fakemon/182-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Joliflor X"
+    },
+    {
+        "id": 182,
+        "img": "img/fakemon/182-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Joliflor Y"
+    },
+    {
+        "id": 184,
+        "img": "img/fakemon/184-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Azumarill X"
+    },
+    {
+        "id": 184,
+        "img": "img/fakemon/184-mega-y.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Azumarill Y"
+    },
+    {
+        "id": 185,
+        "img": "img/fakemon/185-mega-x.png",
+        "type1": "rock",
+        "type2": "grass",
+        "name": "Méga-Simularbre X"
+    },
+    {
+        "id": 185,
+        "img": "img/fakemon/185-mega-y.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Simularbre Y"
+    },
+    {
+        "id": 186,
+        "img": "img/fakemon/186-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Tarpaud X"
+    },
+    {
+        "id": 186,
+        "img": "img/fakemon/186-mega-y.png",
+        "type1": "water",
+        "type2": "grass",
+        "name": "Méga-Tarpaud Y"
+    },
+    {
+        "id": 189,
+        "img": "img/fakemon/189-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Cotovol X"
+    },
+    {
+        "id": 189,
+        "img": "img/fakemon/189-mega-y.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Cotovol Y"
+    },
+    {
+        "id": 192,
+        "img": "img/fakemon/192-mega-x.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Héliatronc X"
+    },
+    {
+        "id": 192,
+        "img": "img/fakemon/192-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Héliatronc Y"
+    },
+    {
+        "id": 195,
+        "img": "img/fakemon/195-mega-x.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Maraiste X"
+    },
+    {
+        "id": 195,
+        "img": "img/fakemon/195-mega-y.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Maraiste Y"
+    },
+    {
+        "id": 196,
+        "img": "img/fakemon/196-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Mentali X"
+    },
+    {
+        "id": 196,
+        "img": "img/fakemon/196-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Mentali Y"
+    },
+    {
+        "id": 197,
+        "img": "img/fakemon/197-mega-x.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Noctali X"
+    },
+    {
+        "id": 197,
+        "img": "img/fakemon/197-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Noctali Y"
+    },
+    {
+        "id": 199,
+        "img": "img/fakemon/199-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Roigada X"
+    },
+    {
+        "id": 199,
+        "img": "img/fakemon/199-mega-y.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Roigada Y"
+    },
+    {
+        "id": 20,
+        "img": "img/fakemon/20-alola-mega-x.png",
+        "type1": "dark",
+        "type2": "ground",
+        "name": "Méga-Rattatac X"
+    },
+    {
+        "id": 20,
+        "img": "img/fakemon/20-alola-mega-y.png",
+        "type1": "dark",
+        "type2": "normal",
+        "name": "Méga-Rattatac Y"
+    },
+    {
+        "id": 20,
+        "img": "img/fakemon/20-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Rattatac X"
+    },
+    {
+        "id": 20,
+        "img": "img/fakemon/20-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Rattatac Y"
+    },
+    {
+        "id": 201,
+        "img": "img/fakemon/201-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Zarbi X"
+    },
+    {
+        "id": 201,
+        "img": "img/fakemon/201-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Zarbi Y"
+    },
+    {
+        "id": 202,
+        "img": "img/fakemon/202-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Qulbutoké X"
+    },
+    {
+        "id": 202,
+        "img": "img/fakemon/202-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Qulbutoké Y"
+    },
+    {
+        "id": 203,
+        "img": "img/fakemon/203-mega-x.png",
+        "type1": "electric",
+        "type2": "psychic",
+        "name": "Méga-Girafarig X"
+    },
+    {
+        "id": 203,
+        "img": "img/fakemon/203-mega-y.png",
+        "type1": "ghost",
+        "type2": "psychic",
+        "name": "Méga-Girafarig Y"
+    },
+    {
+        "id": 205,
+        "img": "img/fakemon/205-mega-x.png",
+        "type1": "bug",
+        "type2": "grass",
+        "name": "Méga-Foretress X"
+    },
+    {
+        "id": 205,
+        "img": "img/fakemon/205-mega-y.png",
+        "type1": "bug",
+        "type2": "ghost",
+        "name": "Méga-Foretress Y"
+    },
+    {
+        "id": 206,
+        "img": "img/fakemon/206-mega-x.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Insolourdo X"
+    },
+    {
+        "id": 206,
+        "img": "img/fakemon/206-mega-y.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Insolourdo Y"
+    },
+    {
+        "id": 208,
+        "img": "img/fakemon/208-mega-x.png",
+        "type1": "steel",
+        "type2": "ground",
+        "name": "Méga-Steelix X"
+    },
+    {
+        "id": 208,
+        "img": "img/fakemon/208-mega-y.png",
+        "type1": "steel",
+        "type2": "psychic",
+        "name": "Méga-Steelix Y"
+    },
+    {
+        "id": 210,
+        "img": "img/fakemon/210-mega-x.png",
+        "type1": "fairy",
+        "type2": "steel",
+        "name": "Méga-Granbull X"
+    },
+    {
+        "id": 210,
+        "img": "img/fakemon/210-mega-y.png",
+        "type1": "fairy",
+        "type2": "fighting",
+        "name": "Méga-Granbull Y"
+    },
+    {
+        "id": 211,
+        "img": "img/fakemon/211-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Qwilfish X"
+    },
+    {
+        "id": 211,
+        "img": "img/fakemon/211-mega-y.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Qwilfish Y"
+    },
+    {
+        "id": 212,
+        "img": "img/fakemon/212-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Cizayox X"
+    },
+    {
+        "id": 212,
+        "img": "img/fakemon/212-mega-y.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Cizayox Y"
+    },
+    {
+        "id": 213,
+        "img": "img/fakemon/213-mega-x.png",
+        "type1": "bug",
+        "type2": "water",
+        "name": "Méga-Caratroc X"
+    },
+    {
+        "id": 213,
+        "img": "img/fakemon/213-mega-y.png",
+        "type1": "bug",
+        "type2": "rock",
+        "name": "Méga-Caratroc Y"
+    },
+    {
+        "id": 214,
+        "img": "img/fakemon/214-mega-x.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Scarhino X"
+    },
+    {
+        "id": 214,
+        "img": "img/fakemon/214-mega-y.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Scarhino Y"
+    },
+    {
+        "id": 217,
+        "img": "img/fakemon/217-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Ursaring X"
+    },
+    {
+        "id": 217,
+        "img": "img/fakemon/217-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Ursaring Y"
+    },
+    {
+        "id": 219,
+        "img": "img/fakemon/219-mega-x.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Volcaropod X"
+    },
+    {
+        "id": 219,
+        "img": "img/fakemon/219-mega-y.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Volcaropod Y"
+    },
+    {
+        "id": 22,
+        "img": "img/fakemon/22-mega-x.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Rapasdepic X"
+    },
+    {
+        "id": 22,
+        "img": "img/fakemon/22-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Rapasdepic Y"
+    },
+    {
+        "id": 222,
+        "img": "img/fakemon/222-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Corayon X"
+    },
+    {
+        "id": 222,
+        "img": "img/fakemon/222-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Corayon Y"
+    },
+    {
+        "id": 224,
+        "img": "img/fakemon/224-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Octillery X"
+    },
+    {
+        "id": 224,
+        "img": "img/fakemon/224-mega-y.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Octillery Y"
+    },
+    {
+        "id": 225,
+        "img": "img/fakemon/225-mega-x.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Cadoizo X"
+    },
+    {
+        "id": 225,
+        "img": "img/fakemon/225-mega-y.png",
+        "type1": "ice",
+        "type2": "flying",
+        "name": "Méga-Cadoizo Y"
+    },
+    {
+        "id": 226,
+        "img": "img/fakemon/226-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Démanta X"
+    },
+    {
+        "id": 226,
+        "img": "img/fakemon/226-mega-y.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Démanta Y"
+    },
+    {
+        "id": 227,
+        "img": "img/fakemon/227-mega-x.png",
+        "type1": "steel",
+        "type2": "dark",
+        "name": "Méga-Airmure X"
+    },
+    {
+        "id": 227,
+        "img": "img/fakemon/227-mega-y.png",
+        "type1": "steel",
+        "type2": "flying",
+        "name": "Méga-Airmure Y"
+    },
+    {
+        "id": 229,
+        "img": "img/fakemon/229-mega-x.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Méga-Démolosse X"
+    },
+    {
+        "id": 229,
+        "img": "img/fakemon/229-mega-y.png",
+        "type1": "ghost",
+        "type2": "fire",
+        "name": "Méga-Démolosse Y"
+    },
+    {
+        "id": 230,
+        "img": "img/fakemon/230-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Hyporoi X"
+    },
+    {
+        "id": 230,
+        "img": "img/fakemon/230-mega-y.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Hyporoi Y"
+    },
+    {
+        "id": 232,
+        "img": "img/fakemon/232-mega-x.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Donphan X"
+    },
+    {
+        "id": 232,
+        "img": "img/fakemon/232-mega-y.png",
+        "type1": "ground",
+        "type2": "rock",
+        "name": "Méga-Donphan Y"
+    },
+    {
+        "id": 234,
+        "img": "img/fakemon/234-mega-x.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Cerfrousse X"
+    },
+    {
+        "id": 234,
+        "img": "img/fakemon/234-mega-y.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Cerfrousse Y"
+    },
+    {
+        "id": 235,
+        "img": "img/fakemon/235-mega-x.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Queulorior X"
+    },
+    {
+        "id": 235,
+        "img": "img/fakemon/235-mega-y.png",
+        "type1": "normal",
+        "type2": "dark",
+        "name": "Méga-Queulorior Y"
+    },
+    {
+        "id": 24,
+        "img": "img/fakemon/24-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Arbok X"
+    },
+    {
+        "id": 24,
+        "img": "img/fakemon/24-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Arbok Y"
+    },
+    {
+        "id": 241,
+        "img": "img/fakemon/241-mega-x.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Écrémeuh X"
+    },
+    {
+        "id": 241,
+        "img": "img/fakemon/241-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Écrémeuh Y"
+    },
+    {
+        "id": 242,
+        "img": "img/fakemon/242-mega-x.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Leuphorie X"
+    },
+    {
+        "id": 242,
+        "img": "img/fakemon/242-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Leuphorie Y"
+    },
+    {
+        "id": 243,
+        "img": "img/fakemon/243-mega-x.png",
+        "type1": "electric",
+        "type2": "fairy",
+        "name": "Méga-Raikou X"
+    },
+    {
+        "id": 243,
+        "img": "img/fakemon/243-mega-y.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Raikou Y"
+    },
+    {
+        "id": 244,
+        "img": "img/fakemon/244-mega-x.png",
+        "type1": "fire",
+        "type2": "steel",
+        "name": "Méga-Entei X"
+    },
+    {
+        "id": 244,
+        "img": "img/fakemon/244-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Entei Y"
+    },
+    {
+        "id": 245,
+        "img": "img/fakemon/245-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Suicune X"
+    },
+    {
+        "id": 245,
+        "img": "img/fakemon/245-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Suicune Y"
+    },
+    {
+        "id": 248,
+        "img": "img/fakemon/248-mega-x.png",
+        "type1": "rock",
+        "type2": "dark",
+        "name": "Méga-Tyranocif X"
+    },
+    {
+        "id": 248,
+        "img": "img/fakemon/248-mega-y.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Tyranocif Y"
+    },
+    {
+        "id": 249,
+        "img": "img/fakemon/249-mega-x.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Lugia X"
+    },
+    {
+        "id": 249,
+        "img": "img/fakemon/249-mega-y.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Lugia Y"
+    },
+    {
+        "id": 250,
+        "img": "img/fakemon/250-mega-x.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Ho-Oh X"
+    },
+    {
+        "id": 250,
+        "img": "img/fakemon/250-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Ho-Oh Y"
+    },
+    {
+        "id": 251,
+        "img": "img/fakemon/251-mega-x.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Celebi X"
+    },
+    {
+        "id": 251,
+        "img": "img/fakemon/251-mega-y.png",
+        "type1": "psychic",
+        "type2": "grass",
+        "name": "Méga-Celebi Y"
+    },
+    {
+        "id": 254,
+        "img": "img/fakemon/254-mega-x.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Jungko X"
+    },
+    {
+        "id": 254,
+        "img": "img/fakemon/254-mega-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Jungko Y"
+    },
+    {
+        "id": 254,
+        "img": "img/fakemon/254-mega-z.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Jungko Z"
+    },
+    {
+        "id": 257,
+        "img": "img/fakemon/257-mega-x.png",
+        "type1": "fire",
+        "type2": "fighting",
+        "name": "Méga-Braségali X"
+    },
+    {
+        "id": 257,
+        "img": "img/fakemon/257-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Braségali Y"
+    },
+    {
+        "id": 257,
+        "img": "img/fakemon/257-mega-z.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Braségali Z"
+    },
+    {
+        "id": 26,
+        "img": "img/fakemon/26-alola-mega-x.png",
+        "type1": "electric",
+        "type2": "fairy",
+        "name": "Méga-Raichu X"
+    },
+    {
+        "id": 26,
+        "img": "img/fakemon/26-alola-mega-y.png",
+        "type1": "electric",
+        "type2": "psychic",
+        "name": "Méga-Raichu Y"
+    },
+    {
+        "id": 26,
+        "img": "img/fakemon/26-mega-x.png",
+        "type1": "electric",
+        "type2": "ground",
+        "name": "Méga-Raichu X"
+    },
+    {
+        "id": 26,
+        "img": "img/fakemon/26-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Raichu Y"
+    },
+    {
+        "id": 260,
+        "img": "img/fakemon/260-mega-x.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Laggron X"
+    },
+    {
+        "id": 260,
+        "img": "img/fakemon/260-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Laggron Y"
+    },
+    {
+        "id": 260,
+        "img": "img/fakemon/260-mega-z.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Laggron Z"
+    },
+    {
+        "id": 262,
+        "img": "img/fakemon/262-mega-x.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Grahyèna X"
+    },
+    {
+        "id": 262,
+        "img": "img/fakemon/262-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Grahyèna Y"
+    },
+    {
+        "id": 264,
+        "img": "img/fakemon/264-galar-mega-x.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Linéon X"
+    },
+    {
+        "id": 264,
+        "img": "img/fakemon/264-galar-mega-y.png",
+        "type1": "dark",
+        "type2": "normal",
+        "name": "Méga-Linéon Y"
+    },
+    {
+        "id": 264,
+        "img": "img/fakemon/264-mega-x.png",
+        "type1": "normal",
+        "type2": "ground",
+        "name": "Méga-Linéon X"
+    },
+    {
+        "id": 264,
+        "img": "img/fakemon/264-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Linéon Y"
+    },
+    {
+        "id": 267,
+        "img": "img/fakemon/267-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Charmillon X"
+    },
+    {
+        "id": 267,
+        "img": "img/fakemon/267-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Charmillon Y"
+    },
+    {
+        "id": 269,
+        "img": "img/fakemon/269-mega-x.png",
+        "type1": "bug",
+        "type2": "psychic",
+        "name": "Méga-Papinox X"
+    },
+    {
+        "id": 269,
+        "img": "img/fakemon/269-mega-y.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Papinox Y"
+    },
+    {
+        "id": 272,
+        "img": "img/fakemon/272-mega-x.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Ludicolo X"
+    },
+    {
+        "id": 272,
+        "img": "img/fakemon/272-mega-y.png",
+        "type1": "water",
+        "type2": "grass",
+        "name": "Méga-Ludicolo Y"
+    },
+    {
+        "id": 275,
+        "img": "img/fakemon/275-mega-x.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Tengalice X"
+    },
+    {
+        "id": 275,
+        "img": "img/fakemon/275-mega-y.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Tengalice Y"
+    },
+    {
+        "id": 277,
+        "img": "img/fakemon/277-mega-x.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Hélédelle X"
+    },
+    {
+        "id": 277,
+        "img": "img/fakemon/277-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Hélédelle Y"
+    },
+    {
+        "id": 279,
+        "img": "img/fakemon/279-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Bekipan X"
+    },
+    {
+        "id": 279,
+        "img": "img/fakemon/279-mega-y.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Bekipan Y"
+    },
+    {
+        "id": 28,
+        "img": "img/fakemon/28-alola-mega-x.png",
+        "type1": "ice",
+        "type2": "water",
+        "name": "Méga-Sablaireau X"
+    },
+    {
+        "id": 28,
+        "img": "img/fakemon/28-alola-mega-y.png",
+        "type1": "ice",
+        "type2": "steel",
+        "name": "Méga-Sablaireau Y"
+    },
+    {
+        "id": 28,
+        "img": "img/fakemon/28-mega-x.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Sablaireau X"
+    },
+    {
+        "id": 28,
+        "img": "img/fakemon/28-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Sablaireau Y"
+    },
+    {
+        "id": 282,
+        "img": "img/fakemon/282-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Gardevoir X"
+    },
+    {
+        "id": 282,
+        "img": "img/fakemon/282-mega-y.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Gardevoir Y"
+    },
+    {
+        "id": 284,
+        "img": "img/fakemon/284-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Maskadra X"
+    },
+    {
+        "id": 284,
+        "img": "img/fakemon/284-mega-y.png",
+        "type1": "bug",
+        "type2": "ice",
+        "name": "Méga-Maskadra Y"
+    },
+    {
+        "id": 286,
+        "img": "img/fakemon/286-mega-x.png",
+        "type1": "grass",
+        "type2": "rock",
+        "name": "Méga-Chapignon X"
+    },
+    {
+        "id": 286,
+        "img": "img/fakemon/286-mega-y.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Chapignon Y"
+    },
+    {
+        "id": 289,
+        "img": "img/fakemon/289-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Monaflèmit X"
+    },
+    {
+        "id": 289,
+        "img": "img/fakemon/289-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Monaflèmit Y"
+    },
+    {
+        "id": 291,
+        "img": "img/fakemon/291-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Ninjask X"
+    },
+    {
+        "id": 291,
+        "img": "img/fakemon/291-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Ninjask Y"
+    },
+    {
+        "id": 292,
+        "img": "img/fakemon/292-mega-x.png",
+        "type1": "bug",
+        "type2": "fairy",
+        "name": "Méga-Munja X"
+    },
+    {
+        "id": 292,
+        "img": "img/fakemon/292-mega-y.png",
+        "type1": "bug",
+        "type2": "ghost",
+        "name": "Méga-Munja Y"
+    },
+    {
+        "id": 295,
+        "img": "img/fakemon/295-mega-x.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Brouhabam X"
+    },
+    {
+        "id": 295,
+        "img": "img/fakemon/295-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Brouhabam Y"
+    },
+    {
+        "id": 297,
+        "img": "img/fakemon/297-mega-x.png",
+        "type1": "fighting",
+        "type2": "psychic",
+        "name": "Méga-Hariyama X"
+    },
+    {
+        "id": 297,
+        "img": "img/fakemon/297-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Hariyama Y"
+    },
+    {
+        "id": 3,
+        "img": "img/fakemon/3-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Florizarre X"
+    },
+    {
+        "id": 3,
+        "img": "img/fakemon/3-mega-y.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Florizarre Y"
+    },
+    {
+        "id": 3,
+        "img": "img/fakemon/3-mega-z.png",
+        "type1": "grass",
+        "type2": "ice",
+        "name": "Méga-Florizarre Z"
+    },
+    {
+        "id": 301,
+        "img": "img/fakemon/301-mega-x.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Delcatty X"
+    },
+    {
+        "id": 301,
+        "img": "img/fakemon/301-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Delcatty Y"
+    },
+    {
+        "id": 302,
+        "img": "img/fakemon/302-mega-x.png",
+        "type1": "dark",
+        "type2": "ghost",
+        "name": "Méga-Ténéfix X"
+    },
+    {
+        "id": 302,
+        "img": "img/fakemon/302-mega-y.png",
+        "type1": "dark",
+        "type2": "rock",
+        "name": "Méga-Ténéfix Y"
+    },
+    {
+        "id": 303,
+        "img": "img/fakemon/303-mega-x.png",
+        "type1": "steel",
+        "type2": "fairy",
+        "name": "Méga-Mysdibule X"
+    },
+    {
+        "id": 303,
+        "img": "img/fakemon/303-mega-y.png",
+        "type1": "steel",
+        "type2": "ghost",
+        "name": "Méga-Mysdibule Y"
+    },
+    {
+        "id": 306,
+        "img": "img/fakemon/306-mega-x.png",
+        "type1": "steel",
+        "type2": "rock",
+        "name": "Méga-Galeking X"
+    },
+    {
+        "id": 306,
+        "img": "img/fakemon/306-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Galeking Y"
+    },
+    {
+        "id": 308,
+        "img": "img/fakemon/308-mega-x.png",
+        "type1": "fighting",
+        "type2": "psychic",
+        "name": "Méga-Charmina X"
+    },
+    {
+        "id": 308,
+        "img": "img/fakemon/308-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Charmina Y"
+    },
+    {
+        "id": 31,
+        "img": "img/fakemon/31-mega-x.png",
+        "type1": "flying",
+        "type2": "ground",
+        "name": "Méga-Nidoqueen X"
+    },
+    {
+        "id": 31,
+        "img": "img/fakemon/31-mega-y.png",
+        "type1": "poison",
+        "type2": "ground",
+        "name": "Méga-Nidoqueen Y"
+    },
+    {
+        "id": 310,
+        "img": "img/fakemon/310-mega-x.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Élecsprint X"
+    },
+    {
+        "id": 310,
+        "img": "img/fakemon/310-mega-y.png",
+        "type1": "electric",
+        "type2": "steel",
+        "name": "Méga-Élecsprint Y"
+    },
+    {
+        "id": 311,
+        "img": "img/fakemon/311-mega-x.png",
+        "type1": "electric",
+        "type2": "steel",
+        "name": "Méga-Posipi X"
+    },
+    {
+        "id": 311,
+        "img": "img/fakemon/311-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Posipi Y"
+    },
+    {
+        "id": 312,
+        "img": "img/fakemon/312-mega-x.png",
+        "type1": "electric",
+        "type2": "steel",
+        "name": "Méga-Négapi X"
+    },
+    {
+        "id": 312,
+        "img": "img/fakemon/312-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Négapi Y"
+    },
+    {
+        "id": 313,
+        "img": "img/fakemon/313-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Muciole X"
+    },
+    {
+        "id": 313,
+        "img": "img/fakemon/313-mega-y.png",
+        "type1": "bug",
+        "type2": "bug",
+        "name": "Méga-Muciole Y"
+    },
+    {
+        "id": 314,
+        "img": "img/fakemon/314-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Lumivole X"
+    },
+    {
+        "id": 314,
+        "img": "img/fakemon/314-mega-y.png",
+        "type1": "bug",
+        "type2": "bug",
+        "name": "Méga-Lumivole Y"
+    },
+    {
+        "id": 315,
+        "img": "img/fakemon/315-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Rosélia X"
+    },
+    {
+        "id": 315,
+        "img": "img/fakemon/315-mega-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Rosélia Y"
+    },
+    {
+        "id": 317,
+        "img": "img/fakemon/317-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Avaltout X"
+    },
+    {
+        "id": 317,
+        "img": "img/fakemon/317-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Avaltout Y"
+    },
+    {
+        "id": 319,
+        "img": "img/fakemon/319-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Sharpedo X"
+    },
+    {
+        "id": 319,
+        "img": "img/fakemon/319-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Sharpedo Y"
+    },
+    {
+        "id": 321,
+        "img": "img/fakemon/321-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Wailord X"
+    },
+    {
+        "id": 321,
+        "img": "img/fakemon/321-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Wailord Y"
+    },
+    {
+        "id": 323,
+        "img": "img/fakemon/323-mega-x.png",
+        "type1": "fire",
+        "type2": "ground",
+        "name": "Méga-Camérupt X"
+    },
+    {
+        "id": 323,
+        "img": "img/fakemon/323-mega-y.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Camérupt Y"
+    },
+    {
+        "id": 324,
+        "img": "img/fakemon/324-mega-x.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Chartor X"
+    },
+    {
+        "id": 324,
+        "img": "img/fakemon/324-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Chartor Y"
+    },
+    {
+        "id": 326,
+        "img": "img/fakemon/326-mega-x.png",
+        "type1": "psychic",
+        "type2": "fighting",
+        "name": "Méga-Groret X"
+    },
+    {
+        "id": 326,
+        "img": "img/fakemon/326-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Groret Y"
+    },
+    {
+        "id": 327,
+        "img": "img/fakemon/327-mega-x.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Spinda X"
+    },
+    {
+        "id": 327,
+        "img": "img/fakemon/327-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Spinda Y"
+    },
+    {
+        "id": 330,
+        "img": "img/fakemon/330-mega-x.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Libégon X"
+    },
+    {
+        "id": 330,
+        "img": "img/fakemon/330-mega-y.png",
+        "type1": "ground",
+        "type2": "dragon",
+        "name": "Méga-Libégon Y"
+    },
+    {
+        "id": 332,
+        "img": "img/fakemon/332-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Cacturne X"
+    },
+    {
+        "id": 332,
+        "img": "img/fakemon/332-mega-y.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Cacturne Y"
+    },
+    {
+        "id": 334,
+        "img": "img/fakemon/334-mega-x.png",
+        "type1": "dragon",
+        "type2": "fairy",
+        "name": "Méga-Altaria X"
+    },
+    {
+        "id": 334,
+        "img": "img/fakemon/334-mega-y.png",
+        "type1": "dragon",
+        "type2": "psychic",
+        "name": "Méga-Altaria Y"
+    },
+    {
+        "id": 335,
+        "img": "img/fakemon/335-mega-x.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Mangriff X"
+    },
+    {
+        "id": 335,
+        "img": "img/fakemon/335-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Mangriff Y"
+    },
+    {
+        "id": 336,
+        "img": "img/fakemon/336-mega-x.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Méga-Séviper X"
+    },
+    {
+        "id": 336,
+        "img": "img/fakemon/336-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Séviper Y"
+    },
+    {
+        "id": 337,
+        "img": "img/fakemon/337-mega-x.png",
+        "type1": "rock",
+        "type2": "ghost",
+        "name": "Méga-Séléroc X"
+    },
+    {
+        "id": 337,
+        "img": "img/fakemon/337-mega-y.png",
+        "type1": "rock",
+        "type2": "psychic",
+        "name": "Méga-Séléroc Y"
+    },
+    {
+        "id": 338,
+        "img": "img/fakemon/338-mega-x.png",
+        "type1": "rock",
+        "type2": "fairy",
+        "name": "Méga-Solaroc X"
+    },
+    {
+        "id": 338,
+        "img": "img/fakemon/338-mega-y.png",
+        "type1": "rock",
+        "type2": "psychic",
+        "name": "Méga-Solaroc Y"
+    },
+    {
+        "id": 34,
+        "img": "img/fakemon/34-mega-x.png",
+        "type1": "flying",
+        "type2": "ground",
+        "name": "Méga-Nidoking X"
+    },
+    {
+        "id": 34,
+        "img": "img/fakemon/34-mega-y.png",
+        "type1": "poison",
+        "type2": "ground",
+        "name": "Méga-Nidoking Y"
+    },
+    {
+        "id": 340,
+        "img": "img/fakemon/340-mega-x.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Barbicha X"
+    },
+    {
+        "id": 340,
+        "img": "img/fakemon/340-mega-y.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Barbicha Y"
+    },
+    {
+        "id": 342,
+        "img": "img/fakemon/342-mega-x.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Colhomard X"
+    },
+    {
+        "id": 342,
+        "img": "img/fakemon/342-mega-y.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Colhomard Y"
+    },
+    {
+        "id": 344,
+        "img": "img/fakemon/344-mega-x.png",
+        "type1": "ground",
+        "type2": "flying",
+        "name": "Méga-Kaorine X"
+    },
+    {
+        "id": 344,
+        "img": "img/fakemon/344-mega-y.png",
+        "type1": "ground",
+        "type2": "psychic",
+        "name": "Méga-Kaorine Y"
+    },
+    {
+        "id": 346,
+        "img": "img/fakemon/346-mega-x.png",
+        "type1": "rock",
+        "type2": "poison",
+        "name": "Méga-Vacilys X"
+    },
+    {
+        "id": 346,
+        "img": "img/fakemon/346-mega-y.png",
+        "type1": "rock",
+        "type2": "grass",
+        "name": "Méga-Vacilys Y"
+    },
+    {
+        "id": 348,
+        "img": "img/fakemon/348-mega-x.png",
+        "type1": "steel",
+        "type2": "bug",
+        "name": "Méga-Armaldo X"
+    },
+    {
+        "id": 348,
+        "img": "img/fakemon/348-mega-y.png",
+        "type1": "rock",
+        "type2": "bug",
+        "name": "Méga-Armaldo Y"
+    },
+    {
+        "id": 350,
+        "img": "img/fakemon/350-mega-x.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Milobellus X"
+    },
+    {
+        "id": 350,
+        "img": "img/fakemon/350-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Milobellus Y"
+    },
+    {
+        "id": 351,
+        "img": "img/fakemon/351-foggy-mega-x.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Morphéo X"
+    },
+    {
+        "id": 351,
+        "img": "img/fakemon/351-rainy-mega-x.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Morphéo X"
+    },
+    {
+        "id": 351,
+        "img": "img/fakemon/351-snowy-mega-x.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Morphéo X"
+    },
+    {
+        "id": 351,
+        "img": "img/fakemon/351-sunny-mega-x.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Morphéo X"
+    },
+    {
+        "id": 352,
+        "img": "img/fakemon/352-mega-x.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Kecleon X"
+    },
+    {
+        "id": 352,
+        "img": "img/fakemon/352-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Kecleon Y"
+    },
+    {
+        "id": 354,
+        "img": "img/fakemon/354-mega-x.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Branette X"
+    },
+    {
+        "id": 354,
+        "img": "img/fakemon/354-mega-y.png",
+        "type1": "ghost",
+        "type2": "ice",
+        "name": "Méga-Branette Y"
+    },
+    {
+        "id": 356,
+        "img": "img/fakemon/356-mega-x.png",
+        "type1": "ghost",
+        "type2": "electric",
+        "name": "Méga-Téraclope X"
+    },
+    {
+        "id": 356,
+        "img": "img/fakemon/356-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Téraclope Y"
+    },
+    {
+        "id": 357,
+        "img": "img/fakemon/357-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Tropius X"
+    },
+    {
+        "id": 357,
+        "img": "img/fakemon/357-mega-y.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Tropius Y"
+    },
+    {
+        "id": 358,
+        "img": "img/fakemon/358-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Éoko X"
+    },
+    {
+        "id": 358,
+        "img": "img/fakemon/358-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Éoko Y"
+    },
+    {
+        "id": 359,
+        "img": "img/fakemon/359-mega-x.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Absol X"
+    },
+    {
+        "id": 359,
+        "img": "img/fakemon/359-mega-y.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Absol Y"
+    },
+    {
+        "id": 36,
+        "img": "img/fakemon/36-mega-x.png",
+        "type1": "fairy",
+        "type2": "dragon",
+        "name": "Méga-Mélodelfe X"
+    },
+    {
+        "id": 36,
+        "img": "img/fakemon/36-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Mélodelfe Y"
+    },
+    {
+        "id": 362,
+        "img": "img/fakemon/362-mega-x.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Oniglali X"
+    },
+    {
+        "id": 362,
+        "img": "img/fakemon/362-mega-y.png",
+        "type1": "ice",
+        "type2": "steel",
+        "name": "Méga-Oniglali Y"
+    },
+    {
+        "id": 365,
+        "img": "img/fakemon/365-mega-x.png",
+        "type1": "ice",
+        "type2": "rock",
+        "name": "Méga-Kaimorse X"
+    },
+    {
+        "id": 365,
+        "img": "img/fakemon/365-mega-y.png",
+        "type1": "ice",
+        "type2": "water",
+        "name": "Méga-Kaimorse Y"
+    },
+    {
+        "id": 367,
+        "img": "img/fakemon/367-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Serpang X"
+    },
+    {
+        "id": 367,
+        "img": "img/fakemon/367-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Serpang Y"
+    },
+    {
+        "id": 368,
+        "img": "img/fakemon/368-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Rosabyss X"
+    },
+    {
+        "id": 368,
+        "img": "img/fakemon/368-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Rosabyss Y"
+    },
+    {
+        "id": 369,
+        "img": "img/fakemon/369-mega-x.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Relicanth X"
+    },
+    {
+        "id": 369,
+        "img": "img/fakemon/369-mega-y.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Relicanth Y"
+    },
+    {
+        "id": 370,
+        "img": "img/fakemon/370-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Lovdisc X"
+    },
+    {
+        "id": 370,
+        "img": "img/fakemon/370-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Lovdisc Y"
+    },
+    {
+        "id": 373,
+        "img": "img/fakemon/373-mega-x.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Méga-Drattak X"
+    },
+    {
+        "id": 373,
+        "img": "img/fakemon/373-mega-y.png",
+        "type1": "dragon",
+        "type2": "fire",
+        "name": "Méga-Drattak Y"
+    },
+    {
+        "id": 376,
+        "img": "img/fakemon/376-mega-x.png",
+        "type1": "steel",
+        "type2": "psychic",
+        "name": "Méga-Métalosse X"
+    },
+    {
+        "id": 376,
+        "img": "img/fakemon/376-mega-y.png",
+        "type1": "steel",
+        "type2": "rock",
+        "name": "Méga-Métalosse Y"
+    },
+    {
+        "id": 377,
+        "img": "img/fakemon/377-mega-x.png",
+        "type1": "rock",
+        "type2": "psychic",
+        "name": "Méga-Regirock X"
+    },
+    {
+        "id": 377,
+        "img": "img/fakemon/377-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Regirock Y"
+    },
+    {
+        "id": 378,
+        "img": "img/fakemon/378-mega-x.png",
+        "type1": "ice",
+        "type2": "psychic",
+        "name": "Méga-Regice X"
+    },
+    {
+        "id": 378,
+        "img": "img/fakemon/378-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Regice Y"
+    },
+    {
+        "id": 379,
+        "img": "img/fakemon/379-mega-x.png",
+        "type1": "steel",
+        "type2": "electric",
+        "name": "Méga-Registeel X"
+    },
+    {
+        "id": 379,
+        "img": "img/fakemon/379-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Registeel Y"
+    },
+    {
+        "id": 38,
+        "img": "img/fakemon/38-alola-mega-x.png",
+        "type1": "ice",
+        "type2": "fire",
+        "name": "Méga-Feunard X"
+    },
+    {
+        "id": 38,
+        "img": "img/fakemon/38-alola-mega-y.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Feunard Y"
+    },
+    {
+        "id": 38,
+        "img": "img/fakemon/38-mega-x.png",
+        "type1": "fire",
+        "type2": "fighting",
+        "name": "Méga-Feunard X"
+    },
+    {
+        "id": 38,
+        "img": "img/fakemon/38-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Feunard Y"
+    },
+    {
+        "id": 380,
+        "img": "img/fakemon/380-mega-x.png",
+        "type1": "dragon",
+        "type2": "psychic",
+        "name": "Méga-Latias X"
+    },
+    {
+        "id": 380,
+        "img": "img/fakemon/380-mega-y.png",
+        "type1": "dragon",
+        "type2": "fire",
+        "name": "Méga-Latias Y"
+    },
+    {
+        "id": 381,
+        "img": "img/fakemon/381-mega-x.png",
+        "type1": "dragon",
+        "type2": "psychic",
+        "name": "Méga-Latios X"
+    },
+    {
+        "id": 381,
+        "img": "img/fakemon/381-mega-y.png",
+        "type1": "dragon",
+        "type2": "water",
+        "name": "Méga-Latios Y"
+    },
+    {
+        "id": 382,
+        "img": "img/fakemon/382-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Kyogre X"
+    },
+    {
+        "id": 383,
+        "img": "img/fakemon/383-mega-x.png",
+        "type1": "ground",
+        "type2": "fire",
+        "name": "Méga-Groudon X"
+    },
+    {
+        "id": 384,
+        "img": "img/fakemon/384-mega-x.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Méga-Rayquaza X"
+    },
+    {
+        "id": 384,
+        "img": "img/fakemon/384-mega-y.png",
+        "type1": "dragon",
+        "type2": "steel",
+        "name": "Méga-Rayquaza Y"
+    },
+    {
+        "id": 385,
+        "img": "img/fakemon/385-mega-x.png",
+        "type1": "steel",
+        "type2": "fairy",
+        "name": "Méga-Jirachi X"
+    },
+    {
+        "id": 385,
+        "img": "img/fakemon/385-mega-y.png",
+        "type1": "steel",
+        "type2": "psychic",
+        "name": "Méga-Jirachi Y"
+    },
+    {
+        "id": 386,
+        "img": "img/fakemon/386-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Deoxys X"
+    },
+    {
+        "id": 386,
+        "img": "img/fakemon/386-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Deoxys Y"
+    },
+    {
+        "id": 389,
+        "img": "img/fakemon/389-mega-x.png",
+        "type1": "grass",
+        "type2": "steel",
+        "name": "Méga-Torterra X"
+    },
+    {
+        "id": 389,
+        "img": "img/fakemon/389-mega-y.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Torterra Y"
+    },
+    {
+        "id": 389,
+        "img": "img/fakemon/389-mega-z.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Torterra Z"
+    },
+    {
+        "id": 392,
+        "img": "img/fakemon/392-mega-x.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Simiabraz X"
+    },
+    {
+        "id": 392,
+        "img": "img/fakemon/392-mega-y.png",
+        "type1": "fire",
+        "type2": "fighting",
+        "name": "Méga-Simiabraz Y"
+    },
+    {
+        "id": 392,
+        "img": "img/fakemon/392-mega-z.png",
+        "type1": "fire",
+        "type2": "water",
+        "name": "Méga-Simiabraz Z"
+    },
+    {
+        "id": 394,
+        "img": "img/fakemon/394-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Prinplouf X"
+    },
+    {
+        "id": 394,
+        "img": "img/fakemon/394-mega-y.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Prinplouf Y"
+    },
+    {
+        "id": 394,
+        "img": "img/fakemon/394-mega-z.png",
+        "type1": "water",
+        "type2": "electric",
+        "name": "Méga-Prinplouf Z"
+    },
+    {
+        "id": 398,
+        "img": "img/fakemon/398-mega-x.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Étouraptor X"
+    },
+    {
+        "id": 398,
+        "img": "img/fakemon/398-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Étouraptor Y"
+    },
+    {
+        "id": 40,
+        "img": "img/fakemon/40-mega-x.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Grodoudou X"
+    },
+    {
+        "id": 40,
+        "img": "img/fakemon/40-mega-y.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Grodoudou Y"
+    },
+    {
+        "id": 400,
+        "img": "img/fakemon/400-mega-x.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Méga-Castorno X"
+    },
+    {
+        "id": 400,
+        "img": "img/fakemon/400-mega-y.png",
+        "type1": "normal",
+        "type2": "water",
+        "name": "Méga-Castorno Y"
+    },
+    {
+        "id": 402,
+        "img": "img/fakemon/402-mega-x.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Mélokrik X"
+    },
+    {
+        "id": 402,
+        "img": "img/fakemon/402-mega-y.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Mélokrik Y"
+    },
+    {
+        "id": 405,
+        "img": "img/fakemon/405-mega-x.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Luxray X"
+    },
+    {
+        "id": 405,
+        "img": "img/fakemon/405-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Luxray Y"
+    },
+    {
+        "id": 407,
+        "img": "img/fakemon/407-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Roserade X"
+    },
+    {
+        "id": 407,
+        "img": "img/fakemon/407-mega-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Roserade Y"
+    },
+    {
+        "id": 409,
+        "img": "img/fakemon/409-mega-x.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Charkos X"
+    },
+    {
+        "id": 409,
+        "img": "img/fakemon/409-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Charkos Y"
+    },
+    {
+        "id": 411,
+        "img": "img/fakemon/411-mega-x.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Bastiodon X"
+    },
+    {
+        "id": 411,
+        "img": "img/fakemon/411-mega-y.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Bastiodon Y"
+    },
+    {
+        "id": 414,
+        "img": "img/fakemon/414-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Papilord X"
+    },
+    {
+        "id": 414,
+        "img": "img/fakemon/414-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Papilord Y"
+    },
+    {
+        "id": 416,
+        "img": "img/fakemon/416-mega-x.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Apireine X"
+    },
+    {
+        "id": 416,
+        "img": "img/fakemon/416-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Apireine Y"
+    },
+    {
+        "id": 417,
+        "img": "img/fakemon/417-mega-x.png",
+        "type1": "electric",
+        "type2": "ice",
+        "name": "Méga-Pachirisu X"
+    },
+    {
+        "id": 417,
+        "img": "img/fakemon/417-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Pachirisu Y"
+    },
+    {
+        "id": 419,
+        "img": "img/fakemon/419-mega-x.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Mustéflott X"
+    },
+    {
+        "id": 419,
+        "img": "img/fakemon/419-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Mustéflott Y"
+    },
+    {
+        "id": 421,
+        "img": "img/fakemon/421-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Ceriflor X"
+    },
+    {
+        "id": 421,
+        "img": "img/fakemon/421-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Ceriflor Y"
+    },
+    {
+        "id": 423,
+        "img": "img/fakemon/423-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Tritosor X"
+    },
+    {
+        "id": 423,
+        "img": "img/fakemon/423-mega-y.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Tritosor Y"
+    },
+    {
+        "id": 423,
+        "img": "img/fakemon/423-mega-z.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Tritosor Z"
+    },
+    {
+        "id": 424,
+        "img": "img/fakemon/424-mega-x.png",
+        "type1": "normal",
+        "type2": "dark",
+        "name": "Méga-Capidextre X"
+    },
+    {
+        "id": 424,
+        "img": "img/fakemon/424-mega-y.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Capidextre Y"
+    },
+    {
+        "id": 426,
+        "img": "img/fakemon/426-mega-x.png",
+        "type1": "ghost",
+        "type2": "poison",
+        "name": "Méga-Grodrive X"
+    },
+    {
+        "id": 426,
+        "img": "img/fakemon/426-mega-y.png",
+        "type1": "ghost",
+        "type2": "flying",
+        "name": "Méga-Grodrive Y"
+    },
+    {
+        "id": 428,
+        "img": "img/fakemon/428-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Lockpin X"
+    },
+    {
+        "id": 428,
+        "img": "img/fakemon/428-mega-y.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Lockpin Y"
+    },
+    {
+        "id": 429,
+        "img": "img/fakemon/429-mega-x.png",
+        "type1": "ghost",
+        "type2": "psychic",
+        "name": "Méga-Magirêve X"
+    },
+    {
+        "id": 429,
+        "img": "img/fakemon/429-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Magirêve Y"
+    },
+    {
+        "id": 429,
+        "img": "img/fakemon/429-mega-z.png",
+        "type1": "ghost",
+        "type2": "poison",
+        "name": "Méga-Magirêve Z"
+    },
+    {
+        "id": 430,
+        "img": "img/fakemon/430-mega-x.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Corboss X"
+    },
+    {
+        "id": 430,
+        "img": "img/fakemon/430-mega-y.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Corboss Y"
+    },
+    {
+        "id": 432,
+        "img": "img/fakemon/432-mega-x.png",
+        "type1": "normal",
+        "type2": "rock",
+        "name": "Méga-Chaffreux X"
+    },
+    {
+        "id": 432,
+        "img": "img/fakemon/432-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Chaffreux Y"
+    },
+    {
+        "id": 435,
+        "img": "img/fakemon/435-mega-x.png",
+        "type1": "poison",
+        "type2": "fire",
+        "name": "Méga-Moufflair X"
+    },
+    {
+        "id": 435,
+        "img": "img/fakemon/435-mega-y.png",
+        "type1": "poison",
+        "type2": "dark",
+        "name": "Méga-Moufflair Y"
+    },
+    {
+        "id": 437,
+        "img": "img/fakemon/437-mega-x.png",
+        "type1": "steel",
+        "type2": "ghost",
+        "name": "Méga-Archéodong X"
+    },
+    {
+        "id": 437,
+        "img": "img/fakemon/437-mega-y.png",
+        "type1": "poison",
+        "type2": "dark",
+        "name": "Méga-Archéodong Y"
+    },
+    {
+        "id": 441,
+        "img": "img/fakemon/441-mega-x.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Méga-Pijako X"
+    },
+    {
+        "id": 441,
+        "img": "img/fakemon/441-mega-y.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Méga-Pijako Y"
+    },
+    {
+        "id": 442,
+        "img": "img/fakemon/442-mega-x.png",
+        "type1": "ghost",
+        "type2": "poison",
+        "name": "Méga-Spiritomb X"
+    },
+    {
+        "id": 442,
+        "img": "img/fakemon/442-mega-y.png",
+        "type1": "ghost",
+        "type2": "dark",
+        "name": "Méga-Spiritomb Y"
+    },
+    {
+        "id": 445,
+        "img": "img/fakemon/445-mega-x.png",
+        "type1": "dragon",
+        "type2": "ground",
+        "name": "Méga-Carchacrok X"
+    },
+    {
+        "id": 445,
+        "img": "img/fakemon/445-mega-y.png",
+        "type1": "dragon",
+        "type2": "fighting",
+        "name": "Méga-Carchacrok Y"
+    },
+    {
+        "id": 448,
+        "img": "img/fakemon/448-mega-x.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Lucario X"
+    },
+    {
+        "id": 448,
+        "img": "img/fakemon/448-mega-y.png",
+        "type1": "fighting",
+        "type2": "electric",
+        "name": "Méga-Lucario Y"
+    },
+    {
+        "id": 45,
+        "img": "img/fakemon/45-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Rafflesia X"
+    },
+    {
+        "id": 45,
+        "img": "img/fakemon/45-mega-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Rafflesia Y"
+    },
+    {
+        "id": 450,
+        "img": "img/fakemon/450-mega-x.png",
+        "type1": "ground",
+        "type2": "water",
+        "name": "Méga-Hippodocus X"
+    },
+    {
+        "id": 450,
+        "img": "img/fakemon/450-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Hippodocus Y"
+    },
+    {
+        "id": 452,
+        "img": "img/fakemon/452-mega-x.png",
+        "type1": "poison",
+        "type2": "dragon",
+        "name": "Méga-Drascore X"
+    },
+    {
+        "id": 452,
+        "img": "img/fakemon/452-mega-y.png",
+        "type1": "poison",
+        "type2": "dark",
+        "name": "Méga-Drascore Y"
+    },
+    {
+        "id": 454,
+        "img": "img/fakemon/454-mega-x.png",
+        "type1": "poison",
+        "type2": "water",
+        "name": "Méga-Coatox X"
+    },
+    {
+        "id": 454,
+        "img": "img/fakemon/454-mega-y.png",
+        "type1": "poison",
+        "type2": "fighting",
+        "name": "Méga-Coatox Y"
+    },
+    {
+        "id": 455,
+        "img": "img/fakemon/455-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Vortente X"
+    },
+    {
+        "id": 455,
+        "img": "img/fakemon/455-mega-y.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Vortente Y"
+    },
+    {
+        "id": 457,
+        "img": "img/fakemon/457-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Luminéon X"
+    },
+    {
+        "id": 457,
+        "img": "img/fakemon/457-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Luminéon Y"
+    },
+    {
+        "id": 460,
+        "img": "img/fakemon/460-mega-x.png",
+        "type1": "grass",
+        "type2": "ice",
+        "name": "Méga-Blizzaroi X"
+    },
+    {
+        "id": 460,
+        "img": "img/fakemon/460-mega-y.png",
+        "type1": "grass",
+        "type2": "rock",
+        "name": "Méga-Blizzaroi Y"
+    },
+    {
+        "id": 461,
+        "img": "img/fakemon/461-mega-x.png",
+        "type1": "dark",
+        "type2": "electric",
+        "name": "Méga-Dimoret X"
+    },
+    {
+        "id": 461,
+        "img": "img/fakemon/461-mega-y.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Méga-Dimoret Y"
+    },
+    {
+        "id": 461,
+        "img": "img/fakemon/461-mega-z.png",
+        "type1": "dark",
+        "type2": "ice",
+        "name": "Méga-Dimoret Z"
+    },
+    {
+        "id": 462,
+        "img": "img/fakemon/462-mega-x.png",
+        "type1": "electric",
+        "type2": "psychic",
+        "name": "Méga-Magnézone X"
+    },
+    {
+        "id": 462,
+        "img": "img/fakemon/462-mega-y.png",
+        "type1": "electric",
+        "type2": "steel",
+        "name": "Méga-Magnézone Y"
+    },
+    {
+        "id": 463,
+        "img": "img/fakemon/463-mega-x.png",
+        "type1": "normal",
+        "type2": "ice",
+        "name": "Méga-Coudlangue X"
+    },
+    {
+        "id": 463,
+        "img": "img/fakemon/463-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Coudlangue Y"
+    },
+    {
+        "id": 464,
+        "img": "img/fakemon/464-mega-x.png",
+        "type1": "ground",
+        "type2": "grass",
+        "name": "Méga-Rhinastoc X"
+    },
+    {
+        "id": 464,
+        "img": "img/fakemon/464-mega-y.png",
+        "type1": "ground",
+        "type2": "rock",
+        "name": "Méga-Rhinastoc Y"
+    },
+    {
+        "id": 465,
+        "img": "img/fakemon/465-mega-x.png",
+        "type1": "grass",
+        "type2": "ice",
+        "name": "Méga-Bouldeneu X"
+    },
+    {
+        "id": 465,
+        "img": "img/fakemon/465-mega-y.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Bouldeneu Y"
+    },
+    {
+        "id": 466,
+        "img": "img/fakemon/466-mega-x.png",
+        "type1": "electric",
+        "type2": "ice",
+        "name": "Méga-Élekable X"
+    },
+    {
+        "id": 466,
+        "img": "img/fakemon/466-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Élekable Y"
+    },
+    {
+        "id": 467,
+        "img": "img/fakemon/467-mega-x.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Maganon X"
+    },
+    {
+        "id": 467,
+        "img": "img/fakemon/467-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Maganon Y"
+    },
+    {
+        "id": 468,
+        "img": "img/fakemon/468-mega-x.png",
+        "type1": "fairy",
+        "type2": "psychic",
+        "name": "Méga-Togekiss X"
+    },
+    {
+        "id": 468,
+        "img": "img/fakemon/468-mega-y.png",
+        "type1": "fairy",
+        "type2": "flying",
+        "name": "Méga-Togekiss Y"
+    },
+    {
+        "id": 469,
+        "img": "img/fakemon/469-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Yanmega X"
+    },
+    {
+        "id": 469,
+        "img": "img/fakemon/469-mega-y.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Yanmega Y"
+    },
+    {
+        "id": 47,
+        "img": "img/fakemon/47-mega-x.png",
+        "type1": "bug",
+        "type2": "rock",
+        "name": "Méga-Parasect X"
+    },
+    {
+        "id": 47,
+        "img": "img/fakemon/47-mega-y.png",
+        "type1": "bug",
+        "type2": "grass",
+        "name": "Méga-Parasect Y"
+    },
+    {
+        "id": 470,
+        "img": "img/fakemon/470-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Phyllali X"
+    },
+    {
+        "id": 470,
+        "img": "img/fakemon/470-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Phyllali Y"
+    },
+    {
+        "id": 471,
+        "img": "img/fakemon/471-mega-x.png",
+        "type1": "ice",
+        "type2": "water",
+        "name": "Méga-Givrali X"
+    },
+    {
+        "id": 471,
+        "img": "img/fakemon/471-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Givrali Y"
+    },
+    {
+        "id": 472,
+        "img": "img/fakemon/472-mega-x.png",
+        "type1": "ground",
+        "type2": "dragon",
+        "name": "Méga-Scorvol X"
+    },
+    {
+        "id": 472,
+        "img": "img/fakemon/472-mega-y.png",
+        "type1": "ground",
+        "type2": "dark",
+        "name": "Méga-Scorvol Y"
+    },
+    {
+        "id": 473,
+        "img": "img/fakemon/473-mega-x.png",
+        "type1": "ice",
+        "type2": "rock",
+        "name": "Méga-Mammochon X"
+    },
+    {
+        "id": 473,
+        "img": "img/fakemon/473-mega-y.png",
+        "type1": "ice",
+        "type2": "ground",
+        "name": "Méga-Mammochon Y"
+    },
+    {
+        "id": 474,
+        "img": "img/fakemon/474-mega-x.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Porygon-Z X"
+    },
+    {
+        "id": 474,
+        "img": "img/fakemon/474-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Porygon-Z Y"
+    },
+    {
+        "id": 475,
+        "img": "img/fakemon/475-mega-x.png",
+        "type1": "psychic",
+        "type2": "fighting",
+        "name": "Méga-Gallame X"
+    },
+    {
+        "id": 475,
+        "img": "img/fakemon/475-mega-y.png",
+        "type1": "psychic",
+        "type2": "grass",
+        "name": "Méga-Gallame Y"
+    },
+    {
+        "id": 476,
+        "img": "img/fakemon/476-mega-x.png",
+        "type1": "grass",
+        "type2": "rock",
+        "name": "Méga-Tarinorme X"
+    },
+    {
+        "id": 476,
+        "img": "img/fakemon/476-mega-y.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Tarinorme Y"
+    },
+    {
+        "id": 478,
+        "img": "img/fakemon/478-mega-x.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Momartik X"
+    },
+    {
+        "id": 478,
+        "img": "img/fakemon/478-mega-y.png",
+        "type1": "ice",
+        "type2": "ghost",
+        "name": "Méga-Momartik Y"
+    },
+    {
+        "id": 479,
+        "img": "img/fakemon/479-mega-x.png",
+        "type1": "electric",
+        "type2": "psychic",
+        "name": "Méga-Motisma X"
+    },
+    {
+        "id": 479,
+        "img": "img/fakemon/479-mega-y.png",
+        "type1": "electric",
+        "type2": "ghost",
+        "name": "Méga-Motisma Y"
+    },
+    {
+        "id": 480,
+        "img": "img/fakemon/480-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Créhelf X"
+    },
+    {
+        "id": 480,
+        "img": "img/fakemon/480-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Créhelf Y"
+    },
+    {
+        "id": 481,
+        "img": "img/fakemon/481-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Créfollet X"
+    },
+    {
+        "id": 481,
+        "img": "img/fakemon/481-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Créfollet Y"
+    },
+    {
+        "id": 482,
+        "img": "img/fakemon/482-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Créfadet X"
+    },
+    {
+        "id": 482,
+        "img": "img/fakemon/482-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Créfadet Y"
+    },
+    {
+        "id": 483,
+        "img": "img/fakemon/483-mega-x.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Dialga X"
+    },
+    {
+        "id": 483,
+        "img": "img/fakemon/483-mega-y.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Méga-Dialga Y"
+    },
+    {
+        "id": 484,
+        "img": "img/fakemon/484-mega-x.png",
+        "type1": "flying",
+        "type2": "dragon",
+        "name": "Méga-Palkia X"
+    },
+    {
+        "id": 484,
+        "img": "img/fakemon/484-mega-y.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Palkia Y"
+    },
+    {
+        "id": 485,
+        "img": "img/fakemon/485-mega-x.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Heatran X"
+    },
+    {
+        "id": 485,
+        "img": "img/fakemon/485-mega-y.png",
+        "type1": "fire",
+        "type2": "steel",
+        "name": "Méga-Heatran Y"
+    },
+    {
+        "id": 486,
+        "img": "img/fakemon/486-mega-x.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Regigigas X"
+    },
+    {
+        "id": 486,
+        "img": "img/fakemon/486-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Regigigas Y"
+    },
+    {
+        "id": 487,
+        "img": "img/fakemon/487-mega-x.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Giratina X"
+    },
+    {
+        "id": 487,
+        "img": "img/fakemon/487-mega-y.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Méga-Giratina Y"
+    },
+    {
+        "id": 488,
+        "img": "img/fakemon/488-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Cresselia X"
+    },
+    {
+        "id": 488,
+        "img": "img/fakemon/488-mega-y.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Cresselia Y"
+    },
+    {
+        "id": 489,
+        "img": "img/fakemon/489-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Phione X"
+    },
+    {
+        "id": 489,
+        "img": "img/fakemon/489-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Phione Y"
+    },
+    {
+        "id": 49,
+        "img": "img/fakemon/49-mega-x.png",
+        "type1": "bug",
+        "type2": "ice",
+        "name": "Méga-Aéromite X"
+    },
+    {
+        "id": 49,
+        "img": "img/fakemon/49-mega-y.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Aéromite Y"
+    },
+    {
+        "id": 490,
+        "img": "img/fakemon/490-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Manaphy X"
+    },
+    {
+        "id": 490,
+        "img": "img/fakemon/490-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Manaphy Y"
+    },
+    {
+        "id": 491,
+        "img": "img/fakemon/491-mega-x.png",
+        "type1": "dark",
+        "type2": "psychic",
+        "name": "Méga-Darkrai X"
+    },
+    {
+        "id": 491,
+        "img": "img/fakemon/491-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Darkrai Y"
+    },
+    {
+        "id": 492,
+        "img": "img/fakemon/492-mega-x.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Shaymin X"
+    },
+    {
+        "id": 492,
+        "img": "img/fakemon/492-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Shaymin Y"
+    },
+    {
+        "id": 493,
+        "img": "img/fakemon/493-mega-x.png",
+        "type1": "normal",
+        "type2": "steel",
+        "name": "Méga-Arceus X"
+    },
+    {
+        "id": 493,
+        "img": "img/fakemon/493-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Arceus Y"
+    },
+    {
+        "id": 493,
+        "img": "img/fakemon/493-mega-z.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Méga-Arceus Z"
+    },
+    {
+        "id": 494,
+        "img": "img/fakemon/494-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Victini X"
+    },
+    {
+        "id": 494,
+        "img": "img/fakemon/494-mega-y.png",
+        "type1": "psychic",
+        "type2": "fire",
+        "name": "Méga-Victini Y"
+    },
+    {
+        "id": 497,
+        "img": "img/fakemon/497-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Majaspic X"
+    },
+    {
+        "id": 497,
+        "img": "img/fakemon/497-mega-y.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Majaspic Y"
+    },
+    {
+        "id": 497,
+        "img": "img/fakemon/497-mega-z.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Majaspic Z"
+    },
+    {
+        "id": 500,
+        "img": "img/fakemon/500-mega-x.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Roitiflam X"
+    },
+    {
+        "id": 500,
+        "img": "img/fakemon/500-mega-y.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Roitiflam Y"
+    },
+    {
+        "id": 500,
+        "img": "img/fakemon/500-mega-z.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Roitiflam Z"
+    },
+    {
+        "id": 503,
+        "img": "img/fakemon/503-mega-x.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Clamiral X"
+    },
+    {
+        "id": 503,
+        "img": "img/fakemon/503-mega-y.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Clamiral Y"
+    },
+    {
+        "id": 503,
+        "img": "img/fakemon/503-mega-z.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Clamiral Z"
+    },
+    {
+        "id": 505,
+        "img": "img/fakemon/505-mega-x.png",
+        "type1": "normal",
+        "type2": "electric",
+        "name": "Méga-Miradar X"
+    },
+    {
+        "id": 505,
+        "img": "img/fakemon/505-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Miradar Y"
+    },
+    {
+        "id": 508,
+        "img": "img/fakemon/508-mega-x.png",
+        "type1": "normal",
+        "type2": "ground",
+        "name": "Méga-Mastouffe X"
+    },
+    {
+        "id": 508,
+        "img": "img/fakemon/508-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Mastouffe Y"
+    },
+    {
+        "id": 51,
+        "img": "img/fakemon/51-alola-mega-x.png",
+        "type1": "ground",
+        "type2": "rock",
+        "name": "Méga-Triopikeur X"
+    },
+    {
+        "id": 51,
+        "img": "img/fakemon/51-alola-mega-y.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Triopikeur Y"
+    },
+    {
+        "id": 51,
+        "img": "img/fakemon/51-mega-x.png",
+        "type1": "ground",
+        "type2": "fairy",
+        "name": "Méga-Triopikeur X"
+    },
+    {
+        "id": 51,
+        "img": "img/fakemon/51-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Triopikeur Y"
+    },
+    {
+        "id": 510,
+        "img": "img/fakemon/510-mega-x.png",
+        "type1": "dark",
+        "type2": "ghost",
+        "name": "Méga-Léopardus X"
+    },
+    {
+        "id": 510,
+        "img": "img/fakemon/510-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Léopardus Y"
+    },
+    {
+        "id": 512,
+        "img": "img/fakemon/512-mega-x.png",
+        "type1": "grass",
+        "type2": "rock",
+        "name": "Méga-Feuiloutan X"
+    },
+    {
+        "id": 512,
+        "img": "img/fakemon/512-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Feuiloutan Y"
+    },
+    {
+        "id": 514,
+        "img": "img/fakemon/514-mega-x.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Flamoutan X"
+    },
+    {
+        "id": 514,
+        "img": "img/fakemon/514-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Flamoutan Y"
+    },
+    {
+        "id": 516,
+        "img": "img/fakemon/516-mega-x.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Flotoutan X"
+    },
+    {
+        "id": 516,
+        "img": "img/fakemon/516-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Flotoutan Y"
+    },
+    {
+        "id": 518,
+        "img": "img/fakemon/518-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Mushana X"
+    },
+    {
+        "id": 518,
+        "img": "img/fakemon/518-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Mushana Y"
+    },
+    {
+        "id": 521,
+        "img": "img/fakemon/521-female-mega-x.png",
+        "type1": "normal",
+        "type2": "steel",
+        "name": "Méga-Déflaisan X"
+    },
+    {
+        "id": 521,
+        "img": "img/fakemon/521-mega-x.png",
+        "type1": "normal",
+        "type2": "steel",
+        "name": "Méga-Déflaisan X"
+    },
+    {
+        "id": 521,
+        "img": "img/fakemon/521-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Déflaisan Y"
+    },
+    {
+        "id": 523,
+        "img": "img/fakemon/523-mega-x.png",
+        "type1": "electric",
+        "type2": "fighting",
+        "name": "Méga-Zéblitz X"
+    },
+    {
+        "id": 523,
+        "img": "img/fakemon/523-mega-y.png",
+        "type1": "electric",
+        "type2": "ice",
+        "name": "Méga-Zéblitz Y"
+    },
+    {
+        "id": 526,
+        "img": "img/fakemon/526-mega-x.png",
+        "type1": "rock",
+        "type2": "electric",
+        "name": "Méga-Gigalithe X"
+    },
+    {
+        "id": 526,
+        "img": "img/fakemon/526-mega-y.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Gigalithe Y"
+    },
+    {
+        "id": 528,
+        "img": "img/fakemon/528-mega-x.png",
+        "type1": "psychic",
+        "type2": "dragon",
+        "name": "Méga-Rhinolove X"
+    },
+    {
+        "id": 528,
+        "img": "img/fakemon/528-mega-y.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Rhinolove Y"
+    },
+    {
+        "id": 53,
+        "img": "img/fakemon/53-alola-mega-x.png",
+        "type1": "dark",
+        "type2": "ice",
+        "name": "Méga-Persian X"
+    },
+    {
+        "id": 53,
+        "img": "img/fakemon/53-alola-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Persian Y"
+    },
+    {
+        "id": 53,
+        "img": "img/fakemon/53-mega-x.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Persian X"
+    },
+    {
+        "id": 53,
+        "img": "img/fakemon/53-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Persian Y"
+    },
+    {
+        "id": 530,
+        "img": "img/fakemon/530-mega-x.png",
+        "type1": "rock",
+        "type2": "ground",
+        "name": "Méga-Minotaupe X"
+    },
+    {
+        "id": 530,
+        "img": "img/fakemon/530-mega-y.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Minotaupe Y"
+    },
+    {
+        "id": 531,
+        "img": "img/fakemon/531-mega-x.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Nanméouïe X"
+    },
+    {
+        "id": 531,
+        "img": "img/fakemon/531-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Nanméouïe Y"
+    },
+    {
+        "id": 534,
+        "img": "img/fakemon/534-mega-x.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Méga-Bétochef X"
+    },
+    {
+        "id": 534,
+        "img": "img/fakemon/534-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Bétochef Y"
+    },
+    {
+        "id": 537,
+        "img": "img/fakemon/537-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Crapustule X"
+    },
+    {
+        "id": 537,
+        "img": "img/fakemon/537-mega-y.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Crapustule Y"
+    },
+    {
+        "id": 538,
+        "img": "img/fakemon/538-mega-x.png",
+        "type1": "fighting",
+        "type2": "fire",
+        "name": "Méga-Judokrak X"
+    },
+    {
+        "id": 538,
+        "img": "img/fakemon/538-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Judokrak Y"
+    },
+    {
+        "id": 539,
+        "img": "img/fakemon/539-mega-x.png",
+        "type1": "fighting",
+        "type2": "water",
+        "name": "Méga-Karaclée X"
+    },
+    {
+        "id": 539,
+        "img": "img/fakemon/539-mega-y.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Karaclée Y"
+    },
+    {
+        "id": 542,
+        "img": "img/fakemon/542-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Manternel X"
+    },
+    {
+        "id": 542,
+        "img": "img/fakemon/542-mega-y.png",
+        "type1": "bug",
+        "type2": "grass",
+        "name": "Méga-Manternel Y"
+    },
+    {
+        "id": 545,
+        "img": "img/fakemon/545-mega-x.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Brutapode X"
+    },
+    {
+        "id": 545,
+        "img": "img/fakemon/545-mega-y.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Brutapode Y"
+    },
+    {
+        "id": 547,
+        "img": "img/fakemon/547-mega-x.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Farfaduvet X"
+    },
+    {
+        "id": 547,
+        "img": "img/fakemon/547-mega-y.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Farfaduvet Y"
+    },
+    {
+        "id": 549,
+        "img": "img/fakemon/549-mega-x.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Fragilady X"
+    },
+    {
+        "id": 549,
+        "img": "img/fakemon/549-mega-y.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Fragilady Y"
+    },
+    {
+        "id": 55,
+        "img": "img/fakemon/55-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Akwakwak X"
+    },
+    {
+        "id": 55,
+        "img": "img/fakemon/55-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Akwakwak Y"
+    },
+    {
+        "id": 550,
+        "img": "img/fakemon/550-blue-striped-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Bargantua X"
+    },
+    {
+        "id": 550,
+        "img": "img/fakemon/550-blue-striped-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Bargantua Y"
+    },
+    {
+        "id": 550,
+        "img": "img/fakemon/550-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Bargantua X"
+    },
+    {
+        "id": 550,
+        "img": "img/fakemon/550-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Bargantua Y"
+    },
+    {
+        "id": 553,
+        "img": "img/fakemon/553-mega-x.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Crocorible X"
+    },
+    {
+        "id": 553,
+        "img": "img/fakemon/553-mega-y.png",
+        "type1": "ground",
+        "type2": "dark",
+        "name": "Méga-Crocorible Y"
+    },
+    {
+        "id": 555,
+        "img": "img/fakemon/555-galar-mega-x.png",
+        "type1": "ice",
+        "type2": "fire",
+        "name": "Méga-Darumacho X"
+    },
+    {
+        "id": 555,
+        "img": "img/fakemon/555-galar-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Darumacho Y"
+    },
+    {
+        "id": 555,
+        "img": "img/fakemon/555-mega-x.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Darumacho X"
+    },
+    {
+        "id": 555,
+        "img": "img/fakemon/555-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Darumacho Y"
+    },
+    {
+        "id": 556,
+        "img": "img/fakemon/556-mega-x.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Maracachi X"
+    },
+    {
+        "id": 556,
+        "img": "img/fakemon/556-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Maracachi Y"
+    },
+    {
+        "id": 558,
+        "img": "img/fakemon/558-mega-x.png",
+        "type1": "bug",
+        "type2": "ground",
+        "name": "Méga-Crabaraque X"
+    },
+    {
+        "id": 558,
+        "img": "img/fakemon/558-mega-y.png",
+        "type1": "bug",
+        "type2": "rock",
+        "name": "Méga-Crabaraque Y"
+    },
+    {
+        "id": 560,
+        "img": "img/fakemon/560-mega-x.png",
+        "type1": "dark",
+        "type2": "psychic",
+        "name": "Méga-Baggaïd X"
+    },
+    {
+        "id": 560,
+        "img": "img/fakemon/560-mega-y.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Baggaïd Y"
+    },
+    {
+        "id": 561,
+        "img": "img/fakemon/561-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Cryptéro X"
+    },
+    {
+        "id": 561,
+        "img": "img/fakemon/561-mega-y.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Cryptéro Y"
+    },
+    {
+        "id": 563,
+        "img": "img/fakemon/563-mega-x.png",
+        "type1": "ghost",
+        "type2": "dragon",
+        "name": "Méga-Tutankafer X"
+    },
+    {
+        "id": 563,
+        "img": "img/fakemon/563-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Tutankafer Y"
+    },
+    {
+        "id": 565,
+        "img": "img/fakemon/565-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Mégapagos X"
+    },
+    {
+        "id": 565,
+        "img": "img/fakemon/565-mega-y.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Mégapagos Y"
+    },
+    {
+        "id": 567,
+        "img": "img/fakemon/567-mega-x.png",
+        "type1": "rock",
+        "type2": "grass",
+        "name": "Méga-Aéroptéryx X"
+    },
+    {
+        "id": 567,
+        "img": "img/fakemon/567-mega-y.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Aéroptéryx Y"
+    },
+    {
+        "id": 569,
+        "img": "img/fakemon/569-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Miasmax X"
+    },
+    {
+        "id": 569,
+        "img": "img/fakemon/569-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Miasmax Y"
+    },
+    {
+        "id": 57,
+        "img": "img/fakemon/57-mega-x.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Colossinge X"
+    },
+    {
+        "id": 57,
+        "img": "img/fakemon/57-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Colossinge Y"
+    },
+    {
+        "id": 571,
+        "img": "img/fakemon/571-mega-x.png",
+        "type1": "dark",
+        "type2": "ice",
+        "name": "Méga-Zoroark X"
+    },
+    {
+        "id": 571,
+        "img": "img/fakemon/571-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Zoroark Y"
+    },
+    {
+        "id": 573,
+        "img": "img/fakemon/573-mega-x.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Pashmilla X"
+    },
+    {
+        "id": 573,
+        "img": "img/fakemon/573-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Pashmilla Y"
+    },
+    {
+        "id": 576,
+        "img": "img/fakemon/576-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Sidérella X"
+    },
+    {
+        "id": 576,
+        "img": "img/fakemon/576-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Sidérella Y"
+    },
+    {
+        "id": 579,
+        "img": "img/fakemon/579-mega-x.png",
+        "type1": "psychic",
+        "type2": "water",
+        "name": "Méga-Symbios X"
+    },
+    {
+        "id": 579,
+        "img": "img/fakemon/579-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Symbios Y"
+    },
+    {
+        "id": 581,
+        "img": "img/fakemon/581-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Lakmécygne X"
+    },
+    {
+        "id": 581,
+        "img": "img/fakemon/581-mega-y.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Lakmécygne Y"
+    },
+    {
+        "id": 584,
+        "img": "img/fakemon/584-mega-x.png",
+        "type1": "ice",
+        "type2": "poison",
+        "name": "Méga-Sorbouboul X"
+    },
+    {
+        "id": 584,
+        "img": "img/fakemon/584-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Sorbouboul Y"
+    },
+    {
+        "id": 586,
+        "img": "img/fakemon/586-autumn-mega-y.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Haydaim Y"
+    },
+    {
+        "id": 586,
+        "img": "img/fakemon/586-mega-x.png",
+        "type1": "fairy",
+        "type2": "grass",
+        "name": "Méga-Haydaim X"
+    },
+    {
+        "id": 586,
+        "img": "img/fakemon/586-mega-y.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Haydaim Y"
+    },
+    {
+        "id": 586,
+        "img": "img/fakemon/586-summer-mega-y.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Haydaim Y"
+    },
+    {
+        "id": 586,
+        "img": "img/fakemon/586-winter-mega-y.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Haydaim Y"
+    },
+    {
+        "id": 587,
+        "img": "img/fakemon/587-mega-x.png",
+        "type1": "electric",
+        "type2": "fighting",
+        "name": "Méga-Emolga X"
+    },
+    {
+        "id": 587,
+        "img": "img/fakemon/587-mega-y.png",
+        "type1": "electric",
+        "type2": "flying",
+        "name": "Méga-Emolga Y"
+    },
+    {
+        "id": 589,
+        "img": "img/fakemon/589-mega-x.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Lançargot X"
+    },
+    {
+        "id": 589,
+        "img": "img/fakemon/589-mega-y.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Lançargot Y"
+    },
+    {
+        "id": 59,
+        "img": "img/fakemon/59-mega-x.png",
+        "type1": "fire",
+        "type2": "ground",
+        "name": "Méga-Arcanin X"
+    },
+    {
+        "id": 59,
+        "img": "img/fakemon/59-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Arcanin Y"
+    },
+    {
+        "id": 591,
+        "img": "img/fakemon/591-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Gaulet X"
+    },
+    {
+        "id": 591,
+        "img": "img/fakemon/591-mega-y.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Gaulet Y"
+    },
+    {
+        "id": 593,
+        "img": "img/fakemon/593-female-mega-y.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Moyade Y"
+    },
+    {
+        "id": 593,
+        "img": "img/fakemon/593-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Moyade X"
+    },
+    {
+        "id": 593,
+        "img": "img/fakemon/593-mega-y.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Moyade Y"
+    },
+    {
+        "id": 594,
+        "img": "img/fakemon/594-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Mamanbo X"
+    },
+    {
+        "id": 594,
+        "img": "img/fakemon/594-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Mamanbo Y"
+    },
+    {
+        "id": 596,
+        "img": "img/fakemon/596-mega-x.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Mygavolt X"
+    },
+    {
+        "id": 596,
+        "img": "img/fakemon/596-mega-y.png",
+        "type1": "bug",
+        "type2": "electric",
+        "name": "Méga-Mygavolt Y"
+    },
+    {
+        "id": 598,
+        "img": "img/fakemon/598-mega-x.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Noacier X"
+    },
+    {
+        "id": 598,
+        "img": "img/fakemon/598-mega-y.png",
+        "type1": "grass",
+        "type2": "steel",
+        "name": "Méga-Noacier Y"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-mega-x.png",
+        "type1": "fire",
+        "type2": "dragon",
+        "name": "Méga-Dracaufeu X"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Dracaufeu Y"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-mega-z.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Dracaufeu Z"
+    },
+    {
+        "id": 601,
+        "img": "img/fakemon/601-mega-x.png",
+        "type1": "steel",
+        "type2": "ghost",
+        "name": "Méga-Cliticlic X"
+    },
+    {
+        "id": 601,
+        "img": "img/fakemon/601-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Cliticlic Y"
+    },
+    {
+        "id": 604,
+        "img": "img/fakemon/604-mega-x.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Méga-Ohmassacre X"
+    },
+    {
+        "id": 604,
+        "img": "img/fakemon/604-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Ohmassacre Y"
+    },
+    {
+        "id": 606,
+        "img": "img/fakemon/606-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Neitram X"
+    },
+    {
+        "id": 606,
+        "img": "img/fakemon/606-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Neitram Y"
+    },
+    {
+        "id": 609,
+        "img": "img/fakemon/609-mega-x.png",
+        "type1": "ghost",
+        "type2": "electric",
+        "name": "Méga-Lugulabre X"
+    },
+    {
+        "id": 609,
+        "img": "img/fakemon/609-mega-y.png",
+        "type1": "ghost",
+        "type2": "fire",
+        "name": "Méga-Lugulabre Y"
+    },
+    {
+        "id": 612,
+        "img": "img/fakemon/612-mega-x.png",
+        "type1": "dragon",
+        "type2": "steel",
+        "name": "Méga-Tranchodon X"
+    },
+    {
+        "id": 612,
+        "img": "img/fakemon/612-mega-y.png",
+        "type1": "dragon",
+        "type2": "dragon",
+        "name": "Méga-Tranchodon Y"
+    },
+    {
+        "id": 614,
+        "img": "img/fakemon/614-mega-x.png",
+        "type1": "ice",
+        "type2": "fighting",
+        "name": "Méga-Polagriffe X"
+    },
+    {
+        "id": 614,
+        "img": "img/fakemon/614-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Polagriffe Y"
+    },
+    {
+        "id": 615,
+        "img": "img/fakemon/615-mega-x.png",
+        "type1": "ice",
+        "type2": "psychic",
+        "name": "Méga-Hexagel X"
+    },
+    {
+        "id": 615,
+        "img": "img/fakemon/615-mega-y.png",
+        "type1": "ice",
+        "type2": "ghost",
+        "name": "Méga-Hexagel Y"
+    },
+    {
+        "id": 617,
+        "img": "img/fakemon/617-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Limaspeed X"
+    },
+    {
+        "id": 617,
+        "img": "img/fakemon/617-mega-y.png",
+        "type1": "bug",
+        "type2": "bug",
+        "name": "Méga-Limaspeed Y"
+    },
+    {
+        "id": 618,
+        "img": "img/fakemon/618-mega-x.png",
+        "type1": "ground",
+        "type2": "water",
+        "name": "Méga-Limonde X"
+    },
+    {
+        "id": 618,
+        "img": "img/fakemon/618-mega-y.png",
+        "type1": "ground",
+        "type2": "electric",
+        "name": "Méga-Limonde Y"
+    },
+    {
+        "id": 618,
+        "img": "img/fakemon/618-mega-z.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Limonde Z"
+    },
+    {
+        "id": 62,
+        "img": "img/fakemon/62-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Tartard X"
+    },
+    {
+        "id": 62,
+        "img": "img/fakemon/62-mega-y.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Tartard Y"
+    },
+    {
+        "id": 620,
+        "img": "img/fakemon/620-mega-x.png",
+        "type1": "fighting",
+        "type2": "water",
+        "name": "Méga-Shaofouine X"
+    },
+    {
+        "id": 620,
+        "img": "img/fakemon/620-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Shaofouine Y"
+    },
+    {
+        "id": 621,
+        "img": "img/fakemon/621-mega-x.png",
+        "type1": "dragon",
+        "type2": "rock",
+        "name": "Méga-Drakkarmin X"
+    },
+    {
+        "id": 621,
+        "img": "img/fakemon/621-mega-y.png",
+        "type1": "dragon",
+        "type2": "dragon",
+        "name": "Méga-Drakkarmin Y"
+    },
+    {
+        "id": 623,
+        "img": "img/fakemon/623-mega-x.png",
+        "type1": "ground",
+        "type2": "steel",
+        "name": "Méga-Golemastoc X"
+    },
+    {
+        "id": 623,
+        "img": "img/fakemon/623-mega-y.png",
+        "type1": "ground",
+        "type2": "ghost",
+        "name": "Méga-Golemastoc Y"
+    },
+    {
+        "id": 625,
+        "img": "img/fakemon/625-mega-x.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Scalproie X"
+    },
+    {
+        "id": 625,
+        "img": "img/fakemon/625-mega-y.png",
+        "type1": "dark",
+        "type2": "steel",
+        "name": "Méga-Scalproie Y"
+    },
+    {
+        "id": 626,
+        "img": "img/fakemon/626-mega-x.png",
+        "type1": "normal",
+        "type2": "rock",
+        "name": "Méga-Frison X"
+    },
+    {
+        "id": 626,
+        "img": "img/fakemon/626-mega-y.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Frison Y"
+    },
+    {
+        "id": 628,
+        "img": "img/fakemon/628-mega-x.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Gueriaigle X"
+    },
+    {
+        "id": 628,
+        "img": "img/fakemon/628-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Gueriaigle Y"
+    },
+    {
+        "id": 630,
+        "img": "img/fakemon/630-mega-x.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Méga-Vaututrice X"
+    },
+    {
+        "id": 630,
+        "img": "img/fakemon/630-mega-y.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Méga-Vaututrice Y"
+    },
+    {
+        "id": 631,
+        "img": "img/fakemon/631-mega-x.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Méga-Aflamanoir X"
+    },
+    {
+        "id": 631,
+        "img": "img/fakemon/631-mega-y.png",
+        "type1": "fire",
+        "type2": "ground",
+        "name": "Méga-Aflamanoir Y"
+    },
+    {
+        "id": 632,
+        "img": "img/fakemon/632-mega-x.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Fermite X"
+    },
+    {
+        "id": 632,
+        "img": "img/fakemon/632-mega-y.png",
+        "type1": "fire",
+        "type2": "ground",
+        "name": "Méga-Fermite Y"
+    },
+    {
+        "id": 635,
+        "img": "img/fakemon/635-mega-x.png",
+        "type1": "ghost",
+        "type2": "dragon",
+        "name": "Méga-Trioxhydre X"
+    },
+    {
+        "id": 635,
+        "img": "img/fakemon/635-mega-y.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Trioxhydre Y"
+    },
+    {
+        "id": 637,
+        "img": "img/fakemon/637-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Pyrax X"
+    },
+    {
+        "id": 637,
+        "img": "img/fakemon/637-mega-y.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Pyrax Y"
+    },
+    {
+        "id": 638,
+        "img": "img/fakemon/638-mega-x.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Méga-Cobaltium X"
+    },
+    {
+        "id": 638,
+        "img": "img/fakemon/638-mega-y.png",
+        "type1": "steel",
+        "type2": "fighting",
+        "name": "Méga-Cobaltium Y"
+    },
+    {
+        "id": 639,
+        "img": "img/fakemon/639-mega-x.png",
+        "type1": "rock",
+        "type2": "dragon",
+        "name": "Méga-Terrakium X"
+    },
+    {
+        "id": 639,
+        "img": "img/fakemon/639-mega-y.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Terrakium Y"
+    },
+    {
+        "id": 640,
+        "img": "img/fakemon/640-mega-x.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Viridium X"
+    },
+    {
+        "id": 640,
+        "img": "img/fakemon/640-mega-y.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Viridium Y"
+    },
+    {
+        "id": 641,
+        "img": "img/fakemon/641-mega-x.png",
+        "type1": "flying",
+        "type2": "fairy",
+        "name": "Méga-Boréas X"
+    },
+    {
+        "id": 641,
+        "img": "img/fakemon/641-mega-y.png",
+        "type1": "flying",
+        "type2": "flying",
+        "name": "Méga-Boréas Y"
+    },
+    {
+        "id": 642,
+        "img": "img/fakemon/642-mega-x.png",
+        "type1": "electric",
+        "type2": "fairy",
+        "name": "Méga-Fulguris X"
+    },
+    {
+        "id": 642,
+        "img": "img/fakemon/642-mega-y.png",
+        "type1": "electric",
+        "type2": "flying",
+        "name": "Méga-Fulguris Y"
+    },
+    {
+        "id": 643,
+        "img": "img/fakemon/643-mega-x.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Méga-Reshiram X"
+    },
+    {
+        "id": 643,
+        "img": "img/fakemon/643-mega-y.png",
+        "type1": "dragon",
+        "type2": "fire",
+        "name": "Méga-Reshiram Y"
+    },
+    {
+        "id": 644,
+        "img": "img/fakemon/644-mega-x.png",
+        "type1": "dragon",
+        "type2": "fighting",
+        "name": "Méga-Zekrom X"
+    },
+    {
+        "id": 644,
+        "img": "img/fakemon/644-mega-y.png",
+        "type1": "dragon",
+        "type2": "electric",
+        "name": "Méga-Zekrom Y"
+    },
+    {
+        "id": 645,
+        "img": "img/fakemon/645-mega-x.png",
+        "type1": "ground",
+        "type2": "fairy",
+        "name": "Méga-Démétéros X"
+    },
+    {
+        "id": 645,
+        "img": "img/fakemon/645-mega-y.png",
+        "type1": "ground",
+        "type2": "fairy",
+        "name": "Méga-Démétéros Y"
+    },
+    {
+        "id": 646,
+        "img": "img/fakemon/646-mega-x.png",
+        "type1": "dragon",
+        "type2": "rock",
+        "name": "Méga-Kyurem X"
+    },
+    {
+        "id": 646,
+        "img": "img/fakemon/646-mega-y.png",
+        "type1": "dragon",
+        "type2": "ice",
+        "name": "Méga-Kyurem Y"
+    },
+    {
+        "id": 647,
+        "img": "img/fakemon/647-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Keldeo X"
+    },
+    {
+        "id": 647,
+        "img": "img/fakemon/647-mega-y.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Keldeo Y"
+    },
+    {
+        "id": 648,
+        "img": "img/fakemon/648-mega-x.png",
+        "type1": "normal",
+        "type2": "fairy",
+        "name": "Méga-Meloetta X"
+    },
+    {
+        "id": 648,
+        "img": "img/fakemon/648-mega-y.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Meloetta Y"
+    },
+    {
+        "id": 648,
+        "img": "img/fakemon/648-mega-z.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Méga-Meloetta Z"
+    },
+    {
+        "id": 649,
+        "img": "img/fakemon/649-mega-x.png",
+        "type1": "bug",
+        "type2": "ghost",
+        "name": "Méga-Genesect X"
+    },
+    {
+        "id": 649,
+        "img": "img/fakemon/649-mega-y.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Genesect Y"
+    },
+    {
+        "id": 65,
+        "img": "img/fakemon/65-mega-x.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Alakazam X"
+    },
+    {
+        "id": 65,
+        "img": "img/fakemon/65-mega-y.png",
+        "type1": "psychic",
+        "type2": "fire",
+        "name": "Méga-Alakazam Y"
+    },
+    {
+        "id": 652,
+        "img": "img/fakemon/652-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Blindépique X"
+    },
+    {
+        "id": 652,
+        "img": "img/fakemon/652-mega-y.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Blindépique Y"
+    },
+    {
+        "id": 652,
+        "img": "img/fakemon/652-mega-z.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Blindépique Z"
+    },
+    {
+        "id": 655,
+        "img": "img/fakemon/655-mega-x.png",
+        "type1": "fire",
+        "type2": "fairy",
+        "name": "Méga-Goupelin X"
+    },
+    {
+        "id": 655,
+        "img": "img/fakemon/655-mega-y.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Goupelin Y"
+    },
+    {
+        "id": 655,
+        "img": "img/fakemon/655-mega-z.png",
+        "type1": "fire",
+        "type2": "ice",
+        "name": "Méga-Goupelin Z"
+    },
+    {
+        "id": 658,
+        "img": "img/fakemon/658-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Amphinobi X"
+    },
+    {
+        "id": 658,
+        "img": "img/fakemon/658-mega-y.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Amphinobi Y"
+    },
+    {
+        "id": 658,
+        "img": "img/fakemon/658-mega-z.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Amphinobi Z"
+    },
+    {
+        "id": 660,
+        "img": "img/fakemon/660-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Excavarenne X"
+    },
+    {
+        "id": 660,
+        "img": "img/fakemon/660-mega-y.png",
+        "type1": "normal",
+        "type2": "ground",
+        "name": "Méga-Excavarenne Y"
+    },
+    {
+        "id": 663,
+        "img": "img/fakemon/663-mega-x.png",
+        "type1": "fire",
+        "type2": "steel",
+        "name": "Méga-Flambusard X"
+    },
+    {
+        "id": 663,
+        "img": "img/fakemon/663-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Flambusard Y"
+    },
+    {
+        "id": 666,
+        "img": "img/fakemon/666-mega-x.png",
+        "type1": "bug",
+        "type2": "fairy",
+        "name": "Méga-Prismillon X"
+    },
+    {
+        "id": 666,
+        "img": "img/fakemon/666-mega-y.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Méga-Prismillon Y"
+    },
+    {
+        "id": 668,
+        "img": "img/fakemon/668-female-mega-x.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Némélios X"
+    },
+    {
+        "id": 668,
+        "img": "img/fakemon/668-female-mega-y.png",
+        "type1": "fire",
+        "type2": "electric",
+        "name": "Méga-Némélios Y"
+    },
+    {
+        "id": 668,
+        "img": "img/fakemon/668-mega-x.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Némélios X"
+    },
+    {
+        "id": 668,
+        "img": "img/fakemon/668-mega-y.png",
+        "type1": "fire",
+        "type2": "electric",
+        "name": "Méga-Némélios Y"
+    },
+    {
+        "id": 671,
+        "img": "img/fakemon/671-mega-x.png",
+        "type1": "fairy",
+        "type2": "grass",
+        "name": "Méga-Florges X"
+    },
+    {
+        "id": 671,
+        "img": "img/fakemon/671-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Florges Y"
+    },
+    {
+        "id": 673,
+        "img": "img/fakemon/673-mega-x.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Chevroum X"
+    },
+    {
+        "id": 673,
+        "img": "img/fakemon/673-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Chevroum Y"
+    },
+    {
+        "id": 675,
+        "img": "img/fakemon/675-mega-x.png",
+        "type1": "fighting",
+        "type2": "water",
+        "name": "Méga-Pandarbare X"
+    },
+    {
+        "id": 675,
+        "img": "img/fakemon/675-mega-y.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Méga-Pandarbare Y"
+    },
+    {
+        "id": 676,
+        "img": "img/fakemon/676-mega-x.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Couafarel X"
+    },
+    {
+        "id": 676,
+        "img": "img/fakemon/676-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Couafarel Y"
+    },
+    {
+        "id": 678,
+        "img": "img/fakemon/678-female-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Mistigrix X"
+    },
+    {
+        "id": 678,
+        "img": "img/fakemon/678-female-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Mistigrix Y"
+    },
+    {
+        "id": 678,
+        "img": "img/fakemon/678-mega-x.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Méga-Mistigrix X"
+    },
+    {
+        "id": 678,
+        "img": "img/fakemon/678-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Mistigrix Y"
+    },
+    {
+        "id": 68,
+        "img": "img/fakemon/68-mega-x.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Mackogneur X"
+    },
+    {
+        "id": 68,
+        "img": "img/fakemon/68-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Mackogneur Y"
+    },
+    {
+        "id": 681,
+        "img": "img/fakemon/681-mega-x.png",
+        "type1": "steel",
+        "type2": "flying",
+        "name": "Méga-Exagide X"
+    },
+    {
+        "id": 681,
+        "img": "img/fakemon/681-mega-y.png",
+        "type1": "steel",
+        "type2": "ghost",
+        "name": "Méga-Exagide Y"
+    },
+    {
+        "id": 683,
+        "img": "img/fakemon/683-mega-x.png",
+        "type1": "fairy",
+        "type2": "flying",
+        "name": "Méga-Cocotine X"
+    },
+    {
+        "id": 683,
+        "img": "img/fakemon/683-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Cocotine Y"
+    },
+    {
+        "id": 685,
+        "img": "img/fakemon/685-mega-x.png",
+        "type1": "fairy",
+        "type2": "ice",
+        "name": "Méga-Cupcanaille X"
+    },
+    {
+        "id": 685,
+        "img": "img/fakemon/685-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Cupcanaille Y"
+    },
+    {
+        "id": 687,
+        "img": "img/fakemon/687-mega-x.png",
+        "type1": "dark",
+        "type2": "steel",
+        "name": "Méga-Sepiatroce X"
+    },
+    {
+        "id": 687,
+        "img": "img/fakemon/687-mega-y.png",
+        "type1": "dark",
+        "type2": "psychic",
+        "name": "Méga-Sepiatroce Y"
+    },
+    {
+        "id": 689,
+        "img": "img/fakemon/689-mega-x.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Golgopathe X"
+    },
+    {
+        "id": 689,
+        "img": "img/fakemon/689-mega-y.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Méga-Golgopathe Y"
+    },
+    {
+        "id": 691,
+        "img": "img/fakemon/691-mega-x.png",
+        "type1": "poison",
+        "type2": "water",
+        "name": "Méga-Kravarech X"
+    },
+    {
+        "id": 691,
+        "img": "img/fakemon/691-mega-y.png",
+        "type1": "poison",
+        "type2": "dragon",
+        "name": "Méga-Kravarech Y"
+    },
+    {
+        "id": 693,
+        "img": "img/fakemon/693-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Gamblast X"
+    },
+    {
+        "id": 693,
+        "img": "img/fakemon/693-mega-y.png",
+        "type1": "water",
+        "type2": "dark",
+        "name": "Méga-Gamblast Y"
+    },
+    {
+        "id": 695,
+        "img": "img/fakemon/695-mega-x.png",
+        "type1": "electric",
+        "type2": "dragon",
+        "name": "Méga-Iguolta X"
+    },
+    {
+        "id": 697,
+        "img": "img/fakemon/697-mega-x.png",
+        "type1": "rock",
+        "type2": "fire",
+        "name": "Méga-Rexillius X"
+    },
+    {
+        "id": 697,
+        "img": "img/fakemon/697-mega-y.png",
+        "type1": "rock",
+        "type2": "dragon",
+        "name": "Méga-Rexillius Y"
+    },
+    {
+        "id": 699,
+        "img": "img/fakemon/699-mega-x.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Dragmara X"
+    },
+    {
+        "id": 699,
+        "img": "img/fakemon/699-mega-y.png",
+        "type1": "rock",
+        "type2": "ice",
+        "name": "Méga-Dragmara Y"
+    },
+    {
+        "id": 700,
+        "img": "img/fakemon/700-mega-x.png",
+        "type1": "fairy",
+        "type2": "flying",
+        "name": "Méga-Nymphali X"
+    },
+    {
+        "id": 700,
+        "img": "img/fakemon/700-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Nymphali Y"
+    },
+    {
+        "id": 701,
+        "img": "img/fakemon/701-mega-x.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Brutalibré X"
+    },
+    {
+        "id": 701,
+        "img": "img/fakemon/701-mega-y.png",
+        "type1": "fighting",
+        "type2": "flying",
+        "name": "Méga-Brutalibré Y"
+    },
+    {
+        "id": 702,
+        "img": "img/fakemon/702-mega-x.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Dedenne X"
+    },
+    {
+        "id": 702,
+        "img": "img/fakemon/702-mega-y.png",
+        "type1": "electric",
+        "type2": "fairy",
+        "name": "Méga-Dedenne Y"
+    },
+    {
+        "id": 703,
+        "img": "img/fakemon/703-mega-x.png",
+        "type1": "rock",
+        "type2": "ice",
+        "name": "Méga-Strassie X"
+    },
+    {
+        "id": 703,
+        "img": "img/fakemon/703-mega-y.png",
+        "type1": "rock",
+        "type2": "fairy",
+        "name": "Méga-Strassie Y"
+    },
+    {
+        "id": 706,
+        "img": "img/fakemon/706-mega-x.png",
+        "type1": "dragon",
+        "type2": "water",
+        "name": "Méga-Muplodocus X"
+    },
+    {
+        "id": 706,
+        "img": "img/fakemon/706-mega-y.png",
+        "type1": "dragon",
+        "type2": "poison",
+        "name": "Méga-Muplodocus Y"
+    },
+    {
+        "id": 707,
+        "img": "img/fakemon/707-mega-x.png",
+        "type1": "steel",
+        "type2": "ghost",
+        "name": "Méga-Trousselin X"
+    },
+    {
+        "id": 707,
+        "img": "img/fakemon/707-mega-y.png",
+        "type1": "steel",
+        "type2": "fairy",
+        "name": "Méga-Trousselin Y"
+    },
+    {
+        "id": 709,
+        "img": "img/fakemon/709-mega-x.png",
+        "type1": "fighting",
+        "type2": "grass",
+        "name": "Méga-Desséliande X"
+    },
+    {
+        "id": 709,
+        "img": "img/fakemon/709-mega-y.png",
+        "type1": "ghost",
+        "type2": "grass",
+        "name": "Méga-Desséliande Y"
+    },
+    {
+        "id": 71,
+        "img": "img/fakemon/71-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Empiflor X"
+    },
+    {
+        "id": 71,
+        "img": "img/fakemon/71-mega-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Empiflor Y"
+    },
+    {
+        "id": 711,
+        "img": "img/fakemon/711-mega-x.png",
+        "type1": "ghost",
+        "type2": "electric",
+        "name": "Méga-Banshitrouye X"
+    },
+    {
+        "id": 711,
+        "img": "img/fakemon/711-mega-y.png",
+        "type1": "ghost",
+        "type2": "grass",
+        "name": "Méga-Banshitrouye Y"
+    },
+    {
+        "id": 713,
+        "img": "img/fakemon/713-mega-x.png",
+        "type1": "ice",
+        "type2": "dragon",
+        "name": "Méga-Séracrawl X"
+    },
+    {
+        "id": 713,
+        "img": "img/fakemon/713-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Séracrawl Y"
+    },
+    {
+        "id": 715,
+        "img": "img/fakemon/715-mega-x.png",
+        "type1": "flying",
+        "type2": "poison",
+        "name": "Méga-Bruyverne X"
+    },
+    {
+        "id": 715,
+        "img": "img/fakemon/715-mega-y.png",
+        "type1": "flying",
+        "type2": "dragon",
+        "name": "Méga-Bruyverne Y"
+    },
+    {
+        "id": 716,
+        "img": "img/fakemon/716-mega-x.png",
+        "type1": "fairy",
+        "type2": "grass",
+        "name": "Méga-Xerneas X"
+    },
+    {
+        "id": 716,
+        "img": "img/fakemon/716-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Xerneas Y"
+    },
+    {
+        "id": 717,
+        "img": "img/fakemon/717-mega-x.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Méga-Yveltal X"
+    },
+    {
+        "id": 717,
+        "img": "img/fakemon/717-mega-y.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Yveltal Y"
+    },
+    {
+        "id": 718,
+        "img": "img/fakemon/718-mega-x.png",
+        "type1": "dragon",
+        "type2": "electric",
+        "name": "Méga-Zygarde X"
+    },
+    {
+        "id": 718,
+        "img": "img/fakemon/718-mega-y.png",
+        "type1": "dragon",
+        "type2": "steel",
+        "name": "Méga-Zygarde Y"
+    },
+    {
+        "id": 719,
+        "img": "img/fakemon/719-mega-x.png",
+        "type1": "rock",
+        "type2": "fairy",
+        "name": "Méga-Diancie X"
+    },
+    {
+        "id": 719,
+        "img": "img/fakemon/719-mega-y.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Diancie Y"
+    },
+    {
+        "id": 720,
+        "img": "img/fakemon/720-mega-x.png",
+        "type1": "psychic",
+        "type2": "fire",
+        "name": "Méga-Hoopa X"
+    },
+    {
+        "id": 720,
+        "img": "img/fakemon/720-mega-y.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Hoopa Y"
+    },
+    {
+        "id": 721,
+        "img": "img/fakemon/721-mega-x.png",
+        "type1": "fire",
+        "type2": "steel",
+        "name": "Méga-Volcanion X"
+    },
+    {
+        "id": 721,
+        "img": "img/fakemon/721-mega-y.png",
+        "type1": "fire",
+        "type2": "water",
+        "name": "Méga-Volcanion Y"
+    },
+    {
+        "id": 724,
+        "img": "img/fakemon/724-mega-x.png",
+        "type1": "grass",
+        "type2": "steel",
+        "name": "Méga-Archéduc X"
+    },
+    {
+        "id": 724,
+        "img": "img/fakemon/724-mega-y.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Archéduc Y"
+    },
+    {
+        "id": 724,
+        "img": "img/fakemon/724-mega-z.png",
+        "type1": "grass",
+        "type2": "ice",
+        "name": "Méga-Archéduc Z"
+    },
+    {
+        "id": 727,
+        "img": "img/fakemon/727-mega-x.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Félinferno X"
+    },
+    {
+        "id": 727,
+        "img": "img/fakemon/727-mega-y.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Félinferno Y"
+    },
+    {
+        "id": 727,
+        "img": "img/fakemon/727-mega-z.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Félinferno Z"
+    },
+    {
+        "id": 73,
+        "img": "img/fakemon/73-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Tentacruel X"
+    },
+    {
+        "id": 73,
+        "img": "img/fakemon/73-mega-y.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Tentacruel Y"
+    },
+    {
+        "id": 730,
+        "img": "img/fakemon/730-mega-x.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Méga-Oratoria X"
+    },
+    {
+        "id": 730,
+        "img": "img/fakemon/730-mega-y.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Oratoria Y"
+    },
+    {
+        "id": 730,
+        "img": "img/fakemon/730-mega-z.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Oratoria Z"
+    },
+    {
+        "id": 733,
+        "img": "img/fakemon/733-mega-x.png",
+        "type1": "steel",
+        "type2": "flying",
+        "name": "Méga-Bazoucan X"
+    },
+    {
+        "id": 733,
+        "img": "img/fakemon/733-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Bazoucan Y"
+    },
+    {
+        "id": 735,
+        "img": "img/fakemon/735-mega-x.png",
+        "type1": "normal",
+        "type2": "electric",
+        "name": "Méga-Argouste X"
+    },
+    {
+        "id": 735,
+        "img": "img/fakemon/735-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Argouste Y"
+    },
+    {
+        "id": 738,
+        "img": "img/fakemon/738-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Lucanon X"
+    },
+    {
+        "id": 738,
+        "img": "img/fakemon/738-mega-y.png",
+        "type1": "bug",
+        "type2": "electric",
+        "name": "Méga-Lucanon Y"
+    },
+    {
+        "id": 740,
+        "img": "img/fakemon/740-mega-x.png",
+        "type1": "fighting",
+        "type2": "poison",
+        "name": "Méga-Crabominable X"
+    },
+    {
+        "id": 740,
+        "img": "img/fakemon/740-mega-y.png",
+        "type1": "fighting",
+        "type2": "ice",
+        "name": "Méga-Crabominable Y"
+    },
+    {
+        "id": 741,
+        "img": "img/fakemon/741-mega-x.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Plumeline X"
+    },
+    {
+        "id": 741,
+        "img": "img/fakemon/741-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Plumeline Y"
+    },
+    {
+        "id": 743,
+        "img": "img/fakemon/743-mega-x.png",
+        "type1": "bug",
+        "type2": "ghost",
+        "name": "Méga-Rubombelle X"
+    },
+    {
+        "id": 743,
+        "img": "img/fakemon/743-mega-y.png",
+        "type1": "bug",
+        "type2": "fairy",
+        "name": "Méga-Rubombelle Y"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-dusk-mega-x.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Lougaroc X"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-dusk-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Lougaroc Y"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-mega-x.png",
+        "type1": "rock",
+        "type2": "fairy",
+        "name": "Méga-Lougaroc X"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Lougaroc Y"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-midnight-mega-x.png",
+        "type1": "rock",
+        "type2": "fighting",
+        "name": "Méga-Lougaroc X"
+    },
+    {
+        "id": 745,
+        "img": "img/fakemon/745-midnight-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Lougaroc Y"
+    },
+    {
+        "id": 746,
+        "img": "img/fakemon/746-school-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Froussardine X"
+    },
+    {
+        "id": 746,
+        "img": "img/fakemon/746-school-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Froussardine Y"
+    },
+    {
+        "id": 748,
+        "img": "img/fakemon/748-mega-x.png",
+        "type1": "poison",
+        "type2": "fairy",
+        "name": "Méga-Prédastérie X"
+    },
+    {
+        "id": 748,
+        "img": "img/fakemon/748-mega-y.png",
+        "type1": "poison",
+        "type2": "water",
+        "name": "Méga-Prédastérie Y"
+    },
+    {
+        "id": 750,
+        "img": "img/fakemon/750-mega-x.png",
+        "type1": "ground",
+        "type2": "dark",
+        "name": "Méga-Bourrinos X"
+    },
+    {
+        "id": 750,
+        "img": "img/fakemon/750-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Bourrinos Y"
+    },
+    {
+        "id": 752,
+        "img": "img/fakemon/752-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Tarenbulle X"
+    },
+    {
+        "id": 752,
+        "img": "img/fakemon/752-mega-y.png",
+        "type1": "water",
+        "type2": "bug",
+        "name": "Méga-Tarenbulle Y"
+    },
+    {
+        "id": 754,
+        "img": "img/fakemon/754-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Floramantis X"
+    },
+    {
+        "id": 754,
+        "img": "img/fakemon/754-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Floramantis Y"
+    },
+    {
+        "id": 756,
+        "img": "img/fakemon/756-mega-x.png",
+        "type1": "grass",
+        "type2": "ghost",
+        "name": "Méga-Lampignon X"
+    },
+    {
+        "id": 756,
+        "img": "img/fakemon/756-mega-y.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Lampignon Y"
+    },
+    {
+        "id": 758,
+        "img": "img/fakemon/758-mega-x.png",
+        "type1": "poison",
+        "type2": "dragon",
+        "name": "Méga-Malamandre X"
+    },
+    {
+        "id": 758,
+        "img": "img/fakemon/758-mega-y.png",
+        "type1": "poison",
+        "type2": "fire",
+        "name": "Méga-Malamandre Y"
+    },
+    {
+        "id": 76,
+        "img": "img/fakemon/76-alola-mega-x.png",
+        "type1": "rock",
+        "type2": "psychic",
+        "name": "Méga-Grolem X"
+    },
+    {
+        "id": 76,
+        "img": "img/fakemon/76-alola-mega-y.png",
+        "type1": "rock",
+        "type2": "electric",
+        "name": "Méga-Grolem Y"
+    },
+    {
+        "id": 76,
+        "img": "img/fakemon/76-mega-x.png",
+        "type1": "rock",
+        "type2": "fire",
+        "name": "Méga-Grolem X"
+    },
+    {
+        "id": 76,
+        "img": "img/fakemon/76-mega-y.png",
+        "type1": "rock",
+        "type2": "ground",
+        "name": "Méga-Grolem Y"
+    },
+    {
+        "id": 760,
+        "img": "img/fakemon/760-mega-x.png",
+        "type1": "normal",
+        "type2": "ice",
+        "name": "Méga-Chelours X"
+    },
+    {
+        "id": 760,
+        "img": "img/fakemon/760-mega-y.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Chelours Y"
+    },
+    {
+        "id": 763,
+        "img": "img/fakemon/763-mega-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Méga-Sucreine X"
+    },
+    {
+        "id": 763,
+        "img": "img/fakemon/763-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Sucreine Y"
+    },
+    {
+        "id": 764,
+        "img": "img/fakemon/764-mega-x.png",
+        "type1": "fairy",
+        "type2": "grass",
+        "name": "Méga-Guérilande X"
+    },
+    {
+        "id": 764,
+        "img": "img/fakemon/764-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Guérilande Y"
+    },
+    {
+        "id": 765,
+        "img": "img/fakemon/765-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Gouroutan X"
+    },
+    {
+        "id": 765,
+        "img": "img/fakemon/765-mega-y.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Méga-Gouroutan Y"
+    },
+    {
+        "id": 766,
+        "img": "img/fakemon/766-mega-x.png",
+        "type1": "fighting",
+        "type2": "electric",
+        "name": "Méga-Quartermac X"
+    },
+    {
+        "id": 766,
+        "img": "img/fakemon/766-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Quartermac Y"
+    },
+    {
+        "id": 768,
+        "img": "img/fakemon/768-mega-x.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Méga-Sarmuraï X"
+    },
+    {
+        "id": 768,
+        "img": "img/fakemon/768-mega-y.png",
+        "type1": "bug",
+        "type2": "water",
+        "name": "Méga-Sarmuraï Y"
+    },
+    {
+        "id": 770,
+        "img": "img/fakemon/770-mega-x.png",
+        "type1": "ghost",
+        "type2": "rock",
+        "name": "Méga-Trépassable X"
+    },
+    {
+        "id": 770,
+        "img": "img/fakemon/770-mega-y.png",
+        "type1": "ghost",
+        "type2": "ground",
+        "name": "Méga-Trépassable Y"
+    },
+    {
+        "id": 771,
+        "img": "img/fakemon/771-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Concombaffe X"
+    },
+    {
+        "id": 771,
+        "img": "img/fakemon/771-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Concombaffe Y"
+    },
+    {
+        "id": 773,
+        "img": "img/fakemon/773-mega-x.png",
+        "type1": "normal",
+        "type2": "fighting",
+        "name": "Méga-Silvallié X"
+    },
+    {
+        "id": 773,
+        "img": "img/fakemon/773-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Silvallié Y"
+    },
+    {
+        "id": 774,
+        "img": "img/fakemon/774-mega-x.png",
+        "type1": "rock",
+        "type2": "psychic",
+        "name": "Méga-Météno X"
+    },
+    {
+        "id": 774,
+        "img": "img/fakemon/774-mega-y.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Météno Y"
+    },
+    {
+        "id": 775,
+        "img": "img/fakemon/775-mega-x.png",
+        "type1": "normal",
+        "type2": "grass",
+        "name": "Méga-Dodoala X"
+    },
+    {
+        "id": 775,
+        "img": "img/fakemon/775-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Dodoala Y"
+    },
+    {
+        "id": 776,
+        "img": "img/fakemon/776-mega-x.png",
+        "type1": "fire",
+        "type2": "fighting",
+        "name": "Méga-Boumata X"
+    },
+    {
+        "id": 776,
+        "img": "img/fakemon/776-mega-y.png",
+        "type1": "fire",
+        "type2": "dragon",
+        "name": "Méga-Boumata Y"
+    },
+    {
+        "id": 777,
+        "img": "img/fakemon/777-mega-x.png",
+        "type1": "electric",
+        "type2": "flying",
+        "name": "Méga-Togedemaru X"
+    },
+    {
+        "id": 777,
+        "img": "img/fakemon/777-mega-y.png",
+        "type1": "steel",
+        "type2": "electric",
+        "name": "Méga-Togedemaru Y"
+    },
+    {
+        "id": 778,
+        "img": "img/fakemon/778-mega-x.png",
+        "type1": "ghost",
+        "type2": "electric",
+        "name": "Méga-Mimiqui X"
+    },
+    {
+        "id": 778,
+        "img": "img/fakemon/778-mega-y.png",
+        "type1": "ghost",
+        "type2": "fairy",
+        "name": "Méga-Mimiqui Y"
+    },
+    {
+        "id": 779,
+        "img": "img/fakemon/779-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Denticrisse X"
+    },
+    {
+        "id": 779,
+        "img": "img/fakemon/779-mega-y.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Denticrisse Y"
+    },
+    {
+        "id": 78,
+        "img": "img/fakemon/78-galar-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Galopa X"
+    },
+    {
+        "id": 78,
+        "img": "img/fakemon/78-mega-x.png",
+        "type1": "fire",
+        "type2": "fairy",
+        "name": "Méga-Galopa X"
+    },
+    {
+        "id": 78,
+        "img": "img/fakemon/78-mega-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Méga-Galopa Y"
+    },
+    {
+        "id": 780,
+        "img": "img/fakemon/780-mega-x.png",
+        "type1": "flying",
+        "type2": "dragon",
+        "name": "Méga-Draïeul X"
+    },
+    {
+        "id": 780,
+        "img": "img/fakemon/780-mega-y.png",
+        "type1": "normal",
+        "type2": "dragon",
+        "name": "Méga-Draïeul Y"
+    },
+    {
+        "id": 781,
+        "img": "img/fakemon/781-mega-x.png",
+        "type1": "ghost",
+        "type2": "steel",
+        "name": "Méga-Sinistrail X"
+    },
+    {
+        "id": 781,
+        "img": "img/fakemon/781-mega-y.png",
+        "type1": "ghost",
+        "type2": "grass",
+        "name": "Méga-Sinistrail Y"
+    },
+    {
+        "id": 784,
+        "img": "img/fakemon/784-mega-x.png",
+        "type1": "dragon",
+        "type2": "steel",
+        "name": "Méga-Ékaïser X"
+    },
+    {
+        "id": 784,
+        "img": "img/fakemon/784-mega-y.png",
+        "type1": "dragon",
+        "type2": "fighting",
+        "name": "Méga-Ékaïser Y"
+    },
+    {
+        "id": 785,
+        "img": "img/fakemon/785-mega-x.png",
+        "type1": "electric",
+        "type2": "flying",
+        "name": "Méga-Tokorico X"
+    },
+    {
+        "id": 785,
+        "img": "img/fakemon/785-mega-y.png",
+        "type1": "electric",
+        "type2": "fairy",
+        "name": "Méga-Tokorico Y"
+    },
+    {
+        "id": 786,
+        "img": "img/fakemon/786-mega-x.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Tokopiyon X"
+    },
+    {
+        "id": 786,
+        "img": "img/fakemon/786-mega-y.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Tokopiyon Y"
+    },
+    {
+        "id": 787,
+        "img": "img/fakemon/787-mega-x.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Tokotoro X"
+    },
+    {
+        "id": 787,
+        "img": "img/fakemon/787-mega-y.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Tokotoro Y"
+    },
+    {
+        "id": 788,
+        "img": "img/fakemon/788-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Tokopisco X"
+    },
+    {
+        "id": 788,
+        "img": "img/fakemon/788-mega-y.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Tokopisco Y"
+    },
+    {
+        "id": 791,
+        "img": "img/fakemon/791-mega-x.png",
+        "type1": "psychic",
+        "type2": "fire",
+        "name": "Méga-Solgaleo X"
+    },
+    {
+        "id": 791,
+        "img": "img/fakemon/791-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Solgaleo Y"
+    },
+    {
+        "id": 792,
+        "img": "img/fakemon/792-mega-x.png",
+        "type1": "ghost",
+        "type2": "ice",
+        "name": "Méga-Lunala X"
+    },
+    {
+        "id": 793,
+        "img": "img/fakemon/793-mega-x.png",
+        "type1": "rock",
+        "type2": "ice",
+        "name": "Méga-Zéroïd X"
+    },
+    {
+        "id": 793,
+        "img": "img/fakemon/793-mega-y.png",
+        "type1": "rock",
+        "type2": "poison",
+        "name": "Méga-Zéroïd Y"
+    },
+    {
+        "id": 794,
+        "img": "img/fakemon/794-mega-x.png",
+        "type1": "bug",
+        "type2": "fire",
+        "name": "Méga-Mouscoto X"
+    },
+    {
+        "id": 794,
+        "img": "img/fakemon/794-mega-y.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Mouscoto Y"
+    },
+    {
+        "id": 795,
+        "img": "img/fakemon/795-mega-x.png",
+        "type1": "bug",
+        "type2": "fairy",
+        "name": "Méga-Cancrelove X"
+    },
+    {
+        "id": 795,
+        "img": "img/fakemon/795-mega-y.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Cancrelove Y"
+    },
+    {
+        "id": 796,
+        "img": "img/fakemon/796-mega-x.png",
+        "type1": "electric",
+        "type2": "ghost",
+        "name": "Méga-Câblifère X"
+    },
+    {
+        "id": 796,
+        "img": "img/fakemon/796-mega-y.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Méga-Câblifère Y"
+    },
+    {
+        "id": 797,
+        "img": "img/fakemon/797-mega-x.png",
+        "type1": "steel",
+        "type2": "grass",
+        "name": "Méga-Bamboiselle X"
+    },
+    {
+        "id": 797,
+        "img": "img/fakemon/797-mega-y.png",
+        "type1": "steel",
+        "type2": "flying",
+        "name": "Méga-Bamboiselle Y"
+    },
+    {
+        "id": 798,
+        "img": "img/fakemon/798-mega-x.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Méga-Katagami X"
+    },
+    {
+        "id": 798,
+        "img": "img/fakemon/798-mega-y.png",
+        "type1": "grass",
+        "type2": "steel",
+        "name": "Méga-Katagami Y"
+    },
+    {
+        "id": 799,
+        "img": "img/fakemon/799-mega-x.png",
+        "type1": "dark",
+        "type2": "electric",
+        "name": "Méga-Engloutyran X"
+    },
+    {
+        "id": 799,
+        "img": "img/fakemon/799-mega-y.png",
+        "type1": "dark",
+        "type2": "dragon",
+        "name": "Méga-Engloutyran Y"
+    },
+    {
+        "id": 80,
+        "img": "img/fakemon/80-galar-mega-x.png",
+        "type1": "poison",
+        "type2": "psychic",
+        "name": "Méga-Flagadoss X"
+    },
+    {
+        "id": 80,
+        "img": "img/fakemon/80-mega-x.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Méga-Flagadoss X"
+    },
+    {
+        "id": 80,
+        "img": "img/fakemon/80-mega-y.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Flagadoss Y"
+    },
+    {
+        "id": 800,
+        "img": "img/fakemon/800-mega-x.png",
+        "type1": "psychic",
+        "type2": "fighting",
+        "name": "Méga-Necrozma X"
+    },
+    {
+        "id": 800,
+        "img": "img/fakemon/800-mega-y.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Necrozma Y"
+    },
+    {
+        "id": 800,
+        "img": "img/fakemon/800-mega-z.png",
+        "type1": "psychic",
+        "type2": "dragon",
+        "name": "Méga-Necrozma Z"
+    },
+    {
+        "id": 801,
+        "img": "img/fakemon/801-mega-x.png",
+        "type1": "steel",
+        "type2": "electric",
+        "name": "Méga-Magearna X"
+    },
+    {
+        "id": 801,
+        "img": "img/fakemon/801-mega-y.png",
+        "type1": "steel",
+        "type2": "fairy",
+        "name": "Méga-Magearna Y"
+    },
+    {
+        "id": 802,
+        "img": "img/fakemon/802-mega-x.png",
+        "type1": "fighting",
+        "type2": "fairy",
+        "name": "Méga-Marshadow X"
+    },
+    {
+        "id": 802,
+        "img": "img/fakemon/802-mega-y.png",
+        "type1": "fighting",
+        "type2": "ghost",
+        "name": "Méga-Marshadow Y"
+    },
+    {
+        "id": 804,
+        "img": "img/fakemon/804-mega-x.png",
+        "type1": "poison",
+        "type2": "ice",
+        "name": "Méga-Mandrillon X"
+    },
+    {
+        "id": 804,
+        "img": "img/fakemon/804-mega-y.png",
+        "type1": "poison",
+        "type2": "dragon",
+        "name": "Méga-Mandrillon Y"
+    },
+    {
+        "id": 805,
+        "img": "img/fakemon/805-mega-x.png",
+        "type1": "rock",
+        "type2": "ghost",
+        "name": "Méga-Ama-Ama X"
+    },
+    {
+        "id": 805,
+        "img": "img/fakemon/805-mega-y.png",
+        "type1": "rock",
+        "type2": "steel",
+        "name": "Méga-Ama-Ama Y"
+    },
+    {
+        "id": 806,
+        "img": "img/fakemon/806-mega-x.png",
+        "type1": "fire",
+        "type2": "psychic",
+        "name": "Méga-Pierroteknik X"
+    },
+    {
+        "id": 806,
+        "img": "img/fakemon/806-mega-y.png",
+        "type1": "fire",
+        "type2": "ghost",
+        "name": "Méga-Pierroteknik Y"
+    },
+    {
+        "id": 807,
+        "img": "img/fakemon/807-mega-x.png",
+        "type1": "electric",
+        "type2": "fire",
+        "name": "Méga-Zeraora X"
+    },
+    {
+        "id": 807,
+        "img": "img/fakemon/807-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Zeraora Y"
+    },
+    {
+        "id": 809,
+        "img": "img/fakemon/809-mega-x.png",
+        "type1": "steel",
+        "type2": "fighting",
+        "name": "Méga-Melmetal X"
+    },
+    {
+        "id": 809,
+        "img": "img/fakemon/809-mega-y.png",
+        "type1": "steel",
+        "type2": "water",
+        "name": "Méga-Melmetal Y"
+    },
+    {
+        "id": 812,
+        "img": "img/fakemon/812-mega-x.png",
+        "type1": "grass",
+        "type2": "fighting",
+        "name": "Méga-Gorythmic X"
+    },
+    {
+        "id": 812,
+        "img": "img/fakemon/812-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Gorythmic Y"
+    },
+    {
+        "id": 812,
+        "img": "img/fakemon/812-mega-z.png",
+        "type1": "grass",
+        "type2": "steel",
+        "name": "Méga-Gorythmic Z"
+    },
+    {
+        "id": 815,
+        "img": "img/fakemon/815-mega-x.png",
+        "type1": "fire",
+        "type2": "dark",
+        "name": "Méga-Pyrobut X"
+    },
+    {
+        "id": 815,
+        "img": "img/fakemon/815-mega-y.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Méga-Pyrobut Y"
+    },
+    {
+        "id": 815,
+        "img": "img/fakemon/815-mega-z.png",
+        "type1": "fire",
+        "type2": "electric",
+        "name": "Méga-Pyrobut Z"
+    },
+    {
+        "id": 818,
+        "img": "img/fakemon/818-mega-x.png",
+        "type1": "water",
+        "type2": "ghost",
+        "name": "Méga-Lézargus X"
+    },
+    {
+        "id": 818,
+        "img": "img/fakemon/818-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Lézargus Y"
+    },
+    {
+        "id": 818,
+        "img": "img/fakemon/818-mega-z.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Lézargus Z"
+    },
+    {
+        "id": 820,
+        "img": "img/fakemon/820-mega-x.png",
+        "type1": "normal",
+        "type2": "ground",
+        "name": "Méga-Rongrigou X"
+    },
+    {
+        "id": 820,
+        "img": "img/fakemon/820-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Rongrigou Y"
+    },
+    {
+        "id": 823,
+        "img": "img/fakemon/823-mega-x.png",
+        "type1": "flying",
+        "type2": "electric",
+        "name": "Méga-Corvaillus X"
+    },
+    {
+        "id": 823,
+        "img": "img/fakemon/823-mega-y.png",
+        "type1": "flying",
+        "type2": "steel",
+        "name": "Méga-Corvaillus Y"
+    },
+    {
+        "id": 826,
+        "img": "img/fakemon/826-mega-x.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Méga-Astronelle X"
+    },
+    {
+        "id": 826,
+        "img": "img/fakemon/826-mega-y.png",
+        "type1": "bug",
+        "type2": "psychic",
+        "name": "Méga-Astronelle Y"
+    },
+    {
+        "id": 828,
+        "img": "img/fakemon/828-mega-x.png",
+        "type1": "dark",
+        "type2": "rock",
+        "name": "Méga-Roublenard X"
+    },
+    {
+        "id": 828,
+        "img": "img/fakemon/828-mega-y.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Méga-Roublenard Y"
+    },
+    {
+        "id": 830,
+        "img": "img/fakemon/830-mega-x.png",
+        "type1": "grass",
+        "type2": "fairy",
+        "name": "Méga-Blancoton X"
+    },
+    {
+        "id": 830,
+        "img": "img/fakemon/830-mega-y.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méga-Blancoton Y"
+    },
+    {
+        "id": 832,
+        "img": "img/fakemon/832-mega-x.png",
+        "type1": "normal",
+        "type2": "steel",
+        "name": "Méga-Moumouflon X"
+    },
+    {
+        "id": 832,
+        "img": "img/fakemon/832-mega-y.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Méga-Moumouflon Y"
+    },
+    {
+        "id": 834,
+        "img": "img/fakemon/834-mega-x.png",
+        "type1": "normal",
+        "type2": "steel",
+        "name": "Méga-Torgamord X"
+    },
+    {
+        "id": 834,
+        "img": "img/fakemon/834-mega-y.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Torgamord Y"
+    },
+    {
+        "id": 836,
+        "img": "img/fakemon/836-mega-x.png",
+        "type1": "electric",
+        "type2": "grass",
+        "name": "Méga-Fulgudog X"
+    },
+    {
+        "id": 836,
+        "img": "img/fakemon/836-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Fulgudog Y"
+    },
+    {
+        "id": 839,
+        "img": "img/fakemon/839-mega-x.png",
+        "type1": "rock",
+        "type2": "grass",
+        "name": "Méga-Monthracite X"
+    },
+    {
+        "id": 839,
+        "img": "img/fakemon/839-mega-y.png",
+        "type1": "rock",
+        "type2": "fire",
+        "name": "Méga-Monthracite Y"
+    },
+    {
+        "id": 841,
+        "img": "img/fakemon/841-mega-x.png",
+        "type1": "grass",
+        "type2": "dark",
+        "name": "Méga-Pomdrapi X"
+    },
+    {
+        "id": 841,
+        "img": "img/fakemon/841-mega-y.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Pomdrapi Y"
+    },
+    {
+        "id": 842,
+        "img": "img/fakemon/842-mega-x.png",
+        "type1": "grass",
+        "type2": "ground",
+        "name": "Méga-Dratatin X"
+    },
+    {
+        "id": 842,
+        "img": "img/fakemon/842-mega-y.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Méga-Dratatin Y"
+    },
+    {
+        "id": 844,
+        "img": "img/fakemon/844-mega-x.png",
+        "type1": "ground",
+        "type2": "poison",
+        "name": "Méga-Dunaconda X"
+    },
+    {
+        "id": 844,
+        "img": "img/fakemon/844-mega-y.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Méga-Dunaconda Y"
+    },
+    {
+        "id": 845,
+        "img": "img/fakemon/845-mega-x.png",
+        "type1": "flying",
+        "type2": "fire",
+        "name": "Méga-Nigosier X"
+    },
+    {
+        "id": 845,
+        "img": "img/fakemon/845-mega-y.png",
+        "type1": "flying",
+        "type2": "water",
+        "name": "Méga-Nigosier Y"
+    },
+    {
+        "id": 847,
+        "img": "img/fakemon/847-mega-x.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Méga-Hastacuda X"
+    },
+    {
+        "id": 847,
+        "img": "img/fakemon/847-mega-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Hastacuda Y"
+    },
+    {
+        "id": 849,
+        "img": "img/fakemon/849-amped-mega-y.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Salarsen Y"
+    },
+    {
+        "id": 849,
+        "img": "img/fakemon/849-mega-x.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Méga-Salarsen X"
+    },
+    {
+        "id": 85,
+        "img": "img/fakemon/85-mega-x.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Méga-Dodrio X"
+    },
+    {
+        "id": 85,
+        "img": "img/fakemon/85-mega-y.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Méga-Dodrio Y"
+    },
+    {
+        "id": 851,
+        "img": "img/fakemon/851-mega-x.png",
+        "type1": "fire",
+        "type2": "bug",
+        "name": "Méga-Scolocendre X"
+    },
+    {
+        "id": 851,
+        "img": "img/fakemon/851-mega-y.png",
+        "type1": "fire",
+        "type2": "bug",
+        "name": "Méga-Scolocendre Y"
+    },
+    {
+        "id": 853,
+        "img": "img/fakemon/853-mega-x.png",
+        "type1": "fighting",
+        "type2": "water",
+        "name": "Méga-Krakos X"
+    },
+    {
+        "id": 853,
+        "img": "img/fakemon/853-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Krakos Y"
+    },
+    {
+        "id": 855,
+        "img": "img/fakemon/855-mega-x.png",
+        "type1": "ghost",
+        "type2": "dragon",
+        "name": "Méga-Polthégeist X"
+    },
+    {
+        "id": 855,
+        "img": "img/fakemon/855-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Polthégeist Y"
+    },
+    {
+        "id": 858,
+        "img": "img/fakemon/858-mega-x.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Méga-Sorcilence X"
+    },
+    {
+        "id": 858,
+        "img": "img/fakemon/858-mega-y.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Sorcilence Y"
+    },
+    {
+        "id": 861,
+        "img": "img/fakemon/861-mega-x.png",
+        "type1": "dark",
+        "type2": "poison",
+        "name": "Méga-Angoliath X"
+    },
+    {
+        "id": 861,
+        "img": "img/fakemon/861-mega-y.png",
+        "type1": "dark",
+        "type2": "fairy",
+        "name": "Méga-Angoliath Y"
+    },
+    {
+        "id": 862,
+        "img": "img/fakemon/862-mega-x.png",
+        "type1": "dark",
+        "type2": "fighting",
+        "name": "Méga-Ixon X"
+    },
+    {
+        "id": 862,
+        "img": "img/fakemon/862-mega-y.png",
+        "type1": "dark",
+        "type2": "normal",
+        "name": "Méga-Ixon Y"
+    },
+    {
+        "id": 863,
+        "img": "img/fakemon/863-mega-x.png",
+        "type1": "steel",
+        "type2": "ground",
+        "name": "Méga-Berserkatt X"
+    },
+    {
+        "id": 863,
+        "img": "img/fakemon/863-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Berserkatt Y"
+    },
+    {
+        "id": 864,
+        "img": "img/fakemon/864-mega-x.png",
+        "type1": "ghost",
+        "type2": "water",
+        "name": "Méga-Corayôme X"
+    },
+    {
+        "id": 864,
+        "img": "img/fakemon/864-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Corayôme Y"
+    },
+    {
+        "id": 865,
+        "img": "img/fakemon/865-mega-x.png",
+        "type1": "flying",
+        "type2": "fighting",
+        "name": "Méga-Palarticho X"
+    },
+    {
+        "id": 865,
+        "img": "img/fakemon/865-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Palarticho Y"
+    },
+    {
+        "id": 866,
+        "img": "img/fakemon/866-galar-mega-x.png",
+        "type1": "ice",
+        "type2": "poison",
+        "name": "Méga-M. Glaquette X"
+    },
+    {
+        "id": 866,
+        "img": "img/fakemon/866-galar-mega-y.png",
+        "type1": "ice",
+        "type2": "psychic",
+        "name": "Méga-M. Glaquette Y"
+    },
+    {
+        "id": 867,
+        "img": "img/fakemon/867-mega-x.png",
+        "type1": "ground",
+        "type2": "dragon",
+        "name": "Méga-Tutétékri X"
+    },
+    {
+        "id": 867,
+        "img": "img/fakemon/867-mega-y.png",
+        "type1": "ground",
+        "type2": "ghost",
+        "name": "Méga-Tutétékri Y"
+    },
+    {
+        "id": 869,
+        "img": "img/fakemon/869-mega-x.png",
+        "type1": "fairy",
+        "type2": "flying",
+        "name": "Méga-Charmilly X"
+    },
+    {
+        "id": 869,
+        "img": "img/fakemon/869-mega-y.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Méga-Charmilly Y"
+    },
+    {
+        "id": 87,
+        "img": "img/fakemon/87-mega-x.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Lamantine X"
+    },
+    {
+        "id": 87,
+        "img": "img/fakemon/87-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Lamantine Y"
+    },
+    {
+        "id": 870,
+        "img": "img/fakemon/870-mega-x.png",
+        "type1": "fighting",
+        "type2": "fire",
+        "name": "Méga-Hexadron X"
+    },
+    {
+        "id": 870,
+        "img": "img/fakemon/870-mega-y.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Méga-Hexadron Y"
+    },
+    {
+        "id": 871,
+        "img": "img/fakemon/871-mega-x.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Méga-Wattapik X"
+    },
+    {
+        "id": 871,
+        "img": "img/fakemon/871-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Wattapik Y"
+    },
+    {
+        "id": 873,
+        "img": "img/fakemon/873-mega-x.png",
+        "type1": "ice",
+        "type2": "ghost",
+        "name": "Méga-Beldeneige X"
+    },
+    {
+        "id": 873,
+        "img": "img/fakemon/873-mega-y.png",
+        "type1": "ice",
+        "type2": "bug",
+        "name": "Méga-Beldeneige Y"
+    },
+    {
+        "id": 874,
+        "img": "img/fakemon/874-mega-x.png",
+        "type1": "rock",
+        "type2": "ground",
+        "name": "Méga-Dolman X"
+    },
+    {
+        "id": 874,
+        "img": "img/fakemon/874-mega-y.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Méga-Dolman Y"
+    },
+    {
+        "id": 875,
+        "img": "img/fakemon/875-mega-x.png",
+        "type1": "ice",
+        "type2": "fairy",
+        "name": "Méga-Bekaglaçon X"
+    },
+    {
+        "id": 875,
+        "img": "img/fakemon/875-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Bekaglaçon Y"
+    },
+    {
+        "id": 875,
+        "img": "img/fakemon/875-mega-z.png",
+        "type1": "ice",
+        "type2": "water",
+        "name": "Méga-Bekaglaçon Z"
+    },
+    {
+        "id": 876,
+        "img": "img/fakemon/876-female-mega-y.png",
+        "type1": "psychic",
+        "type2": "normal",
+        "name": "Méga-Wimessir Y"
+    },
+    {
+        "id": 876,
+        "img": "img/fakemon/876-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Wimessir X"
+    },
+    {
+        "id": 876,
+        "img": "img/fakemon/876-mega-y.png",
+        "type1": "psychic",
+        "type2": "normal",
+        "name": "Méga-Wimessir Y"
+    },
+    {
+        "id": 877,
+        "img": "img/fakemon/877-angry-mega-y.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Morpeko Y"
+    },
+    {
+        "id": 877,
+        "img": "img/fakemon/877-mega-x.png",
+        "type1": "electric",
+        "type2": "ground",
+        "name": "Méga-Morpeko X"
+    },
+    {
+        "id": 877,
+        "img": "img/fakemon/877-mega-y.png",
+        "type1": "electric",
+        "type2": "dark",
+        "name": "Méga-Morpeko Y"
+    },
+    {
+        "id": 879,
+        "img": "img/fakemon/879-mega-x.png",
+        "type1": "steel",
+        "type2": "rock",
+        "name": "Méga-Pachyradjah X"
+    },
+    {
+        "id": 879,
+        "img": "img/fakemon/879-mega-y.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Méga-Pachyradjah Y"
+    },
+    {
+        "id": 880,
+        "img": "img/fakemon/880-mega-x.png",
+        "type1": "electric",
+        "type2": "dragon",
+        "name": "Méga-Galvagon X"
+    },
+    {
+        "id": 880,
+        "img": "img/fakemon/880-mega-y.png",
+        "type1": "electric",
+        "type2": "dragon",
+        "name": "Méga-Galvagon Y"
+    },
+    {
+        "id": 881,
+        "img": "img/fakemon/881-mega-x.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Galvagla X"
+    },
+    {
+        "id": 882,
+        "img": "img/fakemon/882-mega-x.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Hydragon X"
+    },
+    {
+        "id": 882,
+        "img": "img/fakemon/882-mega-y.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Méga-Hydragon Y"
+    },
+    {
+        "id": 883,
+        "img": "img/fakemon/883-mega-x.png",
+        "type1": "water",
+        "type2": "electric",
+        "name": "Méga-Hydragla X"
+    },
+    {
+        "id": 883,
+        "img": "img/fakemon/883-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Hydragla Y"
+    },
+    {
+        "id": 884,
+        "img": "img/fakemon/884-mega-x.png",
+        "type1": "steel",
+        "type2": "electric",
+        "name": "Méga-Duralugon X"
+    },
+    {
+        "id": 884,
+        "img": "img/fakemon/884-mega-y.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Méga-Duralugon Y"
+    },
+    {
+        "id": 887,
+        "img": "img/fakemon/887-mega-x.png",
+        "type1": "dragon",
+        "type2": "steel",
+        "name": "Méga-Lanssorien X"
+    },
+    {
+        "id": 887,
+        "img": "img/fakemon/887-mega-y.png",
+        "type1": "dragon",
+        "type2": "ghost",
+        "name": "Méga-Lanssorien Y"
+    },
+    {
+        "id": 888,
+        "img": "img/fakemon/888-mega-x.png",
+        "type1": "fairy",
+        "type2": "psychic",
+        "name": "Méga-Zacian X"
+    },
+    {
+        "id": 888,
+        "img": "img/fakemon/888-mega-y.png",
+        "type1": "fairy",
+        "type2": "steel",
+        "name": "Méga-Zacian Y"
+    },
+    {
+        "id": 889,
+        "img": "img/fakemon/889-mega-x.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Méga-Zamazenta X"
+    },
+    {
+        "id": 889,
+        "img": "img/fakemon/889-mega-y.png",
+        "type1": "fighting",
+        "type2": "steel",
+        "name": "Méga-Zamazenta Y"
+    },
+    {
+        "id": 89,
+        "img": "img/fakemon/89-alola-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Grotadmorv X"
+    },
+    {
+        "id": 89,
+        "img": "img/fakemon/89-alola-mega-y.png",
+        "type1": "poison",
+        "type2": "dark",
+        "name": "Méga-Grotadmorv Y"
+    },
+    {
+        "id": 89,
+        "img": "img/fakemon/89-mega-x.png",
+        "type1": "poison",
+        "type2": "ghost",
+        "name": "Méga-Grotadmorv X"
+    },
+    {
+        "id": 89,
+        "img": "img/fakemon/89-mega-y.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Méga-Grotadmorv Y"
+    },
+    {
+        "id": 890,
+        "img": "img/fakemon/890-mega-x.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Méga-Éthernatos X"
+    },
+    {
+        "id": 890,
+        "img": "img/fakemon/890-mega-y.png",
+        "type1": "electric",
+        "type2": "dragon",
+        "name": "Méga-Éthernatos Y"
+    },
+    {
+        "id": 892,
+        "img": "img/fakemon/892-mega-x.png",
+        "type1": "fighting",
+        "type2": "electric",
+        "name": "Méga-Shifours X"
+    },
+    {
+        "id": 892,
+        "img": "img/fakemon/892-mega-y.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Méga-Shifours Y"
+    },
+    {
+        "id": 893,
+        "img": "img/fakemon/893-mega-x.png",
+        "type1": "dark",
+        "type2": "poison",
+        "name": "Méga-Zarude X"
+    },
+    {
+        "id": 893,
+        "img": "img/fakemon/893-mega-y.png",
+        "type1": "dark",
+        "type2": "grass",
+        "name": "Méga-Zarude Y"
+    },
+    {
+        "id": 894,
+        "img": "img/fakemon/894-mega-x.png",
+        "type1": "electric",
+        "type2": "ghost",
+        "name": "Méga-Regieleki X"
+    },
+    {
+        "id": 894,
+        "img": "img/fakemon/894-mega-y.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Méga-Regieleki Y"
+    },
+    {
+        "id": 895,
+        "img": "img/fakemon/895-mega-x.png",
+        "type1": "dragon",
+        "type2": "dark",
+        "name": "Méga-Regidrago X"
+    },
+    {
+        "id": 895,
+        "img": "img/fakemon/895-mega-y.png",
+        "type1": "dragon",
+        "type2": "fairy",
+        "name": "Méga-Regidrago Y"
+    },
+    {
+        "id": 896,
+        "img": "img/fakemon/896-mega-x.png",
+        "type1": "ice",
+        "type2": "flying",
+        "name": "Méga-Blizzeval X"
+    },
+    {
+        "id": 896,
+        "img": "img/fakemon/896-mega-y.png",
+        "type1": "ice",
+        "type2": "ice",
+        "name": "Méga-Blizzeval Y"
+    },
+    {
+        "id": 897,
+        "img": "img/fakemon/897-mega-x.png",
+        "type1": "ghost",
+        "type2": "flying",
+        "name": "Méga-Spectreval X"
+    },
+    {
+        "id": 897,
+        "img": "img/fakemon/897-mega-y.png",
+        "type1": "ghost",
+        "type2": "ghost",
+        "name": "Méga-Spectreval Y"
+    },
+    {
+        "id": 898,
+        "img": "img/fakemon/898-mega-x.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Méga-Sylveroy X"
+    },
+    {
+        "id": 898,
+        "img": "img/fakemon/898-mega-y.png",
+        "type1": "psychic",
+        "type2": "grass",
+        "name": "Méga-Sylveroy Y"
+    },
+    {
+        "id": 9,
+        "img": "img/fakemon/9-mega-x.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Méga-Tortank X"
+    },
+    {
+        "id": 9,
+        "img": "img/fakemon/9-mega-y.png",
+        "type1": "water",
+        "type2": "fairy",
+        "name": "Méga-Tortank Y"
+    },
+    {
+        "id": 9,
+        "img": "img/fakemon/9-mega-z.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Méga-Tortank Z"
+    },
+    {
+        "id": 91,
+        "img": "img/fakemon/91-mega-x.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Méga-Crustabri X"
+    },
+    {
+        "id": 91,
+        "img": "img/fakemon/91-mega-y.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Méga-Crustabri Y"
+    },
+    {
+        "id": 94,
+        "img": "img/fakemon/94-mega-x.png",
+        "type1": "ghost",
+        "type2": "poison",
+        "name": "Méga-Ectoplasma X"
+    },
+    {
+        "id": 94,
+        "img": "img/fakemon/94-mega-y.png",
+        "type1": "ghost",
+        "type2": "fire",
+        "name": "Méga-Ectoplasma Y"
+    },
+    {
+        "id": 97,
+        "img": "img/fakemon/97-mega-x.png",
+        "type1": "psychic",
+        "type2": "dark",
+        "name": "Méga-Hypnomade X"
+    },
+    {
+        "id": 97,
+        "img": "img/fakemon/97-mega-y.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Méga-Hypnomade Y"
+    },
+    {
+        "id": 99,
+        "img": "img/fakemon/99-mega-x.png",
+        "type1": "water",
+        "type2": "steel",
+        "name": "Méga-Krabboss X"
+    },
+    {
+        "id": 99,
+        "img": "img/fakemon/99-mega-y.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Méga-Krabboss Y"
+    }
+]

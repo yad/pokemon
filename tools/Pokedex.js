@@ -10,6 +10,7 @@ const badges = require("./Badges.json");
 const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" + f);
 
 const galar = require("./Galar");
+const mega = require("./Mega");
 
 const result = {};
 
@@ -60,8 +61,14 @@ const getSpecieInfo = (url) => {
         isBaby = evolutionChain.is_baby;
 
         const pokemonForm = getPokemonForm(evolutionChain, evolutionChainId, species.name);
-        form = pokemonForm.form;
-        chain = pokemonForm.chain;
+        if (id === 489 || id === 490) {
+            form = 1;
+            chain = id.toString();
+        } else {
+            form = pokemonForm.form;
+            chain = pokemonForm.chain;
+        }
+
     }
 
     const buildStarter = (first) => [
@@ -143,19 +150,19 @@ const getVarietyForRegion = (url, region, name) => {
             const {type1, type2} = getTypes(variant.types);
 
             if (varietyName.includes("-mega")) {
-                const suffix = varietyName.includes("-mega-x") ?
-                    " X" : varietyName.includes("-mega-y") ? " Y" : "";
+                // const suffix = varietyName.includes("-mega-x") ?
+                //     " X" : varietyName.includes("-mega-y") ? " Y" : "";
 
-                const variant = {
-                    name: `Méga-${name}${suffix}`,
-                    img: `img/pokemon/${id}-${varietySuffix}.png`,
-                    type1,
-                    type2
-                }
+                // const variant = {
+                //     name: `Méga-${name}${suffix}`,
+                //     img: `img/pokemon/${id}-${varietySuffix}.png`,
+                //     type1,
+                //     type2
+                // }
 
-                if (!variety.variants.some(({img}) => img === variant.img)) {
-                    variety.variants.push(variant);
-                }
+                // if (!variety.variants.some(({img}) => img === variant.img)) {
+                //     variety.variants.push(variant);
+                // }
             } else if (varietyName.includes("-alola") && region === "alola") {
                 variety.img = `img/pokemon/${id}-alola.png`;
                 variety.type1 = type1;
@@ -209,12 +216,22 @@ const getVarietyForRegion = (url, region, name) => {
         }
     }
 
+    mega.filter(custom => custom.id === id).forEach(custom => {
+        variety.variants.push({
+            "name": custom.name,
+            "img": custom.img,
+            "type1": custom.type1,
+            "type2": custom.type2,
+        });
+    });
+
     images.forEach(file => {
         if (file.includes("/" + id + "-")) {
             if (["-mega", "-alola", "-gmax", "-galar"].some(pattern => file.includes(pattern))) {
                 return;
             }
-            if (!variety.variants.includes(file)) {
+
+            if (!variety.variants.some(({img}) => img === file)) {
                 variety.variants.push({
                     "name": variety.name,
                     "img": file,
@@ -435,22 +452,17 @@ images.forEach(file => {
 
     if (!found) {
         if (file.includes("/25-")) {
-            // OK Pikachu !
-            console.log(file);
+            console.error(file);
         } else if (file.includes("-galar")) {
-            // Missing pkmn here
-            console.log(file);
+            console.error(file);
         } else if (file.includes("-gmax")) {
-            // OK !
-            console.log(file);
+            console.error(file);
         } else if (file.includes("-alola")) {
-            // OK !
-            console.log(file);
+            console.error(file);
         } else if (file.includes("-mega")) {
-            // OK !
-            console.log(file);
+            // console.error(file);
         } else {
-            console.log(file);
+            console.error(file);
         }
     }
 });
