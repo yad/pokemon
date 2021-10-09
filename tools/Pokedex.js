@@ -54,11 +54,13 @@ const getSpecieInfo = (url) => {
 
     let form = 1;
     let chain = null;
-    let isBaby = false;
+    let fromBaby = 0;
     if (evolution_chain) {
         const {chain: evolutionChain} = require(`../api-data/data${evolution_chain.url}`);
         const evolutionChainId = evolution_chain.url.split("/")[4];
-        isBaby = evolutionChain.is_baby;
+        if (evolutionChain.is_baby) {
+            fromBaby = Number.parseInt(evolutionChain.species.url.split("/")[4], 10);
+        }
 
         const pokemonForm = getPokemonForm(evolutionChain, evolutionChainId, species.name);
         if (id === 489 || id === 490) {
@@ -96,7 +98,7 @@ const getSpecieInfo = (url) => {
         displayText,
         "isLegendary": is_legendary,
         "isMythical": is_mythical,
-        isBaby,
+        fromBaby,
         isStarter,
         form,
         chain,
@@ -259,7 +261,7 @@ const getVarietyForRegion = (url, region, name) => {
 }
 
 const calcRates = (generationId, pokemon) => {
-    const {id, name, isLegendary, isMythical, isBaby, isStarter, generation, form, captureRate, img} = pokemon;
+    const {id, name, isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img} = pokemon;
 
     let useMaxRate = generation === generationId;
     if (img.includes("galar") || img.includes("alola")) {
@@ -280,7 +282,7 @@ const calcRates = (generationId, pokemon) => {
         }
     }
 
-    if (isBaby) {
+    if (fromBaby) {
         const rates = [-1, 30, 45, 15, 7];
         return {
             rate: rates[form],
@@ -311,20 +313,13 @@ pokedexData.results.forEach((pokedex) => {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
 
-            const generationId = Object.values(allRegions).indexOf(regionName) + 1;
-
             const pokemons = details.pokemon_entries.map(({pokemon_species}) => {
-                let pokemon = getSpecieInfo(pokemon_species.url);
-                pokemon = {
+                const pokemon = getSpecieInfo(pokemon_species.url);
+                return {
                     ...pokemon,
                     ...getVarietyForRegion(pokemon_species.url, regionId, pokemon.name),
                     "region": regionName
                 };
-                pokemon = {
-                    ...pokemon,
-                    ...calcRates(generationId, pokemon)
-                };
-                return pokemon;
             });
 
             if (!result[regionName]) {
@@ -363,14 +358,10 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
         const specieInfo = getSpecieInfo(pokemon_species.url)
         const [regionId, regionName] = Object.entries(allRegions)[specieInfo.generation - 1];
 
-        let pokemon = {
+        const pokemon = {
             ...specieInfo,
             ...getVarietyForRegion(pokemon_species.url, regionId, specieInfo.name),
             "region": regionName
-        };
-        pokemon = {
-            ...pokemon,
-            ...calcRates(pokemon.generation, pokemon)
         };
         missingPokemon.push(pokemon);
     }
@@ -411,14 +402,10 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
     const specieInfo = getSpecieInfo(pokemonSpeciesUrl);
     const [regionId, regionName] = Object.entries(allRegions).find((infoRegion) => infoRegion[1] === region);
 
-    let pokemon = {
+    const pokemon = {
         ...specieInfo,
         ...getVarietyForRegion(pokemonSpeciesUrl, regionId, specieInfo.name),
         "region": regionName
-    };
-    pokemon = {
-        ...pokemon,
-        ...calcRates(regionId, pokemon)
     };
     missingPokemon.push(pokemon);
 }));
@@ -494,6 +481,20 @@ images.forEach(file => {
             console.error(file);
         }
     }
+});
+
+Object.entries(result).forEach(([region, data]) => {
+    const generationId = Object.values(allRegions).indexOf(region) + 1;
+    Object.values(data).forEach((pokemon) => {
+        const babyId = pokemon.fromBaby;
+        if (babyId && !data.some(({id}) => id === babyId)) {
+            pokemon.form += 1;
+        }
+        Object.assign(pokemon, calcRates(generationId, pokemon));
+        if (babyId && !data.some(({id}) => id === babyId)) {
+            pokemon.form -= 1;
+        }
+    });
 });
 
 const index = {
