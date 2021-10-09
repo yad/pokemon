@@ -53,7 +53,14 @@ const useStyles = (pokemon, variants) => makeStyles(() => ({
         backgroundPosition: "top",
         margin: "16px",
         height: "60vh",
-        animation: `$bounce 2s infinite linear`,
+        animation: "$bounce 2s infinite linear"
+    },
+    cardMediaUltimates: {
+        backgroundSize: "contain",
+        backgroundPosition: "top",
+        margin: "16px",
+        height: "60vh",
+        animation: "$bounce 2s infinite linear, $shadow 2s infinite linear"
     },
     qrcode: {
         position: "relative",
@@ -68,6 +75,11 @@ const useStyles = (pokemon, variants) => makeStyles(() => ({
         "50%": { transform: "translateY(-0px)" },
         "75%": { transform: "translateY(5px)" },
         "100%": { transform: "translateY(0)" },
+    },
+    "@keyframes shadow": {
+        "0%": { filter: "drop-shadow(0 0 30px white)" },
+        "50%": { filter: "drop-shadow(0 0 10px white)" },
+        "100%": { filter: "drop-shadow(0 0 30px white)" },
     },
     cardContent: {
         flexGrow: 1,
@@ -100,7 +112,7 @@ const PokemonDetails = ({ pokemon, variants, region, action }) => {
                 <Button className={classes.button} onClick={action}>
                     <Card className={classes.card}>
                         <CardMedia
-                            className={classes.cardMedia}
+                            className={classes[`cardMedia${pokemon.mod === "ultimates" ? "Ultimates" : ""}`]}
                             image={pokemon.img}
                             title=""
                             alt=""
@@ -119,7 +131,7 @@ const PokemonDetails = ({ pokemon, variants, region, action }) => {
                     <Button key={variant.img} className={classes.button} onClick={action}>
                         <Card className={classes[`card${index}`]}>
                             <CardMedia
-                                className={classes.cardMedia}
+                                className={classes[`cardMedia${variant.mod === "ultimates" ? "Ultimates" : ""}`]}
                                 image={variant.img}
                                 title=""
                                 alt=""

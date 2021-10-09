@@ -59,7 +59,14 @@ const useStyles = makeStyles(() => ({
     width: 151,
     minWidth: 151,
     margin: "7px 7px 7px 0px",
-    animation: `$bounce 2s infinite linear`,
+    animation: "$bounce 2s infinite linear"
+  },
+  "cardMediaAdventureUltimates": {
+    backgroundSize: "contain",
+    width: 151,
+    minWidth: 151,
+    margin: "7px 7px 7px 0px",
+    animation: "$bounce 2s infinite linear, $shadow 2s infinite linear"
   },
   "@keyframes bounce": {
     "0%": { transform: "translateY(0)" },
@@ -67,6 +74,11 @@ const useStyles = makeStyles(() => ({
     "50%": { transform: "translateY(-0px)" },
     "75%": { transform: "translateY(5px)" },
     "100%": { transform: "translateY(0)" },
+  },
+  "@keyframes shadow": {
+    "0%": { filter: "drop-shadow(0 0 30px white)" },
+    "50%": { filter: "drop-shadow(0 0 10px white)" },
+    "100%": { filter: "drop-shadow(0 0 30px white)" },
   },
   "cardContent": {
     flexGrow: 1,
@@ -383,7 +395,7 @@ const Pokemon = ({ pokemon, action, config }) => {
     const adventure = () => (
       <Button className={classes.button} onClick={() => action()}>
         <Card className={classes.cardAdventure}>
-          {renderImage(pokemon, "cardMediaAdventure")}
+          {renderImage(pokemon, `cardMediaAdventure${pokemon.mod === "ultimates" ? "Ultimates" : ""}`)}
           {pokemonForms.map((index) => renderProgress(index))}
           <CardContent className={classes.cardContent}>
             {renderName(pokemon)}
