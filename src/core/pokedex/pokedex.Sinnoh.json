@@ -1675,7 +1675,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -1913,7 +1913,7 @@
         "type2": "ghost",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -1972,7 +1972,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 6,
+        "rate": 16,
         "rateType": "common"
     },
     {
@@ -4000,7 +4000,7 @@
         "type2": "ice",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 11,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -4491,7 +4491,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 11,
+        "rate": 32,
         "rateType": "common"
     },
     {
@@ -4544,7 +4544,7 @@
         "type2": "rock",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -4597,7 +4597,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 43,
+        "rate": 128,
         "rateType": "common"
     },
     {
@@ -4617,7 +4617,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 19,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -4650,7 +4650,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 3,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -4703,7 +4703,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -4763,7 +4763,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -4796,7 +4796,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4829,7 +4829,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4862,7 +4862,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4895,7 +4895,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4928,7 +4928,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -5193,7 +5193,7 @@
         "type2": "steel",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -5213,7 +5213,7 @@
         "type2": "steel",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -5266,7 +5266,7 @@
         "type2": "grass",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -5319,7 +5319,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 14,
+        "rate": 40,
         "rateType": "common"
     },
     {
@@ -5405,7 +5405,7 @@
         "type2": "rock",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 22,
+        "rate": 64,
         "rateType": "common"
     },
     {
@@ -5425,7 +5425,7 @@
         "type2": "rock",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 10,
+        "rate": 28,
         "rateType": "common"
     },
     {
@@ -5478,7 +5478,7 @@
         "type2": "ghost",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -5511,7 +5511,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 14,
+        "rate": 42,
         "rateType": "common"
     },
     {
@@ -5551,7 +5551,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -5571,7 +5571,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -5823,7 +5823,7 @@
         "type2": "ground",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 40,
+        "rate": 120,
         "rateType": "common"
     },
     {
@@ -5843,7 +5843,7 @@
         "type2": "ground",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5896,7 +5896,7 @@
         "type2": "ice",
         "variants": [],
         "region": "Sinnoh",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -5929,7 +5929,7 @@
             }
         ],
         "region": "Sinnoh",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {

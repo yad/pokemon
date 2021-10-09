@@ -490,7 +490,11 @@ Object.entries(result).forEach(([region, data]) => {
         if (babyId && !data.some(({id}) => id === babyId)) {
             pokemon.form += 1;
         }
-        Object.assign(pokemon, calcRates(generationId, pokemon));
+        const generation = Math.max(...data.filter(({chain}) => pokemon.chain === chain).map(({generation}) => generation));
+        Object.assign(pokemon, calcRates(generationId, {
+            ...pokemon,
+            generation
+        }));
         if (babyId && !data.some(({id}) => id === babyId)) {
             pokemon.form -= 1;
         }

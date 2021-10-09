@@ -974,7 +974,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Johto",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -994,7 +994,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Johto",
-        "rate": 14,
+        "rate": 42,
         "rateType": "common"
     },
     {
@@ -1745,7 +1745,7 @@
         "type2": "ground",
         "variants": [],
         "region": "Johto",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -1997,7 +1997,7 @@
         "type2": "water",
         "variants": [],
         "region": "Johto",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -2017,7 +2017,7 @@
         "type2": "water",
         "variants": [],
         "region": "Johto",
-        "rate": 19,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -2050,7 +2050,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 3,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -2209,7 +2209,7 @@
         "type2": "psychic",
         "variants": [],
         "region": "Johto",
-        "rate": 35,
+        "rate": 104,
         "rateType": "common"
     },
     {
@@ -2242,7 +2242,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -2295,7 +2295,7 @@
         "type2": "poison",
         "variants": [],
         "region": "Johto",
-        "rate": 46,
+        "rate": 136,
         "rateType": "common"
     },
     {
@@ -2315,7 +2315,7 @@
         "type2": "poison",
         "variants": [],
         "region": "Johto",
-        "rate": 19,
+        "rate": 56,
         "rateType": "common"
     },
     {
@@ -2348,7 +2348,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 3,
+        "rate": 9,
         "rateType": "common"
     },
     {
@@ -3004,7 +3004,7 @@
         "type2": "flying",
         "variants": [],
         "region": "Johto",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -4885,7 +4885,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
@@ -4918,7 +4918,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4951,7 +4951,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -4984,7 +4984,7 @@
             }
         ],
         "region": "Johto",
-        "rate": 7,
+        "rate": 21,
         "rateType": "common"
     },
     {
@@ -5070,7 +5070,7 @@
         "type2": "water",
         "variants": [],
         "region": "Johto",
-        "rate": 40,
+        "rate": 120,
         "rateType": "common"
     },
     {
@@ -5090,7 +5090,7 @@
         "type2": "water",
         "variants": [],
         "region": "Johto",
-        "rate": 12,
+        "rate": 35,
         "rateType": "common"
     },
     {
@@ -5806,7 +5806,7 @@
         "type2": "normal",
         "variants": [],
         "region": "Johto",
-        "rate": 8,
+        "rate": 24,
         "rateType": "common"
     },
     {
