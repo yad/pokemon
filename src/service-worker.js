@@ -179,6 +179,31 @@ self.addEventListener('message', (event) => {
   }
 });
 
+self.onnotificationclick = (event) => {
+  event.notification.close()
+
+  // This looks to see if the current is already open and
+  // focuses if it is
+  event.waitUntil(
+    clients
+      .matchAll({
+        type: 'window'
+      })
+      .then((clientList) => {
+        const [client] = clientList;
+        if (client && client.focus) {
+          return client.focus().then(focusedClient => {
+            const url = client.url + (client.url.endsWith("/") ? "" : "/") + "?open=" + event.notification.tag;
+            return focusedClient.navigate(url);
+          });
+        }
+        if (clients.openWindow) {
+          return clients.openWindow('/');
+        }
+      })
+  )
+}
+
 let interval = setInterval(() => { }, 10000000000000);
 
 const handleNotifications = () => {

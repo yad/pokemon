@@ -523,6 +523,19 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>);
       }
       case "encounters": {
+
+        if (window.location.search) {
+          const [, params] = window.location.search.split("=");
+          const [notificationRegion, notificationUuid] = params.split("/");
+          changeRegion(notificationRegion);
+          const encounters = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, notificationRegion);
+          const pokemon = encounters.find(({uuid}) => uuid === notificationUuid);
+          if (pokemon) {
+            launchPokeball(pokemon, caughtRate);
+            window.history.replaceState({}, '', '/');
+          }
+        }
+
         const config = { key: "uuid", displayMode: "adventure" };
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>);
       }
