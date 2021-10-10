@@ -31,8 +31,9 @@ const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
     const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
     const nextFormId = pokemon.form + 1;
     const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
+
     const possiblesPokemon = regionChainEvolution.filter(({ form }) => form === nextFormId);
-    const evolvePokemon = possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
+    const evolvePokemon = pokemon.mod === "ultimates" ? null : possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
 
     return {
         "result": evolveCaughtRate <= count,
@@ -203,16 +204,20 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
 
         if (!trainerRegionCaught[uuid] || trainerRegionCaught[uuid].retry) {
-            const enhancedPokemon = {
+            const statusPokemon = {
                 uuid,
                 ...pokemon,
                 "status": getStatus(trainerStatsPokedex, pokemon.id),
-                "evolveInfo": shouldEvolve(trainerStatsPokedex, pokemon, regions, currentRegion)
             }
-            selectedPokemon.push({
-                ...enhancedPokemon,
-                ...getVariantInfo(trainerStatsPokedex, trainerVariants, enhancedPokemon)
-            });
+            const variantPokemon = {
+                ...statusPokemon,
+                ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+            }
+            const evolvePokemon = {
+                ...variantPokemon,
+                "evolveInfo": shouldEvolve(trainerStatsPokedex, variantPokemon, regions, currentRegion)
+            }
+            selectedPokemon.push(evolvePokemon);
         }
     }
 
@@ -229,17 +234,20 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
         i += 1;
 
-        const enhancedPokemon = {
+        const statusPokemon = {
             ...pokemon,
             "status": getStatus(trainerStatsPokedex, pokemon.id),
-            "evolveInfo": shouldEvolve(trainerStatsPokedex, pokemon, regions, currentRegion)
         }
         const variantPokemon = {
-            ...enhancedPokemon,
-            ...getVariantInfo(trainerStatsPokedex, trainerVariants, enhancedPokemon)
-        };
+            ...statusPokemon,
+            ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+        }
+        const evolvePokemon = {
+            ...variantPokemon,
+            "evolveInfo": shouldEvolve(trainerStatsPokedex, variantPokemon, regions, currentRegion)
+        }
 
-        const {isLegendary, isMythical, status, evolveInfo, img} = variantPokemon;
+        const {isLegendary, isMythical, status, evolveInfo, img} = evolvePokemon;
         if (isLegendary ||
             isMythical ||
             status !== "caught" ||
@@ -247,7 +255,7 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
             (img.includes("-") && !trainerVariants.includes(img))) {
             pokemons.push({
                 date,
-                ...variantPokemon,
+                ...evolvePokemon,
                 "status": "view"
             })
         }
