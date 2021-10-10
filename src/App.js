@@ -48,7 +48,7 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "cover",
     height: "100%",
     minHeight: "100vh",
-    paddingBottom: route.page === routes.encounters.page ? "86px" : "0px"
+    paddingBottom: [routes.encounters.page, routes.pokedex.page].includes(route.page) ? "86px" : "0px"
   }),
   cardGrid: {
     display: 'flex',
@@ -71,6 +71,11 @@ const App = () => {
   const [route, setRoute] = React.useState(routes.default);
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
   const [lastUUID, setLastUUID] = React.useState("-1");
+
+  const [pokedexPagination, setPokedexPagination] = React.useState({
+    "index": 0,
+    "pagination": []
+  });
 
   const classes = useStyles({route});
 
@@ -506,9 +511,10 @@ const App = () => {
         return (<Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, save)} onClose={() => home(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region)} />);
       }
       case "pokedex": {
+        const {pagination} = pokedexPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={trainerPokedex} action={showPokemonDetails} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={pagination} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "maps": {
         const action = (region) => {
@@ -585,6 +591,38 @@ const App = () => {
         "text": ">"
       }
       return (<Footer prev={prev} next={next} />);
+    }
+
+    if (route.page === routes.pokedex.page) {
+      const {index, pagination} = pokedexPagination;
+      const maxPokemonPerPokedexPages = Math.floor((window.innerHeight - 64 - 64) / 82);
+      const maxPages = Math.ceil(trainerPokedex.length / maxPokemonPerPokedexPages);
+
+      if (index === 0 && pagination.length === 0) {
+        const newPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * index && idx < maxPokemonPerPokedexPages * (index + 1));
+        setPokedexPagination({
+          index,
+          "pagination": newPagination
+        });
+      } else {
+        const prevPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index - 1) && idx < maxPokemonPerPokedexPages * (index));
+        const prev = {
+          "action": (index > 0) && (() => setPokedexPagination({
+            "index": index - 1,
+            "pagination": prevPagination
+          })),
+          "text": "<"
+        }
+        const nextPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index + 1) && idx < maxPokemonPerPokedexPages * (index + 2));
+        const next = {
+          "action": (index < maxPages - 1) && (() => setPokedexPagination({
+            "index": index + 1,
+            "pagination": nextPagination
+          })),
+          "text": ">"
+        }
+        return (<Footer prev={prev} next={next} />);
+      }
     }
 
     return null;
