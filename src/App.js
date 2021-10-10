@@ -22,7 +22,7 @@ import {
   getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave,
   getPokedex, getTrainerPokedex, hasAllPokemonType, shouldEvolve,
   getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked, getLastUuid,
-  generateEncounters, getNextLegendariesEncounters, getPokedexRarity,
+  generateEncounters, getNextUncaughtEncounters, getPokedexRarity,
   getBadgeForTypeRegion, getBadgesForRegion, getTypeLabel
 } from "./core";
 
@@ -527,9 +527,9 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>);
       }
       case "pokeradar": {
-        const legendaries = getNextLegendariesEncounters(pokedex, 5);
+        const uncaught = getNextUncaughtEncounters(pokedex, trainerStatsPokedex, 10, trainerVariants, regions, settings.region);
         const config = { key: "date", displayMode: "pokeradar" };
-        return withContainer(<PokemonList displayedPokemons={legendaries} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={uncaught} config={config}></PokemonList>);
       }
       case "pokamera": {
         return withContainer(<Pokamera onScan={onScan}></Pokamera>);

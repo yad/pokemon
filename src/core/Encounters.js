@@ -219,7 +219,7 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
     return selectedPokemon;
 };
 
-const getNextLegendariesEncounters = (pokedex, limit) => {
+const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerVariants, regions, currentRegion) => {
     const ratesPokemons = getSumRatesPokemons(pokedex);
     const today = new Date();
     const pokemons = [];
@@ -229,10 +229,25 @@ const getNextLegendariesEncounters = (pokedex, limit) => {
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
         i += 1;
 
-        if (pokemon.isLegendary || pokemon.isMythical) {
+        const enhancedPokemon = {
+            ...pokemon,
+            "status": getStatus(trainerStatsPokedex, pokemon.id),
+            "evolveInfo": shouldEvolve(trainerStatsPokedex, pokemon, regions, currentRegion)
+        }
+        const variantPokemon = {
+            ...enhancedPokemon,
+            ...getVariantInfo(trainerStatsPokedex, trainerVariants, enhancedPokemon)
+        };
+
+        const {isLegendary, isMythical, status, evolveInfo, img} = variantPokemon;
+        if (isLegendary ||
+            isMythical ||
+            status !== "caught" ||
+            evolveInfo.regionChainEvolution.some((evolution) => evolution.status !== "caught") ||
+            (img.includes("-") && !trainerVariants.includes(img))) {
             pokemons.push({
                 date,
-                ...pokemon,
+                ...variantPokemon,
                 "status": "view"
             })
         }
@@ -272,4 +287,4 @@ const hasAllPokemonType = (pokedex, trainerStatsPokemon, type) => {
     };
 };
 
-export { getLastUuid, getTrainerPokedex, generateEncounters, getNextLegendariesEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };
+export { getLastUuid, getTrainerPokedex, generateEncounters, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };
