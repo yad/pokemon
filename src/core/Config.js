@@ -18,6 +18,7 @@ const getConfig = () => {
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,
         radarUnlockerRate: 80,
+        radarMaxDisplay: 10,
         ultimateEvolutions: {
             Kalos: ["-mega", "-primal"],
             Galar: ["-gmax"],

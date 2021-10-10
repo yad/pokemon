@@ -57,7 +57,7 @@ const useStyles = makeStyles(() => ({
 }));
 
 const App = () => {
-  const { maxCaughtTries, caughtRate } = getConfig();
+  const { maxCaughtTries, caughtRate, radarMaxDisplay } = getConfig();
 
   const trainers = getProfiles();
 
@@ -540,7 +540,7 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>);
       }
       case "pokeradar": {
-        const uncaught = getNextUncaughtEncounters(pokedex, trainerStatsPokedex, 10, trainerVariants, regions, settings.region);
+        const uncaught = getNextUncaughtEncounters(pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, regions, settings.region);
         const config = { key: "date", displayMode: "pokeradar" };
         return withContainer(<PokemonList displayedPokemons={uncaught} config={config}></PokemonList>);
       }
