@@ -590,7 +590,7 @@ const App = () => {
         "action": nextRegion && (() => action(nextRegion)),
         "text": ">"
       }
-      return (<Footer prev={prev} next={next} />);
+      return (<Footer prev={prev} next={next} text={settings.region} />);
     }
 
     if (route.page === routes.pokedex.page) {
@@ -621,7 +621,8 @@ const App = () => {
           })),
           "text": ">"
         }
-        return (<Footer prev={prev} next={next} />);
+        const text = `${index + 1}/${maxPages}`;
+        return (<Footer prev={prev} next={next} text={text} />);
       }
     }
 
