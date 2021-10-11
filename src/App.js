@@ -331,7 +331,7 @@ const App = () => {
       "action": onCaught
     },
     {
-      "condition": (pokemon, {newSettings, newTrainerStatsPokedex}) => shouldEvolve(newTrainerStatsPokedex, pokemon, regions, newSettings.region),
+      "condition": (pokemon, {newSettings, newTrainerStatsPokedex, newTrainerVariants}) => shouldEvolve(newTrainerStatsPokedex, newTrainerVariants, pokemon, regions, newSettings.region),
       "action": evolves
     },
     {
@@ -365,7 +365,7 @@ const App = () => {
     home(newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region);
     if (pokemon.id) {
       const triggerEvents = events.map(event => {
-        const conditionResult = event.condition(pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex});
+        const conditionResult = event.condition(pokemon, {newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants});
         return {
           ...event,
           conditionResult,

@@ -24,40 +24,6 @@ const getSeed = (today, i) => {
 const getStatus = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && trainerStatsPokedex[id].status) || "unk";
 const getCount = (trainerStatsPokedex, id) => (trainerStatsPokedex[id] && trainerStatsPokedex[id].count) || 0;
 
-const shouldEvolve = (trainerStatsPokedex, pokemon, regions, currentRegion) => {
-    const { evolveCaughtRate } = getConfig();
-    const count = getCount(trainerStatsPokedex, pokemon.id);
-
-    const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
-    const nextFormId = pokemon.form + 1;
-    const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
-
-    const possiblesPokemon = regionChainEvolution.filter(({ form }) => form === nextFormId);
-    const evolvePokemon = pokemon.mod === "ultimates" ? null : possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
-
-    return {
-        "result": evolveCaughtRate <= count,
-        count,
-        evolveCaughtRate,
-        pokemon,
-        "evolvePokemon": evolvePokemon && {
-            ...evolvePokemon,
-            "uuid": `${pokemon.uuid}.${nextFormId}`,
-            "status": getStatus(trainerStatsPokedex, pokemon.id),
-            "evolveInfo": shouldEvolve(trainerStatsPokedex, evolvePokemon, regions, currentRegion)
-        },
-        "regionChainEvolution": regionChainEvolution.map((evolution) => ({
-            ...evolution,
-            "status": getStatus(trainerStatsPokedex, evolution.id),
-            "evolveInfo": {
-                "count": getCount(trainerStatsPokedex, evolution.id),
-                evolveCaughtRate,
-                "evolvePokemon": {}
-            }
-        }))
-    };
-};
-
 const getTrainerPokedex = (pokedex, trainerStatsPokedex) => {
     if (pokedex.length === 0) {
         return {
@@ -124,7 +90,6 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
     }
 
     const { ultimateEvolutions, rareSkins, ultimatesRate, raresRates } = getConfig();
-
     variant.caughtVariants = trainerVariants.filter(trainerVariant => trainerVariant.includes(`/${pokemon.id}-`)).length;
 
     const trainerUnlockedUltimateEvolutions = [];
@@ -183,6 +148,57 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
     return variant;
 };
 
+const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, currentRegion) => {
+    const { evolveCaughtRate, ultimateEvolutions } = getConfig();
+    const count = getCount(trainerStatsPokedex, pokemon.id);
+
+    const chainEvolution = getChainEvolution(pokemon.chain, regions, currentRegion);
+    const nextFormId = pokemon.form + 1;
+    const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
+
+    const possiblesPokemon = regionChainEvolution.filter(({ form }) => form === nextFormId);
+
+    const ultimates = Object.values(ultimateEvolutions).flatMap((ultimate) => ultimate);
+
+    let evolvePokemon = null;
+    if (pokemon.mod !== "ultimates") {
+        evolvePokemon = possiblesPokemon[Math.floor(Math.random() * possiblesPokemon.length)];
+        if (evolvePokemon) {
+            const statusPokemon = {
+                "uuid": `${pokemon.uuid}.${nextFormId}`,
+                ...evolvePokemon,
+                "variants": evolvePokemon.variants.filter(({img}) => !ultimates.some((ultimate) => img.includes(ultimate))),
+                "status": getStatus(trainerStatsPokedex, evolvePokemon.id),
+            }
+            const variantPokemon = {
+                ...statusPokemon,
+                ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+            }
+            evolvePokemon = {
+                ...variantPokemon,
+                "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, variantPokemon, regions, currentRegion)
+            }
+        }
+    }
+
+    return {
+        "result": evolveCaughtRate <= count,
+        count,
+        evolveCaughtRate,
+        pokemon,
+        evolvePokemon,
+        "regionChainEvolution": regionChainEvolution.map((evolution) => ({
+            ...evolution,
+            "status": getStatus(trainerStatsPokedex, evolution.id),
+            "evolveInfo": {
+                "count": getCount(trainerStatsPokedex, evolution.id),
+                evolveCaughtRate,
+                "evolvePokemon": {}
+            }
+        }))
+    };
+};
+
 const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trainerVariants, regions, currentRegion) => {
     if (pokedex.length === 0) {
         return []
@@ -215,7 +231,7 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
             }
             const evolvePokemon = {
                 ...variantPokemon,
-                "evolveInfo": shouldEvolve(trainerStatsPokedex, variantPokemon, regions, currentRegion)
+                "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, variantPokemon, regions, currentRegion)
             }
             selectedPokemon.push(evolvePokemon);
         }
@@ -244,7 +260,7 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
         }
         const evolvePokemon = {
             ...variantPokemon,
-            "evolveInfo": shouldEvolve(trainerStatsPokedex, variantPokemon, regions, currentRegion)
+            "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, variantPokemon, regions, currentRegion)
         }
 
         const {isLegendary, isMythical, status, evolveInfo, img} = evolvePokemon;
