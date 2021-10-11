@@ -179,31 +179,6 @@ self.addEventListener('message', (event) => {
   }
 });
 
-self.onnotificationclick = (event) => {
-  event.notification.close()
-
-  // This looks to see if the current is already open and
-  // focuses if it is
-  event.waitUntil(
-    clients
-      .matchAll({
-        type: 'window'
-      })
-      .then((clientList) => {
-        const [client] = clientList;
-        if (client && client.focus) {
-          return client.focus().then(focusedClient => {
-            const url = client.url + (client.url.endsWith("/") ? "" : "/") + "?open=" + event.notification.tag;
-            return focusedClient.navigate(url);
-          });
-        }
-        if (clients.openWindow) {
-          return clients.openWindow('/');
-        }
-      })
-  )
-}
-
 let interval = setInterval(() => { }, 10000000000000);
 
 const handleNotifications = () => {
@@ -241,14 +216,14 @@ const handleNotifications = () => {
     );
 
     self.registration.getNotifications().then(notifications => {
-      const currentTags = uncaughtPokemon.map(({region, uuid}) => `${region}/${uuid}`);
+      const currentTags = uncaughtPokemon.map(({region, uuid}) => `${region}_${uuid}`);
       notifications.
         filter((notification) => !currentTags.includes(notification.tag)).
         forEach(notification => notification.close())
     });
 
     uncaughtPokemon.forEach(({ name, img, uuid, region }) => {
-      const key = `${region}/${uuid}`;
+      const key = `${region}_${uuid}`;
       if (!displayedNotifications.includes(key)) {
         self.registration.showNotification(
           name.toUpperCase(), {

@@ -266,33 +266,6 @@ const App = () => {
     }
   };
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
-        const uuid = getLastUuid();
-        if (uuid !== lastUUID) {
-          setLastUUID(uuid);
-          const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region);
-          if (newDisplayedPokemons.length === 0) {
-            if (route.id !== routes.noMorePokemons.id) {
-              setRoute(routes.noMorePokemons);
-            }
-          } else {
-            setDisplayedPokemons(newDisplayedPokemons);
-            if (route.page !== routes.encounters.page) {
-              setRoute(routes.encounters);
-            }
-          }
-        }
-      }
-    }, 100);
-
-    // returned function will be called on component unmount
-    return () => {
-      clearInterval(interval);
-    }
-  });
-
   const changeRegion = (region) => {
     const newSettings = {
       ...settings,
@@ -488,6 +461,34 @@ const App = () => {
     home(loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region);
   };
 
+  useEffect(() => {
+    const interval = setInterval(() => {
+      if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
+        const uuid = getLastUuid();
+        if (uuid !== lastUUID) {
+          setLastUUID(uuid);
+          const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region);
+          if (newDisplayedPokemons.length === 0) {
+            if (route.id !== routes.noMorePokemons.id) {
+              setRoute(routes.noMorePokemons);
+            }
+          } else {
+            setDisplayedPokemons(newDisplayedPokemons);
+            if (route.page !== routes.encounters.page) {
+              setRoute(routes.encounters);
+            }
+          }
+        }
+      }
+    }, 100);
+
+    // returned function will be called on component unmount
+    return () => {
+      window.history.replaceState({}, '', '/');
+      clearInterval(interval);
+    }
+  });
+
   const withContainer = (component) => (
     <Container className={classes.cardGrid} maxWidth="md">
       {component}
@@ -529,19 +530,6 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>);
       }
       case "encounters": {
-
-        if (window.location.search) {
-          const [, params] = window.location.search.split("=");
-          const [notificationRegion, notificationUuid] = params.split("/");
-          changeRegion(notificationRegion);
-          const encounters = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, notificationRegion);
-          const pokemon = encounters.find(({uuid}) => uuid === notificationUuid);
-          if (pokemon) {
-            launchPokeball(pokemon, caughtRate);
-            window.history.replaceState({}, '', '/');
-          }
-        }
-
         const config = { key: "uuid", displayMode: "adventure" };
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, caughtRate)} config={config}></PokemonList>);
       }
