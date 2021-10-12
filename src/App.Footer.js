@@ -1,8 +1,9 @@
 import { changeRegion, home } from "./App.fn";
+import { getPokedexRarity } from "./core";
 
 export const getFooter = (setters, states, routes) => {
-    const { setSettings, setPokedexPagination } = setters;
-    const { settings, pokedexPagination, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions, trainerPokedex } = states;
+    const { setSettings, setListPagination } = setters;
+    const { settings, listPagination, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions, trainerPokedex } = states;
 
     if (route.page === routes.encounters.page) {
         const action = (region) => {
@@ -22,44 +23,67 @@ export const getFooter = (setters, states, routes) => {
         }
         return {
             prev,
-            next,
-            "text": settings.region
+            "text": settings.region,
+            next
         };
     }
 
-    if (route.page === routes.pokedex.page) {
-        const { index, pagination } = pokedexPagination;
+    if ([routes.pokedex.page, routes.rarity.page].includes(route.page)) {
+        const collections = {
+            [routes.pokedex.page]: () => trainerPokedex,
+            [routes.rarity.page]: () => getPokedexRarity(states.pokedex),
+        };
+        const collection = collections[route.page]();
+        const { index, pagination } = listPagination;
         const maxPokemonPerPokedexPages = Math.floor((window.innerHeight - 64 - 64) / 82);
-        const maxPages = Math.ceil(trainerPokedex.length / maxPokemonPerPokedexPages);
+        const maxPages = Math.ceil(collection.length / maxPokemonPerPokedexPages);
 
         if (index === 0 && pagination.length === 0) {
-            const newPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * index && idx < maxPokemonPerPokedexPages * (index + 1));
-            setPokedexPagination({
+            const newPagination = collection.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * index && idx < maxPokemonPerPokedexPages * (index + 1));
+            setListPagination({
                 index,
                 "pagination": newPagination
             });
         } else {
-            const prevPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index - 1) && idx < maxPokemonPerPokedexPages * (index));
+            const firstPagination = collection.filter((pokemon, idx) => idx < maxPokemonPerPokedexPages);
+            const first = {
+                "action": (index > 0) && (() => setListPagination({
+                    "index": 0,
+                    "pagination": firstPagination
+                })),
+                "text": "<<"
+            }
+            const prevPagination = collection.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index - 1) && idx < maxPokemonPerPokedexPages * (index));
             const prev = {
-                "action": (index > 0) && (() => setPokedexPagination({
+                "action": (index > 0) && (() => setListPagination({
                     "index": index - 1,
                     "pagination": prevPagination
                 })),
                 "text": "<"
             }
-            const nextPagination = trainerPokedex.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index + 1) && idx < maxPokemonPerPokedexPages * (index + 2));
+            const nextPagination = collection.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (index + 1) && idx < maxPokemonPerPokedexPages * (index + 2));
             const next = {
-                "action": (index < maxPages - 1) && (() => setPokedexPagination({
+                "action": (index < maxPages - 1) && (() => setListPagination({
                     "index": index + 1,
                     "pagination": nextPagination
                 })),
                 "text": ">"
             }
+            const lastPagination = collection.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * (maxPages - 1) && idx < maxPokemonPerPokedexPages * (maxPages));
+            const last = {
+                "action": (index < maxPages - 1) && (() => setListPagination({
+                    "index": maxPages - 1,
+                    "pagination": lastPagination
+                })),
+                "text": ">>"
+            }
             const text = `${index + 1}/${maxPages}`;
             return {
+                first,
                 prev,
+                text,
                 next,
-                text
+                last
             };
         }
     }

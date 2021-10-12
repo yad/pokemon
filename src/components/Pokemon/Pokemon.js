@@ -442,7 +442,7 @@ const Pokemon = ({ pokemon, action, config }) => {
         "view": pokeradarView
       },
       "rarity": {
-        "view": rarityView
+        "view": rarityView,
       }
     }
 

@@ -13,15 +13,28 @@ import Pokamera from "./components/Pokamera";
 import Footer from "./components/Footer";
 
 import {
-  getConfig, getProfiles,
+  getConfig,
+  getProfiles,
   getLastSaveProfile,
-  getPokedex, getTrainerPokedex,
+  getPokedex,
+  getTrainerPokedex,
   getTrainerRegions,
-  getNextUncaughtEncounters, getPokedexRarity,
+  getNextUncaughtEncounters,
   getBadgesForRegion
 } from "./core";
 
-import { getRoutes, home, getMenu, saveRegionCaught, updateCaught, changeRegion, launchPokeball, onScan, loadTrainer } from "./App.fn";
+import {
+  getRoutes,
+  home,
+  getMenu,
+  saveRegionCaught,
+  updateCaught,
+  changeRegion,
+  launchPokeball,
+  onScan,
+  loadTrainer
+} from "./App.fn";
+
 import { getFooter } from "./App.Footer";
 import { getSaveHandler } from './App.SaveHandler';
 import { registerRefresh } from "./App.Refresh";
@@ -35,7 +48,7 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "cover",
     height: "100%",
     minHeight: "100vh",
-    paddingBottom: [routes.encounters.page, routes.pokedex.page].includes(route.page) ? "86px" : "0px"
+    paddingBottom: [routes.encounters.page, routes.pokedex.page, routes.rarity.page].includes(route.page) ? "86px" : "0px"
   }),
   cardGrid: {
     display: 'flex',
@@ -59,10 +72,12 @@ const App = () => {
   const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
   const [lastUUID, setLastUUID] = React.useState("-1");
 
-  const [pokedexPagination, setPokedexPagination] = React.useState({
+  const paginationDefaults = {
     "index": 0,
     "pagination": []
-  });
+  };
+  const [listPagination, setListPagination] = React.useState(paginationDefaults);
+  const resetListPagination = () => setListPagination(paginationDefaults);
 
   const { setters, states } = (() => {
     const pokedex = settings.region ? getPokedex(settings.region) : [];
@@ -81,7 +96,8 @@ const App = () => {
         setRoute,
         setDisplayedPokemons,
         setLastUUID,
-        setPokedexPagination
+        setListPagination,
+        resetListPagination
       },
 
       "states": {
@@ -93,7 +109,7 @@ const App = () => {
         route,
         displayedPokemons,
         lastUUID,
-        pokedexPagination,
+        listPagination,
 
         pokedex,
         regions,
@@ -121,7 +137,7 @@ const App = () => {
 
   const renderMenu = () => {
     if (trainer) {
-      const menu = getMenu(routes, setRoute, setters, states);
+      const menu = getMenu(routes, setters, states);
       return (<Menu trainer={trainer} region={settings.region} caughtNumber={states.caughtNumber} maxCaught={states.maxCaught} caughtPercent={states.caughtPercent} menu={menu} />);
     }
   };
@@ -143,7 +159,7 @@ const App = () => {
         return (<Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)} onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region])} />);
       }
       case "pokedex": {
-        const { pagination } = pokedexPagination;
+        const { pagination } = listPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "id", displayMode: "pokedex" };
         return withContainer(<PokemonList displayedPokemons={pagination} action={showPokemonDetails} config={config}></PokemonList>);
@@ -178,9 +194,9 @@ const App = () => {
         return withContainer(<Pokamera onScan={scanner}></Pokamera>);
       }
       case "rarity": {
-        const rarities = getPokedexRarity(states.pokedex);
+        const { pagination } = listPagination;
         const config = { key: "id", displayMode: "rarity" };
-        return withContainer(<PokemonList displayedPokemons={rarities} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={pagination} config={config}></PokemonList>);
       }
       case "profiles": {
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);
@@ -202,7 +218,7 @@ const App = () => {
 
   const renderFooter = () => {
     const footer = getFooter(setters, states, routes);
-    return footer && (<Footer prev={footer.prev} text={footer.text} next={footer.next}></Footer>);
+    return footer && (<Footer first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last}></Footer>);
   };
 
   return (

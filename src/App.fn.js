@@ -74,31 +74,51 @@ export const home = (setters, routes, config) => {
     }
 };
 
-export const getMenu = (routes, setRoute, setters, states) => {
+export const getMenu = (routes, setters, states) => {
+    const { setRoute, resetListPagination } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings } = states;
     const commitDate = new Date(gitInfo().commit.date);
     const version = `${commitDate.toLocaleDateString([], { day: "2-digit", month: "2-digit", year: "2-digit" })} ${commitDate.toLocaleTimeString([], { timeStyle: 'short' })}`;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region];
     return [
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
-        { label: "Pokedex", img: "pokedex", action: () => setRoute(routes.pokedex) },
+        {
+            "label": "Pokedex",
+            "img": "pokedex",
+            "action": () => {
+                resetListPagination();
+                setRoute(routes.pokedex);
+            }
+        },
         { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
         { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         {
-            label: "Pokéradar", img: "pokeradar", action: () => {
+            "label": "Pokéradar",
+            "img": "pokeradar",
+            "action": () => {
                 const regionRadarUnlocked = isRegionRadarUnlocked(trainerStatsPokedex, settings.region);
-                return regionRadarUnlocked.result
-                    ? setRoute(routes.pokeradar)
-                    : setRoute({
+                if (regionRadarUnlocked.result) {
+                    resetListPagination();
+                    setRoute(routes.pokeradar);
+                } else {
+                    setRoute({
                         "page": "character",
-                        message: `Tu n'as pas encore capturé assez de Pokémon à ${settings.region} pour accéder au Pokéradar. Cette technologie te notifie lorsqu'un Pokémon inconnu apparait !`,
-                        action: () => home(setters, routes, homeConfig)
+                        "message": `Tu n'as pas encore capturé assez de Pokémon à ${settings.region} pour accéder au Pokéradar. Cette technologie te notifie lorsqu'un Pokémon inconnu apparait !`,
+                        "action": () => home(setters, routes, homeConfig)
                     });
+                }
             }
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
-        { label: "Rareté", img: "rarity", action: () => setRoute(routes.rarity) },
+        {
+            "label": "Rareté",
+            "img": "rarity",
+            "action": () => {
+                resetListPagination();
+                setRoute(routes.rarity);
+            }
+        },
         { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
         { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
         { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
