@@ -1,4 +1,4 @@
-import { getConfig, getSumRatesPokemons, getChainEvolution, isRegionUnlocked } from ".";
+import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
 import seedrandom from 'seedrandom';
 
 const cachePokemons = {};
@@ -77,7 +77,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
+const getVariantInfo = (trainerRegions, trainerVariants, pokemon) => {
     const variant = {
         img: pokemon.img,
         availableVariants: 0,
@@ -96,7 +96,7 @@ const getVariantInfo = (trainerStatsPokedex, trainerVariants, pokemon) => {
     const trainerLockedUltimateEvolutions = [];
 
     Object.entries(ultimateEvolutions).forEach(([region, value]) => {
-        if (isRegionUnlocked(trainerStatsPokedex, region).result) {
+        if (trainerRegions.some(trainerRegion => trainerRegion === region)) {
             trainerUnlockedUltimateEvolutions.push(...value);
         } else {
             trainerLockedUltimateEvolutions.push(...value);
@@ -172,7 +172,7 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
             }
             const variantPokemon = {
                 ...statusPokemon,
-                ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+                ...getVariantInfo(regions, trainerVariants, statusPokemon)
             }
             evolvePokemon = {
                 ...variantPokemon,
@@ -227,7 +227,7 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
             }
             const variantPokemon = {
                 ...statusPokemon,
-                ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+                ...getVariantInfo(regions, trainerVariants, statusPokemon)
             }
             const evolvePokemon = {
                 ...variantPokemon,
@@ -256,7 +256,7 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
         }
         const variantPokemon = {
             ...statusPokemon,
-            ...getVariantInfo(trainerStatsPokedex, trainerVariants, statusPokemon)
+            ...getVariantInfo(regions, trainerVariants, statusPokemon)
         }
         const evolvePokemon = {
             ...variantPokemon,
