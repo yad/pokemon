@@ -10,6 +10,11 @@ export const getFooter = (setters, states, routes) => {
             changeRegion(trainer, setSettings, settings, region);
             home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region]);
         };
+        const [firstRegion] = regions;
+        const first = {
+            "action": firstRegion !== settings.region && (() => action(firstRegion)),
+            "text": "<<"
+        }
         const indexOfRegion = regions.indexOf(settings.region);
         const prevRegion = regions[indexOfRegion - 1];
         const prev = {
@@ -21,10 +26,17 @@ export const getFooter = (setters, states, routes) => {
             "action": nextRegion && (() => action(nextRegion)),
             "text": ">"
         }
+        const lastRegion = regions[regions.length - 1];
+        const last = {
+            "action": lastRegion !== settings.region && (() => action(lastRegion)),
+            "text": ">>"
+        }
         return {
+            first,
             prev,
             "text": settings.region,
-            next
+            next,
+            last
         };
     }
 
