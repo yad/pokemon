@@ -77,7 +77,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, menu}) => {
+const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, variantsPercent, menu}) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -110,7 +110,7 @@ const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, menu}) =
             <MenuIcon />
           </IconButton>
           <Typography style={{textTransform: 'capitalize'}} variant="h6" noWrap>
-            {trainer} {region}: {caughtNumber}/{maxCaught} {caughtPercent}%
+            {trainer} {region}: {caughtNumber}/{maxCaught} {caughtPercent}% {variantsPercent}%
           </Typography>
         </Toolbar>
       </AppBar>

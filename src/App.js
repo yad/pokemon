@@ -18,6 +18,7 @@ import {
   getLastSaveProfile,
   getPokedex,
   getTrainerPokedex,
+  getTrainerVariants,
   getTrainerRegions,
   getNextUncaughtEncounters,
   getBadgesForRegion
@@ -81,10 +82,10 @@ const App = () => {
 
   const { setters, states } = (() => {
     const pokedex = settings.region ? getPokedex(settings.region) : [];
-    const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
     const regions = getTrainerRegions(trainerStatsPokedex);
+    const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
+    const { variantsNumber, maxVariants, variantsPercent } = getTrainerVariants(trainerPokedex, trainerVariants, regions);
 
-    // eslint-disable-next-line no-shadow
     return {
 
       "setters": {
@@ -115,9 +116,14 @@ const App = () => {
         regions,
 
         trainerPokedex,
+
         caughtNumber,
         maxCaught,
-        caughtPercent
+        caughtPercent,
+
+        variantsNumber,
+        maxVariants,
+        variantsPercent
       }
     };
 
@@ -138,7 +144,7 @@ const App = () => {
   const renderMenu = () => {
     if (trainer) {
       const menu = getMenu(routes, setters, states);
-      return (<Menu trainer={trainer} region={settings.region} caughtNumber={states.caughtNumber} maxCaught={states.maxCaught} caughtPercent={states.caughtPercent} menu={menu} />);
+      return (<Menu trainer={trainer} region={settings.region} caughtNumber={states.caughtNumber} maxCaught={states.maxCaught} caughtPercent={states.caughtPercent} variantsPercent={states.variantsPercent} menu={menu} />);
     }
   };
 

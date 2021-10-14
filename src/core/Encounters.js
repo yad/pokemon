@@ -51,6 +51,46 @@ const getTrainerPokedex = (pokedex, trainerStatsPokedex) => {
     };
 };
 
+const getTrainerVariants = (trainerPokedex, trainerVariants, trainerRegions) => {
+    const { ultimateEvolutions } = getConfig();
+    if (trainerPokedex.length === 0) {
+        return {
+            "variantsNumber": "",
+            "maxVariants": "",
+            "variantsPercent": ""
+        }
+    }
+
+    const trainerUnlockedUltimateEvolutions = [];
+    const trainerLockedUltimateEvolutions = [];
+    Object.entries(ultimateEvolutions).forEach(([region, value]) => {
+        if (trainerRegions.some(trainerRegion => trainerRegion === region)) {
+            trainerUnlockedUltimateEvolutions.push(...value);
+        } else {
+            trainerLockedUltimateEvolutions.push(...value);
+        }
+    });
+
+    let variantsNumber = 0;
+    let maxVariants = 0;
+    trainerPokedex.forEach(pokemon => {
+        pokemon.variants.forEach(({img}) => {
+            maxVariants += 1;
+            if (trainerUnlockedUltimateEvolutions.some((mod) => img.includes(mod))) {
+                variantsNumber += trainerVariants.includes(img) ? 1 : 0;
+            } else if (!trainerLockedUltimateEvolutions.some((mod) => img.includes(mod))) {
+                variantsNumber += trainerVariants.includes(img) ? 1 : 0;
+            }
+        });
+    });
+
+    return {
+        variantsNumber,
+        maxVariants,
+        variantsPercent: Math.floor(variantsNumber / maxVariants * 100)
+    };
+};
+
 const getLastUuid = () => getSeed(new Date(), 0).seed.toString();
 
 const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
@@ -311,4 +351,4 @@ const hasAllPokemonType = (pokedex, trainerStatsPokemon, type) => {
     };
 };
 
-export { getLastUuid, getTrainerPokedex, generateEncounters, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };
+export { getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };
