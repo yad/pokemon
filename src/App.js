@@ -144,7 +144,7 @@ const App = () => {
   const renderMenu = () => {
     if (trainer) {
       const menu = getMenu(routes, setters, states);
-      return (<Menu trainer={trainer} region={settings.region} caughtNumber={states.caughtNumber} maxCaught={states.maxCaught} caughtPercent={states.caughtPercent} variantsPercent={states.variantsPercent} menu={menu} />);
+      return (<Menu trainer={trainer} region={settings.region} {...states} menu={menu} />);
     }
   };
 

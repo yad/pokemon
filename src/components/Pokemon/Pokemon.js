@@ -66,7 +66,7 @@ const useStyles = makeStyles(() => ({
     width: 151,
     minWidth: 151,
     margin: "7px 7px 7px 0px",
-    animation: "$bounce 2s infinite linear, $shadow 2s infinite linear"
+    animation: "$bounce 2s infinite linear, $shadow 1s infinite linear"
   },
   "@keyframes bounce": {
     "0%": { transform: "translateY(0)" },
@@ -76,9 +76,9 @@ const useStyles = makeStyles(() => ({
     "100%": { transform: "translateY(0)" },
   },
   "@keyframes shadow": {
-    "0%": { filter: "drop-shadow(0 0 30px white)" },
-    "50%": { filter: "drop-shadow(0 0 10px white)" },
-    "100%": { filter: "drop-shadow(0 0 30px white)" },
+    "0%": { filter: "drop-shadow(0 0 10px white)" },
+    "50%": { filter: "drop-shadow(0 0 0px white)" },
+    "100%": { filter: "drop-shadow(0 0 10px white)" },
   },
   "cardContent": {
     flexGrow: 1,

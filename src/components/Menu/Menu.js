@@ -15,6 +15,7 @@ import ChevronRightIcon from '@material-ui/icons/ChevronRight';
 import ListItem from '@material-ui/core/ListItem';
 import ListItemIcon from '@material-ui/core/ListItemIcon';
 import ListItemText from '@material-ui/core/ListItemText';
+import CircularProgress from '@material-ui/core/CircularProgress';
 import { Icon } from "@material-ui/core";
 
 const drawerWidth = 240;
@@ -77,7 +78,43 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, variantsPercent, menu}) => {
+const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent) => {
+  const width = Math.floor(48 * caughtPercent / 100);
+
+  return (
+    <React.Fragment>
+      <Typography variant="caption" style={{ width: "56px", textAlign: "center" }}>
+        <div>{caughtNumber}</div>
+        <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width }} />
+        <div>{maxCaught}</div>
+      </Typography>
+      <CircularProgress size={56} style={{ position: "relative", left: "-56px", transform: "rotate(180deg)" }} variant="determinate" color="inherit" value={caughtPercent} />
+      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "relative", left: "-90px" }}></div>
+    </React.Fragment>
+  )
+};
+
+const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent) => {
+  if (variantsPercent === 0) {
+    return null;
+  }
+
+  const width = Math.floor(48 * variantsPercent / 100);
+
+  return (
+    <React.Fragment>
+      <Typography variant="caption" style={{ position: "relative", left: "-56px", width: "56px", textAlign: "center", color: "gold" }}>
+        <div style={{color: "gold"}}>{variantsNumber}</div>
+        <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width, color: "gold" }} />
+        <div style={{color: "gold"}}>{maxVariants}</div>
+      </Typography>
+      <CircularProgress size={56} style={{ position: "relative", left: "-112px", transform: "rotate(180deg)", color: "gold" }} variant="determinate" color="inherit" value={variantsPercent} />
+      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "relative", left: "-146px", color: "gold" }}></div>
+    </React.Fragment>
+  );
+}
+
+const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, menu }) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
@@ -109,9 +146,12 @@ const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, variants
           >
             <MenuIcon />
           </IconButton>
-          <Typography style={{textTransform: 'capitalize'}} variant="h6" noWrap>
-            {trainer} {region}: {caughtNumber}/{maxCaught} {caughtPercent}% {variantsPercent}%
+          <Typography style={{ textTransform: 'capitalize', marginRight: "10px" }} variant="h6" noWrap>
+            {trainer} {region}
           </Typography>
+
+          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent)}
+          {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent)}
         </Toolbar>
       </AppBar>
       <Drawer
@@ -130,20 +170,20 @@ const Menu = ({trainer, region, caughtNumber, maxCaught, caughtPercent, variants
         </div>
         <Divider />
         <List>
-          {menu.map(({label, img, action}) => (
+          {menu.map(({ label, img, action }) => (
             <div key={label}>
-                <ListItem button onClick={() => {
-                    handleDrawerClose();
-                    action();
-                }}>
-                    <ListItemIcon>
-                      <Icon style={{overflow: "visible"}}>
-                        <img src={`img/${img}.svg`} height={24} width={24}/>
-                      </Icon>
-                    </ListItemIcon>
-                    <ListItemText primary={label} />
-                </ListItem>
-                <Divider />
+              <ListItem button onClick={() => {
+                handleDrawerClose();
+                action();
+              }}>
+                <ListItemIcon>
+                  <Icon style={{ overflow: "visible" }}>
+                    <img src={`img/${img}.svg`} height={24} width={24} />
+                  </Icon>
+                </ListItemIcon>
+                <ListItemText primary={label} />
+              </ListItem>
+              <Divider />
             </div>
           ))}
         </List>
