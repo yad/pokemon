@@ -243,9 +243,11 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     let successStatus = "loose";
     let chance = 3;
 
-    states.settings[pokeball.type] -= 1;
-    setters.setSettings(states.settings);
-    saveTrainerSettings(states.trainer, states.settings);
+    if (states.settings[pokeball.type]) {
+        states.settings[pokeball.type] -= 1;
+        setters.setSettings(states.settings);
+        saveTrainerSettings(states.trainer, states.settings);
+    }
 
     if (pokemon.mod === "ultimates") {
         successStatus = "win";
@@ -292,6 +294,8 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
 };
 
 export const onScan = (setters, states, scanId, region, props, routes) => {
+    const config = getConfig();
+    const goldenBall = {type: "golden-ball", ...config["golden-ball"]};
     const { setSettings } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
@@ -300,7 +304,7 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     launchPokeball({
         ...scanPokemon,
         "uuid": scanId
-    }, "pokeball", setters, states, routes);
+    }, goldenBall, setters, states, routes);
 };
 
 export const loadTrainer = (newTrainer, setters, routes) => {

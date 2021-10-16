@@ -46,6 +46,9 @@ const getConfig = () => {
                 defaultAmount: 0
             }
         },
+        "golden-ball": {
+            rate: 100
+        },
         rareSkins: [25],
         ultimatesRate: 10,
         raresRates: 50,

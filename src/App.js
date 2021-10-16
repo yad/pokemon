@@ -159,8 +159,15 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "caught": {
-        const { pokeballs } = getConfig();
-        return (<Caught pokemon={route.pokemon} pokeballs={pokeballs} settings={settings} action={route.action} />);
+        const config = getConfig();
+        let usePokeballs = config.pokeballs;
+        let useSettings = settings;
+
+        if (route.pokemon.mod === "ultimates") {
+          usePokeballs = {"golden-ball": config["golden-ball"]};
+          useSettings = {"golden-ball": "∞"}
+        }
+        return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} action={route.action} />);
       }
       case "pokeball": {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);

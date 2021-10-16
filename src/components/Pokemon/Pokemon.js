@@ -313,8 +313,14 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
   const renderPokeball = ({ icon, rateType, mod }, useClass, form, isMini, isDisabled) => {
     const {pokeballs} = getConfig();
-    const useForm = rateType === "legendary" || rateType === "mythical" || mod === "ultimates" ? 3 : form;
-    const src = icon || `img/${Object.keys(pokeballs)[useForm]}.svg`;
+    const pokeballsTypes = Object.keys(pokeballs);
+    let useForm = pokeballsTypes[form];
+    if (mod === "ultimates") {
+      useForm = "golden-ball";
+    } else if (rateType === "legendary" || rateType === "mythical") {
+      useForm = pokeballsTypes.pop();
+    }
+    const src = icon || `img/${useForm}.svg`;
     const cardHeaderClassName = `${useClass}${form}`;
     const avatarClassName = `${useClass}Avatar${isMini ? "Mini" : ""}${isDisabled ? "Disabled" : ""}${form}`;
 

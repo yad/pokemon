@@ -46,9 +46,9 @@ const useStyles = makeStyles(() => {
   });
 
   const pokeballClasses = [1, 2, 3].reduce((acc, chance) => {
-    const {pokeballs} = getConfig();
+    const config = getConfig();
     ["win", "loose", "escaped"].forEach(successStatus => {
-      Object.keys(pokeballs).forEach(pokeball => {
+      Object.keys({...config.pokeballs, "golden-ball": config["golden-ball"]}).forEach(pokeball => {
         acc[`pokeball-${chance}-${successStatus}-${pokeball}`] = buildPokeballClasses(chance, successStatus, pokeball)
       });
     });

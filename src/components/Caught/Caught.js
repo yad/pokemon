@@ -22,11 +22,11 @@ const tops = [4, 4, "180px", "180px"];
 const renderButton = (pokeball, amount, action, pokemon, index) => {
   if (action) {
     return (
-      <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount > 0 && action(pokemon, pokeball)}>
+      <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount && action(pokemon, pokeball)}>
         <Icon style={{ height: 40, color: "#CC0000" }}>
-          <img style={{filter: amount > 0 ? "" : "grayscale(100%)"}} src={`img/${pokeball.type}.svg`} />
-          <span style={{position: "relative", textTransform: "inherit", top: "-65px", fontSize: "1.5rem", color: "black"}}>
-            {amount > 0 ? `x ${amount}` : ""}
+          <img style={{filter: amount ? "" : "grayscale(100%)"}} src={`img/${pokeball.type}.svg`} />
+          <span style={{position: "relative", textTransform: "none", top: "-65px", fontSize: "1.5rem", color: "black"}}>
+            {amount ? `x ${amount}` : ""}
           </span>
         </Icon>
       </StyledFab>
