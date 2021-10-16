@@ -237,14 +237,13 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     }
 };
 
-export const launchPokeball = (pokemon, pokeball, setters, states, routes, config) => {
+export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { maxCaughtTries } = getConfig();
     const { setRoute } = setters;
-    const {rate} = config;
     let successStatus = "loose";
     let chance = 3;
 
-    states.settings[pokeball] -= 1;
+    states.settings[pokeball.type] -= 1;
     setters.setSettings(states.settings);
     saveTrainerSettings(states.trainer, states.settings);
 
@@ -252,7 +251,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes, confi
         successStatus = "win";
     } else {
         const score = Math.floor(Math.random() * 100) + 1;
-        const segment = Math.floor(rate / maxCaughtTries);
+        const segment = Math.floor(pokeball.rate / maxCaughtTries);
         for (let i = 1; i <= maxCaughtTries; i++) {
             if (score <= segment * i) {
                 successStatus = "win";
@@ -285,7 +284,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes, confi
             "img": pokemon.img,
             "variants": pokemon.variants
         };
-        const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, states, routes, config);
+        const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, states, routes);
         action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
     const newSave = saveRegionCaught(pokemon.uuid, savePokemon, states);
@@ -298,13 +297,10 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
     Object.assign(scanPokemon, props);
     changeRegion(trainer, setSettings, settings, region);
-    const launchPokeballConfig = {
-        "rate": 100
-    };
     launchPokeball({
         ...scanPokemon,
         "uuid": scanId
-    }, "pokeball", setters, states, routes, launchPokeballConfig);
+    }, "pokeball", setters, states, routes);
 };
 
 export const loadTrainer = (newTrainer, setters, routes) => {

@@ -59,7 +59,7 @@ const useStyles = makeStyles(() => ({
 }));
 
 const App = () => {
-  const { caughtRate, radarMaxDisplay } = getConfig();
+  const { radarMaxDisplay } = getConfig();
 
   const trainers = getProfiles();
 
@@ -160,7 +160,7 @@ const App = () => {
       }
       case "caught": {
         const { pokeballs } = getConfig();
-        return (<Caught key={JSON.stringify(settings)} pokemon={route.pokemon} pokeballs={Object.keys(pokeballs)} settings={settings} action={route.action} />);
+        return (<Caught pokemon={route.pokemon} pokeballs={pokeballs} settings={settings} action={route.action} />);
       }
       case "pokeball": {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
@@ -202,10 +202,7 @@ const App = () => {
       }
       case "encounters": {
         const config = { key: "uuid", displayMode: "adventure" };
-        const launchPokeballConfig = {
-          "rate": caughtRate
-        };
-        const action = (pokemon, pokeball) => launchPokeball(pokemon, pokeball, setters, states, routes, launchPokeballConfig);
+        const action = (pokemon, pokeball) => launchPokeball(pokemon, pokeball, setters, states, routes);
         const enterCombat = (pokemon) => setRoute({ "page": "caught", pokemon, action });
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => enterCombat(pokemon, action)} config={config}></PokemonList>);
       }

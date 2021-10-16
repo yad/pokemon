@@ -24,7 +24,7 @@ const renderButton = (pokeball, amount, action, pokemon, index) => {
     return (
       <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount > 0 && action(pokemon, pokeball)}>
         <Icon style={{ height: 40, color: "#CC0000" }}>
-          <img style={{filter: amount > 0 ? "" : "grayscale(100%)"}} src={`img/${pokeball}.svg`} />
+          <img style={{filter: amount > 0 ? "" : "grayscale(100%)"}} src={`img/${pokeball.type}.svg`} />
           <span style={{position: "relative", textTransform: "inherit", top: "-65px", fontSize: "1.5rem", color: "black"}}>
             {amount > 0 ? `x ${amount}` : ""}
           </span>
@@ -107,8 +107,8 @@ const Caught = ({ pokemon, pokeballs, settings, action }) => {
       <img className={classes.pokemon} src={pokemon.img} />
       <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000", height: "50%" }}>
         <Toolbar>
-          {pokeballs.map((pokeball, index) => (
-            renderButton(pokeball, settings[pokeball], action, pokemon, index)
+          {Object.entries(pokeballs).map(([pokeball, config], index) => (
+            renderButton({"type": pokeball, ...config}, settings[pokeball], action, pokemon, index)
           ))}
         </Toolbar>
       </AppBar>

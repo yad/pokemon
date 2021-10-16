@@ -176,7 +176,7 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
     <div className={classes.wrapper}>
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img}/>
       <div className={classes.center}>
-          <div className={classes[`pokeball-${chance}-${successStatus}-${pokeball}`]}>
+          <div className={classes[`pokeball-${chance}-${successStatus}-${pokeball.type}`]}>
               <div className={classes.button}></div>
           </div>
       </div>
