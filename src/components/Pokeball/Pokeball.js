@@ -162,7 +162,7 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({chance, successStatus, pokemon, savePokemon, save, action}) => {
+const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, action}) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles({chance, successStatus, color1, color2});
@@ -182,7 +182,7 @@ const Pokeball = ({chance, successStatus, pokemon, savePokemon, save, action}) =
     <div className={classes.wrapper}>
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img}/>
       <div className={classes.center}>
-          <div className={classes[`pokeball-${chance}-${successStatus}-pokeball`]}>
+          <div className={classes[`pokeball-${chance}-${successStatus}-${pokeball}`]}>
               <div className={classes.button}></div>
           </div>
       </div>

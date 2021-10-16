@@ -3,6 +3,7 @@ import { makeStyles } from '@material-ui/core/styles';
 import Container from '@material-ui/core/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
+import Caught from "./components/Caught";
 import Pokeball from "./components/Pokeball";
 import Evolve from "./components/Evolve";
 import Character from "./components/Character";
@@ -157,8 +158,11 @@ const App = () => {
       case "character": {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
+      case "caught": {
+        return (<Caught pokemon={route.pokemon} action={route.action} />);
+      }
       case "pokeball": {
-        return (<Pokeball key={route.retry} chance={route.chance} successStatus={route.successStatus} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
+        return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
       }
       case "evolve": {
         const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
@@ -185,10 +189,11 @@ const App = () => {
       case "encounters": {
         const config = { key: "uuid", displayMode: "adventure" };
         const launchPokeballConfig = {
-          "rate": caughtRate,
-          "retry": 0
+          "rate": caughtRate
         };
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => launchPokeball(pokemon, setters, states, routes, launchPokeballConfig)} config={config}></PokemonList>);
+        const action = (pokemon, pokeball) => launchPokeball(pokemon, pokeball, setters, states, routes, launchPokeballConfig);
+        const enterCombat = (pokemon) => setRoute({ "page": "caught", pokemon, action });
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => enterCombat(pokemon, action)} config={config}></PokemonList>);
       }
       case "pokeradar": {
         const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region);

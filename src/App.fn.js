@@ -236,10 +236,10 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     }
 };
 
-export const launchPokeball = (pokemon, setters, states, routes, config) => {
+export const launchPokeball = (pokemon, pokeball, setters, states, routes, config) => {
     const { maxCaughtTries } = getConfig();
     const { setRoute } = setters;
-    const {rate, retry} = config;
+    const {rate} = config;
     let successStatus = "loose";
     let chance = 3;
 
@@ -280,14 +280,11 @@ export const launchPokeball = (pokemon, setters, states, routes, config) => {
             "img": pokemon.img,
             "variants": pokemon.variants
         };
-        const launchPokeballConfig = {
-            rate,
-            "retry": retry + 1
-        };
-        action = () => launchPokeball(pokemon, setters, states, routes, launchPokeballConfig);
+        const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, states, routes, config);
+        action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
     const newSave = saveRegionCaught(pokemon.uuid, savePokemon, states);
-    setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, chance, action, retry });
+    setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, pokeball, chance, action });
 };
 
 export const onScan = (setters, states, scanId, region, props, routes) => {
@@ -297,13 +294,12 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     Object.assign(scanPokemon, props);
     changeRegion(trainer, setSettings, settings, region);
     const launchPokeballConfig = {
-        "rate": 100,
-        "retry": 0
+        "rate": 100
     };
     launchPokeball({
         ...scanPokemon,
         "uuid": scanId
-    }, setters, states, routes, launchPokeballConfig);
+    }, "pokeball", setters, states, routes, launchPokeballConfig);
 };
 
 export const loadTrainer = (newTrainer, setters, routes) => {

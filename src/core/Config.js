@@ -1,8 +1,8 @@
 const getConfig = () => {
     const devConfig = {
         maxCaughtTries: 3,
-        caughtRate: 100,
-        escapeRate: 70,
+        caughtRate: 0,
+        escapeRate: 0,
         evolveCaughtRate: 5,
         maxDisplayPokemon: 10,
         fastCaught: false,
@@ -22,6 +22,12 @@ const getConfig = () => {
             Kalos: ["-mega", "-primal"],
             Galar: ["-gmax"],
         },
+        pokeballs: [
+            "pokeball",
+            "superball",
+            "ultra-ball",
+            "mega-ball"
+        ],
         rareSkins: [25],
         ultimatesRate: 10,
         raresRates: 50,
@@ -31,4 +37,4 @@ const getConfig = () => {
     return config;
 }
 
-export {getConfig};
+export { getConfig };
