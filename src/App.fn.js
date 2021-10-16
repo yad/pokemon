@@ -290,10 +290,11 @@ export const launchPokeball = (pokemon, setters, states, routes, config) => {
     setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, chance, action, retry });
 };
 
-export const onScan = (setters, states, scanId, region, routes) => {
+export const onScan = (setters, states, scanId, region, props, routes) => {
     const { setSettings } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
+    Object.assign(scanPokemon, props);
     changeRegion(trainer, setSettings, settings, region);
     const launchPokeballConfig = {
         "rate": 100,

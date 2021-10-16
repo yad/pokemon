@@ -9,20 +9,7 @@ import Typography from '@material-ui/core/Typography';
 import { getColor } from "../../core";
 import QrCode from "../QrCode"
 
-const buildCard = (type1, type2) => {
-    const color1 = getColor(type1);
-    const color2 = getColor(type2);
-    return {
-        display: 'flex',
-        flexDirection: 'column',
-        width: "100%",
-        color: "#FFFFFF",
-        height: "87vh",
-        background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
-    }
-};
-
-const useStyles = (pokemon, variants) => makeStyles(() => ({
+const useStyles = (pokemon) => makeStyles(() => ({
     grid: {
         marginTop: 5,
         padding: "0!important",
@@ -30,11 +17,18 @@ const useStyles = (pokemon, variants) => makeStyles(() => ({
     button: {
         width: '100%',
     },
-    card: ({ type1, type2 }) => buildCard(type1, type2),
-    ...variants.reduce((acc, curr, index) => {
-        acc[`card${index}`] = buildCard(curr.type1, curr.type2);
-        return acc;
-    }, {}),
+    card: ({ type1, type2 }) => {
+        const color1 = getColor(type1);
+        const color2 = getColor(type2);
+        return {
+            display: 'flex',
+            flexDirection: 'column',
+            width: "100%",
+            color: "#FFFFFF",
+            height: "87vh",
+            background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
+        };
+    },
     cardQrCode: ({ type1, type2 }) => {
         const color1 = getColor(type1);
         const color2 = getColor(type2);
@@ -96,13 +90,14 @@ const useStyles = (pokemon, variants) => makeStyles(() => ({
     }
 }))(pokemon);
 
-const PokemonDetails = ({ pokemon, variants, region, action }) => {
-    const useVariants = variants.filter(({ img }) => img !== pokemon.img);
-
-    const classes = useStyles(pokemon, useVariants);
+const PokemonDetails = ({ pokemon, region, action }) => {
+    const classes = useStyles(pokemon);
 
     const value = JSON.stringify({
         id: pokemon.id,
+        img: pokemon.img,
+        type1: pokemon.type1,
+        type2: pokemon.type2,
         region
     });
 
@@ -127,26 +122,6 @@ const PokemonDetails = ({ pokemon, variants, region, action }) => {
                         </CardContent>
                     </Card>
                 </Button>
-                {useVariants.map((variant, index) => (
-                    <Button key={variant.img} className={classes.button} onClick={action}>
-                        <Card className={classes[`card${index}`]}>
-                            <CardMedia
-                                className={classes[`cardMedia${variant.mod === "ultimates" ? "Ultimates" : ""}`]}
-                                image={variant.img}
-                                title=""
-                                alt=""
-                            />
-                            <CardContent className={classes.cardContent}>
-                                <Typography variant="h4" component="h2">
-                                    {variant.name}
-                                </Typography>
-                                <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                                    {pokemon.displayText}
-                                </Typography>
-                            </CardContent>
-                        </Card>
-                    </Button>))
-                }
                 <Button className={classes.button} onClick={action}>
                     <Card className={classes.cardQrCode}>
                         <CardContent>

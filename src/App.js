@@ -196,7 +196,7 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={uncaught} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "pokamera": {
-        const scanner = (scanId, region) => onScan(setters, states, scanId, region, routes);
+        const scanner = (scanId, region, props) => onScan(setters, states, scanId, region, props, routes);
         return withContainer(<Pokamera onScan={scanner}></Pokamera>);
       }
       case "rarity": {

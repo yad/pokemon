@@ -73,7 +73,7 @@ const useStyles = makeStyles(() => ({
     width: 151,
     minWidth: 151,
     margin: "7px 7px 7px 0px",
-    animation: "$bounce 2s infinite linear, $shadowUltimates 1s infinite linear"
+    animation: "$bounce 2s infinite linear, $shadowUltimates 0.3s infinite linear"
   },
   "@keyframes bounce": {
     "0%": { transform: "translateY(0)" },
@@ -88,13 +88,9 @@ const useStyles = makeStyles(() => ({
     "100%": { filter: "drop-shadow(0 0 10px white)" },
   },
   "@keyframes shadowUltimates": {
-    "17%": { filter: "drop-shadow(0 0 10px gold)" },
-    "34%": { filter: "drop-shadow(0 0 0px gold)" },
-    "50%": { filter: "drop-shadow(0 0 10px gold)" },
-
-    "67%": { filter: "drop-shadow(0 0 10px red)" },
-    "84%": { filter: "drop-shadow(0 0 0px red)" },
-    "100%": { filter: "drop-shadow(0 0 10px red)" },
+    "0%": { filter: "drop-shadow(0 0 15px white)" },
+    "50%": { filter: "drop-shadow(0 0 0px white)" },
+    "100%": { filter: "drop-shadow(0 0 15px white)" },
   },
   "cardContent": {
     flexGrow: 1,
