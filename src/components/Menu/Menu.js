@@ -79,6 +79,10 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, variantsPercent) => {
+  if (caughtPercent === 0) {
+    return null;
+  }
+
   const width = Math.floor(48 * caughtPercent / 100);
 
   const right = variantsPercent === 0 ? 0 : 64;

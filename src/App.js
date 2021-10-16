@@ -168,7 +168,7 @@ const App = () => {
         const { pagination } = listPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={pagination} action={showPokemonDetails} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "maps": {
         const action = (region) => {
@@ -180,7 +180,7 @@ const App = () => {
       case "rewards": {
         const badges = getBadgesForRegion(states.pokedex, trainerStatsPokedex, settings.region);
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={badges} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={badges} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "encounters": {
         const config = { key: "uuid", displayMode: "adventure" };
@@ -188,12 +188,12 @@ const App = () => {
           "rate": caughtRate,
           "retry": 0
         };
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} action={(pokemon) => launchPokeball(pokemon, setters, states, routes, launchPokeballConfig)} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => launchPokeball(pokemon, setters, states, routes, launchPokeballConfig)} config={config}></PokemonList>);
       }
       case "pokeradar": {
         const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region);
         const config = { key: "date", displayMode: "pokeradar" };
-        return withContainer(<PokemonList displayedPokemons={uncaught} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={uncaught} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "pokamera": {
         const scanner = (scanId, region) => onScan(setters, states, scanId, region, routes);
@@ -202,7 +202,7 @@ const App = () => {
       case "rarity": {
         const { pagination } = listPagination;
         const config = { key: "id", displayMode: "rarity" };
-        return withContainer(<PokemonList displayedPokemons={pagination} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "profiles": {
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);

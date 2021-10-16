@@ -61,12 +61,19 @@ const useStyles = makeStyles(() => ({
     margin: "7px 7px 7px 0px",
     animation: "$bounce 2s infinite linear"
   },
+  "cardMediaAdventureUncaught": {
+    backgroundSize: "contain",
+    width: 151,
+    minWidth: 151,
+    margin: "7px 7px 7px 0px",
+    animation: "$bounce 2s infinite linear, $shadowUncaught 1s infinite linear"
+  },
   "cardMediaAdventureUltimates": {
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
     margin: "7px 7px 7px 0px",
-    animation: "$bounce 2s infinite linear, $shadow 1s infinite linear"
+    animation: "$bounce 2s infinite linear, $shadowUltimates 1s infinite linear"
   },
   "@keyframes bounce": {
     "0%": { transform: "translateY(0)" },
@@ -75,10 +82,19 @@ const useStyles = makeStyles(() => ({
     "75%": { transform: "translateY(5px)" },
     "100%": { transform: "translateY(0)" },
   },
-  "@keyframes shadow": {
+  "@keyframes shadowUncaught": {
     "0%": { filter: "drop-shadow(0 0 10px white)" },
     "50%": { filter: "drop-shadow(0 0 0px white)" },
     "100%": { filter: "drop-shadow(0 0 10px white)" },
+  },
+  "@keyframes shadowUltimates": {
+    "17%": { filter: "drop-shadow(0 0 10px gold)" },
+    "34%": { filter: "drop-shadow(0 0 0px gold)" },
+    "50%": { filter: "drop-shadow(0 0 10px gold)" },
+
+    "67%": { filter: "drop-shadow(0 0 10px red)" },
+    "84%": { filter: "drop-shadow(0 0 0px red)" },
+    "100%": { filter: "drop-shadow(0 0 10px red)" },
   },
   "cardContent": {
     flexGrow: 1,
@@ -202,7 +218,7 @@ const useStyles = makeStyles(() => ({
   }, {}),
 }));
 
-const Pokemon = ({ pokemon, action, config }) => {
+const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
   const classes = useStyles({
     ...pokemon,
     ...config
@@ -392,18 +408,31 @@ const Pokemon = ({ pokemon, action, config }) => {
       return null;
     };
 
-    const adventure = () => (
-      <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.cardAdventure}>
-          {renderImage(pokemon, `cardMediaAdventure${pokemon.mod === "ultimates" ? "Ultimates" : ""}`)}
-          {pokemonForms.map((index) => renderProgress(index))}
-          <CardContent className={classes.cardContent}>
-            {renderName(pokemon)}
-          </CardContent>
-          {renderVariantsProgress()}
-        </Card>
-      </Button>
-    );
+    const adventure = () => {
+      let cardMediaAdventure = "cardMediaAdventure";
+      if (pokemon.status !== "caught" || pokemon.evolveInfo.regionChainEvolution.some((evolution) => evolution.status !== "caught")) {
+        cardMediaAdventure = "cardMediaAdventureUncaught";
+      } else if (pokemon.img.includes("-") && !trainerVariants.includes(pokemon.img)) {
+        if (pokemon.mod === "ultimates") {
+          cardMediaAdventure = "cardMediaAdventureUltimates"
+        } else {
+          cardMediaAdventure = "cardMediaAdventureUncaught";
+        }
+      }
+
+      return (
+        <Button className={classes.button} onClick={() => action()}>
+          <Card className={classes.cardAdventure}>
+            {renderImage(pokemon, cardMediaAdventure)}
+            {pokemonForms.map((index) => renderProgress(index))}
+            <CardContent className={classes.cardContent}>
+              {renderName(pokemon)}
+            </CardContent>
+            {renderVariantsProgress()}
+          </Card>
+        </Button>
+      );
+    };
 
     const pokeradarView = () => (
       <Button className={classes.button}>
