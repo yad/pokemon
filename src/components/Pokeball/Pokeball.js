@@ -26,33 +26,15 @@ const getTimeoutDuration = (chance, successStatus) => {
 };
 
 const useStyles = makeStyles(() => {
-  const buildPokeballClasses = (chance, successStatus) => ({
+  const buildPokeballClasses = (chance, successStatus, type) => ({
+    backgroundImage: `url('img/${type}.svg')`,
     position: "relative",
     top: "-1000px",
     width: "200px",
     height: "200px",
-    background: "#fff",
-    border: "10px solid #000",
-    borderRadius: "100%",
     overflow: "hidden",
-    boxShadow: "inset -10px 10px 0 10px #ccc",
     animation: animationPokeball(chance, successStatus),
-    "&::before": {
-        content:'""',
-        position: "absolute",
-        background: "red",
-        width: "100%",
-        height: "50%",
-    },
-    "&::after": {
-        content:'""',
-        position: "absolute",
-        top: "calc(50% - 10px)",
-        width: "100%",
-        height: "20px",
-        background: "#000",
-    }
-  });
+   });
 
   const buildPokemonClasses = (chance, successStatus) => ({
     position: "absolute",
@@ -63,9 +45,18 @@ const useStyles = makeStyles(() => {
     animation: animationPokemon(chance, successStatus),
   });
 
+  const pokeballs = [
+    "pokeball",
+    "superball",
+    "ultra-ball",
+    "mega-ball"
+  ];
+
   const pokeballClasses = [1, 2, 3].reduce((acc, chance) => {
     ["win", "loose", "escaped"].forEach(successStatus => {
-      acc[`pokeball-${chance}-${successStatus}`] = buildPokeballClasses(chance, successStatus)
+      pokeballs.forEach(pokeball => {
+        acc[`pokeball-${chance}-${successStatus}-${pokeball}`] = buildPokeballClasses(chance, successStatus, pokeball)
+      });
     });
     return acc;
   }, {});
@@ -103,8 +94,8 @@ const useStyles = makeStyles(() => {
       border: "10px solid #fff",
       borderRadius: "100%",
       zIndex: "10",
-      boxShadow: "0 0 0 10px black",
-      animation: "$blink .5s alternate 7",
+      boxShadow: "0 0 0 6px #30383A",
+      animation: "$blink .5s alternate infinite",
     },
     "@keyframes blink": {
       from: { background: "#eee" },
@@ -191,7 +182,7 @@ const Pokeball = ({chance, successStatus, pokemon, savePokemon, save, action}) =
     <div className={classes.wrapper}>
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img}/>
       <div className={classes.center}>
-          <div className={classes[`pokeball-${chance}-${successStatus}`]}>
+          <div className={classes[`pokeball-${chance}-${successStatus}-pokeball`]}>
               <div className={classes.button}></div>
           </div>
       </div>
