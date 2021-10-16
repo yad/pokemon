@@ -170,16 +170,16 @@ const getVarietyForRegion = (url, region, name) => {
                 variety.type1 = type1;
                 variety.type2 = type2;
             } else if (varietyName.includes("-gmax")) {
-                const variant = {
-                    name: `${name} Gigamax`,
-                    img: `img/pokemon/${id}-${varietySuffix}.png`,
-                    type1,
-                    type2
-                }
+                // const variant = {
+                //     name: `${name} Gigamax`,
+                //     img: `img/pokemon/${id}-${varietySuffix}.png`,
+                //     type1,
+                //     type2
+                // }
 
-                if (!variety.variants.some(({img}) => img === variant.img)) {
-                    variety.variants.push(variant);
-                }
+                // if (!variety.variants.some(({img}) => img === variant.img)) {
+                //     variety.variants.push(variant);
+                // }
             } else {
                 // console.log(varietyName);
             }
@@ -208,14 +208,15 @@ const getVarietyForRegion = (url, region, name) => {
         if (pokemonGalar) {
             variety.img = `img/pokemon/${id}-galar.png`;
             Object.assign(variety, pokemonGalar);
-        } else if ([3, 9, 809].includes(id)) {
-            variety.variants = [{
-                "name": variety.name,
-                "img": `img/pokemon/${id}-gmax.png`,
-                "type1": variety.type1,
-                "type2": variety.type2,
-            }];
         }
+        // else if ([3, 9, 809].includes(id)) {
+        //     variety.variants = [{
+        //         "name": variety.name,
+        //         "img": `img/pokemon/${id}-gmax.png`,
+        //         "type1": variety.type1,
+        //         "type2": variety.type2,
+        //     }];
+        // }
     }
 
     images.forEach(file => {
@@ -474,7 +475,7 @@ images.forEach(file => {
         } else if (file.includes("-galar")) {
             console.error(file);
         } else if (file.includes("-gmax")) {
-            console.error(file);
+            // console.error(file);
         } else if (file.includes("-alola")) {
             console.error(file);
         } else if (file.includes("-mega")) {

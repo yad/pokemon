@@ -1039,6 +1039,12 @@
                 "img": "img/fakemon/65-mega-y.png",
                 "type1": "psychic",
                 "type2": "fire"
+            },
+            {
+                "name": "Alakazam Gigamax",
+                "img": "img/fakemon/65-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Hoenn",
@@ -1304,6 +1310,12 @@
                 "img": "img/fakemon/119-mega-y.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Poissoroy Gigamax",
+                "img": "img/fakemon/119-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Hoenn",
@@ -1357,6 +1369,12 @@
                 "img": "img/fakemon/130-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Léviator Gigamax",
+                "img": "img/fakemon/130-gmax.png",
+                "type1": "water",
+                "type2": "flying"
             }
         ],
         "region": "Hoenn",
@@ -1430,6 +1448,12 @@
                 "img": "img/fakemon/184-mega-y.png",
                 "type1": "water",
                 "type2": "fairy"
+            },
+            {
+                "name": "Azumarill Gigamax",
+                "img": "img/fakemon/184-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Hoenn",
@@ -1501,6 +1525,12 @@
             {
                 "name": "Méga-Grolem Y",
                 "img": "img/fakemon/76-mega-y.png",
+                "type1": "rock",
+                "type2": "ground"
+            },
+            {
+                "name": "Grolem Gigamax",
+                "img": "img/fakemon/76-gmax.png",
                 "type1": "rock",
                 "type2": "ground"
             }
@@ -1649,6 +1679,12 @@
                 "img": "img/fakemon/169-mega-y.png",
                 "type1": "poison",
                 "type2": "flying"
+            },
+            {
+                "name": "Nostenfer Gigamax",
+                "img": "img/fakemon/169-gmax.png",
+                "type1": "poison",
+                "type2": "flying"
             }
         ],
         "region": "Hoenn",
@@ -1700,6 +1736,12 @@
             {
                 "name": "Méga-Tentacruel Y",
                 "img": "img/fakemon/73-mega-y.png",
+                "type1": "water",
+                "type2": "poison"
+            },
+            {
+                "name": "Tentacruel Gigamax",
+                "img": "img/fakemon/73-gmax.png",
                 "type1": "water",
                 "type2": "poison"
             }
@@ -1904,12 +1946,6 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Mackogneur Gigamax",
-                "img": "img/pokemon/68-gmax.png",
-                "type1": "fighting",
-                "type2": "fighting"
-            },
-            {
                 "name": "Méga-Mackogneur X",
                 "img": "img/fakemon/68-mega-x.png",
                 "type1": "fighting",
@@ -1918,6 +1954,12 @@
             {
                 "name": "Méga-Mackogneur Y",
                 "img": "img/fakemon/68-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            },
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/fakemon/68-gmax.png",
                 "type1": "fighting",
                 "type2": "fighting"
             }
@@ -2185,6 +2227,12 @@
                 "img": "img/fakemon/101-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
+            },
+            {
+                "name": "Électrode Gigamax",
+                "img": "img/fakemon/101-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
             }
         ],
         "region": "Hoenn",
@@ -2324,6 +2372,12 @@
                 "img": "img/fakemon/45-mega-y.png",
                 "type1": "grass",
                 "type2": "poison"
+            },
+            {
+                "name": "Rafflesia Gigamax",
+                "img": "img/fakemon/45-gmax.png",
+                "type1": "grass",
+                "type2": "poison"
             }
         ],
         "region": "Hoenn",
@@ -2355,6 +2409,12 @@
             {
                 "name": "Méga-Joliflor Y",
                 "img": "img/fakemon/182-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            },
+            {
+                "name": "Joliflor Gigamax",
+                "img": "img/fakemon/182-gmax.png",
                 "type1": "grass",
                 "type2": "grass"
             }
@@ -2408,6 +2468,12 @@
             {
                 "name": "Méga-Dodrio Y",
                 "img": "img/fakemon/85-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Dodrio Gigamax",
+                "img": "img/fakemon/85-gmax.png",
                 "type1": "normal",
                 "type2": "flying"
             }
@@ -2708,6 +2774,12 @@
                 "img": "img/fakemon/219-mega-y.png",
                 "type1": "fire",
                 "type2": "rock"
+            },
+            {
+                "name": "Volcaropod Gigamax",
+                "img": "img/fakemon/219-gmax.png",
+                "type1": "fire",
+                "type2": "rock"
             }
         ],
         "region": "Hoenn",
@@ -2794,6 +2866,12 @@
                 "img": "img/fakemon/89-mega-y.png",
                 "type1": "poison",
                 "type2": "poison"
+            },
+            {
+                "name": "Grotadmorv Gigamax",
+                "img": "img/fakemon/89-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
             }
         ],
         "region": "Hoenn",
@@ -2845,6 +2923,12 @@
             {
                 "name": "Méga-Smogogo Y",
                 "img": "img/fakemon/110-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "name": "Smogogo Gigamax",
+                "img": "img/fakemon/110-gmax.png",
                 "type1": "poison",
                 "type2": "poison"
             }
@@ -2953,6 +3037,12 @@
                 "img": "img/fakemon/28-mega-y.png",
                 "type1": "ground",
                 "type2": "ground"
+            },
+            {
+                "name": "Sablaireau Gigamax",
+                "img": "img/fakemon/28-gmax.png",
+                "type1": "ground",
+                "type2": "ground"
             }
         ],
         "region": "Hoenn",
@@ -3017,6 +3107,12 @@
             {
                 "name": "Méga-Airmure Y",
                 "img": "img/fakemon/227-mega-y.png",
+                "type1": "steel",
+                "type2": "flying"
+            },
+            {
+                "name": "Airmure Gigamax",
+                "img": "img/fakemon/227-gmax.png",
                 "type1": "steel",
                 "type2": "flying"
             }
@@ -3668,6 +3764,12 @@
                 "img": "img/fakemon/40-mega-y.png",
                 "type1": "normal",
                 "type2": "fairy"
+            },
+            {
+                "name": "Grodoudou Gigamax",
+                "img": "img/fakemon/40-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Hoenn",
@@ -3842,6 +3944,12 @@
             {
                 "name": "Méga-Staross Y",
                 "img": "img/fakemon/121-mega-y.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
+                "name": "Staross Gigamax",
+                "img": "img/fakemon/121-gmax.png",
                 "type1": "water",
                 "type2": "psychic"
             }
@@ -4135,6 +4243,12 @@
                 "img": "img/fakemon/38-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
+            },
+            {
+                "name": "Feunard Gigamax",
+                "img": "img/fakemon/38-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Hoenn",
@@ -4178,12 +4292,6 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Pikachu Gigamax",
-                "img": "img/pokemon/25-gmax.png",
-                "type1": "electric",
-                "type2": "electric"
-            },
-            {
                 "img": "img/pokemon/25-belle.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -4205,6 +4313,12 @@
             },
             {
                 "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/fakemon/25-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
             }
@@ -4238,6 +4352,12 @@
             {
                 "name": "Méga-Raichu Y",
                 "img": "img/fakemon/26-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Raichu Gigamax",
+                "img": "img/fakemon/26-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
             }
@@ -4293,6 +4413,12 @@
                 "img": "img/fakemon/55-mega-y.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Akwakwak Gigamax",
+                "img": "img/fakemon/55-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Hoenn",
@@ -4344,6 +4470,12 @@
             {
                 "name": "Méga-Qulbutoké Y",
                 "img": "img/fakemon/202-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Qulbutoké Gigamax",
+                "img": "img/fakemon/202-gmax.png",
                 "type1": "psychic",
                 "type2": "psychic"
             }
@@ -4399,6 +4531,12 @@
                 "img": "img/fakemon/178-mega-y.png",
                 "type1": "psychic",
                 "type2": "flying"
+            },
+            {
+                "name": "Xatu Gigamax",
+                "img": "img/fakemon/178-gmax.png",
+                "type1": "psychic",
+                "type2": "flying"
             }
         ],
         "region": "Hoenn",
@@ -4431,6 +4569,12 @@
                 "name": "Méga-Girafarig Y",
                 "img": "img/fakemon/203-mega-y.png",
                 "type1": "ghost",
+                "type2": "psychic"
+            },
+            {
+                "name": "Girafarig Gigamax",
+                "img": "img/fakemon/203-gmax.png",
+                "type1": "normal",
                 "type2": "psychic"
             }
         ],
@@ -4485,6 +4629,12 @@
                 "img": "img/fakemon/232-mega-y.png",
                 "type1": "ground",
                 "type2": "rock"
+            },
+            {
+                "name": "Donphan Gigamax",
+                "img": "img/fakemon/232-gmax.png",
+                "type1": "ground",
+                "type2": "ground"
             }
         ],
         "region": "Hoenn",
@@ -4518,6 +4668,12 @@
                 "img": "img/fakemon/127-mega-y.png",
                 "type1": "bug",
                 "type2": "grass"
+            },
+            {
+                "name": "Scarabrute Gigamax",
+                "img": "img/fakemon/127-gmax.png",
+                "type1": "bug",
+                "type2": "bug"
             }
         ],
         "region": "Hoenn",
@@ -4551,6 +4707,12 @@
                 "img": "img/fakemon/214-mega-y.png",
                 "type1": "bug",
                 "type2": "steel"
+            },
+            {
+                "name": "Scarhino Gigamax",
+                "img": "img/fakemon/214-gmax.png",
+                "type1": "bug",
+                "type2": "fighting"
             }
         ],
         "region": "Hoenn",
@@ -4922,6 +5084,12 @@
                 "img": "img/fakemon/171-mega-y.png",
                 "type1": "water",
                 "type2": "electric"
+            },
+            {
+                "name": "Lanturn Gigamax",
+                "img": "img/fakemon/171-gmax.png",
+                "type1": "water",
+                "type2": "electric"
             }
         ],
         "region": "Hoenn",
@@ -5026,6 +5194,12 @@
             {
                 "name": "Méga-Hyporoi Y",
                 "img": "img/fakemon/230-mega-y.png",
+                "type1": "water",
+                "type2": "dragon"
+            },
+            {
+                "name": "Hyporoi Gigamax",
+                "img": "img/fakemon/230-gmax.png",
                 "type1": "water",
                 "type2": "dragon"
             }
@@ -5371,6 +5545,12 @@
                 "img": "img/fakemon/382-mega-x.png",
                 "type1": "water",
                 "type2": "steel"
+            },
+            {
+                "name": "Kyogre Gigamax",
+                "img": "img/fakemon/382-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Hoenn",
@@ -5403,6 +5583,12 @@
                 "img": "img/fakemon/383-mega-x.png",
                 "type1": "ground",
                 "type2": "fire"
+            },
+            {
+                "name": "Groudon Gigamax",
+                "img": "img/fakemon/383-gmax.png",
+                "type1": "ground",
+                "type2": "ground"
             }
         ],
         "region": "Hoenn",
@@ -5436,6 +5622,12 @@
                 "img": "img/fakemon/384-mega-y.png",
                 "type1": "dragon",
                 "type2": "steel"
+            },
+            {
+                "name": "Rayquaza Gigamax",
+                "img": "img/fakemon/384-gmax.png",
+                "type1": "dragon",
+                "type2": "flying"
             }
         ],
         "region": "Hoenn",

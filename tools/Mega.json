@@ -7425,5 +7425,1111 @@
         "type1": "water",
         "type2": "fighting",
         "name": "Méga-Krabboss Y"
+    },
+    {
+        "id": 101,
+        "img": "img/fakemon/101-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Électrode Gigamax"
+    },
+    {
+        "id": 103,
+        "img": "img/fakemon/103-gmax.png",
+        "type1": "grass",
+        "type2": "psychic",
+        "name": "Noadkoko Gigamax"
+    },
+    {
+        "id": 105,
+        "img": "img/fakemon/105-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Ossatueur Gigamax"
+    },
+    {
+        "id": 106,
+        "img": "img/fakemon/106-gmax.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Kicklee Gigamax"
+    },
+    {
+        "id": 107,
+        "img": "img/fakemon/107-gmax.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Tygnon Gigamax"
+    },
+    {
+        "id": 110,
+        "img": "img/fakemon/110-gmax.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Smogogo Gigamax"
+    },
+    {
+        "id": 115,
+        "img": "img/fakemon/115-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Kangourex Gigamax"
+    },
+    {
+        "id": 119,
+        "img": "img/fakemon/119-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Poissoroy Gigamax"
+    },
+    {
+        "id": 12,
+        "img": "img/fakemon/12-gmax.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Papilusion Gigamax"
+    },
+    {
+        "id": 121,
+        "img": "img/fakemon/121-gmax.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Staross Gigamax"
+    },
+    {
+        "id": 124,
+        "img": "img/fakemon/124-gmax.png",
+        "type1": "ice",
+        "type2": "psychic",
+        "name": "Lippoutou Gigamax"
+    },
+    {
+        "id": 127,
+        "img": "img/fakemon/127-gmax.png",
+        "type1": "bug",
+        "type2": "bug",
+        "name": "Scarabrute Gigamax"
+    },
+    {
+        "id": 128,
+        "img": "img/fakemon/128-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Tauros Gigamax"
+    },
+    {
+        "id": 130,
+        "img": "img/fakemon/130-gmax.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Léviator Gigamax"
+    },
+    {
+        "id": 131,
+        "img": "img/fakemon/131-gmax.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Lokhlass Gigamax"
+    },
+    {
+        "id": 132,
+        "img": "img/fakemon/132-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Métamorph Gigamax"
+    },
+    {
+        "id": 133,
+        "img": "img/fakemon/133-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Évoli Gigamax"
+    },
+    {
+        "id": 134,
+        "img": "img/fakemon/134-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Aquali Gigamax"
+    },
+    {
+        "id": 135,
+        "img": "img/fakemon/135-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Voltali Gigamax"
+    },
+    {
+        "id": 136,
+        "img": "img/fakemon/136-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Pyroli Gigamax"
+    },
+    {
+        "id": 139,
+        "img": "img/fakemon/139-gmax.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Amonistar Gigamax"
+    },
+    {
+        "id": 141,
+        "img": "img/fakemon/141-gmax.png",
+        "type1": "rock",
+        "type2": "water",
+        "name": "Kabutops Gigamax"
+    },
+    {
+        "id": 142,
+        "img": "img/fakemon/142-gmax.png",
+        "type1": "rock",
+        "type2": "flying",
+        "name": "Ptéra Gigamax"
+    },
+    {
+        "id": 143,
+        "img": "img/fakemon/143-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Ronflex Gigamax"
+    },
+    {
+        "id": 144,
+        "img": "img/fakemon/144-gmax.png",
+        "type1": "ice",
+        "type2": "flying",
+        "name": "Artikodin Gigamax"
+    },
+    {
+        "id": 145,
+        "img": "img/fakemon/145-gmax.png",
+        "type1": "electric",
+        "type2": "flying",
+        "name": "Électhor Gigamax"
+    },
+    {
+        "id": 146,
+        "img": "img/fakemon/146-gmax.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Sulfura Gigamax"
+    },
+    {
+        "id": 149,
+        "img": "img/fakemon/149-gmax.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Dracolosse Gigamax"
+    },
+    {
+        "id": 15,
+        "img": "img/fakemon/15-gmax.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Dardargnan Gigamax"
+    },
+    {
+        "id": 150,
+        "img": "img/fakemon/150-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Mewtwo Gigamax"
+    },
+    {
+        "id": 151,
+        "img": "img/fakemon/151-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Mew Gigamax"
+    },
+    {
+        "id": 154,
+        "img": "img/fakemon/154-gmax.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Méganium Gigamax"
+    },
+    {
+        "id": 157,
+        "img": "img/fakemon/157-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Typhlosion Gigamax"
+    },
+    {
+        "id": 160,
+        "img": "img/fakemon/160-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Aligatueur Gigamax"
+    },
+    {
+        "id": 162,
+        "img": "img/fakemon/162-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Fouinar Gigamax"
+    },
+    {
+        "id": 164,
+        "img": "img/fakemon/164-gmax.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Noarfang Gigamax"
+    },
+    {
+        "id": 166,
+        "img": "img/fakemon/166-gmax.png",
+        "type1": "bug",
+        "type2": "flying",
+        "name": "Coxyclaque Gigamax"
+    },
+    {
+        "id": 169,
+        "img": "img/fakemon/169-gmax.png",
+        "type1": "poison",
+        "type2": "flying",
+        "name": "Nostenfer Gigamax"
+    },
+    {
+        "id": 171,
+        "img": "img/fakemon/171-gmax.png",
+        "type1": "water",
+        "type2": "electric",
+        "name": "Lanturn Gigamax"
+    },
+    {
+        "id": 178,
+        "img": "img/fakemon/178-gmax.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Xatu Gigamax"
+    },
+    {
+        "id": 18,
+        "img": "img/fakemon/18-gmax.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Roucarnage Gigamax"
+    },
+    {
+        "id": 181,
+        "img": "img/fakemon/181-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Pharamp Gigamax"
+    },
+    {
+        "id": 182,
+        "img": "img/fakemon/182-gmax.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Joliflor Gigamax"
+    },
+    {
+        "id": 184,
+        "img": "img/fakemon/184-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Azumarill Gigamax"
+    },
+    {
+        "id": 185,
+        "img": "img/fakemon/185-gmax.png",
+        "type1": "rock",
+        "type2": "rock",
+        "name": "Simularbre Gigamax"
+    },
+    {
+        "id": 186,
+        "img": "img/fakemon/186-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Tarpaud Gigamax"
+    },
+    {
+        "id": 189,
+        "img": "img/fakemon/189-gmax.png",
+        "type1": "grass",
+        "type2": "flying",
+        "name": "Cotovol Gigamax"
+    },
+    {
+        "id": 192,
+        "img": "img/fakemon/192-gmax.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Héliatronc Gigamax"
+    },
+    {
+        "id": 195,
+        "img": "img/fakemon/195-gmax.png",
+        "type1": "water",
+        "type2": "ground",
+        "name": "Maraiste Gigamax"
+    },
+    {
+        "id": 196,
+        "img": "img/fakemon/196-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Mentali Gigamax"
+    },
+    {
+        "id": 197,
+        "img": "img/fakemon/197-gmax.png",
+        "type1": "dark",
+        "type2": "dark",
+        "name": "Noctali Gigamax"
+    },
+    {
+        "id": 199,
+        "img": "img/fakemon/199-gmax.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Roigada Gigamax"
+    },
+    {
+        "id": 20,
+        "img": "img/fakemon/20-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Rattatac Gigamax"
+    },
+    {
+        "id": 201,
+        "img": "img/fakemon/201-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Zarbi Gigamax"
+    },
+    {
+        "id": 202,
+        "img": "img/fakemon/202-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Qulbutoké Gigamax"
+    },
+    {
+        "id": 203,
+        "img": "img/fakemon/203-gmax.png",
+        "type1": "normal",
+        "type2": "psychic",
+        "name": "Girafarig Gigamax"
+    },
+    {
+        "id": 205,
+        "img": "img/fakemon/205-gmax.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Foretress Gigamax"
+    },
+    {
+        "id": 206,
+        "img": "img/fakemon/206-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Insolourdo Gigamax"
+    },
+    {
+        "id": 208,
+        "img": "img/fakemon/208-gmax.png",
+        "type1": "steel",
+        "type2": "ground",
+        "name": "Steelix Gigamax"
+    },
+    {
+        "id": 210,
+        "img": "img/fakemon/210-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Granbull Gigamax"
+    },
+    {
+        "id": 211,
+        "img": "img/fakemon/211-gmax.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Qwilfish Gigamax"
+    },
+    {
+        "id": 212,
+        "img": "img/fakemon/212-gmax.png",
+        "type1": "bug",
+        "type2": "steel",
+        "name": "Cizayox Gigamax"
+    },
+    {
+        "id": 213,
+        "img": "img/fakemon/213-gmax.png",
+        "type1": "bug",
+        "type2": "rock",
+        "name": "Caratroc Gigamax"
+    },
+    {
+        "id": 214,
+        "img": "img/fakemon/214-gmax.png",
+        "type1": "bug",
+        "type2": "fighting",
+        "name": "Scarhino Gigamax"
+    },
+    {
+        "id": 217,
+        "img": "img/fakemon/217-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Ursaring Gigamax"
+    },
+    {
+        "id": 219,
+        "img": "img/fakemon/219-gmax.png",
+        "type1": "fire",
+        "type2": "rock",
+        "name": "Volcaropod Gigamax"
+    },
+    {
+        "id": 22,
+        "img": "img/fakemon/22-gmax.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Rapasdepic Gigamax"
+    },
+    {
+        "id": 224,
+        "img": "img/fakemon/224-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Octillery Gigamax"
+    },
+    {
+        "id": 225,
+        "img": "img/fakemon/225-gmax.png",
+        "type1": "ice",
+        "type2": "flying",
+        "name": "Cadoizo Gigamax"
+    },
+    {
+        "id": 226,
+        "img": "img/fakemon/226-gmax.png",
+        "type1": "water",
+        "type2": "flying",
+        "name": "Démanta Gigamax"
+    },
+    {
+        "id": 227,
+        "img": "img/fakemon/227-gmax.png",
+        "type1": "steel",
+        "type2": "flying",
+        "name": "Airmure Gigamax"
+    },
+    {
+        "id": 229,
+        "img": "img/fakemon/229-gmax.png",
+        "type1": "dark",
+        "type2": "fire",
+        "name": "Démolosse Gigamax"
+    },
+    {
+        "id": 230,
+        "img": "img/fakemon/230-gmax.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Hyporoi Gigamax"
+    },
+    {
+        "id": 232,
+        "img": "img/fakemon/232-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Donphan Gigamax"
+    },
+    {
+        "id": 234,
+        "img": "img/fakemon/234-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Cerfrousse Gigamax"
+    },
+    {
+        "id": 235,
+        "img": "img/fakemon/235-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Queulorior Gigamax"
+    },
+    {
+        "id": 24,
+        "img": "img/fakemon/24-gmax.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Arbok Gigamax"
+    },
+    {
+        "id": 241,
+        "img": "img/fakemon/241-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Écrémeuh Gigamax"
+    },
+    {
+        "id": 242,
+        "img": "img/fakemon/242-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Leuphorie Gigamax"
+    },
+    {
+        "id": 243,
+        "img": "img/fakemon/243-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Raikou Gigamax"
+    },
+    {
+        "id": 244,
+        "img": "img/fakemon/244-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Entei Gigamax"
+    },
+    {
+        "id": 245,
+        "img": "img/fakemon/245-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Suicune Gigamax"
+    },
+    {
+        "id": 248,
+        "img": "img/fakemon/248-gmax.png",
+        "type1": "rock",
+        "type2": "dark",
+        "name": "Tyranocif Gigamax"
+    },
+    {
+        "id": 249,
+        "img": "img/fakemon/249-gmax.png",
+        "type1": "psychic",
+        "type2": "flying",
+        "name": "Lugia Gigamax"
+    },
+    {
+        "id": 25,
+        "img": "img/fakemon/25-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Pikachu Gigamax"
+    },
+    {
+        "id": 250,
+        "img": "img/fakemon/250-gmax.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Ho-Oh Gigamax"
+    },
+    {
+        "id": 251,
+        "img": "img/fakemon/251-gmax.png",
+        "type1": "psychic",
+        "type2": "grass",
+        "name": "Celebi Gigamax"
+    },
+    {
+        "id": 26,
+        "img": "img/fakemon/26-gmax.png",
+        "type1": "electric",
+        "type2": "electric",
+        "name": "Raichu Gigamax"
+    },
+    {
+        "id": 28,
+        "img": "img/fakemon/28-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Sablaireau Gigamax"
+    },
+    {
+        "id": 3,
+        "img": "img/fakemon/3-gmax-x.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Florizarre Gigamax X"
+    },
+    {
+        "id": 3,
+        "img": "img/fakemon/3-gmax-y.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Florizarre Gigamax Y"
+    },
+    {
+        "id": 31,
+        "img": "img/fakemon/31-gmax.png",
+        "type1": "poison",
+        "type2": "ground",
+        "name": "Nidoqueen Gigamax"
+    },
+    {
+        "id": 34,
+        "img": "img/fakemon/34-gmax.png",
+        "type1": "poison",
+        "type2": "ground",
+        "name": "Nidoking Gigamax"
+    },
+    {
+        "id": 36,
+        "img": "img/fakemon/36-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Mélodelfe Gigamax"
+    },
+    {
+        "id": 38,
+        "img": "img/fakemon/38-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Feunard Gigamax"
+    },
+    {
+        "id": 382,
+        "img": "img/fakemon/382-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Kyogre Gigamax"
+    },
+    {
+        "id": 383,
+        "img": "img/fakemon/383-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Groudon Gigamax"
+    },
+    {
+        "id": 384,
+        "img": "img/fakemon/384-gmax.png",
+        "type1": "dragon",
+        "type2": "flying",
+        "name": "Rayquaza Gigamax"
+    },
+    {
+        "id": 40,
+        "img": "img/fakemon/40-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Grodoudou Gigamax"
+    },
+    {
+        "id": 45,
+        "img": "img/fakemon/45-gmax.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Rafflesia Gigamax"
+    },
+    {
+        "id": 47,
+        "img": "img/fakemon/47-gmax.png",
+        "type1": "bug",
+        "type2": "grass",
+        "name": "Parasect Gigamax"
+    },
+    {
+        "id": 483,
+        "img": "img/fakemon/483-gmax.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Dialga Gigamax"
+    },
+    {
+        "id": 484,
+        "img": "img/fakemon/484-gmax.png",
+        "type1": "water",
+        "type2": "dragon",
+        "name": "Palkia Gigamax"
+    },
+    {
+        "id": 487,
+        "img": "img/fakemon/487-gmax.png",
+        "type1": "ghost",
+        "type2": "dragon",
+        "name": "Giratina Gigamax"
+    },
+    {
+        "id": 49,
+        "img": "img/fakemon/49-gmax.png",
+        "type1": "bug",
+        "type2": "poison",
+        "name": "Aéromite Gigamax"
+    },
+    {
+        "id": 51,
+        "img": "img/fakemon/51-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Triopikeur Gigamax"
+    },
+    {
+        "id": 52,
+        "img": "img/fakemon/52-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Miaouss Gigamax"
+    },
+    {
+        "id": 53,
+        "img": "img/fakemon/53-gmax.png",
+        "type1": "normal",
+        "type2": "normal",
+        "name": "Persian Gigamax"
+    },
+    {
+        "id": 55,
+        "img": "img/fakemon/55-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Akwakwak Gigamax"
+    },
+    {
+        "id": 569,
+        "img": "img/fakemon/569-gmax.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Miasmax Gigamax"
+    },
+    {
+        "id": 57,
+        "img": "img/fakemon/57-gmax.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Colossinge Gigamax"
+    },
+    {
+        "id": 59,
+        "img": "img/fakemon/59-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Arcanin Gigamax"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-gmax-x.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Dracaufeu Gigamax X"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-gmax-y.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Dracaufeu Gigamax Y"
+    },
+    {
+        "id": 6,
+        "img": "img/fakemon/6-gmax-z.png",
+        "type1": "fire",
+        "type2": "flying",
+        "name": "Dracaufeu Gigamax Z"
+    },
+    {
+        "id": 62,
+        "img": "img/fakemon/62-gmax.png",
+        "type1": "water",
+        "type2": "fighting",
+        "name": "Tartard Gigamax"
+    },
+    {
+        "id": 65,
+        "img": "img/fakemon/65-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Alakazam Gigamax"
+    },
+    {
+        "id": 68,
+        "img": "img/fakemon/68-gmax.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "name": "Mackogneur Gigamax"
+    },
+    {
+        "id": 71,
+        "img": "img/fakemon/71-gmax.png",
+        "type1": "grass",
+        "type2": "poison",
+        "name": "Empiflor Gigamax"
+    },
+    {
+        "id": 717,
+        "img": "img/fakemon/717-gmax.png",
+        "type1": "dark",
+        "type2": "flying",
+        "name": "Yveltal Gigamax"
+    },
+    {
+        "id": 718,
+        "img": "img/fakemon/718-gmax.png",
+        "type1": "dragon",
+        "type2": "ground",
+        "name": "Zygarde Gigamax"
+    },
+    {
+        "id": 73,
+        "img": "img/fakemon/73-gmax.png",
+        "type1": "water",
+        "type2": "poison",
+        "name": "Tentacruel Gigamax"
+    },
+    {
+        "id": 76,
+        "img": "img/fakemon/76-gmax.png",
+        "type1": "rock",
+        "type2": "ground",
+        "name": "Grolem Gigamax"
+    },
+    {
+        "id": 78,
+        "img": "img/fakemon/78-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Galopa Gigamax"
+    },
+    {
+        "id": 792,
+        "img": "img/fakemon/792-gmax.png",
+        "type1": "psychic",
+        "type2": "ghost",
+        "name": "Lunala Gigamax"
+    },
+    {
+        "id": 80,
+        "img": "img/fakemon/80-gmax.png",
+        "type1": "water",
+        "type2": "psychic",
+        "name": "Flagadoss Gigamax"
+    },
+    {
+        "id": 800,
+        "img": "img/fakemon/800-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Necrozma Gigamax"
+    },
+    {
+        "id": 809,
+        "img": "img/fakemon/809-gmax.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Melmetal Gigamax"
+    },
+    {
+        "id": 812,
+        "img": "img/fakemon/812-gmax.png",
+        "type1": "grass",
+        "type2": "grass",
+        "name": "Gorythmic Gigamax"
+    },
+    {
+        "id": 815,
+        "img": "img/fakemon/815-gmax.png",
+        "type1": "fire",
+        "type2": "fire",
+        "name": "Pyrobut Gigamax"
+    },
+    {
+        "id": 818,
+        "img": "img/fakemon/818-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Lézargus Gigamax"
+    },
+    {
+        "id": 823,
+        "img": "img/fakemon/823-gmax.png",
+        "type1": "flying",
+        "type2": "steel",
+        "name": "Corvaillus Gigamax"
+    },
+    {
+        "id": 826,
+        "img": "img/fakemon/826-gmax.png",
+        "type1": "bug",
+        "type2": "psychic",
+        "name": "Astronelle Gigamax"
+    },
+    {
+        "id": 83,
+        "img": "img/fakemon/83-gmax.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Canarticho Gigamax"
+    },
+    {
+        "id": 834,
+        "img": "img/fakemon/834-gmax.png",
+        "type1": "water",
+        "type2": "rock",
+        "name": "Torgamord Gigamax"
+    },
+    {
+        "id": 839,
+        "img": "img/fakemon/839-gmax.png",
+        "type1": "rock",
+        "type2": "fire",
+        "name": "Monthracite Gigamax"
+    },
+    {
+        "id": 841,
+        "img": "img/fakemon/841-gmax.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Pomdrapi Gigamax"
+    },
+    {
+        "id": 842,
+        "img": "img/fakemon/842-gmax.png",
+        "type1": "grass",
+        "type2": "dragon",
+        "name": "Dratatin Gigamax"
+    },
+    {
+        "id": 844,
+        "img": "img/fakemon/844-gmax.png",
+        "type1": "ground",
+        "type2": "ground",
+        "name": "Dunaconda Gigamax"
+    },
+    {
+        "id": 849,
+        "img": "img/fakemon/849-amped-gmax.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Salarsen Gigamax"
+    },
+    {
+        "id": 849,
+        "img": "img/fakemon/849-low-key-gmax.png",
+        "type1": "electric",
+        "type2": "poison",
+        "name": "Salarsen Gigamax"
+    },
+    {
+        "id": 85,
+        "img": "img/fakemon/85-gmax.png",
+        "type1": "normal",
+        "type2": "flying",
+        "name": "Dodrio Gigamax"
+    },
+    {
+        "id": 851,
+        "img": "img/fakemon/851-gmax.png",
+        "type1": "fire",
+        "type2": "bug",
+        "name": "Scolocendre Gigamax"
+    },
+    {
+        "id": 858,
+        "img": "img/fakemon/858-gmax.png",
+        "type1": "psychic",
+        "type2": "fairy",
+        "name": "Sorcilence Gigamax"
+    },
+    {
+        "id": 861,
+        "img": "img/fakemon/861-gmax.png",
+        "type1": "dark",
+        "type2": "fairy",
+        "name": "Angoliath Gigamax"
+    },
+    {
+        "id": 869,
+        "img": "img/fakemon/869-gmax.png",
+        "type1": "fairy",
+        "type2": "fairy",
+        "name": "Charmilly Gigamax"
+    },
+    {
+        "id": 87,
+        "img": "img/fakemon/87-gmax.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Lamantine Gigamax"
+    },
+    {
+        "id": 879,
+        "img": "img/fakemon/879-gmax.png",
+        "type1": "steel",
+        "type2": "steel",
+        "name": "Pachyradjah Gigamax"
+    },
+    {
+        "id": 884,
+        "img": "img/fakemon/884-gmax.png",
+        "type1": "steel",
+        "type2": "dragon",
+        "name": "Duralugon Gigamax"
+    },
+    {
+        "id": 89,
+        "img": "img/fakemon/89-gmax.png",
+        "type1": "poison",
+        "type2": "poison",
+        "name": "Grotadmorv Gigamax"
+    },
+    {
+        "id": 892,
+        "img": "img/fakemon/892-rapid-strike-gmax.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Shifours Gigamax"
+    },
+    {
+        "id": 892,
+        "img": "img/fakemon/892-single-strike-gmax.png",
+        "type1": "fighting",
+        "type2": "dark",
+        "name": "Shifours Gigamax"
+    },
+    {
+        "id": 9,
+        "img": "img/fakemon/9-gmax-x.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Tortank Gigamax X"
+    },
+    {
+        "id": 9,
+        "img": "img/fakemon/9-gmax-y.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Tortank Gigamax Y"
+    },
+    {
+        "id": 91,
+        "img": "img/fakemon/91-gmax.png",
+        "type1": "water",
+        "type2": "ice",
+        "name": "Crustabri Gigamax"
+    },
+    {
+        "id": 94,
+        "img": "img/fakemon/94-gmax.png",
+        "type1": "ghost",
+        "type2": "poison",
+        "name": "Ectoplasma Gigamax"
+    },
+    {
+        "id": 97,
+        "img": "img/fakemon/97-gmax.png",
+        "type1": "psychic",
+        "type2": "psychic",
+        "name": "Hypnomade Gigamax"
+    },
+    {
+        "id": 99,
+        "img": "img/fakemon/99-gmax.png",
+        "type1": "water",
+        "type2": "water",
+        "name": "Krabboss Gigamax"
     }
 ]

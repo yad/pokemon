@@ -472,12 +472,6 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Papilusion Gigamax",
-                "img": "img/pokemon/12-gmax.png",
-                "type1": "bug",
-                "type2": "flying"
-            },
-            {
                 "name": "Méga-Papilusion X",
                 "img": "img/fakemon/12-mega-x.png",
                 "type1": "bug",
@@ -486,6 +480,12 @@
             {
                 "name": "Méga-Papilusion Y",
                 "img": "img/fakemon/12-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/fakemon/12-gmax.png",
                 "type1": "bug",
                 "type2": "flying"
             }
@@ -539,6 +539,12 @@
             {
                 "name": "Méga-Coxyclaque Y",
                 "img": "img/fakemon/166-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Coxyclaque Gigamax",
+                "img": "img/fakemon/166-gmax.png",
                 "type1": "bug",
                 "type2": "flying"
             }
@@ -844,12 +850,6 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Pikachu Gigamax",
-                "img": "img/pokemon/25-gmax.png",
-                "type1": "electric",
-                "type2": "electric"
-            },
-            {
                 "img": "img/pokemon/25-belle.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -1032,6 +1032,12 @@
                 "img": "img/fakemon/185-mega-y.png",
                 "type1": "rock",
                 "type2": "fighting"
+            },
+            {
+                "name": "Simularbre Gigamax",
+                "img": "img/fakemon/185-gmax.png",
+                "type1": "rock",
+                "type2": "rock"
             }
         ],
         "region": "Alola",
@@ -1105,6 +1111,12 @@
                 "img": "img/fakemon/242-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
+            },
+            {
+                "name": "Leuphorie Gigamax",
+                "img": "img/fakemon/242-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -1148,12 +1160,6 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Ronflex Gigamax",
-                "img": "img/pokemon/143-gmax.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
                 "name": "Méga-Ronflex X",
                 "img": "img/fakemon/143-mega-x.png",
                 "type1": "ground",
@@ -1162,6 +1168,12 @@
             {
                 "name": "Méga-Ronflex Y",
                 "img": "img/fakemon/143-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/fakemon/143-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -1217,6 +1229,12 @@
                 "img": "img/fakemon/80-mega-y.png",
                 "type1": "water",
                 "type2": "steel"
+            },
+            {
+                "name": "Flagadoss Gigamax",
+                "img": "img/fakemon/80-gmax.png",
+                "type1": "water",
+                "type2": "psychic"
             }
         ],
         "region": "Alola",
@@ -1248,6 +1266,12 @@
             {
                 "name": "Méga-Roigada Y",
                 "img": "img/fakemon/199-mega-y.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
+                "name": "Roigada Gigamax",
+                "img": "img/fakemon/199-gmax.png",
                 "type1": "water",
                 "type2": "psychic"
             }
@@ -1376,6 +1400,12 @@
                 "img": "img/fakemon/65-mega-y.png",
                 "type1": "psychic",
                 "type2": "fire"
+            },
+            {
+                "name": "Alakazam Gigamax",
+                "img": "img/fakemon/65-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Alola",
@@ -1397,14 +1427,7 @@
         "captureRate": 17,
         "type1": "dark",
         "type2": "dark",
-        "variants": [
-            {
-                "name": "Miaouss Gigamax",
-                "img": "img/pokemon/52-gmax.png",
-                "type1": "normal",
-                "type2": "normal"
-            }
-        ],
+        "variants": [],
         "region": "Alola",
         "rate": 136,
         "rateType": "common"
@@ -1668,6 +1691,12 @@
                 "img": "img/fakemon/24-mega-y.png",
                 "type1": "poison",
                 "type2": "poison"
+            },
+            {
+                "name": "Arbok Gigamax",
+                "img": "img/fakemon/24-gmax.png",
+                "type1": "poison",
+                "type2": "poison"
             }
         ],
         "region": "Alola",
@@ -1701,6 +1730,12 @@
                 "img": "img/fakemon/206-mega-y.png",
                 "type1": "normal",
                 "type2": "fairy"
+            },
+            {
+                "name": "Insolourdo Gigamax",
+                "img": "img/fakemon/206-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -1754,6 +1789,12 @@
                 "img": "img/fakemon/59-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
+            },
+            {
+                "name": "Arcanin Gigamax",
+                "img": "img/fakemon/59-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Alola",
@@ -1805,6 +1846,12 @@
             {
                 "name": "Méga-Hypnomade Y",
                 "img": "img/fakemon/97-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Hypnomade Gigamax",
+                "img": "img/fakemon/97-gmax.png",
                 "type1": "psychic",
                 "type2": "psychic"
             }
@@ -1893,6 +1940,12 @@
                 "img": "img/fakemon/235-mega-y.png",
                 "type1": "normal",
                 "type2": "dark"
+            },
+            {
+                "name": "Queulorior Gigamax",
+                "img": "img/fakemon/235-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -2009,12 +2062,6 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Ectoplasma Gigamax",
-                "img": "img/pokemon/94-gmax.png",
-                "type1": "ghost",
-                "type2": "poison"
-            },
-            {
                 "name": "Méga-Ectoplasma X",
                 "img": "img/fakemon/94-mega-x.png",
                 "type1": "ghost",
@@ -2025,6 +2072,12 @@
                 "img": "img/fakemon/94-mega-y.png",
                 "type1": "ghost",
                 "type2": "fire"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/fakemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
             }
         ],
         "region": "Alola",
@@ -2204,6 +2257,12 @@
                 "img": "img/fakemon/169-mega-y.png",
                 "type1": "poison",
                 "type2": "flying"
+            },
+            {
+                "name": "Nostenfer Gigamax",
+                "img": "img/fakemon/169-gmax.png",
+                "type1": "poison",
+                "type2": "flying"
             }
         ],
         "region": "Alola",
@@ -2361,6 +2420,12 @@
             {
                 "name": "Méga-Rapasdepic Y",
                 "img": "img/fakemon/22-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Rapasdepic Gigamax",
+                "img": "img/fakemon/22-gmax.png",
                 "type1": "normal",
                 "type2": "flying"
             }
@@ -2522,6 +2587,12 @@
                 "img": "img/fakemon/57-mega-y.png",
                 "type1": "fighting",
                 "type2": "fighting"
+            },
+            {
+                "name": "Colossinge Gigamax",
+                "img": "img/fakemon/57-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "region": "Alola",
@@ -2553,6 +2624,12 @@
             {
                 "name": "Méga-Cadoizo Y",
                 "img": "img/fakemon/225-mega-y.png",
+                "type1": "ice",
+                "type2": "flying"
+            },
+            {
+                "name": "Cadoizo Gigamax",
+                "img": "img/fakemon/225-gmax.png",
                 "type1": "ice",
                 "type2": "flying"
             }
@@ -2921,6 +2998,12 @@
                 "img": "img/fakemon/55-mega-y.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Akwakwak Gigamax",
+                "img": "img/fakemon/55-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Alola",
@@ -2972,6 +3055,12 @@
             {
                 "name": "Méga-Lippoutou Y",
                 "img": "img/fakemon/124-mega-y.png",
+                "type1": "ice",
+                "type2": "psychic"
+            },
+            {
+                "name": "Lippoutou Gigamax",
+                "img": "img/fakemon/124-gmax.png",
                 "type1": "ice",
                 "type2": "psychic"
             }
@@ -3027,6 +3116,12 @@
                 "img": "img/fakemon/130-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Léviator Gigamax",
+                "img": "img/fakemon/130-gmax.png",
+                "type1": "water",
+                "type2": "flying"
             }
         ],
         "region": "Alola",
@@ -3133,6 +3228,12 @@
                 "img": "img/fakemon/87-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Lamantine Gigamax",
+                "img": "img/fakemon/87-gmax.png",
+                "type1": "water",
+                "type2": "ice"
             }
         ],
         "region": "Alola",
@@ -3196,12 +3297,6 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Mackogneur Gigamax",
-                "img": "img/pokemon/68-gmax.png",
-                "type1": "fighting",
-                "type2": "fighting"
-            },
-            {
                 "name": "Méga-Mackogneur X",
                 "img": "img/fakemon/68-mega-x.png",
                 "type1": "fighting",
@@ -3210,6 +3305,12 @@
             {
                 "name": "Méga-Mackogneur Y",
                 "img": "img/fakemon/68-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            },
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/fakemon/68-gmax.png",
                 "type1": "fighting",
                 "type2": "fighting"
             }
@@ -3557,6 +3658,12 @@
                 "img": "img/fakemon/73-mega-y.png",
                 "type1": "water",
                 "type2": "poison"
+            },
+            {
+                "name": "Tentacruel Gigamax",
+                "img": "img/fakemon/73-gmax.png",
+                "type1": "water",
+                "type2": "poison"
             }
         ],
         "region": "Alola",
@@ -3820,6 +3927,12 @@
                 "img": "img/fakemon/91-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Crustabri Gigamax",
+                "img": "img/fakemon/91-gmax.png",
+                "type1": "water",
+                "type2": "ice"
             }
         ],
         "region": "Alola",
@@ -3959,6 +4072,12 @@
                 "img": "img/fakemon/224-mega-y.png",
                 "type1": "water",
                 "type2": "ghost"
+            },
+            {
+                "name": "Octillery Gigamax",
+                "img": "img/fakemon/224-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Alola",
@@ -4010,6 +4129,12 @@
             {
                 "name": "Méga-Démanta Y",
                 "img": "img/fakemon/226-mega-y.png",
+                "type1": "water",
+                "type2": "flying"
+            },
+            {
+                "name": "Démanta Gigamax",
+                "img": "img/fakemon/226-gmax.png",
                 "type1": "water",
                 "type2": "flying"
             }
@@ -4182,7 +4307,7 @@
         "variants": [
             {
                 "name": "Évoli Gigamax",
-                "img": "img/pokemon/133-gmax.png",
+                "img": "img/fakemon/133-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -4218,6 +4343,12 @@
                 "img": "img/fakemon/134-mega-y.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Aquali Gigamax",
+                "img": "img/fakemon/134-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Alola",
@@ -4249,6 +4380,12 @@
             {
                 "name": "Méga-Voltali Y",
                 "img": "img/fakemon/135-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Voltali Gigamax",
+                "img": "img/fakemon/135-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
             }
@@ -4284,6 +4421,12 @@
                 "img": "img/fakemon/136-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
+            },
+            {
+                "name": "Pyroli Gigamax",
+                "img": "img/fakemon/136-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Alola",
@@ -4317,6 +4460,12 @@
                 "img": "img/fakemon/196-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "name": "Mentali Gigamax",
+                "img": "img/fakemon/196-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Alola",
@@ -4348,6 +4497,12 @@
             {
                 "name": "Méga-Noctali Y",
                 "img": "img/fakemon/197-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            },
+            {
+                "name": "Noctali Gigamax",
+                "img": "img/fakemon/197-gmax.png",
                 "type1": "dark",
                 "type2": "dark"
             }
@@ -4522,6 +4677,12 @@
                 "img": "img/fakemon/181-mega-y.png",
                 "type1": "electric",
                 "type2": "ghost"
+            },
+            {
+                "name": "Pharamp Gigamax",
+                "img": "img/fakemon/181-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
             }
         ],
         "region": "Alola",
@@ -4648,6 +4809,12 @@
                 "img": "img/fakemon/40-mega-y.png",
                 "type1": "normal",
                 "type2": "fairy"
+            },
+            {
+                "name": "Grodoudou Gigamax",
+                "img": "img/fakemon/40-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -4681,6 +4848,12 @@
                 "img": "img/fakemon/128-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
+            },
+            {
+                "name": "Tauros Gigamax",
+                "img": "img/fakemon/128-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -4712,6 +4885,12 @@
             {
                 "name": "Méga-Écrémeuh Y",
                 "img": "img/fakemon/241-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Écrémeuh Gigamax",
+                "img": "img/fakemon/241-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -4979,6 +5158,12 @@
                 "img": "img/fakemon/47-mega-y.png",
                 "type1": "bug",
                 "type2": "grass"
+            },
+            {
+                "name": "Parasect Gigamax",
+                "img": "img/fakemon/47-gmax.png",
+                "type1": "bug",
+                "type2": "grass"
             }
         ],
         "region": "Alola",
@@ -5052,6 +5237,12 @@
                 "img": "img/fakemon/62-mega-y.png",
                 "type1": "water",
                 "type2": "fighting"
+            },
+            {
+                "name": "Tartard Gigamax",
+                "img": "img/fakemon/62-gmax.png",
+                "type1": "water",
+                "type2": "fighting"
             }
         ],
         "region": "Alola",
@@ -5085,6 +5276,12 @@
                 "img": "img/fakemon/186-mega-y.png",
                 "type1": "water",
                 "type2": "grass"
+            },
+            {
+                "name": "Tarpaud Gigamax",
+                "img": "img/fakemon/186-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Alola",
@@ -5136,6 +5333,12 @@
             {
                 "name": "Méga-Poissoroy Y",
                 "img": "img/fakemon/119-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Poissoroy Gigamax",
+                "img": "img/fakemon/119-gmax.png",
                 "type1": "water",
                 "type2": "water"
             }
@@ -5486,6 +5689,12 @@
                 "img": "img/fakemon/115-mega-y.png",
                 "type1": "rock",
                 "type2": "rock"
+            },
+            {
+                "name": "Kangourex Gigamax",
+                "img": "img/fakemon/115-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -5804,6 +6013,12 @@
                 "img": "img/fakemon/127-mega-y.png",
                 "type1": "bug",
                 "type2": "grass"
+            },
+            {
+                "name": "Scarabrute Gigamax",
+                "img": "img/fakemon/127-gmax.png",
+                "type1": "bug",
+                "type2": "bug"
             }
         ],
         "region": "Alola",
@@ -5855,6 +6070,12 @@
             {
                 "name": "Méga-Noarfang Y",
                 "img": "img/fakemon/164-mega-y.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
+                "name": "Noarfang Gigamax",
+                "img": "img/fakemon/164-gmax.png",
                 "type1": "normal",
                 "type2": "flying"
             }
@@ -6205,6 +6426,12 @@
                 "img": "img/fakemon/121-mega-y.png",
                 "type1": "water",
                 "type2": "psychic"
+            },
+            {
+                "name": "Staross Gigamax",
+                "img": "img/fakemon/121-gmax.png",
+                "type1": "water",
+                "type2": "psychic"
             }
         ],
         "region": "Alola",
@@ -6311,6 +6538,12 @@
                 "img": "img/fakemon/139-mega-y.png",
                 "type1": "rock",
                 "type2": "water"
+            },
+            {
+                "name": "Amonistar Gigamax",
+                "img": "img/fakemon/139-gmax.png",
+                "type1": "rock",
+                "type2": "water"
             }
         ],
         "region": "Alola",
@@ -6362,6 +6595,12 @@
             {
                 "name": "Méga-Kabutops Y",
                 "img": "img/fakemon/141-mega-y.png",
+                "type1": "rock",
+                "type2": "water"
+            },
+            {
+                "name": "Kabutops Gigamax",
+                "img": "img/fakemon/141-gmax.png",
                 "type1": "rock",
                 "type2": "water"
             }
@@ -6861,6 +7100,12 @@
                 "img": "img/fakemon/248-mega-y.png",
                 "type1": "rock",
                 "type2": "steel"
+            },
+            {
+                "name": "Tyranocif Gigamax",
+                "img": "img/fakemon/248-gmax.png",
+                "type1": "rock",
+                "type2": "dark"
             }
         ],
         "region": "Alola",
@@ -6965,6 +7210,12 @@
             {
                 "name": "Méga-Xatu Y",
                 "img": "img/fakemon/178-mega-y.png",
+                "type1": "psychic",
+                "type2": "flying"
+            },
+            {
+                "name": "Xatu Gigamax",
+                "img": "img/fakemon/178-gmax.png",
                 "type1": "psychic",
                 "type2": "flying"
             }
@@ -7104,6 +7355,12 @@
             {
                 "name": "Méga-Lanturn Y",
                 "img": "img/fakemon/171-mega-y.png",
+                "type1": "water",
+                "type2": "electric"
+            },
+            {
+                "name": "Lanturn Gigamax",
+                "img": "img/fakemon/171-gmax.png",
                 "type1": "water",
                 "type2": "electric"
             }
@@ -7255,12 +7512,6 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Miasmax Gigamax",
-                "img": "img/pokemon/569-gmax.png",
-                "type1": "poison",
-                "type2": "poison"
-            },
-            {
                 "name": "Méga-Miasmax X",
                 "img": "img/fakemon/569-mega-x.png",
                 "type1": "poison",
@@ -7269,6 +7520,12 @@
             {
                 "name": "Méga-Miasmax Y",
                 "img": "img/fakemon/569-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/fakemon/569-gmax.png",
                 "type1": "poison",
                 "type2": "poison"
             }
@@ -7377,6 +7634,12 @@
                 "img": "img/fakemon/205-mega-y.png",
                 "type1": "bug",
                 "type2": "ghost"
+            },
+            {
+                "name": "Foretress Gigamax",
+                "img": "img/fakemon/205-gmax.png",
+                "type1": "bug",
+                "type2": "steel"
             }
         ],
         "region": "Alola",
@@ -7410,6 +7673,12 @@
                 "img": "img/fakemon/227-mega-y.png",
                 "type1": "steel",
                 "type2": "flying"
+            },
+            {
+                "name": "Airmure Gigamax",
+                "img": "img/fakemon/227-gmax.png",
+                "type1": "steel",
+                "type2": "flying"
             }
         ],
         "region": "Alola",
@@ -7441,6 +7710,12 @@
             {
                 "name": "Méga-Métamorph Y",
                 "img": "img/fakemon/132-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Métamorph Gigamax",
+                "img": "img/fakemon/132-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -7516,6 +7791,12 @@
                 "img": "img/fakemon/36-mega-y.png",
                 "type1": "fairy",
                 "type2": "fairy"
+            },
+            {
+                "name": "Mélodelfe Gigamax",
+                "img": "img/fakemon/36-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -7957,6 +8238,12 @@
                 "name": "Méga-Démolosse Y",
                 "img": "img/fakemon/229-mega-y.png",
                 "type1": "ghost",
+                "type2": "fire"
+            },
+            {
+                "name": "Démolosse Gigamax",
+                "img": "img/fakemon/229-gmax.png",
+                "type1": "dark",
                 "type2": "fire"
             }
         ],
@@ -9319,6 +9606,12 @@
                 "img": "img/fakemon/210-mega-y.png",
                 "type1": "fairy",
                 "type2": "fighting"
+            },
+            {
+                "name": "Granbull Gigamax",
+                "img": "img/fakemon/210-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Alola",
@@ -9690,12 +9983,6 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Lokhlass Gigamax",
-                "img": "img/pokemon/131-gmax.png",
-                "type1": "water",
-                "type2": "ice"
-            },
-            {
                 "name": "Méga-Lokhlass X",
                 "img": "img/fakemon/131-mega-x.png",
                 "type1": "water",
@@ -9704,6 +9991,12 @@
             {
                 "name": "Méga-Lokhlass Y",
                 "img": "img/fakemon/131-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/fakemon/131-gmax.png",
                 "type1": "water",
                 "type2": "ice"
             }
@@ -10057,6 +10350,12 @@
                 "img": "img/fakemon/212-mega-y.png",
                 "type1": "bug",
                 "type2": "poison"
+            },
+            {
+                "name": "Cizayox Gigamax",
+                "img": "img/fakemon/212-gmax.png",
+                "type1": "bug",
+                "type2": "steel"
             }
         ],
         "region": "Alola",
@@ -10090,6 +10389,12 @@
                 "img": "img/fakemon/214-mega-y.png",
                 "type1": "bug",
                 "type2": "steel"
+            },
+            {
+                "name": "Scarhino Gigamax",
+                "img": "img/fakemon/214-gmax.png",
+                "type1": "bug",
+                "type2": "fighting"
             }
         ],
         "region": "Alola",
@@ -10484,6 +10789,12 @@
                 "img": "img/fakemon/149-mega-y.png",
                 "type1": "dragon",
                 "type2": "flying"
+            },
+            {
+                "name": "Dracolosse Gigamax",
+                "img": "img/fakemon/149-gmax.png",
+                "type1": "dragon",
+                "type2": "flying"
             }
         ],
         "region": "Alola",
@@ -10517,6 +10828,12 @@
                 "img": "img/fakemon/142-mega-y.png",
                 "type1": "rock",
                 "type2": "dragon"
+            },
+            {
+                "name": "Ptéra Gigamax",
+                "img": "img/fakemon/142-gmax.png",
+                "type1": "rock",
+                "type2": "flying"
             }
         ],
         "region": "Alola",
@@ -10749,6 +11066,12 @@
                 "img": "img/fakemon/792-mega-x.png",
                 "type1": "ghost",
                 "type2": "ice"
+            },
+            {
+                "name": "Lunala Gigamax",
+                "img": "img/fakemon/792-gmax.png",
+                "type1": "psychic",
+                "type2": "ghost"
             }
         ],
         "region": "Alola",
@@ -11100,6 +11423,12 @@
                 "img": "img/fakemon/800-mega-z.png",
                 "type1": "psychic",
                 "type2": "dragon"
+            },
+            {
+                "name": "Necrozma Gigamax",
+                "img": "img/fakemon/800-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Alola",
@@ -11242,12 +11571,6 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Melmetal Gigamax",
-                "img": "img/pokemon/809-gmax.png",
-                "type1": "steel",
-                "type2": "steel"
-            },
-            {
                 "name": "Méga-Melmetal X",
                 "img": "img/fakemon/809-mega-x.png",
                 "type1": "steel",
@@ -11258,6 +11581,12 @@
                 "img": "img/fakemon/809-mega-y.png",
                 "type1": "steel",
                 "type2": "water"
+            },
+            {
+                "name": "Melmetal Gigamax",
+                "img": "img/fakemon/809-gmax.png",
+                "type1": "steel",
+                "type2": "steel"
             }
         ],
         "region": "Alola",

@@ -56,12 +56,6 @@
         "type2": "grass",
         "variants": [
             {
-                "name": "Gorythmic Gigamax",
-                "img": "img/pokemon/812-gmax.png",
-                "type1": "grass",
-                "type2": "grass"
-            },
-            {
                 "name": "Méga-Gorythmic X",
                 "img": "img/fakemon/812-mega-x.png",
                 "type1": "grass",
@@ -78,6 +72,12 @@
                 "img": "img/fakemon/812-mega-z.png",
                 "type1": "grass",
                 "type2": "steel"
+            },
+            {
+                "name": "Gorythmic Gigamax",
+                "img": "img/fakemon/812-gmax.png",
+                "type1": "grass",
+                "type2": "grass"
             }
         ],
         "region": "Galar",
@@ -141,12 +141,6 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Pyrobut Gigamax",
-                "img": "img/pokemon/815-gmax.png",
-                "type1": "fire",
-                "type2": "fire"
-            },
-            {
                 "name": "Méga-Pyrobut X",
                 "img": "img/fakemon/815-mega-x.png",
                 "type1": "fire",
@@ -163,6 +157,12 @@
                 "img": "img/fakemon/815-mega-z.png",
                 "type1": "fire",
                 "type2": "electric"
+            },
+            {
+                "name": "Pyrobut Gigamax",
+                "img": "img/fakemon/815-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Galar",
@@ -226,12 +226,6 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Lézargus Gigamax",
-                "img": "img/pokemon/818-gmax.png",
-                "type1": "water",
-                "type2": "water"
-            },
-            {
                 "name": "Méga-Lézargus X",
                 "img": "img/fakemon/818-mega-x.png",
                 "type1": "water",
@@ -248,6 +242,12 @@
                 "img": "img/fakemon/818-mega-z.png",
                 "type1": "water",
                 "type2": "dragon"
+            },
+            {
+                "name": "Lézargus Gigamax",
+                "img": "img/fakemon/818-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Galar",
@@ -311,12 +311,6 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Astronelle Gigamax",
-                "img": "img/pokemon/826-gmax.png",
-                "type1": "bug",
-                "type2": "psychic"
-            },
-            {
                 "name": "Méga-Astronelle X",
                 "img": "img/fakemon/826-mega-x.png",
                 "type1": "bug",
@@ -325,6 +319,12 @@
             {
                 "name": "Méga-Astronelle Y",
                 "img": "img/fakemon/826-mega-y.png",
+                "type1": "bug",
+                "type2": "psychic"
+            },
+            {
+                "name": "Astronelle Gigamax",
+                "img": "img/fakemon/826-gmax.png",
                 "type1": "bug",
                 "type2": "psychic"
             }
@@ -390,12 +390,6 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Papilusion Gigamax",
-                "img": "img/pokemon/12-gmax.png",
-                "type1": "bug",
-                "type2": "flying"
-            },
-            {
                 "name": "Méga-Papilusion X",
                 "img": "img/fakemon/12-mega-x.png",
                 "type1": "bug",
@@ -404,6 +398,12 @@
             {
                 "name": "Méga-Papilusion Y",
                 "img": "img/fakemon/12-mega-y.png",
+                "type1": "bug",
+                "type2": "flying"
+            },
+            {
+                "name": "Papilusion Gigamax",
+                "img": "img/fakemon/12-gmax.png",
                 "type1": "bug",
                 "type2": "flying"
             }
@@ -532,6 +532,12 @@
                 "img": "img/fakemon/164-mega-y.png",
                 "type1": "normal",
                 "type2": "flying"
+            },
+            {
+                "name": "Noarfang Gigamax",
+                "img": "img/fakemon/164-gmax.png",
+                "type1": "normal",
+                "type2": "flying"
             }
         ],
         "region": "Galar",
@@ -595,12 +601,6 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Corvaillus Gigamax",
-                "img": "img/pokemon/823-gmax.png",
-                "type1": "flying",
-                "type2": "steel"
-            },
-            {
                 "name": "Méga-Corvaillus X",
                 "img": "img/fakemon/823-mega-x.png",
                 "type1": "flying",
@@ -609,6 +609,12 @@
             {
                 "name": "Méga-Corvaillus Y",
                 "img": "img/fakemon/823-mega-y.png",
+                "type1": "flying",
+                "type2": "steel"
+            },
+            {
+                "name": "Corvaillus Gigamax",
+                "img": "img/fakemon/823-gmax.png",
                 "type1": "flying",
                 "type2": "steel"
             }
@@ -1116,12 +1122,6 @@
         "type2": "rock",
         "variants": [
             {
-                "name": "Torgamord Gigamax",
-                "img": "img/pokemon/834-gmax.png",
-                "type1": "water",
-                "type2": "rock"
-            },
-            {
                 "name": "Méga-Torgamord X",
                 "img": "img/fakemon/834-mega-x.png",
                 "type1": "normal",
@@ -1130,6 +1130,12 @@
             {
                 "name": "Méga-Torgamord Y",
                 "img": "img/fakemon/834-mega-y.png",
+                "type1": "water",
+                "type2": "rock"
+            },
+            {
+                "name": "Torgamord Gigamax",
+                "img": "img/fakemon/834-gmax.png",
                 "type1": "water",
                 "type2": "rock"
             }
@@ -1490,6 +1496,12 @@
                 "img": "img/fakemon/45-mega-y.png",
                 "type1": "grass",
                 "type2": "poison"
+            },
+            {
+                "name": "Rafflesia Gigamax",
+                "img": "img/fakemon/45-gmax.png",
+                "type1": "grass",
+                "type2": "poison"
             }
         ],
         "region": "Galar",
@@ -1521,6 +1533,12 @@
             {
                 "name": "Méga-Joliflor Y",
                 "img": "img/fakemon/182-mega-y.png",
+                "type1": "grass",
+                "type2": "grass"
+            },
+            {
+                "name": "Joliflor Gigamax",
+                "img": "img/fakemon/182-gmax.png",
                 "type1": "grass",
                 "type2": "grass"
             }
@@ -1821,6 +1839,12 @@
                 "img": "img/fakemon/38-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
+            },
+            {
+                "name": "Feunard Gigamax",
+                "img": "img/fakemon/38-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Galar",
@@ -1872,6 +1896,12 @@
             {
                 "name": "Méga-Arcanin Y",
                 "img": "img/fakemon/59-mega-y.png",
+                "type1": "fire",
+                "type2": "fire"
+            },
+            {
+                "name": "Arcanin Gigamax",
+                "img": "img/fakemon/59-gmax.png",
                 "type1": "fire",
                 "type2": "fire"
             }
@@ -2051,6 +2081,12 @@
             {
                 "name": "Méga-Cadoizo Y",
                 "img": "img/fakemon/225-mega-y.png",
+                "type1": "ice",
+                "type2": "flying"
+            },
+            {
+                "name": "Cadoizo Gigamax",
+                "img": "img/fakemon/225-gmax.png",
                 "type1": "ice",
                 "type2": "flying"
             }
@@ -2457,6 +2493,12 @@
                 "img": "img/fakemon/178-mega-y.png",
                 "type1": "psychic",
                 "type2": "flying"
+            },
+            {
+                "name": "Xatu Gigamax",
+                "img": "img/fakemon/178-gmax.png",
+                "type1": "psychic",
+                "type2": "flying"
             }
         ],
         "region": "Galar",
@@ -2606,12 +2648,6 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Krabboss Gigamax",
-                "img": "img/pokemon/99-gmax.png",
-                "type1": "water",
-                "type2": "water"
-            },
-            {
                 "name": "Méga-Krabboss X",
                 "img": "img/fakemon/99-mega-x.png",
                 "type1": "water",
@@ -2622,6 +2658,12 @@
                 "img": "img/fakemon/99-mega-y.png",
                 "type1": "water",
                 "type2": "fighting"
+            },
+            {
+                "name": "Krabboss Gigamax",
+                "img": "img/fakemon/99-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Galar",
@@ -2675,6 +2717,12 @@
                 "img": "img/fakemon/195-mega-y.png",
                 "type1": "water",
                 "type2": "poison"
+            },
+            {
+                "name": "Maraiste Gigamax",
+                "img": "img/fakemon/195-gmax.png",
+                "type1": "water",
+                "type2": "ground"
             }
         ],
         "region": "Galar",
@@ -2867,6 +2915,12 @@
                 "img": "img/fakemon/106-mega-y.png",
                 "type1": "fighting",
                 "type2": "fighting"
+            },
+            {
+                "name": "Kicklee Gigamax",
+                "img": "img/fakemon/106-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "region": "Galar",
@@ -2900,6 +2954,12 @@
                 "img": "img/fakemon/107-mega-y.png",
                 "type1": "fighting",
                 "type2": "steel"
+            },
+            {
+                "name": "Tygnon Gigamax",
+                "img": "img/fakemon/107-gmax.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "region": "Galar",
@@ -3684,12 +3744,6 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Mackogneur Gigamax",
-                "img": "img/pokemon/68-gmax.png",
-                "type1": "fighting",
-                "type2": "fighting"
-            },
-            {
                 "name": "Méga-Mackogneur X",
                 "img": "img/fakemon/68-mega-x.png",
                 "type1": "fighting",
@@ -3698,6 +3752,12 @@
             {
                 "name": "Méga-Mackogneur Y",
                 "img": "img/fakemon/68-mega-y.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            },
+            {
+                "name": "Mackogneur Gigamax",
+                "img": "img/fakemon/68-gmax.png",
                 "type1": "fighting",
                 "type2": "fighting"
             }
@@ -3763,12 +3823,6 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Ectoplasma Gigamax",
-                "img": "img/pokemon/94-gmax.png",
-                "type1": "ghost",
-                "type2": "poison"
-            },
-            {
                 "name": "Méga-Ectoplasma X",
                 "img": "img/fakemon/94-mega-x.png",
                 "type1": "ghost",
@@ -3779,6 +3833,12 @@
                 "img": "img/fakemon/94-mega-y.png",
                 "type1": "ghost",
                 "type2": "fire"
+            },
+            {
+                "name": "Ectoplasma Gigamax",
+                "img": "img/fakemon/94-gmax.png",
+                "type1": "ghost",
+                "type2": "poison"
             }
         ],
         "region": "Galar",
@@ -3832,6 +3892,12 @@
                 "img": "img/fakemon/130-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
+            },
+            {
+                "name": "Léviator Gigamax",
+                "img": "img/fakemon/130-gmax.png",
+                "type1": "water",
+                "type2": "flying"
             }
         ],
         "region": "Galar",
@@ -3883,6 +3949,12 @@
             {
                 "name": "Méga-Poissoroy Y",
                 "img": "img/fakemon/119-mega-y.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "name": "Poissoroy Gigamax",
+                "img": "img/fakemon/119-gmax.png",
                 "type1": "water",
                 "type2": "water"
             }
@@ -3938,6 +4010,12 @@
                 "img": "img/fakemon/224-mega-y.png",
                 "type1": "water",
                 "type2": "ghost"
+            },
+            {
+                "name": "Octillery Gigamax",
+                "img": "img/fakemon/224-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Galar",
@@ -3989,6 +4067,12 @@
             {
                 "name": "Méga-Crustabri Y",
                 "img": "img/fakemon/91-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Crustabri Gigamax",
+                "img": "img/fakemon/91-gmax.png",
                 "type1": "water",
                 "type2": "ice"
             }
@@ -4208,12 +4292,6 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Miasmax Gigamax",
-                "img": "img/pokemon/569-gmax.png",
-                "type1": "poison",
-                "type2": "poison"
-            },
-            {
                 "name": "Méga-Miasmax X",
                 "img": "img/fakemon/569-mega-x.png",
                 "type1": "poison",
@@ -4222,6 +4300,12 @@
             {
                 "name": "Méga-Miasmax Y",
                 "img": "img/fakemon/569-mega-y.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "name": "Miasmax Gigamax",
+                "img": "img/fakemon/569-gmax.png",
                 "type1": "poison",
                 "type2": "poison"
             }
@@ -4267,12 +4351,6 @@
         "type2": "bug",
         "variants": [
             {
-                "name": "Scolocendre Gigamax",
-                "img": "img/pokemon/851-gmax.png",
-                "type1": "fire",
-                "type2": "bug"
-            },
-            {
                 "name": "Méga-Scolocendre X",
                 "img": "img/fakemon/851-mega-x.png",
                 "type1": "fire",
@@ -4281,6 +4359,12 @@
             {
                 "name": "Méga-Scolocendre Y",
                 "img": "img/fakemon/851-mega-y.png",
+                "type1": "fire",
+                "type2": "bug"
+            },
+            {
+                "name": "Scolocendre Gigamax",
+                "img": "img/fakemon/851-gmax.png",
                 "type1": "fire",
                 "type2": "bug"
             }
@@ -4346,12 +4430,6 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Monthracite Gigamax",
-                "img": "img/pokemon/839-gmax.png",
-                "type1": "rock",
-                "type2": "fire"
-            },
-            {
                 "name": "Méga-Monthracite X",
                 "img": "img/fakemon/839-mega-x.png",
                 "type1": "rock",
@@ -4360,6 +4438,12 @@
             {
                 "name": "Méga-Monthracite Y",
                 "img": "img/fakemon/839-mega-y.png",
+                "type1": "rock",
+                "type2": "fire"
+            },
+            {
+                "name": "Monthracite Gigamax",
+                "img": "img/fakemon/839-gmax.png",
                 "type1": "rock",
                 "type2": "fire"
             }
@@ -4413,6 +4497,12 @@
             {
                 "name": "Méga-Triopikeur Y",
                 "img": "img/fakemon/51-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            },
+            {
+                "name": "Triopikeur Gigamax",
+                "img": "img/fakemon/51-gmax.png",
                 "type1": "ground",
                 "type2": "ground"
             }
@@ -4773,6 +4863,12 @@
                 "img": "img/fakemon/208-mega-y.png",
                 "type1": "steel",
                 "type2": "psychic"
+            },
+            {
+                "name": "Steelix Gigamax",
+                "img": "img/fakemon/208-gmax.png",
+                "type1": "steel",
+                "type2": "ground"
             }
         ],
         "region": "Galar",
@@ -4847,14 +4943,7 @@
         "captureRate": 17,
         "type1": "steel",
         "type2": "steel",
-        "variants": [
-            {
-                "name": "Miaouss Gigamax",
-                "img": "img/pokemon/52-gmax.png",
-                "type1": "normal",
-                "type2": "normal"
-            }
-        ],
+        "variants": [],
         "region": "Galar",
         "rate": 136,
         "rateType": "common"
@@ -4919,6 +5008,12 @@
                 "img": "img/fakemon/53-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
+            },
+            {
+                "name": "Persian Gigamax",
+                "img": "img/fakemon/53-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Galar",
@@ -4962,12 +5057,6 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Charmilly Gigamax",
-                "img": "img/pokemon/869-gmax.png",
-                "type1": "fairy",
-                "type2": "fairy"
-            },
-            {
                 "name": "Méga-Charmilly X",
                 "img": "img/fakemon/869-mega-x.png",
                 "type1": "fairy",
@@ -4976,6 +5065,12 @@
             {
                 "name": "Méga-Charmilly Y",
                 "img": "img/fakemon/869-mega-y.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            },
+            {
+                "name": "Charmilly Gigamax",
+                "img": "img/fakemon/869-gmax.png",
                 "type1": "fairy",
                 "type2": "fairy"
             }
@@ -5180,12 +5275,6 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Pikachu Gigamax",
-                "img": "img/pokemon/25-gmax.png",
-                "type1": "electric",
-                "type2": "electric"
-            },
-            {
                 "img": "img/pokemon/25-belle.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -5207,6 +5296,12 @@
             },
             {
                 "img": "img/pokemon/25-rock-star.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Pikachu Gigamax",
+                "img": "img/fakemon/25-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
             }
@@ -5242,6 +5337,12 @@
                 "img": "img/fakemon/26-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
+            },
+            {
+                "name": "Raichu Gigamax",
+                "img": "img/fakemon/26-gmax.png",
+                "type1": "electric",
+                "type2": "electric"
             }
         ],
         "region": "Galar",
@@ -5266,7 +5367,7 @@
         "variants": [
             {
                 "name": "Évoli Gigamax",
-                "img": "img/pokemon/133-gmax.png",
+                "img": "img/fakemon/133-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -5302,6 +5403,12 @@
                 "img": "img/fakemon/134-mega-y.png",
                 "type1": "water",
                 "type2": "water"
+            },
+            {
+                "name": "Aquali Gigamax",
+                "img": "img/fakemon/134-gmax.png",
+                "type1": "water",
+                "type2": "water"
             }
         ],
         "region": "Galar",
@@ -5333,6 +5440,12 @@
             {
                 "name": "Méga-Voltali Y",
                 "img": "img/fakemon/135-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "name": "Voltali Gigamax",
+                "img": "img/fakemon/135-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
             }
@@ -5368,6 +5481,12 @@
                 "img": "img/fakemon/136-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
+            },
+            {
+                "name": "Pyroli Gigamax",
+                "img": "img/fakemon/136-gmax.png",
+                "type1": "fire",
+                "type2": "fire"
             }
         ],
         "region": "Galar",
@@ -5401,6 +5520,12 @@
                 "img": "img/fakemon/196-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "name": "Mentali Gigamax",
+                "img": "img/fakemon/196-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Galar",
@@ -5432,6 +5557,12 @@
             {
                 "name": "Méga-Noctali Y",
                 "img": "img/fakemon/197-mega-y.png",
+                "type1": "dark",
+                "type2": "dark"
+            },
+            {
+                "name": "Noctali Gigamax",
+                "img": "img/fakemon/197-gmax.png",
                 "type1": "dark",
                 "type2": "dark"
             }
@@ -5576,12 +5707,6 @@
         "type2": "dragon",
         "variants": [
             {
-                "name": "Pomdrapi Gigamax",
-                "img": "img/pokemon/841-gmax.png",
-                "type1": "grass",
-                "type2": "dragon"
-            },
-            {
                 "name": "Méga-Pomdrapi X",
                 "img": "img/fakemon/841-mega-x.png",
                 "type1": "grass",
@@ -5590,6 +5715,12 @@
             {
                 "name": "Méga-Pomdrapi Y",
                 "img": "img/fakemon/841-mega-y.png",
+                "type1": "grass",
+                "type2": "dragon"
+            },
+            {
+                "name": "Pomdrapi Gigamax",
+                "img": "img/fakemon/841-gmax.png",
                 "type1": "grass",
                 "type2": "dragon"
             }
@@ -5615,12 +5746,6 @@
         "type2": "dragon",
         "variants": [
             {
-                "name": "Dratatin Gigamax",
-                "img": "img/pokemon/842-gmax.png",
-                "type1": "grass",
-                "type2": "dragon"
-            },
-            {
                 "name": "Méga-Dratatin X",
                 "img": "img/fakemon/842-mega-x.png",
                 "type1": "grass",
@@ -5629,6 +5754,12 @@
             {
                 "name": "Méga-Dratatin Y",
                 "img": "img/fakemon/842-mega-y.png",
+                "type1": "grass",
+                "type2": "dragon"
+            },
+            {
+                "name": "Dratatin Gigamax",
+                "img": "img/fakemon/842-gmax.png",
                 "type1": "grass",
                 "type2": "dragon"
             }
@@ -5913,6 +6044,12 @@
                 "img": "img/fakemon/202-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "name": "Qulbutoké Gigamax",
+                "img": "img/fakemon/202-gmax.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "region": "Galar",
@@ -6017,6 +6154,12 @@
             {
                 "name": "Méga-Lanturn Y",
                 "img": "img/fakemon/171-mega-y.png",
+                "type1": "water",
+                "type2": "electric"
+            },
+            {
+                "name": "Lanturn Gigamax",
+                "img": "img/fakemon/171-gmax.png",
                 "type1": "water",
                 "type2": "electric"
             }
@@ -6183,6 +6326,12 @@
             {
                 "name": "Méga-Caratroc Y",
                 "img": "img/fakemon/213-mega-y.png",
+                "type1": "bug",
+                "type2": "rock"
+            },
+            {
+                "name": "Caratroc Gigamax",
+                "img": "img/fakemon/213-gmax.png",
                 "type1": "bug",
                 "type2": "rock"
             }
@@ -6530,12 +6679,6 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Angoliath Gigamax",
-                "img": "img/pokemon/861-gmax.png",
-                "type1": "dark",
-                "type2": "fairy"
-            },
-            {
                 "name": "Méga-Angoliath X",
                 "img": "img/fakemon/861-mega-x.png",
                 "type1": "dark",
@@ -6544,6 +6687,12 @@
             {
                 "name": "Méga-Angoliath Y",
                 "img": "img/fakemon/861-mega-y.png",
+                "type1": "dark",
+                "type2": "fairy"
+            },
+            {
+                "name": "Angoliath Gigamax",
+                "img": "img/fakemon/861-gmax.png",
                 "type1": "dark",
                 "type2": "fairy"
             }
@@ -6609,12 +6758,6 @@
         "type2": "fairy",
         "variants": [
             {
-                "name": "Sorcilence Gigamax",
-                "img": "img/pokemon/858-gmax.png",
-                "type1": "psychic",
-                "type2": "fairy"
-            },
-            {
                 "name": "Méga-Sorcilence X",
                 "img": "img/fakemon/858-mega-x.png",
                 "type1": "psychic",
@@ -6623,6 +6766,12 @@
             {
                 "name": "Méga-Sorcilence Y",
                 "img": "img/fakemon/858-mega-y.png",
+                "type1": "psychic",
+                "type2": "fairy"
+            },
+            {
+                "name": "Sorcilence Gigamax",
+                "img": "img/fakemon/858-gmax.png",
                 "type1": "psychic",
                 "type2": "fairy"
             }
@@ -6897,6 +7046,12 @@
                 "img": "img/fakemon/185-mega-y.png",
                 "type1": "rock",
                 "type2": "fighting"
+            },
+            {
+                "name": "Simularbre Gigamax",
+                "img": "img/fakemon/185-gmax.png",
+                "type1": "rock",
+                "type2": "rock"
             }
         ],
         "region": "Galar",
@@ -6970,6 +7125,12 @@
                 "img": "img/fakemon/36-mega-y.png",
                 "type1": "fairy",
                 "type2": "fairy"
+            },
+            {
+                "name": "Mélodelfe Gigamax",
+                "img": "img/fakemon/36-gmax.png",
+                "type1": "normal",
+                "type2": "normal"
             }
         ],
         "region": "Galar",
@@ -7086,12 +7247,6 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Ronflex Gigamax",
-                "img": "img/pokemon/143-gmax.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
                 "name": "Méga-Ronflex X",
                 "img": "img/fakemon/143-mega-x.png",
                 "type1": "ground",
@@ -7100,6 +7255,12 @@
             {
                 "name": "Méga-Ronflex Y",
                 "img": "img/fakemon/143-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Ronflex Gigamax",
+                "img": "img/fakemon/143-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -8323,12 +8484,6 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Pachyradjah Gigamax",
-                "img": "img/pokemon/879-gmax.png",
-                "type1": "steel",
-                "type2": "steel"
-            },
-            {
                 "name": "Méga-Pachyradjah X",
                 "img": "img/fakemon/879-mega-x.png",
                 "type1": "steel",
@@ -8337,6 +8492,12 @@
             {
                 "name": "Méga-Pachyradjah Y",
                 "img": "img/fakemon/879-mega-y.png",
+                "type1": "steel",
+                "type2": "steel"
+            },
+            {
+                "name": "Pachyradjah Gigamax",
+                "img": "img/fakemon/879-gmax.png",
                 "type1": "steel",
                 "type2": "steel"
             }
@@ -8372,6 +8533,12 @@
                 "img": "img/fakemon/211-mega-y.png",
                 "type1": "water",
                 "type2": "steel"
+            },
+            {
+                "name": "Qwilfish Gigamax",
+                "img": "img/fakemon/211-gmax.png",
+                "type1": "water",
+                "type2": "poison"
             }
         ],
         "region": "Galar",
@@ -8571,18 +8738,6 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Salarsen Gigamax",
-                "img": "img/pokemon/849-amped-gmax.png",
-                "type1": "electric",
-                "type2": "poison"
-            },
-            {
-                "name": "Salarsen Gigamax",
-                "img": "img/pokemon/849-low-key-gmax.png",
-                "type1": "electric",
-                "type2": "poison"
-            },
-            {
                 "img": "img/pokemon/849-amped.png",
                 "type1": "electric",
                 "type2": "poison"
@@ -8596,6 +8751,18 @@
             {
                 "name": "Méga-Salarsen X",
                 "img": "img/fakemon/849-mega-x.png",
+                "type1": "electric",
+                "type2": "poison"
+            },
+            {
+                "name": "Salarsen Gigamax",
+                "img": "img/fakemon/849-amped-gmax.png",
+                "type1": "electric",
+                "type2": "poison"
+            },
+            {
+                "name": "Salarsen Gigamax",
+                "img": "img/fakemon/849-low-key-gmax.png",
                 "type1": "electric",
                 "type2": "poison"
             }
@@ -8641,12 +8808,6 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Dunaconda Gigamax",
-                "img": "img/pokemon/844-gmax.png",
-                "type1": "ground",
-                "type2": "ground"
-            },
-            {
                 "name": "Méga-Dunaconda X",
                 "img": "img/fakemon/844-mega-x.png",
                 "type1": "ground",
@@ -8655,6 +8816,12 @@
             {
                 "name": "Méga-Dunaconda Y",
                 "img": "img/fakemon/844-mega-y.png",
+                "type1": "ground",
+                "type2": "ground"
+            },
+            {
+                "name": "Dunaconda Gigamax",
+                "img": "img/fakemon/844-gmax.png",
                 "type1": "ground",
                 "type2": "ground"
             }
@@ -9902,6 +10069,12 @@
                 "img": "img/fakemon/226-mega-y.png",
                 "type1": "water",
                 "type2": "flying"
+            },
+            {
+                "name": "Démanta Gigamax",
+                "img": "img/fakemon/226-gmax.png",
+                "type1": "water",
+                "type2": "flying"
             }
         ],
         "region": "Galar",
@@ -10064,12 +10237,6 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Lokhlass Gigamax",
-                "img": "img/pokemon/131-gmax.png",
-                "type1": "water",
-                "type2": "ice"
-            },
-            {
                 "name": "Méga-Lokhlass X",
                 "img": "img/fakemon/131-mega-x.png",
                 "type1": "water",
@@ -10078,6 +10245,12 @@
             {
                 "name": "Méga-Lokhlass Y",
                 "img": "img/fakemon/131-mega-y.png",
+                "type1": "water",
+                "type2": "ice"
+            },
+            {
+                "name": "Lokhlass Gigamax",
+                "img": "img/fakemon/131-gmax.png",
                 "type1": "water",
                 "type2": "ice"
             }
@@ -10367,12 +10540,6 @@
         "type2": "dragon",
         "variants": [
             {
-                "name": "Duralugon Gigamax",
-                "img": "img/pokemon/884-gmax.png",
-                "type1": "steel",
-                "type2": "dragon"
-            },
-            {
                 "name": "Méga-Duralugon X",
                 "img": "img/fakemon/884-mega-x.png",
                 "type1": "steel",
@@ -10381,6 +10548,12 @@
             {
                 "name": "Méga-Duralugon Y",
                 "img": "img/fakemon/884-mega-y.png",
+                "type1": "steel",
+                "type2": "dragon"
+            },
+            {
+                "name": "Duralugon Gigamax",
+                "img": "img/fakemon/884-gmax.png",
                 "type1": "steel",
                 "type2": "dragon"
             }
@@ -10472,6 +10645,12 @@
             {
                 "name": "Méga-Métamorph Y",
                 "img": "img/fakemon/132-mega-y.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Métamorph Gigamax",
+                "img": "img/fakemon/132-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -10726,6 +10905,12 @@
                 "img": "img/fakemon/248-mega-y.png",
                 "type1": "rock",
                 "type2": "steel"
+            },
+            {
+                "name": "Tyranocif Gigamax",
+                "img": "img/fakemon/248-gmax.png",
+                "type1": "rock",
+                "type2": "dark"
             }
         ],
         "region": "Galar",
@@ -11170,18 +11355,6 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Shifours Gigamax",
-                "img": "img/pokemon/892-single-strike-gmax.png",
-                "type1": "fighting",
-                "type2": "dark"
-            },
-            {
-                "name": "Shifours Gigamax",
-                "img": "img/pokemon/892-rapid-strike-gmax.png",
-                "type1": "fighting",
-                "type2": "water"
-            },
-            {
                 "img": "img/pokemon/892-rapid-strike.png",
                 "type1": "fighting",
                 "type2": "dark"
@@ -11195,6 +11368,18 @@
             {
                 "name": "Méga-Shifours Y",
                 "img": "img/fakemon/892-mega-y.png",
+                "type1": "fighting",
+                "type2": "dark"
+            },
+            {
+                "name": "Shifours Gigamax",
+                "img": "img/fakemon/892-rapid-strike-gmax.png",
+                "type1": "fighting",
+                "type2": "dark"
+            },
+            {
+                "name": "Shifours Gigamax",
+                "img": "img/fakemon/892-single-strike-gmax.png",
                 "type1": "fighting",
                 "type2": "dark"
             }
