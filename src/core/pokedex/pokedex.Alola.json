@@ -7219,49 +7219,6 @@
         "rateType": "common"
     },
     {
-        "id": 718,
-        "name": "Zygarde",
-        "img": "img/pokemon/718.png",
-        "generation": 6,
-        "displayText": "Lorsque l’écosystème de Kalos est menacé,\nce Pokémon apparaît et utilise son mystérieux pouvoir.",
-        "isLegendary": true,
-        "isMythical": false,
-        "fromBaby": 0,
-        "isStarter": false,
-        "form": 1,
-        "chain": "370",
-        "captureRate": 1,
-        "type1": "dragon",
-        "type2": "ground",
-        "variants": [
-            {
-                "img": "img/pokemon/718-10.png",
-                "type1": "dragon",
-                "type2": "ground"
-            },
-            {
-                "img": "img/pokemon/718-100.png",
-                "type1": "dragon",
-                "type2": "ground"
-            },
-            {
-                "name": "Méga-Zygarde X",
-                "img": "img/fakemon/718-mega-x.png",
-                "type1": "dragon",
-                "type2": "electric"
-            },
-            {
-                "name": "Méga-Zygarde Y",
-                "img": "img/fakemon/718-mega-y.png",
-                "type1": "dragon",
-                "type2": "steel"
-            }
-        ],
-        "region": "Alola",
-        "rate": 0,
-        "rateType": "legendary"
-    },
-    {
         "id": 568,
         "name": "Miamiasme",
         "img": "img/pokemon/568.png",

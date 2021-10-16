@@ -416,7 +416,9 @@ missingPokemon.forEach(pokemon => {
     if (!previousPokemon) {
         const nextPokemon = pokedexRegion.find(({id}) => id === (pokemon.id + 1));
         if (!nextPokemon) {
-            console.warn("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
+            if (pokemon.rate > 0) {
+                console.warn("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
+            }
             pokedexRegion.push(pokemon);
         } else {
             console.log(nextPokemon)
@@ -515,7 +517,7 @@ fs.writeFile("./src/core/pokedex/index.json", JSON.stringify(index, null, 4), (e
 });
 
 Object.entries(result).forEach(([region, data]) => {
-    fs.writeFile("./src/core/pokedex/pokedex."+region+".json", JSON.stringify(data, null, 4), (err) => {
+    fs.writeFile("./src/core/pokedex/pokedex."+region+".json", JSON.stringify(data.filter(({rate}) => rate > 0), null, 4), (err) => {
         if (err) {
             return console.log(err);
         }
