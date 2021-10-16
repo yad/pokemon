@@ -78,18 +78,21 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent) => {
+const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, variantsPercent) => {
   const width = Math.floor(48 * caughtPercent / 100);
+
+  const right = variantsPercent === 0 ? 0 : 64;
+  const dotOffset = (56 / 2) - 6;
 
   return (
     <React.Fragment>
-      <Typography variant="caption" style={{ width: "56px", textAlign: "center" }}>
+      <Typography variant="caption" style={{ position: "absolute", right, width: "56px", textAlign: "center" }}>
         <div>{caughtNumber}</div>
         <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width }} />
         <div>{maxCaught}</div>
       </Typography>
-      <CircularProgress size={56} style={{ position: "relative", left: "-56px", transform: "rotate(180deg)" }} variant="determinate" color="inherit" value={caughtPercent} />
-      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "relative", left: "-90px" }}></div>
+      <CircularProgress size={56} style={{ position: "absolute", right, padding: "1px", transform: "rotate(180deg)" }} variant="determinate" color="inherit" value={caughtPercent} />
+      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "absolute", "right": right + dotOffset }}></div>
     </React.Fragment>
   )
 };
@@ -100,16 +103,18 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent) =>
   }
 
   const width = Math.floor(48 * variantsPercent / 100);
+  const right = 0;
+  const dotOffset = (56 / 2) - 4;
 
   return (
     <React.Fragment>
-      <Typography variant="caption" style={{ position: "relative", left: "-56px", width: "56px", textAlign: "center", color: "gold" }}>
+      <Typography variant="caption" style={{ position: "absolute", right, width: "56px", textAlign: "center", padding: 2, color: "gold" }}>
         <div style={{color: "gold"}}>{variantsNumber}</div>
         <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width, color: "gold" }} />
         <div style={{color: "gold"}}>{maxVariants}</div>
       </Typography>
-      <CircularProgress size={56} style={{ position: "relative", left: "-112px", transform: "rotate(180deg)", color: "gold" }} variant="determinate" color="inherit" value={variantsPercent} />
-      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "relative", left: "-146px", color: "gold" }}></div>
+      <CircularProgress size={56} style={{ position: "absolute", right, padding: "1px", transform: "rotate(180deg)", color: "gold" }} variant="determinate" color="inherit" value={variantsPercent} />
+      <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "absolute", "right": right + dotOffset, color: "gold" }}></div>
     </React.Fragment>
   );
 }
@@ -147,10 +152,10 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             <MenuIcon />
           </IconButton>
           <Typography style={{ textTransform: 'capitalize', marginRight: "10px" }} variant="h6" noWrap>
-            {trainer} {region}
+            {open ? "" : `${trainer} ${region}`}
           </Typography>
 
-          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent)}
+          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, variantsPercent)}
           {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent)}
         </Toolbar>
       </AppBar>
