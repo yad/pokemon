@@ -41,18 +41,30 @@ export const getFooter = (setters, states, routes) => {
     }
 
     if ([routes.pokedex.page, routes.rarity.page].includes(route.page)) {
-        const {ultimateEvolutions} = getConfig();
-        const ultimates = Object.values(ultimateEvolutions).flatMap(u => u);
+        const { ultimateEvolutions } = getConfig();
+
+        const trainerUnlockedUltimateEvolutions = [];
+        const trainerLockedUltimateEvolutions = [];
+
+        Object.entries(ultimateEvolutions).forEach(([region, value]) => {
+            if (states.regions.some(trainerRegion => trainerRegion === region)) {
+                trainerUnlockedUltimateEvolutions.push(...value);
+            } else {
+                trainerLockedUltimateEvolutions.push(...value);
+            }
+        });
 
         const collections = {
             [routes.pokedex.page]: () => trainerPokedex.flatMap(pokemon => [
                 pokemon,
-                ...pokemon.variants.map(variant => ({
-                    ...pokemon,
-                    ...variant,
-                    "status": states.trainerVariants.includes(variant.img) ? "caught" : "unk",
-                    "mod": ultimates.some(mod => variant.img.includes(mod)) ? "ultimates" : ""
-                }))
+                ...pokemon.variants.
+                    filter((variant) => !trainerLockedUltimateEvolutions.some(mod => variant.img.includes(mod))).
+                    map(variant => ({
+                        ...pokemon,
+                        ...variant,
+                        "status": states.trainerVariants.includes(variant.img) ? "caught" : "unk",
+                        "mod": trainerUnlockedUltimateEvolutions.some(mod => variant.img.includes(mod)) ? "ultimates" : ""
+                    }))
             ]),
             [routes.rarity.page]: () => getPokedexRarity(states.pokedex),
         };
