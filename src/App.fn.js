@@ -111,18 +111,18 @@ export const getMenu = (routes, setters, states) => {
             }
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
+        { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
+        { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
+        { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
+        { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) },
         {
-            "label": "Rareté",
+            "label": "[Dbg] Rareté",
             "img": "rarity",
             "action": () => {
                 resetListPagination();
                 setRoute(routes.rarity);
             }
         },
-        { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
-        { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
-        { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
-        { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) }
     ]
 };
 

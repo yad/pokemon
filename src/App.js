@@ -167,7 +167,7 @@ const App = () => {
       case "pokedex": {
         const { pagination } = listPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
-        const config = { key: "id", displayMode: "pokedex" };
+        const config = { key: "img", displayMode: "pokedex" };
         return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "maps": {

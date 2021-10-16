@@ -322,8 +322,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     "img/mega-ball.svg"
   ];
 
-  const renderPokeball = ({ icon, rateType }, useClass, form, isMini, isDisabled) => {
-    const useForm = rateType === "legendary" || rateType === "" ? 3 : form;
+  const renderPokeball = ({ icon, rateType, mod }, useClass, form, isMini, isDisabled) => {
+    const useForm = rateType === "legendary" || rateType === "mythical" || mod === "ultimates" ? 3 : form;
     const src = icon || pokeballs[useForm];
     const cardHeaderClassName = `${useClass}${form}`;
     const avatarClassName = `${useClass}Avatar${isMini ? "Mini" : ""}${isDisabled ? "Disabled" : ""}${form}`;

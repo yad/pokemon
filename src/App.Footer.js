@@ -1,5 +1,5 @@
 import { changeRegion, home } from "./App.fn";
-import { getPokedexRarity } from "./core";
+import { getPokedexRarity, getConfig } from "./core";
 
 export const getFooter = (setters, states, routes) => {
     const { setSettings, setListPagination } = setters;
@@ -41,8 +41,19 @@ export const getFooter = (setters, states, routes) => {
     }
 
     if ([routes.pokedex.page, routes.rarity.page].includes(route.page)) {
+        const {ultimateEvolutions} = getConfig();
+        const ultimates = Object.values(ultimateEvolutions).flatMap(u => u);
+
         const collections = {
-            [routes.pokedex.page]: () => trainerPokedex,
+            [routes.pokedex.page]: () => trainerPokedex.flatMap(pokemon => [
+                pokemon,
+                ...pokemon.variants.map(variant => ({
+                    ...pokemon,
+                    ...variant,
+                    "status": states.trainerVariants.includes(variant.img) ? "caught" : "unk",
+                    "mod": ultimates.some(mod => variant.img.includes(mod)) ? "ultimates" : ""
+                }))
+            ]),
             [routes.rarity.page]: () => getPokedexRarity(states.pokedex),
         };
         const collection = collections[route.page]();
