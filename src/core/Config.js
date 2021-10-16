@@ -22,12 +22,32 @@ const getConfig = () => {
             Kalos: ["-mega", "-primal"],
             Galar: ["-gmax"],
         },
-        pokeballs: [
-            "pokeball",
-            "superball",
-            "ultra-ball",
-            "mega-ball"
-        ],
+        pokeballs: {
+            "pokeball": {
+                rate: 60,
+                name: "Poké Ball",
+                timer: 60 * 1000,
+                defaultAmount: 20
+            },
+            "superball": {
+                rate: 75,
+                name: "Super Ball",
+                timer: 60 * 60 * 1000,
+                defaultAmount: 10
+            },
+            "ultra-ball": {
+                rate: 90,
+                name: "Hyper Ball",
+                timer: 24 * 60 * 60 * 1000,
+                defaultAmount: 3
+            },
+            "mega-ball": {
+                rate: 100,
+                name: "Master Ball",
+                timer: 7 * 24 * 60 * 60 * 1000,
+                defaultAmount: 0
+            }
+        },
         rareSkins: [25],
         ultimatesRate: 10,
         raresRates: 50,

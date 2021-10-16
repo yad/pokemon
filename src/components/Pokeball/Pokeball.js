@@ -45,16 +45,10 @@ const useStyles = makeStyles(() => {
     animation: animationPokemon(chance, successStatus),
   });
 
-  const pokeballs = [
-    "pokeball",
-    "superball",
-    "ultra-ball",
-    "mega-ball"
-  ];
-
   const pokeballClasses = [1, 2, 3].reduce((acc, chance) => {
+    const {pokeballs} = getConfig();
     ["win", "loose", "escaped"].forEach(successStatus => {
-      pokeballs.forEach(pokeball => {
+      Object.keys(pokeballs).forEach(pokeball => {
         acc[`pokeball-${chance}-${successStatus}-${pokeball}`] = buildPokeballClasses(chance, successStatus, pokeball)
       });
     });

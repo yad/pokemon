@@ -90,9 +90,9 @@ export const getMenu = (routes, setters, states) => {
                 setRoute(routes.pokedex);
             }
         },
+        { label: "Sac à dos", img: "backpack", action: () => setRoute(routes.backpack) },
         { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
         { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
-        { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         {
             "label": "Pokéradar",
             "img": "pokeradar",
@@ -113,6 +113,7 @@ export const getMenu = (routes, setters, states) => {
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
         { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
         { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
+        { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
         { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) },
         {
@@ -243,6 +244,10 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes, confi
     let successStatus = "loose";
     let chance = 3;
 
+    states.settings[pokeball] -= 1;
+    setters.setSettings(states.settings);
+    saveTrainerSettings(states.trainer, states.settings);
+
     if (pokemon.mod === "ultimates") {
         successStatus = "win";
     } else {
@@ -310,24 +315,7 @@ export const loadTrainer = (newTrainer, setters, routes) => {
     const loadTrainerCaught = save.caught || {};
     const loadTrainerSettings = save.settings || {};
     const loadTrainerVariants = save.variants || [];
-
-    let loadTrainerPokedex = save.pokedex || {};
-    if (Object.keys(loadTrainerPokedex).length === 0) {
-        const convertTrainerPokedex = {};
-        Object.values(loadTrainerCaught).forEach((region) => Object.values(region).forEach(({ id, escaped, retry }) => {
-            const useId = id || escaped || retry;
-            if (convertTrainerPokedex[useId]) {
-                convertTrainerPokedex[useId].count += id ? 1 : 0;
-                convertTrainerPokedex[useId].status = convertTrainerPokedex[useId].count === 0 ? "view" : "caught";
-            } else {
-                convertTrainerPokedex[useId] = {
-                    "count": id ? 1 : 0,
-                    "status": id ? "caught" : "view"
-                }
-            }
-            loadTrainerPokedex = convertTrainerPokedex;
-        }));
-    }
+    const loadTrainerPokedex = save.pokedex || {};
 
     setTrainerAllCaught(loadTrainerCaught);
     setTrainerStatsPokedex(loadTrainerPokedex);
@@ -349,9 +337,12 @@ export const getRoutes = (setters, states, openFileSelector) => {
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region];
 
     const routes = {
+        "caught": { "page": "caught" },
+        "pokeball": { "page": "pokeball" },
         "profiles": { "page": "profiles" },
         "encounters": { "page": "encounters" },
         "pokedex": { "page": "pokedex" },
+        "backpack": { "page": "backpack" },
         "rewards": { "page": "rewards" },
         "maps": { "page": "maps" },
         "pokeradar": { "page": "pokeradar" },

@@ -159,7 +159,8 @@ const App = () => {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
       }
       case "caught": {
-        return (<Caught pokemon={route.pokemon} action={route.action} />);
+        const { pokeballs } = getConfig();
+        return (<Caught key={JSON.stringify(settings)} pokemon={route.pokemon} pokeballs={Object.keys(pokeballs)} settings={settings} action={route.action} />);
       }
       case "pokeball": {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
@@ -173,6 +174,19 @@ const App = () => {
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "img", displayMode: "pokedex" };
         return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+      }
+      case "backpack": {
+        const { pokeballs } = getConfig();
+
+        const items = Object.entries(pokeballs).
+          map(([pokeball, {name}]) => ({
+            "id": `x ${settings[pokeball]}`,
+            "icon": `/img/${pokeball}.svg`,
+            name,
+            "status": "caught"
+          }));
+        const config = { key: "name", displayMode: "pokedex" };
+        return withContainer(<PokemonList displayedPokemons={items} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "maps": {
         const action = (region) => {

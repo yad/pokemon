@@ -5,7 +5,7 @@ import Toolbar from '@material-ui/core/Toolbar';
 import Icon from '@material-ui/core/Icon';
 import Fab from '@material-ui/core/Fab';
 
-import { getColor, getConfig } from "../../core";
+import { getColor } from "../../core";
 
 const StyledFab = styled(Fab)({
   position: 'absolute',
@@ -16,16 +16,18 @@ const StyledFab = styled(Fab)({
   margin: '0 auto',
 });
 
-const positions = ["-180px", "-180px", "180px", "180px"];
-const tops = [4, "180px", 4, "180px"];
+const positions = ["-180px", "180px", "-180px", "180px"];
+const tops = [4, 4, "180px", "180px"];
 
-const renderButton = (pokeball, action, pokemon, index) => {
+const renderButton = (pokeball, amount, action, pokemon, index) => {
   if (action) {
     return (
-      <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => action(pokemon, pokeball)}>
+      <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount > 0 && action(pokemon, pokeball)}>
         <Icon style={{ height: 40, color: "#CC0000" }}>
-          <img src={`img/${pokeball}.svg`} />
-          <span style={{position: "relative", top: "-65px", fontSize: "1.5rem", color: "black"}}>x100</span>
+          <img style={{filter: amount > 0 ? "" : "grayscale(100%)"}} src={`img/${pokeball}.svg`} />
+          <span style={{position: "relative", textTransform: "inherit", top: "-65px", fontSize: "1.5rem", color: "black"}}>
+            {amount > 0 ? `x ${amount}` : ""}
+          </span>
         </Icon>
       </StyledFab>
     );
@@ -95,11 +97,10 @@ const useStyles = makeStyles(() => ({
   },
 }));
 
-const Caught = ({ pokemon, action }) => {
+const Caught = ({ pokemon, pokeballs, settings, action }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles({ color1, color2 });
-  const { pokeballs } = getConfig();
 
   return (
     <div className={classes.wrapper}>
@@ -107,7 +108,7 @@ const Caught = ({ pokemon, action }) => {
       <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000", height: "50%" }}>
         <Toolbar>
           {pokeballs.map((pokeball, index) => (
-            renderButton(pokeball, action, pokemon, index)
+            renderButton(pokeball, settings[pokeball], action, pokemon, index)
           ))}
         </Toolbar>
       </AppBar>

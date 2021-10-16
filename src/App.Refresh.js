@@ -1,11 +1,12 @@
 import { useEffect } from 'react';
 
-import { getLastUuid } from "./core";
+import { getLastUuid, getConfig, saveTrainerSettings } from "./core";
 import { getEncounters } from "./App.fn";
 
 export const registerRefresh = (setters, states, routes) => {
-    const { setLastUUID, setRoute, setDisplayedPokemons } = setters;
+    const { setLastUUID, setRoute, setDisplayedPokemons, setSettings } = setters;
     const { lastUUID, route, trainerAllCaught, trainerStatsPokedex, trainerVariants, settings } = states;
+    const { pokeballs } = getConfig();
     useEffect(() => {
         const interval = setInterval(() => {
             if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
@@ -23,6 +24,46 @@ export const registerRefresh = (setters, states, routes) => {
                             setRoute(routes.encounters);
                         }
                     }
+                }
+            }
+
+            if (![routes.caught.page, routes.pokeball.page, routes.backpack.page].includes(route.page)) {
+                let mustSave = false;
+                const now = new Date();
+                now.setSeconds(0);
+                now.setMilliseconds(0);
+                const reFill = now.getTime();
+
+                Object.entries(pokeballs).forEach(([pokeball, { timer, defaultAmount }]) => {
+                    const key = `lastReFill${pokeball}`;
+                    if (!settings[key]) {
+                        const defaultRefill = new Date();
+                        defaultRefill.setDate(defaultRefill.getDate() - ((defaultRefill.getDay() + (7 - 3)) % 7))
+                        defaultRefill.setHours(9);
+                        defaultRefill.setMinutes(0);
+                        defaultRefill.setSeconds(0);
+                        defaultRefill.setMilliseconds(0);
+                        settings[key] = defaultRefill.getTime();
+                    }
+
+                    if (!settings[pokeball]) {
+                        settings[pokeball] = defaultAmount;
+                    }
+
+                    const addAmount = Math.floor((reFill - settings[key]) / (timer));
+                    if (addAmount > 0) {
+                        mustSave = true;
+
+                        let amount = settings[pokeball] + addAmount;
+                        amount = amount > 100 ? 100 : amount;
+                        settings[pokeball] = amount;
+                        settings[key] = reFill;
+                    }
+                });
+
+                if (mustSave) {
+                    setSettings(settings);
+                    saveTrainerSettings(states.trainer, settings);
                 }
             }
         }, 100);

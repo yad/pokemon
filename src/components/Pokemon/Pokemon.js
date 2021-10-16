@@ -12,7 +12,7 @@ import LinearProgress from '@material-ui/core/LinearProgress';
 
 import { makeStyles } from '@material-ui/core/styles';
 
-import { getColor } from "../../core";
+import { getColor, getConfig } from "../../core";
 
 const pokemonForms = [0, 1, 2, 3];
 
@@ -311,16 +311,10 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     return null;
   };
 
-  const pokeballs = [
-    "img/pokeball.svg",
-    "img/superball.svg",
-    "img/ultra-ball.svg",
-    "img/mega-ball.svg"
-  ];
-
   const renderPokeball = ({ icon, rateType, mod }, useClass, form, isMini, isDisabled) => {
+    const {pokeballs} = getConfig();
     const useForm = rateType === "legendary" || rateType === "mythical" || mod === "ultimates" ? 3 : form;
-    const src = icon || pokeballs[useForm];
+    const src = icon || `img/${Object.keys(pokeballs)[useForm]}.svg`;
     const cardHeaderClassName = `${useClass}${form}`;
     const avatarClassName = `${useClass}Avatar${isMini ? "Mini" : ""}${isDisabled ? "Disabled" : ""}${form}`;
 

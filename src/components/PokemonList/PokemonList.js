@@ -15,7 +15,7 @@ const PokemonList = ({displayedPokemons, action, config, trainerVariants}) => {
   return (
     <Grid className={classes.grid} container spacing={4}>
       {displayedPokemons.map((pokemon) => (
-        <Pokemon key={pokemon[config.key]} pokemon={pokemon} trainerVariants={trainerVariants} action={() => action(pokemon)} config={config}></Pokemon>
+        <Pokemon key={pokemon[config.key]} pokemon={pokemon} trainerVariants={trainerVariants} action={() => action && action(pokemon)} config={config}></Pokemon>
       ))}
     </Grid>
   );
