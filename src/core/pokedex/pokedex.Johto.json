@@ -1577,18 +1577,6 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Zarbi X",
-                "img": "img/fakemon/201-mega-x.png",
-                "type1": "psychic",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-Zarbi Y",
-                "img": "img/fakemon/201-mega-y.png",
-                "type1": "psychic",
-                "type2": "psychic"
-            },
-            {
                 "img": "img/pokemon/201-b.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -1720,6 +1708,18 @@
             },
             {
                 "img": "img/pokemon/201-~q.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Zarbi X",
+                "img": "img/fakemon/201-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Zarbi Y",
+                "img": "img/fakemon/201-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
             }

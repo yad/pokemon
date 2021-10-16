@@ -3744,30 +3744,6 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-foggy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-rainy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-snowy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-sunny-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
                 "img": "img/pokemon/351-foggy.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -3789,6 +3765,30 @@
             },
             {
                 "img": "img/pokemon/351-sunny.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-foggy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-rainy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-snowy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-sunny-mega-x.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -5362,15 +5362,15 @@
         "type2": "water",
         "variants": [
             {
+                "img": "img/pokemon/382-primal.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "name": "Méga-Kyogre X",
                 "img": "img/fakemon/382-mega-x.png",
                 "type1": "water",
                 "type2": "steel"
-            },
-            {
-                "img": "img/pokemon/382-primal.png",
-                "type1": "water",
-                "type2": "water"
             }
         ],
         "region": "Hoenn",
@@ -5394,15 +5394,15 @@
         "type2": "ground",
         "variants": [
             {
+                "img": "img/pokemon/383-primal.png",
+                "type1": "ground",
+                "type2": "ground"
+            },
+            {
                 "name": "Méga-Groudon X",
                 "img": "img/fakemon/383-mega-x.png",
                 "type1": "ground",
                 "type2": "fire"
-            },
-            {
-                "img": "img/pokemon/383-primal.png",
-                "type1": "ground",
-                "type2": "ground"
             }
         ],
         "region": "Hoenn",
@@ -5492,18 +5492,6 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Deoxys X",
-                "img": "img/fakemon/386-mega-x.png",
-                "type1": "psychic",
-                "type2": "ghost"
-            },
-            {
-                "name": "Méga-Deoxys Y",
-                "img": "img/fakemon/386-mega-y.png",
-                "type1": "psychic",
-                "type2": "psychic"
-            },
-            {
                 "img": "img/pokemon/386-attack.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -5515,6 +5503,18 @@
             },
             {
                 "img": "img/pokemon/386-speed.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "name": "Méga-Deoxys X",
+                "img": "img/fakemon/386-mega-x.png",
+                "type1": "psychic",
+                "type2": "ghost"
+            },
+            {
+                "name": "Méga-Deoxys Y",
+                "img": "img/fakemon/386-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
             }

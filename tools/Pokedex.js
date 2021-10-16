@@ -218,6 +218,23 @@ const getVarietyForRegion = (url, region, name) => {
         }
     }
 
+    images.forEach(file => {
+        if (file.includes("/" + id + "-")) {
+            if (["-mega", "-alola", "-gmax", "-galar"].some(pattern => file.includes(pattern))) {
+                return;
+            }
+
+            if (!variety.variants.some(({img}) => img === file)) {
+                variety.variants.push({
+                    "name": variety.name,
+                    "img": file,
+                    "type1": variety.type1,
+                    "type2": variety.type2,
+                });
+            }
+        }
+    });
+
     mega.filter(custom => custom.id === id).forEach(custom => {
         if (variety.img) {
             const [noExt] = variety.img.split(".");
@@ -238,23 +255,6 @@ const getVarietyForRegion = (url, region, name) => {
             "type1": custom.type1,
             "type2": custom.type2,
         });
-    });
-
-    images.forEach(file => {
-        if (file.includes("/" + id + "-")) {
-            if (["-mega", "-alola", "-gmax", "-galar"].some(pattern => file.includes(pattern))) {
-                return;
-            }
-
-            if (!variety.variants.some(({img}) => img === file)) {
-                variety.variants.push({
-                    "name": variety.name,
-                    "img": file,
-                    "type1": variety.type1,
-                    "type2": variety.type2,
-                });
-            }
-        }
     });
 
     return variety;

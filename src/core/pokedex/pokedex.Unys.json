@@ -432,6 +432,11 @@
         "type2": "flying",
         "variants": [
             {
+                "img": "img/pokemon/521-female.png",
+                "type1": "normal",
+                "type2": "flying"
+            },
+            {
                 "name": "Méga-Déflaisan X",
                 "img": "img/fakemon/521-female-mega-x.png",
                 "type1": "normal",
@@ -448,11 +453,6 @@
                 "img": "img/fakemon/521-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
-            },
-            {
-                "img": "img/pokemon/521-female.png",
-                "type1": "normal",
-                "type2": "flying"
             }
         ],
         "region": "Unys",
@@ -2756,6 +2756,11 @@
         "type2": "water",
         "variants": [
             {
+                "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "name": "Méga-Bargantua X",
                 "img": "img/fakemon/550-blue-striped-mega-x.png",
                 "type1": "water",
@@ -2776,11 +2781,6 @@
             {
                 "name": "Méga-Bargantua Y",
                 "img": "img/fakemon/550-mega-y.png",
-                "type1": "water",
-                "type2": "water"
-            },
-            {
-                "img": "img/pokemon/550-blue-striped.png",
                 "type1": "water",
                 "type2": "water"
             }
@@ -4292,6 +4292,21 @@
         "type2": "grass",
         "variants": [
             {
+                "img": "img/pokemon/586-autumn.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/586-summer.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/586-winter.png",
+                "type1": "normal",
+                "type2": "grass"
+            },
+            {
                 "name": "Méga-Haydaim Y",
                 "img": "img/fakemon/586-autumn-mega-y.png",
                 "type1": "normal",
@@ -4318,21 +4333,6 @@
             {
                 "name": "Méga-Haydaim Y",
                 "img": "img/fakemon/586-winter-mega-y.png",
-                "type1": "normal",
-                "type2": "grass"
-            },
-            {
-                "img": "img/pokemon/586-autumn.png",
-                "type1": "normal",
-                "type2": "grass"
-            },
-            {
-                "img": "img/pokemon/586-summer.png",
-                "type1": "normal",
-                "type2": "grass"
-            },
-            {
-                "img": "img/pokemon/586-winter.png",
                 "type1": "normal",
                 "type2": "grass"
             }
@@ -4411,30 +4411,6 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-foggy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-rainy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-snowy-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
-                "name": "Méga-Morphéo X",
-                "img": "img/fakemon/351-sunny-mega-x.png",
-                "type1": "normal",
-                "type2": "normal"
-            },
-            {
                 "img": "img/pokemon/351-foggy.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -4456,6 +4432,30 @@
             },
             {
                 "img": "img/pokemon/351-sunny.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-foggy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-rainy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-snowy-mega-x.png",
+                "type1": "normal",
+                "type2": "normal"
+            },
+            {
+                "name": "Méga-Morphéo X",
+                "img": "img/fakemon/351-sunny-mega-x.png",
                 "type1": "normal",
                 "type2": "normal"
             }
@@ -4918,6 +4918,11 @@
         "type2": "ghost",
         "variants": [
             {
+                "img": "img/pokemon/593-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            },
+            {
                 "name": "Méga-Moyade Y",
                 "img": "img/fakemon/593-female-mega-y.png",
                 "type1": "water",
@@ -4932,11 +4937,6 @@
             {
                 "name": "Méga-Moyade Y",
                 "img": "img/fakemon/593-mega-y.png",
-                "type1": "water",
-                "type2": "ghost"
-            },
-            {
-                "img": "img/pokemon/593-female.png",
                 "type1": "water",
                 "type2": "ghost"
             }
@@ -5412,6 +5412,11 @@
         "type2": "flying",
         "variants": [
             {
+                "img": "img/pokemon/641-therian.png",
+                "type1": "flying",
+                "type2": "flying"
+            },
+            {
                 "name": "Méga-Boréas X",
                 "img": "img/fakemon/641-mega-x.png",
                 "type1": "flying",
@@ -5420,11 +5425,6 @@
             {
                 "name": "Méga-Boréas Y",
                 "img": "img/fakemon/641-mega-y.png",
-                "type1": "flying",
-                "type2": "flying"
-            },
-            {
-                "img": "img/pokemon/641-therian.png",
                 "type1": "flying",
                 "type2": "flying"
             }
@@ -5450,6 +5450,11 @@
         "type2": "flying",
         "variants": [
             {
+                "img": "img/pokemon/642-therian.png",
+                "type1": "electric",
+                "type2": "flying"
+            },
+            {
                 "name": "Méga-Fulguris X",
                 "img": "img/fakemon/642-mega-x.png",
                 "type1": "electric",
@@ -5458,11 +5463,6 @@
             {
                 "name": "Méga-Fulguris Y",
                 "img": "img/fakemon/642-mega-y.png",
-                "type1": "electric",
-                "type2": "flying"
-            },
-            {
-                "img": "img/pokemon/642-therian.png",
                 "type1": "electric",
                 "type2": "flying"
             }
@@ -5488,6 +5488,11 @@
         "type2": "flying",
         "variants": [
             {
+                "img": "img/pokemon/645-therian.png",
+                "type1": "ground",
+                "type2": "flying"
+            },
+            {
                 "name": "Méga-Démétéros X",
                 "img": "img/fakemon/645-mega-x.png",
                 "type1": "ground",
@@ -5498,11 +5503,6 @@
                 "img": "img/fakemon/645-mega-y.png",
                 "type1": "ground",
                 "type2": "fairy"
-            },
-            {
-                "img": "img/pokemon/645-therian.png",
-                "type1": "ground",
-                "type2": "flying"
             }
         ],
         "region": "Unys",
@@ -8160,6 +8160,16 @@
         "type2": "ice",
         "variants": [
             {
+                "img": "img/pokemon/646-black.png",
+                "type1": "dragon",
+                "type2": "ice"
+            },
+            {
+                "img": "img/pokemon/646-white.png",
+                "type1": "dragon",
+                "type2": "ice"
+            },
+            {
                 "name": "Méga-Kyurem X",
                 "img": "img/fakemon/646-mega-x.png",
                 "type1": "dragon",
@@ -8168,16 +8178,6 @@
             {
                 "name": "Méga-Kyurem Y",
                 "img": "img/fakemon/646-mega-y.png",
-                "type1": "dragon",
-                "type2": "ice"
-            },
-            {
-                "img": "img/pokemon/646-black.png",
-                "type1": "dragon",
-                "type2": "ice"
-            },
-            {
-                "img": "img/pokemon/646-white.png",
                 "type1": "dragon",
                 "type2": "ice"
             }
@@ -8203,6 +8203,11 @@
         "type2": "fighting",
         "variants": [
             {
+                "img": "img/pokemon/647-resolute.png",
+                "type1": "water",
+                "type2": "fighting"
+            },
+            {
                 "name": "Méga-Keldeo X",
                 "img": "img/fakemon/647-mega-x.png",
                 "type1": "water",
@@ -8211,11 +8216,6 @@
             {
                 "name": "Méga-Keldeo Y",
                 "img": "img/fakemon/647-mega-y.png",
-                "type1": "water",
-                "type2": "fighting"
-            },
-            {
-                "img": "img/pokemon/647-resolute.png",
                 "type1": "water",
                 "type2": "fighting"
             }
@@ -8241,6 +8241,11 @@
         "type2": "psychic",
         "variants": [
             {
+                "img": "img/pokemon/648-pirouette.png",
+                "type1": "normal",
+                "type2": "psychic"
+            },
+            {
                 "name": "Méga-Meloetta X",
                 "img": "img/fakemon/648-mega-x.png",
                 "type1": "normal",
@@ -8255,11 +8260,6 @@
             {
                 "name": "Méga-Meloetta Z",
                 "img": "img/fakemon/648-mega-z.png",
-                "type1": "normal",
-                "type2": "psychic"
-            },
-            {
-                "img": "img/pokemon/648-pirouette.png",
                 "type1": "normal",
                 "type2": "psychic"
             }
