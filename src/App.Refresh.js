@@ -28,13 +28,13 @@ export const registerRefresh = (setters, states, routes) => {
             }
 
             if (![routes.caught.page, routes.pokeball.page, routes.backpack.page].includes(route.page)) {
-                let mustSave = false;
-                const now = new Date();
-                now.setSeconds(0);
-                now.setMilliseconds(0);
-                const reFill = now.getTime();
-
                 Object.entries(pokeballs).forEach(([pokeball, { timer, defaultAmount }]) => {
+                    let mustSave = false;
+                    const now = new Date();
+                    now.setSeconds(0);
+                    now.setMilliseconds(0);
+                    const reFill = now.getTime();
+
                     const key = `lastReFill${pokeball}`;
                     if (!settings[key]) {
                         const defaultRefill = new Date();
@@ -50,21 +50,25 @@ export const registerRefresh = (setters, states, routes) => {
                         settings[pokeball] = defaultAmount;
                     }
 
-                    const addAmount = Math.floor((reFill - settings[key]) / (timer));
-                    if (addAmount > 0) {
+                    let addAmount = 0;
+                    let pastTime = settings[key];
+                    while (pastTime + timer < reFill) {
+                        addAmount += 1;
+                        pastTime += timer;
                         mustSave = true;
+                    }
 
+                    if (mustSave) {
                         let amount = settings[pokeball] + addAmount;
                         amount = amount > 100 ? 100 : amount;
                         settings[pokeball] = amount;
-                        settings[key] = reFill;
+
+                        settings[key] = pastTime;
+
+                        setSettings(settings);
+                        saveTrainerSettings(states.trainer, settings);
                     }
                 });
-
-                if (mustSave) {
-                    setSettings(settings);
-                    saveTrainerSettings(states.trainer, settings);
-                }
             }
         }, 100);
 
