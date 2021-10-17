@@ -8,7 +8,6 @@ import CardHeader from '@material-ui/core/CardHeader';
 import CardMedia from '@material-ui/core/CardMedia';
 import Typography from '@material-ui/core/Typography';
 import CircularProgress from '@material-ui/core/CircularProgress';
-import LinearProgress from '@material-ui/core/LinearProgress';
 
 import { makeStyles } from '@material-ui/core/styles';
 
@@ -395,15 +394,6 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       return null;
     };
 
-    const renderVariantsProgress = () => {
-      if (pokemon.availableVariants > 0) {
-        const progress = Math.floor(pokemon.caughtVariants / pokemon.availableVariants * 100);
-        return (<LinearProgress style={{ width: 'calc(100% - 16px - 151px)', position: "absolute", left: 151, top: -2, margin: 8, color: "white", backgroundColor: "transparent" }} variant="determinate" value={progress} />);
-      }
-
-      return null;
-    };
-
     const adventure = () => {
       let cardMediaAdventure = "cardMediaAdventure";
       if (pokemon.status !== "caught" || pokemon.evolveInfo.regionChainEvolution.some((evolution) => evolution.status !== "caught")) {
@@ -424,7 +414,6 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             <CardContent className={classes.cardContent}>
               {renderName(pokemon)}
             </CardContent>
-            {renderVariantsProgress()}
           </Card>
         </Button>
       );
