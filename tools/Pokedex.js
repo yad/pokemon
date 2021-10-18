@@ -11,6 +11,7 @@ const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" +
 
 const galar = require("./Galar");
 const mega = require("./Mega");
+const pokedexTexts = require("./pokedexTexts");
 
 const result = {};
 
@@ -43,11 +44,54 @@ const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
     return {"form": 0, chain};
 }
 
+const getDisplayTexts = (url, region) => {
+    const versions = {
+        "Kanto": "red",
+        "Johto": "gold",
+        "Hoenn": "ruby",
+        "Sinnoh": "pearl",
+        "Unys": "black",
+        "Kalos": "x",
+        "Alola": "sun",
+        "Galar": "sword"
+    };
+
+    const getVersionForRegion = () => {
+        const version = versions[region];
+        if (!version) {
+            throw region;
+        }
+
+        return version;
+    }
+
+    const species = require(`../api-data/data${url}`);
+    const {id} = species;
+
+    const {pokemonTexts} = pokedexTexts.find(pokemon => pokemon.id === id) || {};
+    if (!pokemonTexts) {
+        console.log("pokemonTexts", id, region);
+    }
+
+    const displayTexts = Array.from(new Set(pokemonTexts.filter(text => text.region === region).map(({text}) => text)));
+    if (id === 182 && displayTexts.length === 0)
+    {
+        displayTexts.push(...[
+            "Ce Pokémon vit en nombre dans les tropiques. Quand il danse, ses pétales frottent les uns contre les autres et émettent un son mélodieux.",
+            "Les Joliflor se réunissent parfois pour danser. On pense que c'est un rituel pour invoquer le soleil."
+        ])
+    }
+    if (displayTexts.length === 0) {
+        console.log("displayTexts", id, region);
+    }
+
+    return {displayTexts};
+}
+
 const getSpecieInfo = (url) => {
     const species = require(`../api-data/data${url}`);
-    const {id, names = [], flavor_text_entries = [], is_legendary, is_mythical, evolution_chain, capture_rate} = species;
+    const {id, names = [], is_legendary, is_mythical, evolution_chain, capture_rate} = species;
     const {name} = names.find(({language}) => language.name === "fr") || {};
-    const displayText = (flavor_text_entries.find((flavor_text_entry) => flavor_text_entry.language.name === "fr") || {}).flavor_text;
 
     const generation = species.generation && Number.parseInt(species.generation.url.split("/")[4], 10);
     const img = `img/pokemon/${id}.png`;
@@ -95,7 +139,6 @@ const getSpecieInfo = (url) => {
         name,
         img,
         generation,
-        displayText,
         "isLegendary": is_legendary,
         "isMythical": is_mythical,
         fromBaby,
@@ -319,6 +362,7 @@ pokedexData.results.forEach((pokedex) => {
                 return {
                     ...pokemon,
                     ...getVarietyForRegion(pokemon_species.url, regionId, pokemon.name),
+                    ...getDisplayTexts(pokemon_species.url, regionName),
                     "region": regionName
                 };
             });
@@ -362,6 +406,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
         const pokemon = {
             ...specieInfo,
             ...getVarietyForRegion(pokemon_species.url, regionId, specieInfo.name),
+            ...getDisplayTexts(pokemon_species.url, regionName),
             "region": regionName
         };
         missingPokemon.push(pokemon);
@@ -406,6 +451,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
     const pokemon = {
         ...specieInfo,
         ...getVarietyForRegion(pokemonSpeciesUrl, regionId, specieInfo.name),
+        ...getDisplayTexts(pokemonSpeciesUrl, regionName),
         "region": regionName
     };
     missingPokemon.push(pokemon);
@@ -493,7 +539,10 @@ Object.entries(result).forEach(([region, data]) => {
         if (babyId && !data.some(({id}) => id === babyId)) {
             pokemon.form += 1;
         }
-        const generation = Math.max(...data.filter(({chain}) => pokemon.chain === chain).map(({generation}) => generation));
+        let generation = Math.max(...data.filter(({chain}) => pokemon.chain === chain).map(({generation}) => generation));
+        if (pokemon.id === 808 || pokemon.id === 809) {
+            generation += 1;
+        }
         Object.assign(pokemon, calcRates(generationId, {
             ...pokemon,
             generation

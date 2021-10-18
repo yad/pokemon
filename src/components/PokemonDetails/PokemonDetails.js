@@ -116,9 +116,11 @@ const PokemonDetails = ({ pokemon, region, action }) => {
                             <Typography variant="h4" component="h2">
                                 {pokemon.name}
                             </Typography>
-                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                                {pokemon.displayText}
-                            </Typography>
+                            {pokemon.displayTexts.map((displayText, index) => (
+                                <Typography key={index} variant="body1" component="h3" className={classes.typographyBody}>
+                                    {displayText}
+                                </Typography>
+                            ))}
                         </CardContent>
                     </Card>
                 </Button>

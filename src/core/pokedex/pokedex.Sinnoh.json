@@ -4,7 +4,6 @@
         "name": "Tortipouss",
         "img": "img/pokemon/387.png",
         "generation": 4,
-        "displayText": "La coquille sur son dos est faite de\nterre. Plus il est en bonne santé,\nplus elle est humide.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -15,6 +14,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "La coquille sur son dos est faite de terre. Elle durcit lorsqu'il s'abreuve. Il vit le long des lacs.",
+            "Son corps produit de l'oxygène par photosynthèse. La feuille sur sa tête flétrit quand il a soif.",
+            "La coquille sur son dos est faite de terre. Plus il est en bonne santé, plus elle est humide."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "starter"
@@ -24,7 +28,6 @@
         "name": "Boskara",
         "img": "img/pokemon/388.png",
         "generation": 4,
-        "displayText": "Il vit en forêt près de l’eau. En journée, il la quitte pour dorer\nsa carapace feuillue au soleil.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -35,6 +38,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "Il vit en forêt près de l'eau. En journée, il la quitte pour dorer sa carapace feuillue au soleil.",
+            "Sa carapace est faite de terre durcie. Certains Pokémon picorent les Baies des arbres sur son dos.",
+            "Il sait d’instinct où trouver une source d’eau pure. Il y transporte d’autres Pokémon sur son dos."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "starter"
@@ -44,7 +52,6 @@
         "name": "Torterra",
         "img": "img/pokemon/389.png",
         "generation": 4,
-        "displayText": "Certains petits Pokémon peuvent\nnaître sur son dos et y passer\ntoute leur vie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -74,6 +81,11 @@
                 "type2": "dragon"
             }
         ],
+        "displayTexts": [
+            "Il arrive que de petits Pokémon se rassemblent sur son dos immobile pour y faire leur nid.",
+            "Certains groupes migrant pour trouver de l'eau ont été confondus avec des \"forêts vivantes\".",
+            "Certains petits Pokémon peuvent naître sur son dos et y passer toute leur vie."
+        ],
         "region": "Sinnoh",
         "rate": 5,
         "rateType": "starter"
@@ -83,7 +95,6 @@
         "name": "Ouisticram",
         "img": "img/pokemon/390.png",
         "generation": 4,
-        "displayText": "Il est très agile. Il fait toujours\nattention d’éteindre la flamme de\nsa queue avant de se coucher.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -94,6 +105,11 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Il escalade prestement les falaises escarpées et vit sur les sommets. Sa flamme s'éteint quand il dort.",
+            "La flamme de sa queue est alimentée par un gaz de son estomac. Même la pluie ne saurait l'éteindre.",
+            "Il est très agile. Il fait toujours attention d’éteindre la flamme de sa queue avant de se coucher."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "starter"
@@ -103,7 +119,6 @@
         "name": "Chimpenfeu",
         "img": "img/pokemon/391.png",
         "generation": 4,
-        "displayText": "Il contrôle habilement l’intensité\nde la flamme de sa queue pour tenir\nses adversaires à distance.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -114,6 +129,11 @@
         "type1": "fire",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Pour intimider ses agresseurs, il gonfle les flammes de sa queue pour paraître plus grand.",
+            "Il attaque en prenant appui sur les murs et les plafonds. Sa queue ardente n'est pas son seul atout. ",
+            "Il contrôle habilement l’intensité de la flamme de sa queue pour tenir ses adversaires à distance."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "starter"
@@ -123,7 +143,6 @@
         "name": "Simiabraz",
         "img": "img/pokemon/392.png",
         "generation": 4,
-        "displayText": "Ses techniques de combat inédites\nà base de pieds et poings enflammés\nsont redoutables.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -153,6 +172,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il pratique un art martial spécial qui utilise tous ses membres. Sa flamme ne s'éteint jamais.",
+            "Sa couronne de feu trahit son tempérament bouillant. Sa vitesse est inégalée.",
+            "Ses techniques de combat inédites à base de pieds et poings enflammés sont redoutables."
+        ],
         "region": "Sinnoh",
         "rate": 5,
         "rateType": "starter"
@@ -162,7 +186,6 @@
         "name": "Tiplouf",
         "img": "img/pokemon/393.png",
         "generation": 4,
-        "displayText": "Malgré sa démarche maladroite et\nses pertes d’équilibre, il bombe\ntoujours fièrement le torse.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -173,6 +196,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il est fier et déteste accepter la nourriture qu'on lui offre. Son pelage épais le protège du froid.",
+            "Il vit sur les côtes des régions nordiques. C'est un nageur doué, qui peut plonger durant 10 minutes.",
+            "Malgré sa démarche maladroite et ses pertes d’équilibre, il bombe toujours fièrement le torse."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "starter"
@@ -182,7 +210,6 @@
         "name": "Prinplouf",
         "img": "img/pokemon/394.png",
         "generation": 4,
-        "displayText": "La fierté du Prinplouf est si\ngrande qu’il lui est impossible\nde vivre en groupe.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -212,6 +239,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il vit seul, à l'écart de ses pairs. Chaque individu est convaincu d'être meilleur que les autres.",
+            "Les coups violents de ses ailes tranchent le bois le plus dur. Il chasse dans les eaux glacées.",
+            "La fierté du PRINPLOUF est si grande qu’il lui est impossible de vivre en groupe."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "starter"
@@ -221,7 +253,6 @@
         "name": "Pingoléon",
         "img": "img/pokemon/395.png",
         "generation": 4,
-        "displayText": "S’il voit son honneur bafoué, il\nest capable de faire des ravages\navec ses ailes tranchantes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -232,6 +263,11 @@
         "type1": "water",
         "type2": "steel",
         "variants": [],
+        "displayTexts": [
+            "Les trois cornes de son bec sont le symbole de sa force. Celles du chef sont plus grosses que les autres.",
+            "Il nage aussi vite qu'un hors-bord. Le tranchant de ses ailes peut fendre un bloc de glace à la dérive.",
+            "S’il voit son honneur bafoué, il est capable de faire des ravages avec ses ailes tranchantes."
+        ],
         "region": "Sinnoh",
         "rate": 5,
         "rateType": "starter"
@@ -241,7 +277,6 @@
         "name": "Étourmi",
         "img": "img/pokemon/396.png",
         "generation": 4,
-        "displayText": "La faiblesse des Étourmi les force\nà vivre en groupe, mais ils se\nchamaillent souvent.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -252,6 +287,11 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Ils volent en nombre. Bien que minuscule, il bat des ailes avec une vigueur impressionnante.",
+            "Il est difficile à repérer lorsqu'il n'évolue pas au sein d'une grande volée. Ses cris sont stridents.",
+            "La faiblesse des ETOURMI les force à vivre en groupe, mais ils se chamaillent souvent."
+        ],
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common"
@@ -261,7 +301,6 @@
         "name": "Étourvol",
         "img": "img/pokemon/397.png",
         "generation": 4,
-        "displayText": "Conscient de sa propre faiblesse,\nil vit toujours en groupe, piaillant\nbruyamment quand il est seul.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -272,6 +311,11 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il survole les forêts et les champs en quête de Pokémon Insecte. Ils forment de grandes volées.",
+            "Il peuple les champs et les forêts. Lorsque deux volées se croisent, elles luttent pour le territoire.",
+            "Conscient de sa propre faiblesse, il vit toujours en groupe, piaillant bruyamment quand il est seul."
+        ],
         "region": "Sinnoh",
         "rate": 56,
         "rateType": "common"
@@ -281,7 +325,6 @@
         "name": "Étouraptor",
         "img": "img/pokemon/398.png",
         "generation": 4,
-        "displayText": "Il combattra sans relâche, même\nblessé. Il prend grand soin de sa\nmèche.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -305,6 +348,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Un Pokémon sauvage qui a le courage de défier des ennemis beaucoup plus grands que lui.",
+            "Ses ailes et ses pattes ont des muscles développés. Il peut voler en agrippant un petit Pokémon.",
+            "Il combattra sans relâche, même blessé. Il prend grand soin de sa mèche."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -314,7 +362,6 @@
         "name": "Keunotor",
         "img": "img/pokemon/399.png",
         "generation": 4,
-        "displayText": "Une étude a montré que les dents\ndu Keunotor poussaient aussi\nvite que celles du Rattata.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -325,6 +372,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Rien ne peut perturber ses nerfs d'acier. Il est plus agile et énergique qu'il n'y paraît.",
+            "Il ronge constamment des troncs et des pierres pour se faire les incisives. Il niche le long de l'eau.",
+            "Une étude a montré que les dents du KEUNOTOR poussaient aussi vite que celles du RATTATA."
+        ],
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common"
@@ -334,7 +386,6 @@
         "name": "Castorno",
         "img": "img/pokemon/400.png",
         "generation": 4,
-        "displayText": "Les digues insubmersibles qu’il\nconstruit font le bonheur des\nhabitants proches.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -358,6 +409,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il construit des barrages de boue et d'écorce le long des fleuves. C'est un ouvrier de renom.",
+            "Même s'il est plutôt pataud sur la terre ferme, ce Pokémon nage aussi vite que BARPAU.",
+            "Les digues insubmersibles qu’il construit font le bonheur des habitants proches."
+        ],
         "region": "Sinnoh",
         "rate": 63,
         "rateType": "common"
@@ -367,7 +423,6 @@
         "name": "Crikzik",
         "img": "img/pokemon/401.png",
         "generation": 4,
-        "displayText": "Quand il tombe du haut de ses\npetites pattes, ses antennes\nfont un bruit de xylophone.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -378,6 +433,11 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Quand il bascule sa tête d'avant en arrière, ses antennes se heurtent dans un son de xylophone.",
+            "Il communique au son de ses antennes qui s'entrechoquent. Ce son marque l'arrivée de l'automne.",
+            "Quand il tombe du haut de ses petites pattes, ses antennes font un bruit de xylophone."
+        ],
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common"
@@ -387,7 +447,6 @@
         "name": "Mélokrik",
         "img": "img/pokemon/402.png",
         "generation": 4,
-        "displayText": "Ses cris sont tellement variés qu’il\nexiste un village où on organise\ndes concours en leur honneur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -411,6 +470,11 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Il croise ses bras affûtés devant son torse pour crier. Il compose tout un tas de mélodies.",
+            "Il exprime ses émotions par des mélodies. Les scientifiques étudient actuellement leur structure.",
+            "Ses cris sont tellement variés qu’il existe un village où on organise des concours en leur honneur."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -420,7 +484,6 @@
         "name": "Lixy",
         "img": "img/pokemon/403.png",
         "generation": 4,
-        "displayText": "Ses muscles génèrent un courant\nélectrique lorsqu’ils travaillent.\nIl s’illumine en cas de danger.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -431,6 +494,11 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Sa fourrure étincelle en cas de danger. Il profite du fait que l'ennemi est aveuglé pour s'enfuir.",
+            "Les muscles de ses pattes avant produisent de l'électricité. Son corps s'illumine en cas de danger.",
+            "Ses muscles génèrent un courant électrique lorsqu’ils travaillent. Il s’illumine en cas de danger."
+        ],
         "region": "Sinnoh",
         "rate": 128,
         "rateType": "common"
@@ -440,7 +508,6 @@
         "name": "Luxio",
         "img": "img/pokemon/404.png",
         "generation": 4,
-        "displayText": "Le courant qui circule à la pointe\nde ses griffes est capable de faire\nperdre connaissance à ses proies.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -451,6 +518,11 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "L'électricité libérée par ses griffes peut assommer l'ennemi. Il vit en petits groupes.",
+            "Il pose ses pattes avant sur ses pairs et émet des impulsions avec ses griffes pour communiquer.",
+            "Le courant qui circule à la pointe de ses griffes est capable de faire perdre connaissance à ses proies."
+        ],
         "region": "Sinnoh",
         "rate": 56,
         "rateType": "common"
@@ -460,7 +532,6 @@
         "name": "Luxray",
         "img": "img/pokemon/405.png",
         "generation": 4,
-        "displayText": "Il est capable de voir à travers\nles murs pour chasser des proies\nou retrouver ses petits égarés.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -484,6 +555,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Ses yeux voient à travers tout. Il repère les proies cachées derrière un objet pour les capturer.",
+            "Quand ses yeux se dorent, il peut repérer une proie cachée, même si elle est derrière un mur.",
+            "Il est capable de voir à travers les murs pour chasser des proies ou retrouver ses petits égarés."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -493,7 +569,6 @@
         "name": "Abra",
         "img": "img/pokemon/63.png",
         "generation": 1,
-        "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -504,6 +579,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il dort 18 heures par jour. Même éveillé, il ne prend pas la peine de se lever pour se téléporter.",
+            "Même assoupi, ce Pokémon maintient son radar télépathique activé. Il se téléporte en cas de danger.",
+            "L’utilisation de ses pouvoirs mentaux le fatigue tellement qu’il dort 18 heures par jour."
+        ],
         "region": "Sinnoh",
         "rate": 38,
         "rateType": "common"
@@ -513,7 +593,6 @@
         "name": "Kadabra",
         "img": "img/pokemon/64.png",
         "generation": 1,
-        "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -524,6 +603,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Une ombre inquiétante obscurcit l'écran télé quand il s'approche. Le malheur frappe celui qui la voit.",
+            "Son pouvoir psychique émet des ondes alpha qui brouillent les appareils électroniques.",
+            "Il fixe sa cuillère d’argent afin de concentrer son esprit et d’émettre un maximum d’ondes alpha."
+        ],
         "region": "Sinnoh",
         "rate": 17,
         "rateType": "common"
@@ -533,7 +617,6 @@
         "name": "Alakazam",
         "img": "img/pokemon/65.png",
         "generation": 1,
-        "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -563,6 +646,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Grâce à sa mémoire exceptionnelle, il n'a rien oublié depuis sa naissance. Il a un Q.I. de 5 000.",
+            "Son cerveau surdéveloppé n'a rien à envier à un superordinateur. Ses talents psychiques sont inégalés.",
+            "On dit que les cuillères qu’il tient en permanence ont été créées par la puissance de son esprit."
+        ],
         "region": "Sinnoh",
         "rate": 4,
         "rateType": "common"
@@ -572,7 +660,6 @@
         "name": "Magicarpe",
         "img": "img/pokemon/129.png",
         "generation": 1,
-        "displayText": "Un vénérable Magicarpe peut\nfranchir une montagne en utilisant\nTrempette. Mais c’est tout...",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -583,6 +670,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Ce Pokémon est réputé pour être le plus faible au monde. Nul ne sait comment son espèce perdure.",
+            "Il serait bien incapable de remonter le courant le plus faible. Il passe son temps à barboter.",
+            "Un vénérable MAGICARPE peut franchir une montagne en utilisant Trempette. Mais c’est tout..."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -592,7 +684,6 @@
         "name": "Léviator",
         "img": "img/pokemon/130.png",
         "generation": 1,
-        "displayText": "Quand il se laisse emporter par la\nrage, il ne se calme qu’après avoir\ndétruit tout ce qui l’entoure.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -622,6 +713,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Lorsqu'il apparaît, sa rage ne cesse qu'après qu'il a rasé les plaines et montagnes alentour.",
+            "La littérature ancienne fait état d'un LEVIATOR qui aurait rasé un village sous le coup de la colère.",
+            "Quand il se laisse emporter par la rage, il ne se calme qu’après avoir détruit tout ce qui l’entoure."
+        ],
         "region": "Sinnoh",
         "rate": 7,
         "rateType": "common"
@@ -631,7 +727,6 @@
         "name": "Rozbouton",
         "img": "img/pokemon/406.png",
         "generation": 4,
-        "displayText": "Il est sensible aux variations de\ntempérature et on dit qu’il fleurit\nquand il sent la chaleur du soleil.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 406,
@@ -642,6 +737,11 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "En hiver, son bourgeon se referme pour résister au froid. Il s'ouvre au printemps et libère du pollen.",
+            "Il vit près des mares d'eau claire. Son pollen provoque des rhumes et fait couler le nez.",
+            "Il est sensible aux variations de température et on dit qu’il fleurit quand il sent la chaleur du soleil."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -651,7 +751,6 @@
         "name": "Rosélia",
         "img": "img/pokemon/315.png",
         "generation": 3,
-        "displayText": "Plus le Rosélia est en bonne santé\net plus son parfum est agréable et\nrelaxant pour son entourage.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 406,
@@ -675,6 +774,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Les ROSELIA élevés avec une eau claire et potable font de ravissantes fleurs bariolées.",
+            "Les belles fleurs de son bras sont couvertes d'épines toxiques. N'essayez pas de les cueillir.",
+            "Plus le ROSELIA est en bonne santé et plus son parfum est agréable et relaxant pour son entourage."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -684,7 +788,6 @@
         "name": "Roserade",
         "img": "img/pokemon/407.png",
         "generation": 4,
-        "displayText": "Ses mains contenant chacune des\ntoxines différentes sont capables\nd’asséner de puissants coups.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 406,
@@ -708,6 +811,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Il attire ses proies avec son doux parfum et les achève grâce aux fouets d'épines de ses bras.",
+            "Gracieux comme un danseur, il abat ses fouets ornés d'épines empoisonnées.",
+            "Ses mains contenant chacune des toxines différentes sont capables d’asséner de puissants coups."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -717,7 +825,6 @@
         "name": "Nosferapti",
         "img": "img/pokemon/41.png",
         "generation": 1,
-        "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -728,6 +835,11 @@
         "type1": "poison",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Bien que dépourvu d'yeux, il repère les obstacles grâce aux ultrasons émis par sa gueule.",
+            "Il n'aime pas la lumière du soleil. Il se tapit au fond des grottes et des forêts jusqu'à la nuit tombée.",
+            "Il se repère dans l’espace grâce aux ultrasons émis par sa gueule."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -737,7 +849,6 @@
         "name": "Nosferalto",
         "img": "img/pokemon/42.png",
         "generation": 1,
-        "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -748,6 +859,11 @@
         "type1": "poison",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il aime le sang des humains et des Pokémon. Il erre la nuit en quête d'un cou où planter ses crocs.",
+            "Quand il se met à sucer du sang, il ne s'arrête qu'une fois rassasié. C'est un chasseur nocturne.",
+            "Ses crocs acérés et creux peuvent pénétrer la plus épaisse des peaux et sucer le sang de la victime."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -757,7 +873,6 @@
         "name": "Nostenfer",
         "img": "img/pokemon/169.png",
         "generation": 2,
-        "displayText": "La transformation de ses pattes en\nailes a certes amélioré sa capacité\nà voler, mais pas à marcher.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -787,6 +902,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il vole rapidement et sans faire de bruit grâce à ses quatre ailes. C'est un Pokémon nocturne.",
+            "Les pattes de ce Pokémon se sont transformées en ailes, ce qui a amélioré ses capacités de vol.",
+            "La transformation de ses pattes en ailes a certes amélioré sa capacité à voler, mais pas à marcher."
+        ],
         "region": "Sinnoh",
         "rate": 6,
         "rateType": "common"
@@ -796,7 +916,6 @@
         "name": "Racaillou",
         "img": "img/pokemon/74.png",
         "generation": 1,
-        "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -807,6 +926,11 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Nombre d'entre eux vivent sur des chemins montagneux où ils restent enfouis à épier les alpinistes.",
+            "Son corps se fond dans la roche. Ces Pokémon se bousculent au cours d'épreuves de force.",
+            "Au repos, rien ne le distingue d’un vulgaire caillou. Malheur à ceux qui lui marchent dessus par mégarde!"
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -816,7 +940,6 @@
         "name": "Gravalanch",
         "img": "img/pokemon/75.png",
         "generation": 1,
-        "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -827,6 +950,11 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "GRAVALANCH creuse son terrier à flanc de montagne en perçant des galeries horizontales.",
+            "Il dévale les pentes sans crainte des éclats qu'il sème. Il mange une tonne de pierres chaque jour.",
+            "Il dévale les montagnes pour se déplacer. Une fois qu’il a pris tout son élan, dur dur de l’arrêter!"
+        ],
         "region": "Sinnoh",
         "rate": 19,
         "rateType": "common"
@@ -836,7 +964,6 @@
         "name": "Grolem",
         "img": "img/pokemon/76.png",
         "generation": 1,
-        "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -866,6 +993,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Il mue une fois par an. Son corps rocailleux est si dur qu'il résiste même à la dynamite.",
+            "A force de dévaler les falaises, il a creusé de larges sillons. Mieux vaut ne pas s'en approcher. ",
+            "Aucun explosif ne pourrait entamer sa carapace de pierre. Il mue une fois par an."
+        ],
         "region": "Sinnoh",
         "rate": 3,
         "rateType": "common"
@@ -875,7 +1007,6 @@
         "name": "Onix",
         "img": "img/pokemon/95.png",
         "generation": 1,
-        "displayText": "Il se nourrit des pierres qu’il\nrencontre en creusant le sol.\nIl peut creuser à 80 km/h!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -886,6 +1017,11 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il provoque des secousses sismiques en creusant. Il peut atteindre les 80 km/h.",
+            "Il traverse le sol en se tortillant grâce à son long corps robuste. Il se nourrit en creusant.",
+            "Il se nourrit des pierres qu’il rencontre en creusant le sol. Il peut creuser à 80 km/h!"
+        ],
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common"
@@ -895,7 +1031,6 @@
         "name": "Steelix",
         "img": "img/pokemon/208.png",
         "generation": 2,
-        "displayText": "On pense que son corps s’est\ntransformé à cause du fer contenu\ndans la terre dont il se nourrit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -925,6 +1060,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Grâce à la température élevée et la haute pression souterraines, son corps est plus dur que le métal.",
+            "Ses mâchoires robustes peuvent broyer la pierre. Ses yeux percent la pénombre souterraine.",
+            "On pense que son corps s’est transformé à cause du fer contenu dans la terre dont il se nourrit."
+        ],
         "region": "Sinnoh",
         "rate": 5,
         "rateType": "common"
@@ -934,7 +1074,6 @@
         "name": "Kranidos",
         "img": "img/pokemon/408.png",
         "generation": 4,
-        "displayText": "Il vivait dans la jungle il y a\n100 millions d’années. Il abat\nun arbre d’un coup de tête.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -945,6 +1084,11 @@
         "type1": "rock",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Il vivait dans la jungle il y a environ 100 millions d'années. Son crâne est dur comme du fer.",
+            "On l'a ressuscité à partir d'un fossile de fer en forme de balle. Il abat ses proies à coups de tête.",
+            "Il vivait dans la jungle il y a 100 millions d’années. Il abat un arbre d’un coup de tête."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -954,7 +1098,6 @@
         "name": "Charkos",
         "img": "img/pokemon/409.png",
         "generation": 4,
-        "displayText": "Quand deux Charkos se rentrent\ndedans, leur crâne extrêmement\népais les empêche de s’assommer.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -978,6 +1121,11 @@
                 "type2": "rock"
             }
         ],
+        "displayTexts": [
+            "Son violent coup de tête est assez puissant pour pulvériser les matériaux les plus résistants.",
+            "Son crâne est dur comme du fer. Cette brute abat des arbres quand elle chasse sa proie dans la jungle.",
+            "Quand deux CHARKOS se rentrent dedans, leur crâne extrêmement épais les empêche de s’assommer."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -987,7 +1135,6 @@
         "name": "Dinoclier",
         "img": "img/pokemon/410.png",
         "generation": 4,
-        "displayText": "Il est si bien protégé qu’il peut\ndéguster Baies et herbe fraîche\nsans craindre de prédateurs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -998,6 +1145,11 @@
         "type1": "rock",
         "type2": "steel",
         "variants": [],
+        "displayTexts": [
+            "Un Pokémon qui vivait dans la jungle il y a 100 millions d'années. Son visage est très dur.",
+            "Il a l'habitude de polir son visage en le frottant contre un tronc. Il craint les attaques dans le dos.",
+            "Il est si bien protégé qu’il peut déguster Baies et herbe fraîche sans craindre de prédateurs."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -1007,7 +1159,6 @@
         "name": "Bastiodon",
         "img": "img/pokemon/411.png",
         "generation": 4,
-        "displayText": "En groupe, ils protègent leurs\npetits en formant autour d’eux\nune impénétrable muraille.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1031,6 +1182,11 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Il résiste à toute attaque frontale. C'est un Pokémon docile qui se nourrit d'herbe et de Baies.",
+            "En cas d'attaque, ils forment un mur avec leur visage en forme de bouclier pour protéger les petits.",
+            "En groupe, ils protègent leurs petits en formant autour d’eux une impénétrable muraille."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -1040,7 +1196,6 @@
         "name": "Machoc",
         "img": "img/pokemon/66.png",
         "generation": 1,
-        "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1051,6 +1206,11 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Il muscle son corps en soulevant régulièrement un GRAVALANCH. Il est rompu à tous les arts martiaux.",
+            "Il a beau s'entraîner, ses muscles ne fatiguent jamais. Il vit dans les montagnes à l'écart des humains.",
+            "Malgré sa petite taille, sa force lui permet de soulever plusieurs RACAILLOU à la fois."
+        ],
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common"
@@ -1060,7 +1220,6 @@
         "name": "Machopeur",
         "img": "img/pokemon/67.png",
         "generation": 1,
-        "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1071,6 +1230,11 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "La force herculéenne du MACHOPEUR est très dangereuse. Il utilise une ceinture pour contenir son énergie.",
+            "Il peut soulever un camion d'une main. Il se sert de sa force pour aider dans les tâches physiques.",
+            "Il soulève les plus lourdes charges avec plaisir et facilité. Il donne un coup de main tout en s’entraînant!"
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -1080,7 +1244,6 @@
         "name": "Mackogneur",
         "img": "img/pokemon/68.png",
         "generation": 1,
-        "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1110,6 +1273,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Ses quatre bras frappent à une vitesse aveuglante. Il peut porter 1 000 coups en deux secondes.",
+            "Il peut renverser un train d'un simple coup de poing, mais il bute sur les tâches plus délicates.",
+            "La puissance et la rapidité de ses quatre bras puissants font des ravages sur ses adversaires."
+        ],
         "region": "Sinnoh",
         "rate": 3,
         "rateType": "common"
@@ -1119,7 +1287,6 @@
         "name": "Psykokwak",
         "img": "img/pokemon/54.png",
         "generation": 1,
-        "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1130,6 +1297,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Quand son mal de crâne empire, il développe d'étranges pouvoirs dont il ne se souvient jamais.",
+            "Possède d'étranges pouvoirs qu'il oublie après les avoir employés. Reconnaissable à son air ahuri.",
+            "Ses pouvoirs déconcertants et mystérieux lui font subir de constantes migraines."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -1139,7 +1311,6 @@
         "name": "Akwakwak",
         "img": "img/pokemon/55.png",
         "generation": 1,
-        "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1169,6 +1340,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Un habitant des lacs. Il nage plus vite qu'un champion humain de natation.",
+            "Fend les eaux grâce aux nageoires de ses membres très développés. Le meilleur nageur parmi les Pokémon.",
+            "Ses membres palmés et son corps parfaitement adapté font de lui un nageur exceptionnel."
+        ],
         "region": "Sinnoh",
         "rate": 12,
         "rateType": "common"
@@ -1178,7 +1354,6 @@
         "name": "Cheniti",
         "img": "img/pokemon/412.png",
         "generation": 4,
-        "displayText": "Nul ne sait comment il y parvient,\nmais il arrive toujours à se former\nune cape, où qu’il soit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1200,6 +1375,11 @@
                 "type2": "bug"
             }
         ],
+        "displayTexts": [
+            "Pour se protéger des vents glacés de l'hiver, il s'est tissé une cape de feuilles et de brindilles.",
+            "S'il perd sa cape au combat, il en tisse rapidement une nouvelle avec ce qui lui tombe sous la main.",
+            "Nul ne sait comment il y parvient, mais il arrive toujours à se former une cape, où qu’il soit."
+        ],
         "region": "Sinnoh",
         "rate": 64,
         "rateType": "common"
@@ -1209,7 +1389,6 @@
         "name": "Cheniselle",
         "img": "img/pokemon/413.png",
         "generation": 4,
-        "displayText": "À l’évolution, son corps absorbe\nles matériaux à proximité et peut\nainsi présenter divers aspects.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1231,6 +1410,11 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Quand CHENITI a évolué, sa cape a fusionné avec son corps. CHENISELLE ne s'en sépare jamais.",
+            "Son apparence varie selon le lieu d'évolution. Son corps est façonné avec les matériaux à disposition.",
+            "A l’évolution, son corps absorbe les matériaux à proximité et peut ainsi présenter divers aspects."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -1240,7 +1424,6 @@
         "name": "Papilord",
         "img": "img/pokemon/414.png",
         "generation": 4,
-        "displayText": "Il adore le nectar des fleurs mais\nn’en récolte pas lui-même.\nIl préfère en voler à un Apitrini.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1264,6 +1447,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il aime le nectar des fleurs et n'hésite pas à voler celui que récupère APITRINI.",
+            "Il n'a pas de nid. Il survole les champs et les montagnes en quête de nectar floral.",
+            "Il adore le nectar des fleurs mais n’en récolte pas lui-même. Il préfère en voler à un APITRINI."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -1273,7 +1461,6 @@
         "name": "Chenipotte",
         "img": "img/pokemon/265.png",
         "generation": 3,
-        "displayText": "Cible favorite des Pokémon Oiseaux,\nil tente de se protéger avec ses\népines venimeuses.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1284,6 +1471,11 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Il adore manger des feuilles. Si un ETOURMI l'attaque, il riposte avec les piquants de son postérieur.",
+            "Il sécrète une soie blanche qui colle au contact de l'air. Il s'en sert pour immobiliser ses ennemis.",
+            "Cible favorite des Pokémon Oiseaux, il tente de se protéger avec ses épines venimeuses."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -1293,7 +1485,6 @@
         "name": "Armulys",
         "img": "img/pokemon/266.png",
         "generation": 3,
-        "displayText": "Il attend d’évoluer dans son cocon\nde soie accroché aux branches et\nse nourrit d’eau de pluie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1304,6 +1495,11 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Il s'accroche en enroulant sa soie autour des branches. Il reste immobile en attendant d'évoluer.",
+            "Il boit la rosée récoltée par sa soie en attendant d'évoluer. Il est à l'abri dans son robuste cocon.",
+            "Il attend d’évoluer dans son cocon de soie accroché aux branches et se nourrit d’eau de pluie."
+        ],
         "region": "Sinnoh",
         "rate": 19,
         "rateType": "common"
@@ -1313,7 +1509,6 @@
         "name": "Charmillon",
         "img": "img/pokemon/267.png",
         "generation": 3,
-        "displayText": "Malgré les apparences, il est très\nagressif et attaque avec sa trompe\nquand on le dérange.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1337,6 +1532,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il est très agressif. Il pique sa proie avec son long museau étroit et absorbe sa vitalité.",
+            "Lorsque les champs fleurissent, il volette en récoltant le pollen. Il est plus sauvage qu'il n'y paraît.",
+            "Malgré les apparences, il est très agressif et attaque avec sa trompe quand on le dérange."
+        ],
         "region": "Sinnoh",
         "rate": 3,
         "rateType": "common"
@@ -1346,7 +1546,6 @@
         "name": "Blindalys",
         "img": "img/pokemon/268.png",
         "generation": 3,
-        "displayText": "Rancunier, il n’oublie aucune des\nattaques subies dans le cocon et\nse venge une fois qu’il a évolué.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1357,6 +1556,11 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Il est au chaud dans son cocon. Ses cellules produisent l'énergie nécessaire à son évolution.",
+            "Il encaisse les coups, protégé par son dur cocon. Il n'oublie jamais le visage d'un ennemi.",
+            "Rancunier, il n’oublie aucune des attaques subies dans le cocon et se venge une fois qu’il a évolué."
+        ],
         "region": "Sinnoh",
         "rate": 19,
         "rateType": "common"
@@ -1366,7 +1570,6 @@
         "name": "Papinox",
         "img": "img/pokemon/269.png",
         "generation": 3,
-        "displayText": "Il disperse un nuage de poudre\ntoxique à chaque coup d’aile. Il\naime les feuilles d’arbres urbains.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1390,6 +1593,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Ce Pokémon nocturne est attiré par les lueurs de la ville et aime les feuilles des arbres urbains.",
+            "Quand on l'attaque, il bat des ailes pour répandre sa poudre toxique. Il sort après le coucher du soleil.",
+            "Il disperse un nuage de poudre toxique à chaque coup d’aile. Il aime les feuilles d’arbres urbains."
+        ],
         "region": "Sinnoh",
         "rate": 3,
         "rateType": "common"
@@ -1399,7 +1607,6 @@
         "name": "Apitrini",
         "img": "img/pokemon/415.png",
         "generation": 4,
-        "displayText": "Ce trio inséparable depuis la\nnaissance récolte du miel\npour satisfaire Apireine.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1410,6 +1617,11 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Un Pokémon qui en regroupe trois autres. Il est toujours occupé à apporter du nectar à APIREINE.",
+            "Il récolte le nectar et l'amène à la colonie. La nuit, ils s'assemblent pour bâtir une ruche et s'endormir.",
+            "Ce trio inséparable depuis la naissance récolte du miel pour satisfaire APIREINE."
+        ],
         "region": "Sinnoh",
         "rate": 64,
         "rateType": "common"
@@ -1419,7 +1631,6 @@
         "name": "Apireine",
         "img": "img/pokemon/416.png",
         "generation": 4,
-        "displayText": "Ce Pokémon utilise des phéromones\npour donner des ordres de combat\naux larves dans son abdomen.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1443,6 +1654,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Son abdomen est un rayon où vivent ses larves, élevées avec le nectar récolté par APITRINI.",
+            "En cas de danger, les larves de son rayon de 6 alvéoles ripostent. Il n'y en a qu'un dans chaque colonie.",
+            "Ce Pokémon utilise des phéromones pour donner des ordres de combat aux larves dans son abdomen."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -1452,7 +1668,6 @@
         "name": "Pachirisu",
         "img": "img/pokemon/417.png",
         "generation": 4,
-        "displayText": "Il arrive que deux Pachirisu se\nfrottent les joues pour partager\nl’électricité qu’ils ont accumulée.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1476,6 +1691,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il roule des boules de poils pleines d'électricité statique et les range dans des souches avec des Baies.",
+            "Les poches de ses joues produisent de l'électricité et sa queue envoie des éclairs. Il vit dans les arbres.",
+            "Il arrive que deux PACHIRISU se frottent les joues pour partager l’électricité qu’ils ont accumulée."
+        ],
         "region": "Sinnoh",
         "rate": 112,
         "rateType": "common"
@@ -1485,7 +1705,6 @@
         "name": "Mustébouée",
         "img": "img/pokemon/418.png",
         "generation": 4,
-        "displayText": "Il utilise ses deux queues comme\nune hélice pour se propulser sous\nl’eau et trancher les algues.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1496,6 +1715,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Sa bouée est pareille à un collier gonflable. Quand il flotte, il garde la tête à l'air libre.",
+            "Il nage en faisant tournoyer ses deux queues comme une hélice. Sa bouée s'affaisse quand il plonge.",
+            "Il utilise ses deux queues comme une hélice pour se propulser sous l’eau et trancher les algues."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -1505,7 +1729,6 @@
         "name": "Mustéflott",
         "img": "img/pokemon/419.png",
         "generation": 4,
-        "displayText": "Il chasse souvent près des ports\nde pêche où il sauve parfois les\ngens tombés à la mer.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1529,6 +1752,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il flotte grâce à sa bouée très développée. Il vole au secours des gens sur le point de se noyer.",
+            "Il a développé une bouée pour poursuivre ses proies aquatiques. Elle fait office de canot gonflable.",
+            "Il chasse souvent près des ports de pêche où il sauve parfois les gens tombés à la mer."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -1538,7 +1766,6 @@
         "name": "Ceribou",
         "img": "img/pokemon/420.png",
         "generation": 4,
-        "displayText": "Sa petite boule rose est nutritive\net délicieuse. Les Étourmi en\nraffolent.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1549,6 +1776,11 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "La petite boule renferme les délicieux nutriments sucrés dont il a besoin pour évoluer.",
+            "Il rougit au soleil. Quand la petite boule est à court de nutriments, elle fane en signe d'évolution.",
+            "Sa petite boule rose est nutritive et délicieuse. Les ETOURMI en raffolent."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -1558,7 +1790,6 @@
         "name": "Ceriflor",
         "img": "img/pokemon/421.png",
         "generation": 4,
-        "displayText": "Sous un grand soleil, il ouvre\nses pétales pour en absorber\nles rayons.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1587,6 +1818,11 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Il fleurit lorsque le soleil est au beau fixe. Il cherche à prendre sa revanche sur une vie de bourgeon.",
+            "Ce timide bourgeon devient une fleur joyeuse. Il reprend sa forme de bourgeon au coucher du soleil.",
+            "Sous un grand soleil, il ouvre ses pétales pour en absorber les rayons."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -1596,7 +1832,6 @@
         "name": "Sancoki",
         "img": "img/pokemon/422.png",
         "generation": 4,
-        "displayText": "Un étrange liquide mauve s’échappe\nde son corps, ne lui appuyez pas\ndessus.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1613,6 +1848,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Sa couleur et sa forme varient selon les régions. On en recense deux types à Sinnoh.",
+            "Il vit le long des points d'eau. Sa morphologie a changé pour s'adapter à son environnement.",
+            "Un étrange liquide mauve s’échappe de son corps, ne lui appuyez pas dessus."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -1622,7 +1862,6 @@
         "name": "Tritosor",
         "img": "img/pokemon/423.png",
         "generation": 4,
-        "displayText": "Ses gènes ont démontré qu’il avait\njadis une carapace couvrant la\ntotalité de son dos.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1657,6 +1896,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Son corps pliable est dépourvu d'os. Lorsqu'on tranche un de ses membres, il repousse immédiatement.",
+            "Jadis, il semble qu'il portait une grande carapace pour se protéger. Il hante les eaux peu profondes.",
+            "Ses gènes ont démontré qu’il avait jadis une carapace couvrant la totalité de son dos."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -1666,7 +1910,6 @@
         "name": "Scarhino",
         "img": "img/pokemon/214.png",
         "generation": 2,
-        "displayText": "Il défend vaillamment sa réserve de\nmiel personnelle à grand renfort\nde coups de corne.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1696,6 +1939,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Il arpente la forêt en quête de sève, son mets favori. Il est assez fort pour projeter l'ennemi.",
+            "Ses jambes et ses griffes robustes lui donnent la force nécessaire pour projeter l'ennemi au loin.",
+            "Il défend vaillamment sa réserve de miel personnelle à grand renfort de coups de corne."
+        ],
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common"
@@ -1705,7 +1953,6 @@
         "name": "Capumain",
         "img": "img/pokemon/190.png",
         "generation": 2,
-        "displayText": "Sa queue est aussi agile que ses\nmains. Il vit en haut des grands\narbres.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1716,6 +1963,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il utilise sa queue pour cueillir les fruits inaccessibles. Elle est plus agile que ses mains.",
+            "Il enroule sa queue autour d'une branche pour ne pas tomber en dormant. Il vit en haut des arbres.",
+            "Sa queue est aussi agile que ses mains. Il vit en haut des grands arbres."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -1725,7 +1977,6 @@
         "name": "Capidextre",
         "img": "img/pokemon/424.png",
         "generation": 4,
-        "displayText": "Ses queues jumelles sont si agiles\net efficaces qu’il ne se sert que\ntrès rarement de ses bras.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1749,6 +2000,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Il se nourrit de noix qu'il épluche avec ses deux queues habiles. Il utilise de moins en moins ses bras.",
+            "Ils travaillent en grandes colonies et relient leurs queues pour former un anneau en signe d'amitié.",
+            "Ses queues jumelles sont si agiles et efficaces qu’il ne se sert que très rarement de ses bras."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -1758,7 +2014,6 @@
         "name": "Baudrive",
         "img": "img/pokemon/425.png",
         "generation": 4,
-        "displayText": "Sa façon de flotter sans but au\ngré du vent lui a valu le surnom\nde “bouée des esprits égarés”.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1769,6 +2024,11 @@
         "type1": "ghost",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Un Pokémon né de l'esprit des gens et des Pokémon. Il aime les saisons chaudes et humides.",
+            "Il tire sur les mains des enfants pour les kidnapper. Mais il finit toujours par se faire entraîner.",
+            "Sa façon de flotter sans but au gré du vent lui a valu le surnom de “bouée des esprits égarés”."
+        ],
         "region": "Sinnoh",
         "rate": 72,
         "rateType": "common"
@@ -1778,7 +2038,6 @@
         "name": "Grodrive",
         "img": "img/pokemon/426.png",
         "generation": 4,
-        "displayText": "Des nuées de Grodrive dérivent\ndans le ciel au crépuscule. Ils\ndisparaissent dès qu’on les voit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1802,6 +2061,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il somnole la journée et s'envole en grands groupes le soir venu. Nul ne sait où ils vont.",
+            "Il peut embarquer des gens et des Pokémon, mais nul ne sait où il va atterrir car il ne fait que flotter.",
+            "Des nuées de GRODRIVE dérivent dans le ciel au crépuscule. Ils disparaissent dès qu’on les voit."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -1811,7 +2075,6 @@
         "name": "Laporeille",
         "img": "img/pokemon/427.png",
         "generation": 4,
-        "displayText": "Ses oreilles repliées se déroulent\navec une force capable de briser\nun gros rocher.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1822,6 +2085,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il frappe l'ennemi en déroulant violemment ses oreilles. Cela peut faire pleurer un adulte.",
+            "Il dresse les oreilles quand il sent un danger. Il dort la tête dans sa fourrure pendant les nuits froides.",
+            "Ses oreilles repliées se déroulent avec une force capable de briser un gros rocher."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -1831,7 +2099,6 @@
         "name": "Lockpin",
         "img": "img/pokemon/428.png",
         "generation": 4,
-        "displayText": "Il est capable de décocher de\npuissants coups de pied si on\ntouche à ses délicates oreilles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1855,6 +2122,11 @@
                 "type2": "fairy"
             }
         ],
+        "displayTexts": [
+            "Un Pokémon extrêmement prudent. Il couvre son corps de ses oreilles pelucheuses en cas de danger.",
+            "Il est très coquet et n'oublie jamais de toiletter ses oreilles. Il avance en bonds énergiques.",
+            "Il est capable de décocher de puissants coups de pied si on touche à ses délicates oreilles."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -1864,7 +2136,6 @@
         "name": "Fantominus",
         "img": "img/pokemon/92.png",
         "generation": 1,
-        "displayText": "Son corps composé de gaz toxique\npourrait asphyxier n’importe qui\nen quelques secondes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1875,6 +2146,11 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Le corps de ce Pokémon est composé de gaz à 95%. Une bourrasque suffit à le disperser.",
+            "Un Pokémon né de gaz toxiques. Son nuage toxique peut terrasser les ennemis les plus imposants.",
+            "Son corps composé de gaz toxique pourrait asphyxier n’importe qui en quelques secondes."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -1884,7 +2160,6 @@
         "name": "Spectrum",
         "img": "img/pokemon/93.png",
         "generation": 1,
-        "displayText": "Il adore se tapir dans l’ombre et\nfaire frissonner ses proies en leur\ntouchant l’épaule.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1895,6 +2170,11 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il peut traverser n'importe quel obstacle. Il rôde dans les murs pour surveiller ses ennemis.",
+            "Il vole l'énergie vitale de l'ennemi d'un coup de langue gazeuse. Il aime chasser dans l'ombre.",
+            "Il adore se tapir dans l’ombre et faire frissonner ses proies en leur touchant l’épaule."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -1904,7 +2184,6 @@
         "name": "Ectoplasma",
         "img": "img/pokemon/94.png",
         "generation": 1,
-        "displayText": "Si vous croisez un regard\ninquiétant qui perce la nuit,\nc’est sûrement un Ectoplasma.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1934,6 +2213,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "On dit que lorsqu'ECTOPLASMA se cache dans l'ombre, la température alentour chute de 5 °C.",
+            "Il guette l'occasion de voler l'énergie vitale de sa proie, caché dans un coin sombre de la pièce.",
+            "Si vous croisez un regard inquiétant qui perce la nuit, c’est sûrement un ECTOPLASMA."
+        ],
         "region": "Sinnoh",
         "rate": 3,
         "rateType": "common"
@@ -1943,7 +2227,6 @@
         "name": "Feuforêve",
         "img": "img/pokemon/200.png",
         "generation": 2,
-        "displayText": "Il fait peur aux aventuriers en\npleine nuit et se nourrit de leur\nfrayeur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1954,6 +2237,11 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [],
+        "displayTexts": [
+            "Il adore se faufiler derrière les gens la nuit pour les effrayer avec son cri strident.",
+            "Il se nourrit de la peur absorbée par ses orbes rouges. Il somnole à l'ombre en journée.",
+            "Il fait peur aux aventuriers en pleine nuit et se nourrit de leur frayeur."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -1963,7 +2251,6 @@
         "name": "Magirêve",
         "img": "img/pokemon/429.png",
         "generation": 4,
-        "displayText": "Pareil à une incantation magique,\nson cri n’est que très rarement\nsource de joie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1993,6 +2280,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Son cri rappelle une incantation. Ceux qui l'entendent souffrent de migraines et d'hallucinations.",
+            "Il psalmodie des incantations. Ce sont souvent des malédictions, mais certaines apportent la joie. ",
+            "Pareil à une incantation magique, son cri n’est que très rarement source de joie."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -2002,7 +2294,6 @@
         "name": "Cornèbre",
         "img": "img/pokemon/198.png",
         "generation": 2,
-        "displayText": "Quand il est en danger, il tente de\nsemer ses poursuivants dans les\nchemins montagneux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2013,6 +2304,11 @@
         "type1": "dark",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "On dit que rencontrer un CORNEBRE la nuit est signe de mauvais augure.",
+            "Il apparaît près des voyageurs pour les attirer en pleine forêt. On prétend qu'il porte malheur.",
+            "Quand il est en danger, il tente de semer ses poursuivants dans les chemins montagneux."
+        ],
         "region": "Sinnoh",
         "rate": 16,
         "rateType": "common"
@@ -2022,7 +2318,6 @@
         "name": "Corboss",
         "img": "img/pokemon/430.png",
         "generation": 4,
-        "displayText": "Son cri profond peut invoquer une\nmeute de Cornèbre. On l’appelle\n“le crieur de mauvais augure”.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2046,6 +2341,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Ce Pokémon nocturne évolue en grandes volées escortées par des CORNEBRE.",
+            "Il demande à ses amis CORNEBRE de lui apporter à manger. Il passe son temps à se pomponner dans son nid.",
+            "Son cri profond peut invoquer une meute de CORNEBRE. On l’appelle “le crieur de mauvais augure”."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -2055,7 +2355,6 @@
         "name": "Chaglam",
         "img": "img/pokemon/431.png",
         "generation": 4,
-        "displayText": "Il a tendance à planter ses griffes\ndans le nez de son Dresseur s’il\nn’a pas été nourri à temps.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2066,6 +2365,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il griffe quand il est en colère et ronronne quand il est heureux. Certains aiment ce côté lunatique.",
+            "Son regard plonge l'ennemi dans une hypnose légère. C'est un Pokémon très lunatique.",
+            "Il a tendance à planter ses griffes dans le nez de son Dresseur s’il n’a pas été nourri à temps."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -2075,7 +2379,6 @@
         "name": "Chaffreux",
         "img": "img/pokemon/432.png",
         "generation": 4,
-        "displayText": "Il plaque ses queues contre son\ndos pour paraître plus grand.\nIl soutient un regard des heures.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2099,6 +2402,11 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Cette brute arrogante n'hésite pas à voler le nid d'autres Pokémon pour s'y installer.",
+            "Il ceinture sa taille de ses queues jumelles pour paraître plus imposant.",
+            "Il plaque ses queues contre son dos pour paraître plus grand. Il soutient un regard des heures."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -2108,7 +2416,6 @@
         "name": "Poissirène",
         "img": "img/pokemon/118.png",
         "generation": 1,
-        "displayText": "Malgré son élégance quand il\nnage, ses coups de corne sont\nredoutables.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2119,6 +2426,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il nage élégamment en agitant sa nageoire caudale comme si c'était une robe. Il a l'allure d'une reine.",
+            "Il nage à 5 nœuds. Quand on l'agresse, il réplique d'un bon coup de corne aiguisée.",
+            "Malgré son élégance quand il nage, ses coups de corne sont redoutables."
+        ],
         "region": "Sinnoh",
         "rate": 40,
         "rateType": "common"
@@ -2128,7 +2440,6 @@
         "name": "Poissoroy",
         "img": "img/pokemon/119.png",
         "generation": 1,
-        "displayText": "En automne, à la saison des amours,\nil fait des réserves de graisse et\narbore des couleurs chatoyantes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2158,6 +2469,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il niche dans des rochers du ruisseau qu'il évide avec sa corne. Il donnerait sa vie pour ses œufs.",
+            "Il utilise sa corne torsadée pour protéger les siens. Il vit dans les rochers creux des ruisseaux.",
+            "En automne, à la saison des amours, il fait des réserves de graisse et arbore des couleurs chatoyantes."
+        ],
         "region": "Sinnoh",
         "rate": 10,
         "rateType": "common"
@@ -2167,7 +2483,6 @@
         "name": "Barloche",
         "img": "img/pokemon/339.png",
         "generation": 3,
-        "displayText": "Son corps glissant est difficile à\nattraper. On dit qu’il a été créé\ndans de la boue solidifiée.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2178,6 +2493,11 @@
         "type1": "water",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il enduit son corps d'une substance visqueuse pour glisser et se libérer quand on l'agrippe.",
+            "Ses barbillons font un excellent radar qui lui permet de repérer ses proies, même en eau trouble.",
+            "Son corps glissant est difficile à attraper. On dit qu’il a été créé dans de la boue solidifiée."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -2187,7 +2507,6 @@
         "name": "Barbicha",
         "img": "img/pokemon/340.png",
         "generation": 3,
-        "displayText": "Il défend férocement son territoire\nen déclenchant des secousses\nterribles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2211,6 +2530,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Il est attaché à son territoire. Il repousse l'ennemi en provoquant des secousses qui portent à 5 km.",
+            "A force de faire trembler le sol en ruant, il a appris à prédire les véritables tremblements de terre.",
+            "Il défend férocement son territoire en déclenchant des secousses terribles."
+        ],
         "region": "Sinnoh",
         "rate": 12,
         "rateType": "common"
@@ -2220,7 +2544,6 @@
         "name": "Korillon",
         "img": "img/pokemon/433.png",
         "generation": 4,
-        "displayText": "Quand il sautille, l’orbe qu’il a\ndans la bouche s’agite et tinte\ncomme une cloche.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 433,
@@ -2231,6 +2554,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il émet des cris en agitant l'orbe à l'arrière de sa gorge. Il avance par bonds désordonnés.",
+            "Il produit un bruit de sonnerie à chaque bond. Il assourdit l'ennemi avec ses cris à haute fréquence.",
+            "Quand il sautille, l’orbe qu’il a dans la bouche s’agite et tinte comme une cloche."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2240,7 +2568,6 @@
         "name": "Éoko",
         "img": "img/pokemon/358.png",
         "generation": 3,
-        "displayText": "Ses cris se répercutent dans son\ncorps creux avant d’exploser en\nnotes mélodieuses et saisissantes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 433,
@@ -2264,6 +2591,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Son langage comporte sept cris. Il les utilise pour faire vibrer l'air et projeter son ennemi.",
+            "Il émet des cris à ultrasons et chevauche le vent pour parcourir de grandes distances.",
+            "Ses cris se répercutent dans son corps creux avant d’exploser en notes mélodieuses et saisissantes."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2273,7 +2605,6 @@
         "name": "Moufouette",
         "img": "img/pokemon/434.png",
         "generation": 4,
-        "displayText": "Son derrière propulse un fluide\nnauséabond qui peut faire fuir les\nPokémon dans un rayon de 2 km.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2284,6 +2615,11 @@
         "type1": "poison",
         "type2": "dark",
         "variants": [],
+        "displayTexts": [
+            "Il se protège en expulsant un fluide nocif par son derrière. La puanteur dure 24 heures.",
+            "Son derrière projette un fluide puant et fétide qu'il utilise pour repousser l'ennemi.",
+            "Son derrière propulse un fluide nauséabond qui peut faire fuir les Pokémon dans un rayon de 2 km."
+        ],
         "region": "Sinnoh",
         "rate": 120,
         "rateType": "common"
@@ -2293,7 +2629,6 @@
         "name": "Moufflair",
         "img": "img/pokemon/435.png",
         "generation": 4,
-        "displayText": "Il attaque en projetant un liquide\nfétide du bout de sa queue. Mieux\nvaut l’attaquer par les airs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2317,6 +2652,11 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Il attaque en projetant un liquide fétide du bout de sa queue. Il peut tirer à 50 mètres.",
+            "Sa queue projette un fluide puant. Plus on le laisse s'écouler et plus son odeur est insoutenable.",
+            "Il attaque en projetant un liquide fétide du bout de sa queue. Mieux vaut l’attaquer par les airs."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -2326,7 +2666,6 @@
         "name": "Méditikka",
         "img": "img/pokemon/307.png",
         "generation": 3,
-        "displayText": "Son entraînement d’ermite lui\npermet de léviter par le seul\npouvoir de la méditation.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2337,6 +2676,11 @@
         "type1": "fighting",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il ne mange qu'une Baie par jour. La faim lui a forgé une volonté de fer.",
+            "Il pratique le yoga tous les jours et développe sa force spirituelle avec la méditation.",
+            "Son entraînement d’ermite lui permet de léviter par le seul pouvoir de la méditation."
+        ],
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common"
@@ -2346,7 +2690,6 @@
         "name": "Charmina",
         "img": "img/pokemon/308.png",
         "generation": 3,
-        "displayText": "Le jeûne lui permet de concentrer\nson esprit au point de déceler\nl’aura de ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2370,6 +2713,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Il a développé son sixième sens grâce au yoga. Ses mouvements sont gracieux.",
+            "Sa méditation quotidienne a développé sa force spirituelle. Il peut lire dans l'esprit des gens.",
+            "Le jeûne lui permet de concentrer son esprit au point de déceler l’aura de ses adversaires."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -2379,7 +2727,6 @@
         "name": "Archéomire",
         "img": "img/pokemon/436.png",
         "generation": 4,
-        "displayText": "Certains scientifiques soutiennent\nque ce Pokémon était jadis aussi\nréfléchissant qu’un miroir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2390,6 +2737,11 @@
         "type1": "steel",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il rappelle des objets trouvés dans des sépultures anciennes. Nul ne sait s'ils sont liés.",
+            "On a voulu étudier sa structure aux rayons X, mais les radios ne montraient absolument rien.",
+            "Certains scientifiques soutiennent que ce Pokémon était jadis aussi réfléchissant qu’un miroir."
+        ],
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common"
@@ -2399,7 +2751,6 @@
         "name": "Archéodong",
         "img": "img/pokemon/437.png",
         "generation": 4,
-        "displayText": "Il apportait la pluie en créant un\nportail vers une autre dimension.\nIl était synonyme de bonne récolte.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2423,6 +2774,11 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "La découverte d'un de ces Pokémon sur un site de fouilles après 2 000 ans de sommeil a fait sensation.",
+            "Il peut créer des nuages pluvieux. Jadis, il était vénéré comme le patron des bonnes moissons.",
+            "Il apportait la pluie en créant un portail vers une autre dimension. Il était synonyme de bonne récolte."
+        ],
         "region": "Sinnoh",
         "rate": 42,
         "rateType": "common"
@@ -2432,7 +2788,6 @@
         "name": "Ponyta",
         "img": "img/pokemon/77.png",
         "generation": 1,
-        "displayText": "Chancelantes à la naissance, ses\npattes deviennent très vite sûres\net solides à force de galoper.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2443,6 +2798,11 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "La crinière et la queue ardentes lui donnant sa superbe poussent une heure après sa naissance.",
+            "Il muscle ses pattes en suivant ses parents. Il arpente les plaines et les montagnes toute la journée.",
+            "Chancelantes à la naissance, ses pattes deviennent très vite sûres et solides à force de galoper."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -2452,7 +2812,6 @@
         "name": "Galopa",
         "img": "img/pokemon/78.png",
         "generation": 1,
-        "displayText": "Au grand galop, sa crinière de feu\ndisperse au vent une myriade\nd’étincelles ardentes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2482,6 +2841,11 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Son galop dépasse les 240 km/h. Il file comme une flèche, laissant flotter sa crinière ardente.",
+            "Un grand sprinteur. En départ arrêté, dix foulées lui suffisent à atteindre sa vitesse de pointe.",
+            "Au grand galop, sa crinière de feu disperse au vent une myriade d’étincelles ardentes."
+        ],
         "region": "Sinnoh",
         "rate": 10,
         "rateType": "common"
@@ -2491,7 +2855,6 @@
         "name": "Manzaï",
         "img": "img/pokemon/438.png",
         "generation": 4,
-        "displayText": "Adepte des climats secs, il régule\nson humidité en laissant couler ce\nqui ressemble à des larmes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 438,
@@ -2502,6 +2865,11 @@
         "type1": "rock",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "On dirait qu'il pleure constamment. En fait, il régule ses fluides corporels en éliminant le surplus.",
+            "Il préfère les sols arides. Il évacue l'eau par ses yeux pour réguler ses fluides corporels.",
+            "Adepte des climats secs, il régule son humidité en laissant couler ce qui ressemble à des larmes."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2511,7 +2879,6 @@
         "name": "Simularbre",
         "img": "img/pokemon/185.png",
         "generation": 2,
-        "displayText": "Il prend l’apparence d’un arbre\npour éviter les attaques, mais il\ndéteste l’eau et fuit la pluie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 438,
@@ -2541,6 +2908,11 @@
                 "type2": "rock"
             }
         ],
+        "displayTexts": [
+            "On pourrait le prendre pour un arbre, mais il est plus proche d'une pierre. L'eau est son point faible.",
+            "Il borde les routes en se faisant passer pour un arbre. Il semble disparaître quand la pluie tombe.",
+            "Il prend l’apparence d’un arbre pour éviter les attaques, mais il déteste l’eau et fuit la pluie."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2550,7 +2922,6 @@
         "name": "Mime Jr.",
         "img": "img/pokemon/439.png",
         "generation": 4,
-        "displayText": "Il imite les mouvements et les\nexpressions des autres pour\ncomprendre leurs sentiments.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 439,
@@ -2561,6 +2932,11 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il imite ses ennemis. Une fois imités, ils ne peuvent plus quitter ce Pokémon des yeux.",
+            "Il aime les endroits bondés. Il imite l'ennemi pour le déstabiliser avant de s'enfuir.",
+            "Il imite les mouvements et les expressions des autres pour comprendre leurs sentiments."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2570,7 +2946,6 @@
         "name": "M. Mime",
         "img": "img/pokemon/122.png",
         "generation": 1,
-        "displayText": "En modifiant les molécules de l’air\ndu bout de ses doigts, il parvient\nà créer un mur invisible devant lui.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 439,
@@ -2594,6 +2969,11 @@
                 "type2": "fairy"
             }
         ],
+        "displayTexts": [
+            "Un expert de la pantomime dont les gestes façonnent de solides murs invisibles.",
+            "Les murs invisibles qu'il matérialise du bout des doigts repoussent les attaques les plus puissantes.",
+            "En modifiant les molécules de l’air du bout de ses doigts, il parvient à créer un mur invisible devant lui."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2603,7 +2983,6 @@
         "name": "Ptiravi",
         "img": "img/pokemon/440.png",
         "generation": 4,
-        "displayText": "Ce Pokémon ne se sépare jamais de\nson petit caillou et a tendance à\ntraîner dans les pieds des gens.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 440,
@@ -2614,6 +2993,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Ce Pokémon aime ce qui est rond et blanc et transporte un caillou en forme d'œuf pour imiter LEVEINARD.",
+            "PTIRAVI transporte un caillou rond en forme d'œuf dans sa poche ventrale pour l'offrir à ses amis.",
+            "Ce Pokémon ne se sépare jamais de son petit caillou et a tendance à traîner dans les pieds des gens."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2623,7 +3007,6 @@
         "name": "Leveinard",
         "img": "img/pokemon/113.png",
         "generation": 1,
-        "displayText": "Ce Pokémon très serviable distribue\nses œufs hautement nutritifs aux\nhumains et Pokémon blessés.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 440,
@@ -2634,6 +3017,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il est censé apporter la joie. Ce Pokémon charitable offre ses œufs aux blessés.",
+            "Il pond plusieurs œufs chaque jour. Il refuse de les partager avec les personnes malintentionnées.",
+            "Ce Pokémon très serviable distribue ses œufs hautement nutritifs aux humains et Pokémon blessés."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2643,7 +3031,6 @@
         "name": "Leuphorie",
         "img": "img/pokemon/242.png",
         "generation": 2,
-        "displayText": "Les œufs que pond Leuphorie sont\nun concentré de bonheur dont une\nbouchée suffit à apporter la joie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 440,
@@ -2673,6 +3060,11 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Ce Pokémon au cœur d'or soigne les Pokémon malades. Il ressent la tristesse d'autrui.",
+            "Ce Pokémon répand la joie autour de lui. On raconte que manger son œuf rend une personne aimable.",
+            "Les œufs que pond LEUPHORIE sont un concentré de bonheur dont une bouchée suffit à apporter la joie."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -2682,7 +3074,6 @@
         "name": "Mélo",
         "img": "img/pokemon/173.png",
         "generation": 2,
-        "displayText": "On dit qu’il se déplace à dos\nd’étoile filante. Il se montre\nsouvent quand on en voit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 173,
@@ -2693,6 +3084,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Sa silhouette rappelle une étoile. On dit qu'il descend sur terre en chevauchant une étoile filante.",
+            "On en voit beaucoup lorsque le ciel se remplit d'étoiles filantes. Ils s'éclipsent au lever du soleil.",
+            "On dit qu’il se déplace à dos d’étoile filante. Il se montre souvent quand on en voit."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2702,7 +3098,6 @@
         "name": "Mélofée",
         "img": "img/pokemon/35.png",
         "generation": 1,
-        "displayText": "On dit que ceux qui voient danser\nun groupe de Mélofée sous la pleine\nlune connaîtront un grand bonheur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 173,
@@ -2713,6 +3108,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Tout le monde craque pour cet adorable Pokémon. Il vit en groupe dans le calme des montagnes.",
+            "Il absorbe le clair de lune en volant grâce aux ailes sur son dos. Ce Pokémon est difficile à trouver.",
+            "On dit que ceux qui voient danser un groupe de MELOFEE sous la pleine lune connaîtront un grand bonheur."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2722,7 +3122,6 @@
         "name": "Mélodelfe",
         "img": "img/pokemon/36.png",
         "generation": 1,
-        "displayText": "Il est très farouche et se laisse\nrarement approcher. De plus, il\ndétecte les sons à plus d’1 km.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 173,
@@ -2752,6 +3151,11 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Il joue au bord des lacs déserts les soirs de pleine lune. Rares sont ceux qui l'ont aperçu.",
+            "Il aime le calme des montagnes. Son ouïe exceptionnelle entendrait une aiguille tomber à un kilomètre.",
+            "Il est très farouche et se laisse rarement approcher. De plus, il détecte les sons à plus d’1 km."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -2761,7 +3165,6 @@
         "name": "Pijako",
         "img": "img/pokemon/441.png",
         "generation": 4,
-        "displayText": "Sa langue comparable à celle\nde l’homme lui permet d’imiter\nhabilement le langage humain.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2785,6 +3188,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "On peut lui enseigner quelques mots. S'il s'agit d'un groupe, ils retiendront les mêmes phrases.",
+            "Il imite le langage humain. Il garde le rythme en balançant les plumes de sa queue comme un métronome.",
+            "Sa langue comparable à celle de l’homme lui permet d’imiter habilement le langage humain."
+        ],
         "region": "Sinnoh",
         "rate": 16,
         "rateType": "common"
@@ -2794,7 +3202,6 @@
         "name": "Pichu",
         "img": "img/pokemon/172.png",
         "generation": 2,
-        "displayText": "Les poches électriques de ses\njoues sont encore petites, mais\nrisquent de l’électrocuter.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 172,
@@ -2805,6 +3212,11 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Les poches sur ses joues sont encore trop petites pour accumuler beaucoup d'électricité.",
+            "Il prouve son courage en touchant la queue électrifiée de ses pairs.",
+            "Les poches électriques de ses joues sont encore petites, mais risquent de l’électrocuter."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -2814,7 +3226,6 @@
         "name": "Pikachu",
         "img": "img/pokemon/25.png",
         "generation": 1,
-        "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 172,
@@ -2857,6 +3268,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il vit en forêt avec ses pairs. Il accumule l'électricité dans les poches de ses joues.",
+            "Si les poches électriques de ses joues crépitent, c'est qu'il est sur ses gardes.",
+            "Il lui arrive de remettre d’aplomb un PIKACHU allié en lui envoyant une décharge électrique."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -2866,7 +3282,6 @@
         "name": "Raichu",
         "img": "img/pokemon/26.png",
         "generation": 1,
-        "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 172,
@@ -2896,6 +3311,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il devient agressif lorsque son corps contient trop d'électricité. Il la décharge par sa queue.",
+            "Il peut terrasser des ennemis bien plus imposants en libérant une décharge de 100 000 volts. ",
+            "Il se protège des décharges grâce à sa queue qui dissipe l’électricité dans le sol."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -2905,7 +3325,6 @@
         "name": "Hoothoot",
         "img": "img/pokemon/163.png",
         "generation": 2,
-        "displayText": "Il hulule chaque jour à la même\nheure. Dans certaines cultures,\nil incarne la sagesse.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2916,6 +3335,11 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il se tient toujours sur un pied. Il ne prend jamais appui sur les deux, même en cas d'attaque.",
+            "Ses changements d'appui sont trop rapides pour être perçus. Il hurle chaque jour à la même heure.",
+            "Il hulule chaque jour à la même heure. Dans certaines cultures, il incarne la sagesse."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -2925,7 +3349,6 @@
         "name": "Noarfang",
         "img": "img/pokemon/164.png",
         "generation": 2,
-        "displayText": "Ses yeux sont capables de voir\ndistinctement même quand il fait\ntrès sombre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2955,6 +3378,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Ses yeux sont particuliers. La plus petite source de lumière leur permet de distinguer les objets.",
+            "Lorsqu'il renverse sa tête, cela signifie qu'il réfléchit à un problème très compliqué.",
+            "Ses yeux sont capables de voir distinctement même quand il fait très sombre."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -2964,7 +3392,6 @@
         "name": "Spiritomb",
         "img": "img/pokemon/442.png",
         "generation": 4,
-        "displayText": "Son mauvais comportement lui a valu\nd’être enchaîné à une Clé de Voûte\npar un mystérieux sortilège.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2988,6 +3415,11 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Un Pokémon composé de 108 esprits. Il provient d'une fissure dans une clé de voûte étrange.",
+            "Il fut emprisonné dans la fissure d'une clé de voûte étrange en guise de punition il y a 500 ans.",
+            "Son mauvais comportement lui a valu d’être enchaîné à une Clé de Voûte par un mystérieux sortilège."
+        ],
         "region": "Sinnoh",
         "rate": 56,
         "rateType": "common"
@@ -2997,7 +3429,6 @@
         "name": "Griknot",
         "img": "img/pokemon/443.png",
         "generation": 4,
-        "displayText": "Malgré sa maladresse, son énorme\ngueule lui permet de lancer des\nattaques puissantes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3008,6 +3439,11 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il niche dans les petits trous horizontaux des murs des grottes. Il bondit pour saisir sa proie.",
+            "Jadis, il vivait sous les tropiques. Il hante les grottes bénéficiant de la chaleur géothermique. ",
+            "Malgré sa maladresse, son énorme gueule lui permet de lancer des attaques puissantes."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -3017,7 +3453,6 @@
         "name": "Carmache",
         "img": "img/pokemon/444.png",
         "generation": 4,
-        "displayText": "Toujours à la recherche d’objets\nbrillants, il arpente les grottes\npour constituer son butin.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3028,6 +3463,11 @@
         "type1": "dragon",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Selon une croyance ancienne, on peut utiliser ses écailles pour guérir les maladies incurables. ",
+            "Il creuse en quête de gemmes dont il décore son nid. Bien des voleurs convoitent son butin.",
+            "Toujours à la recherche d’objets brillants, il arpente les grottes pour constituer son butin."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -3037,7 +3477,6 @@
         "name": "Carchacrok",
         "img": "img/pokemon/445.png",
         "generation": 4,
-        "displayText": "On dit que lancé à pleine vitesse,\nil crée des lames de vent avec ses\nailes pouvant trancher un arbre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3061,6 +3500,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Quand il se recroqueville et étend ses ailes, on dirait un chasseur. Sa vitesse est supersonique.",
+            "Il vole à la vitesse d'un avion à réaction et ne lâche jamais sa proie.",
+            "On dit que lancé à pleine vitesse, il crée des lames de vent avec ses ailes pouvant trancher un arbre."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -3070,7 +3514,6 @@
         "name": "Goinfrex",
         "img": "img/pokemon/446.png",
         "generation": 4,
-        "displayText": "Obnubilé par sa quête incessante\nde nourriture, il oublie parfois\nqu’il en a caché dans sa fourrure.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 446,
@@ -3081,6 +3524,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il avale son poids en nourriture chaque jour. Il avale tout sans prendre le temps de mâcher.",
+            "Il cache de la nourriture sous les grands poils de son corps, mais il finit souvent par l'oublier.",
+            "Obnubilé par sa quête incessante de nourriture, il oublie parfois qu’il en a caché dans sa fourrure."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -3090,7 +3538,6 @@
         "name": "Ronflex",
         "img": "img/pokemon/143.png",
         "generation": 1,
-        "displayText": "Une fois le ventre plein, il est trop\namorphe pour lever le petit doigt.\nSautez sur son ventre!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 446,
@@ -3120,6 +3567,11 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Son estomac peut digérer n'importe quel type de nourriture, même quand elle est moisie ou pourrie.",
+            "Il n'arrête de manger que pour se reposer. Il lui faut 400 kg de nourriture pour être rassasié.",
+            "Une fois le ventre plein, il est trop amorphe pour lever le petit doigt. Sautez sur son ventre!"
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -3129,7 +3581,6 @@
         "name": "Zarbi",
         "img": "img/pokemon/201.png",
         "generation": 2,
-        "displayText": "Quand il est seul, il ne se passe\nrien... Mais en groupe, il semble\nhabité par un mystérieux pouvoir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3294,6 +3745,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Il rappelle une écriture ancienne. Reste à savoir qui du langage ou de ZARBI est apparu en premier.",
+            "Ils semblent unis par un lien télépathique. On les voit toujours collés sur un mur.",
+            "Quand il est seul, il ne se passe rien... Mais en groupe, il semble habité par un mystérieux pouvoir."
+        ],
         "region": "Sinnoh",
         "rate": 40,
         "rateType": "common"
@@ -3303,7 +3759,6 @@
         "name": "Riolu",
         "img": "img/pokemon/447.png",
         "generation": 4,
-        "displayText": "Il a la faculté unique de visualiser\nles émotions telles que la joie ou\nla colère sous forme d’ondes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 447,
@@ -3314,6 +3769,11 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Son aura s'intensifie pour prévenir son entourage quand il a peur ou qu'il est triste.",
+            "Son corps est frêle mais puissant. Il peut traverser trois montagnes et deux canyons en une nuit.",
+            "Il a la faculté unique de visualiser les émotions telles que la joie ou la colère sous forme d’ondes."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -3323,7 +3783,6 @@
         "name": "Lucario",
         "img": "img/pokemon/448.png",
         "generation": 4,
-        "displayText": "Un spécimen bien entraîné peut\nsentir et identifier les émotions de\nquelqu’un à plus d’un kilomètre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 447,
@@ -3347,6 +3806,11 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il ressent les auras de tout. Il comprend le langage humain.",
+            "Il peut deviner les pensées et les mouvements des autres en analysant leur aura.",
+            "Un spécimen bien entraîné peut sentir et identifier les émotions de quelqu’un à plus d’un kilomètre."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -3356,7 +3820,6 @@
         "name": "Axoloto",
         "img": "img/pokemon/194.png",
         "generation": 2,
-        "displayText": "Sur la terre ferme, il couvre son\ncorps d’un fluide toxique qui le\nprotège de la déshydratation.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3367,6 +3830,11 @@
         "type1": "water",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il vit en eau froide. Il dort à demi enfoui dans la boue au fond de l'eau.",
+            "Il émerge de l'eau lorsque l'air se rafraîchit pour partir chasser sur les berges.",
+            "Sur la terre ferme, il couvre son corps d’un fluide toxique qui le protège de la déshydratation."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -3376,7 +3844,6 @@
         "name": "Maraiste",
         "img": "img/pokemon/195.png",
         "generation": 2,
-        "displayText": "De nature placide, il a tendance à\nse cogner la tête contre les récifs\net autres bateaux de passage.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3406,6 +3873,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "C'est un grand paresseux qui attend au fond de la rivière qu'une proie lui tombe dans le bec.",
+            "Un Pokémon simple d'esprit. Il ne se soucie pas des pierres ou des bateaux qu'il percute en nageant.",
+            "De nature placide, il a tendance à se cogner la tête contre les récifs et autres bateaux de passage."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -3415,7 +3887,6 @@
         "name": "Goélise",
         "img": "img/pokemon/278.png",
         "generation": 3,
-        "displayText": "Il utilise les courants ascendants\npour planer en altitude. Son bec lui\nsert à transporter la nourriture.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3426,6 +3897,11 @@
         "type1": "water",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il niche sur les falaises escarpées face à la mer. Il vole en altitude grâce aux courants ascendants.",
+            "Il plane sur les courants marins grâce à ses longues ailes. Il les replie pour se reposer.",
+            "Il utilise les courants ascendants pour planer en altitude. Son bec lui sert à transporter la nourriture."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -3435,7 +3911,6 @@
         "name": "Bekipan",
         "img": "img/pokemon/279.png",
         "generation": 3,
-        "displayText": "Ce messager du ciel transporte\npetits Pokémon et œufs dans son\nbec en toute sécurité.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3459,6 +3934,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il trempe son grand bec dans la mer pour charrier de l'eau et de nombreuses proies.",
+            "Il livre de petits Pokémon qu'il charge dans son bec. Il se repose en se laissant bercer par la houle.",
+            "Ce messager du ciel transporte petits Pokémon et œufs dans son bec en toute sécurité."
+        ],
         "region": "Sinnoh",
         "rate": 7,
         "rateType": "common"
@@ -3468,7 +3948,6 @@
         "name": "Girafarig",
         "img": "img/pokemon/203.png",
         "generation": 2,
-        "displayText": "La tête qu’il a sur la queue dispose\nde son propre cerveau et lui\npermet de couvrir ses arrières.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3498,6 +3977,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Sa queue contient un minuscule cerveau. Elle mord l'ennemi qui essaie de le frapper dans le dos.",
+            "La tête sur sa queue monte la garde quand il dort. Elle n'a pas besoin de dormir.",
+            "La tête qu’il a sur la queue dispose de son propre cerveau et lui permet de couvrir ses arrières."
+        ],
         "region": "Sinnoh",
         "rate": 11,
         "rateType": "common"
@@ -3507,7 +3991,6 @@
         "name": "Hippopotas",
         "img": "img/pokemon/449.png",
         "generation": 4,
-        "displayText": "Il peut obturer ses narines et\ntraverser le sable comme un ver.\nIl vit en colonies de 10 individus.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3518,6 +4001,11 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il vit dans des endroits arides. Il exsude du sable granuleux au lieu de transpirer.",
+            "Il se recouvre de sable pour se protéger des microbes. Il n'aime pas l'eau.",
+            "Il peut obturer ses narines et traverser le sable comme un ver. Il vit en colonies de 10 individus."
+        ],
         "region": "Sinnoh",
         "rate": 80,
         "rateType": "common"
@@ -3527,7 +4015,6 @@
         "name": "Hippodocus",
         "img": "img/pokemon/450.png",
         "generation": 4,
-        "displayText": "Facilement irritable, il ouvre ses\nmâchoires au maximum pour intimider\nses adversaires.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3551,6 +4038,11 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Il emmagasine du sable qu'il expulse en tornades par les pores de sa peau pour attaquer.",
+            "Sa grande gueule fait quasiment 2 m. Il a assez de force pour écraser une voiture.",
+            "Facilement irritable, il ouvre ses mâchoires au maximum pour intimider ses adversaires."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -3560,7 +4052,6 @@
         "name": "Azurill",
         "img": "img/pokemon/298.png",
         "generation": 3,
-        "displayText": "Sa queue est plus rebondissante\nqu’une balle du même nom. C’est\naussi une massue très puissante.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 298,
@@ -3571,6 +4062,11 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Un Pokémon qui vit près de l'eau. Au sol, il se déplace rapidement en rebondissant sur sa grosse queue.",
+            "Sa queue contient des nutriments qui favorisent la croissance. Il joue en rebondissant sur sa queue.",
+            "Sa queue est plus rebondissante qu’une balle du même nom. C’est aussi une massue très puissante."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -3580,7 +4076,6 @@
         "name": "Marill",
         "img": "img/pokemon/183.png",
         "generation": 2,
-        "displayText": "Sa queue à l’extrémité remplie\nd’huile fait office de flotteur et\nlui permet de ne pas couler.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 298,
@@ -3591,6 +4086,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il plonge sous l'eau en utilisant sa queue comme un flotteur. Il aime les plantes du fond des rivières.",
+            "Le bout de sa queue renferme une huile plus légère que l'eau qui fait office de flotteur.",
+            "Sa queue à l’extrémité remplie d’huile fait office de flotteur et lui permet de ne pas couler."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -3600,7 +4100,6 @@
         "name": "Azumarill",
         "img": "img/pokemon/184.png",
         "generation": 2,
-        "displayText": "Ses poumons peuvent contenir\nassez d’air pour lui permettre de\npasser une journée sous l’eau.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 298,
@@ -3630,6 +4129,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il peuple les lacs et les mers. Sous l'eau, ses motifs et ses couleurs brouillent la vue de l'ennemi.",
+            "Ses longues oreilles font un radar efficace. Elles décèlent les mouvements dans le lit des rivières.",
+            "Ses poumons peuvent contenir assez d’air pour lui permettre de passer une journée sous l’eau."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -3639,7 +4143,6 @@
         "name": "Rapion",
         "img": "img/pokemon/451.png",
         "generation": 4,
-        "displayText": "Il saisit sa proie avec les pinces de\nsa queue et lui injecte un poison.\nIl peut survivre un an sans manger.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3650,6 +4153,11 @@
         "type1": "poison",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Il saisit sa proie avec les pinces de sa queue, lui injecte un poison et la retient jusqu'à ce qu'il agisse.",
+            "Il vit sur les terres arides. Il s'enfouit dans le sable dans l'attente d'une proie imprudente.",
+            "Il saisit sa proie avec les pinces de sa queue et lui injecte un poison. Il peut survivre un an sans manger."
+        ],
         "region": "Sinnoh",
         "rate": 64,
         "rateType": "common"
@@ -3659,7 +4167,6 @@
         "name": "Drascore",
         "img": "img/pokemon/452.png",
         "generation": 4,
-        "displayText": "Fier et robuste, il met un point\nd’honneur à battre ses adversaires\nsans utiliser de poison.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3683,6 +4190,11 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Il peut réduire une voiture en pièces avec ses pinces. Le bout de ses pinces contient du poison.",
+            "Il porte une coquille robuste. Sa tête peut pivoter à 180 degrés pour couvrir les angles morts.",
+            "Fier et robuste, il met un point d’honneur à battre ses adversaires sans utiliser de poison."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -3692,7 +4204,6 @@
         "name": "Cradopaud",
         "img": "img/pokemon/453.png",
         "generation": 4,
-        "displayText": "Son instinct de survie le pousse à\nne pas se battre dans les règles.\nC’est une mascotte populaire.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3703,6 +4214,11 @@
         "type1": "poison",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Ses joues contiennent des glandes toxiques. Il attaque par surprise et utilise son toucher empoisonné.",
+            "Il émet un gargouillis étrange en gonflant ses glandes de poison pour intimider l'ennemi.",
+            "Son instinct de survie le pousse à ne pas se battre dans les règles. C’est une mascotte populaire."
+        ],
         "region": "Sinnoh",
         "rate": 80,
         "rateType": "common"
@@ -3712,7 +4228,6 @@
         "name": "Coatox",
         "img": "img/pokemon/454.png",
         "generation": 4,
-        "displayText": "Quand il coasse, le poison stocké\nsous sa gorge est secoué, le\nrendant ainsi plus efficace.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3736,6 +4251,11 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Les griffes de ses poings sécrètent une toxine si atroce qu'une simple égratignure peut s'avérer fatale.",
+            "La toxine produite par ses glandes de poison passe par les tubes de ses bras pour imbiber ses griffes.",
+            "Quand il coasse, le poison stocké sous sa gorge est secoué, le rendant ainsi plus efficace."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -3745,7 +4265,6 @@
         "name": "Vortente",
         "img": "img/pokemon/455.png",
         "generation": 4,
-        "displayText": "Il s’accroche aux arbres des\nmarais et attire ses proies avec\nsa salive à l’odeur enivrante.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3769,6 +4288,11 @@
                 "type2": "ghost"
             }
         ],
+        "displayTexts": [
+            "Il attire sa proie avec sa salive odorante avant de la croquer. Il lui faut une journée pour l'avaler.",
+            "On dirait une plante, pendu aux branches avec ses tentacules. Il attend sa proie la bouche ouverte.",
+            "Il s’accroche aux arbres des marais et attire ses proies avec sa salive à l’odeur enivrante."
+        ],
         "region": "Sinnoh",
         "rate": 112,
         "rateType": "common"
@@ -3778,7 +4302,6 @@
         "name": "Rémoraid",
         "img": "img/pokemon/223.png",
         "generation": 2,
-        "displayText": "Son puissant jet d’eau ne manque\njamais sa cible, même quand il est\nau fond de l’eau.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3789,6 +4312,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il crache un puissant jet d'eau pour abattre les proies volantes.",
+            "Il s'accroche à DEMANTA pour dévorer des restes, ce qui lui permet d'esquiver les prédateurs.",
+            "Son puissant jet d’eau ne manque jamais sa cible, même quand il est au fond de l’eau."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -3798,7 +4326,6 @@
         "name": "Octillery",
         "img": "img/pokemon/224.png",
         "generation": 2,
-        "displayText": "Il adore se cacher dans les\nfissures de la roche. Il crache\nparfois de l’encre sur ses proies.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3828,6 +4355,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il hante les fissures dans la roche et les trous au fond de la mer. Ses ventouses ne lâchent jamais prise.",
+            "Il aveugle l'ennemi en crachant un nuage d'encre opaque. Il niche parmi les rochers.",
+            "Il adore se cacher dans les fissures de la roche. Il crache parfois de l’encre sur ses proies."
+        ],
         "region": "Sinnoh",
         "rate": 12,
         "rateType": "common"
@@ -3837,7 +4369,6 @@
         "name": "Écayon",
         "img": "img/pokemon/456.png",
         "generation": 4,
-        "displayText": "La ligne qui fait le tour de son\ncorps stocke l’énergie solaire\net brille dans la nuit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3848,6 +4379,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Après une longue exposition au soleil, les motifs de ses nageoires caudales luisent à la nuit tombée.",
+            "Le mouvement de ses deux nageoires caudales lui a valu le surnom de \"CHARMILLON des mers\". ",
+            "La ligne qui fait le tour de son corps stocke l’énergie solaire et brille dans la nuit."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -3857,7 +4393,6 @@
         "name": "Luminéon",
         "img": "img/pokemon/457.png",
         "generation": 4,
-        "displayText": "Il rampe au fond de l’océan grâce\naux nageoires de son torse.\nLe Lanturn est son rival.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3881,6 +4416,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il vit au plus profond de l'océan. Il attire sa proie en illuminant les motifs de ses 4 nageoires.",
+            "Pour éviter de se faire voir par ses ennemis, il rampe au fond de l'eau grâce aux nageoires sur son torse.",
+            "Il rampe au fond de l’océan grâce aux nageoires de son torse. Le LANTURN est son rival."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -3890,7 +4430,6 @@
         "name": "Tentacool",
         "img": "img/pokemon/72.png",
         "generation": 1,
-        "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3901,6 +4440,11 @@
         "type1": "water",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Son corps est principalement composé d'eau. Ses yeux cristallins projettent d'étranges rayons.",
+            "Il dérive au gré des courants marins. De nombreux pêcheurs sont blessés par ses piqûres toxiques.",
+            "Presque entièrement composé d’eau, son corps a tendance à se dessécher sur la terre ferme."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -3910,7 +4454,6 @@
         "name": "Tentacruel",
         "img": "img/pokemon/73.png",
         "generation": 1,
-        "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3940,6 +4483,11 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Ses 80 tentacules ligotent ses proies et les retiennent jusqu'à ce que son poison fasse effet.",
+            "Il avertit ses semblables d'un danger en faisant clignoter les orbes rouges sur sa tête.",
+            "Ses 80 tentacules lui permettent d’emprisonner ses adversaires dans un redoutable filet venimeux."
+        ],
         "region": "Sinnoh",
         "rate": 10,
         "rateType": "common"
@@ -3949,7 +4497,6 @@
         "name": "Barpau",
         "img": "img/pokemon/349.png",
         "generation": 3,
-        "displayText": "Ce Pokémon a peut-être un physique\ndisgracieux, mais il est robuste et\npeut survivre dans très peu d’eau.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3960,6 +4507,11 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il est connu pour son teint maladif. Bien que nombreux, ces Pokémon se regroupent aux mêmes endroits.",
+            "Il peut vivre dans les fleuves et les lacs pollués car il mange de tout. Personne ne se soucie de lui.",
+            "Ce Pokémon a peut-être un physique disgracieux, mais il est robuste et peut survivre dans très peu d’eau."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -3969,7 +4521,6 @@
         "name": "Milobellus",
         "img": "img/pokemon/350.png",
         "generation": 3,
-        "displayText": "Ses splendides écailles aux couleurs\nde l’arc-en-ciel changent de teinte\nselon l’angle de vue.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3993,6 +4544,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "On raconte qu'il surgit du fond des lacs pour calmer les esprits quand les gens se querellent.",
+            "Le plus beau Pokémon du monde. De nombreuses œuvres d'art représentent MILOBELLUS.",
+            "Ses splendides écailles aux couleurs de l’arc-en-ciel changent de teinte selon l’angle de vue."
+        ],
         "region": "Sinnoh",
         "rate": 10,
         "rateType": "common"
@@ -4002,7 +4558,6 @@
         "name": "Babimanta",
         "img": "img/pokemon/458.png",
         "generation": 4,
-        "displayText": "On organise des excursions pour le\nvoir surfer sur les vagues au côté\ndes Rémoraid.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 458,
@@ -4013,6 +4568,11 @@
         "type1": "water",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Un Pokémon amical qui analyse les mouvements subtils de l'eau de mer grâce à ses deux antennes.",
+            "Les scientifiques ont découvert que les motifs sur son dos varient selon les régions.",
+            "On organise des excursions pour le voir surfer sur les vagues au côté des REMORAID."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -4022,7 +4582,6 @@
         "name": "Démanta",
         "img": "img/pokemon/226.png",
         "generation": 2,
-        "displayText": "Il ignore royalement les Rémoraid\nqui s’accrochent à ses nageoires\npour manger les restes qu’il sème.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 458,
@@ -4052,6 +4611,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Lorsque la mer est calme, il arrive de croiser un banc de DEMANTA nageant comme s'ils volaient.",
+            "Il nage avec élégance, sans se soucier des REMORAID collés à ses nageoires. Il est de nature docile.",
+            "Il ignore royalement les REMORAID qui s’accrochent à ses nageoires pour manger les restes qu’il sème."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -4061,7 +4625,6 @@
         "name": "Blizzi",
         "img": "img/pokemon/459.png",
         "generation": 4,
-        "displayText": "Curieux de rencontrer des gens, ils\nse rassemblent autour des traces\nde pas trouvées dans la montagne.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4072,6 +4635,11 @@
         "type1": "grass",
         "type2": "ice",
         "variants": [],
+        "displayTexts": [
+            "Il vit sur les monts enneigés. Ignorant des coutumes humaines, il lui arrive d'être très indiscret.",
+            "Au printemps, il fait pousser des Baies pareilles à des crèmes glacées autour de son ventre.",
+            "Curieux de rencontrer des gens, ils se rassemblent autour des traces de pas trouvées dans la montagne."
+        ],
         "region": "Sinnoh",
         "rate": 64,
         "rateType": "common"
@@ -4081,7 +4649,6 @@
         "name": "Blizzaroi",
         "img": "img/pokemon/460.png",
         "generation": 4,
-        "displayText": "Il apparaît quand les fleurs des\nterres enneigées fleurissent et\nse retire quand elles se fanent.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4105,6 +4672,11 @@
                 "type2": "rock"
             }
         ],
+        "displayTexts": [
+            "C'est l'abominable homme des neiges. Il ensevelit les montagnes sous ses blizzards.",
+            "De larges zones sont recouvertes par la neige de ses blizzards. On l'appelle \"monstre des glaces\".",
+            "Il apparaît quand les fleurs des terres enneigées fleurissent et se retire quand elles se fanent."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -4114,7 +4686,6 @@
         "name": "Farfuret",
         "img": "img/pokemon/215.png",
         "generation": 2,
-        "displayText": "Ce Pokémon rusé agit parfois en\néquipe pour voler des œufs, l’un\nd’entre eux faisant diversion.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4125,6 +4696,11 @@
         "type1": "dark",
         "type2": "ice",
         "variants": [],
+        "displayTexts": [
+            "Il se nourrit d'œufs volés dans des nids. Ses griffes crochues percent les défenses de l'ennemi.",
+            "Ce Pokémon fort rusé attaquera jusqu'à ce que l'ennemi soit incapable de bouger.",
+            "Ce Pokémon rusé agit parfois en équipe pour voler des œufs, l’un d’entre eux faisant diversion."
+        ],
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common"
@@ -4134,7 +4710,6 @@
         "name": "Dimoret",
         "img": "img/pokemon/461.png",
         "generation": 4,
-        "displayText": "L’évolution l’a rendu encore plus\nretors. Il communique en griffant\ndes signes dans les pierres.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4164,6 +4739,11 @@
                 "type2": "ice"
             }
         ],
+        "displayTexts": [
+            "Ils vivent par groupe de 4 ou 5 en région froide et chassent de façon très organisée.",
+            "Il envoie des signaux à ses pairs en gravant d'étranges motifs dans la glace et les troncs d'arbres gelés.",
+            "L’évolution l’a rendu encore plus retors. Il communique en griffant des signes dans les pierres."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -4173,7 +4753,6 @@
         "name": "Créhelf",
         "img": "img/pokemon/480.png",
         "generation": 4,
-        "displayText": "Quand il prit son envol, les hommes\napprirent à résoudre les problèmes.\nLe savoir était né.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4197,6 +4776,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "On l'appelle \"être du savoir\". On raconte que son regard a le pouvoir d'effacer la mémoire.",
+            "On dit que sa venue a fourni aux humains le bon sens nécessaire pour améliorer leur existence.",
+            "Quand il prit son envol, les hommes apprirent à résoudre les problèmes. Le savoir était né."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4206,7 +4790,6 @@
         "name": "Créfollet",
         "img": "img/pokemon/481.png",
         "generation": 4,
-        "displayText": "Quand il prit son envol, les hommes\napprirent à ressentir la joie et la\npeine. L’émotion était née.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4230,6 +4813,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "On l'appelle \"être de l'émotion\". Il enseigne aux hommes la beauté de la tristesse, la douleur et la joie.",
+            "Il dort au fond d'un lac. On dit que son esprit abandonne son corps pour voler à sa surface.",
+            "Quand il prit son envol, les hommes apprirent à ressentir la joie et la peine. L’émotion était née."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4239,7 +4827,6 @@
         "name": "Créfadet",
         "img": "img/pokemon/482.png",
         "generation": 4,
-        "displayText": "Quand il prit son envol, les hommes\nacquirent la détermination.\nLa volonté était née.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4263,6 +4850,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "On l'appelle \"être de la volonté\". Il dort au fond d'un lac pour maintenir l'équilibre du monde.",
+            "On raconte que CREHELF, CREFOLLET et CREFADET proviennent du même œuf.",
+            "Quand il prit son envol, les hommes acquirent la détermination. La volonté était née."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4272,7 +4864,6 @@
         "name": "Dialga",
         "img": "img/pokemon/483.png",
         "generation": 4,
-        "displayText": "On dit que le temps s’écoule au\nrythme des battements de cœur de\nce Pokémon légendaire de Sinnoh.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4302,6 +4893,11 @@
                 "type2": "dragon"
             }
         ],
+        "displayTexts": [
+            "Il peut contrôler le temps. Les mythes de Sinnoh en parlent comme d'une divinité ancienne.",
+            "Les mythes parlent de ce Pokémon. On dit que le temps s'est mis en mouvement à sa naissance.",
+            "On dit que le temps s’écoule au rythme des battements de cœur de ce Pokémon légendaire de Sinnoh."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4311,7 +4907,6 @@
         "name": "Palkia",
         "img": "img/pokemon/484.png",
         "generation": 4,
-        "displayText": "On dit que la stabilité de l’espace\nest maintenue par le souffle de ce\nPokémon légendaire de Sinnoh.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4341,6 +4936,11 @@
                 "type2": "dragon"
             }
         ],
+        "displayTexts": [
+            "Il peut modeler l'espace. Les mythes de Sinnoh en parlent comme d'une divinité ancienne.",
+            "On dit qu'il hante une faille d'une dimension parallèle à la nôtre. Il apparaît dans la mythologie.",
+            "On dit que la stabilité de l’espace est maintenue par le souffle de ce Pokémon légendaire de Sinnoh."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4350,7 +4950,6 @@
         "name": "Heatran",
         "img": "img/pokemon/485.png",
         "generation": 4,
-        "displayText": "Son corps est composé d’acier brut\ndont certaines parties ont fondu\nà cause de sa propre chaleur.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4374,6 +4973,10 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Il hante les grottes volcaniques. Il rampe au mur et au plafond grâce à ses pieds en forme de croix.",
+            "Son corps est composé d’acier brut dont certaines parties ont fondu à cause de sa propre chaleur."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4383,7 +4986,6 @@
         "name": "Regigigas",
         "img": "img/pokemon/486.png",
         "generation": 4,
-        "displayText": "On dit qu’il a créé des Pokémon\nà son image à partir de glace,\nde roche et de magma.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4407,6 +5009,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Une légende tenace veut que ce Pokémon ait traîné les continents en les attachant à des cordes.",
+            "On dit qu’il a créé des Pokémon à son image à partir de glace, de roche et de magma."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -4416,7 +5022,6 @@
         "name": "Manaphy",
         "img": "img/pokemon/490.png",
         "generation": 4,
-        "displayText": "Il est né avec le pouvoir incroyable\nde créer des liens avec n’importe\nquel Pokémon.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -4440,6 +5045,11 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Né dans les profondeurs froides de l'océan, il parcourt un long chemin pour gagner son lieu de naissance.",
+            "Son corps est composé d'eau à 80%. Ce Pokémon est très sensible à son environnement.",
+            "Il est né avec le pouvoir incroyable de créer des liens avec n’importe quel Pokémon."
+        ],
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -4449,7 +5059,6 @@
         "name": "Darkrai",
         "img": "img/pokemon/491.png",
         "generation": 4,
-        "displayText": "Menacé, ce Pokémon se protège\nen créant des cauchemars dans\nl’esprit de ses ennemis.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -4473,6 +5082,11 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Il a la capacité de bercer les gens pour les faire rêver. Il se montre durant les nuits de nouvelle lune.",
+            "Selon la légende, ce Pokémon provoque d'horribles cauchemars lors des nuits sans lune.",
+            "Menacé, ce Pokémon se protège en créant des cauchemars dans l’esprit de ses ennemis."
+        ],
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -4482,7 +5096,6 @@
         "name": "Shaymin",
         "img": "img/pokemon/492.png",
         "generation": 4,
-        "displayText": "Les fleurs qui couvrent son corps\ns’ouvrent quand il est câliné avec\namour et perçoit de la gratitude.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -4511,6 +5124,11 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Il vit dans les champs de fleurs et se cache en s'enroulant pour imiter une plante fleurie.",
+            "Il peut dissoudre les toxines dans l'air pour transformer un désert en un champ de fleurs luxuriantes.",
+            "Les fleurs qui couvrent son corps s’ouvrent quand il est câliné avec amour et perçoit de la gratitude."
+        ],
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -4520,7 +5138,6 @@
         "name": "Arceus",
         "img": "img/pokemon/493.png",
         "generation": 4,
-        "displayText": "On dit que son œuf a éclos dans\nle néant et qu’il est à l’origine\nde la création du monde.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -4550,6 +5167,11 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "La mythologie le décrit comme le Pokémon qui a façonné l'univers avec ses 1 000 bras.",
+            "Dans la mythologie, ce Pokémon existait déjà avant la formation de l'univers.",
+            "On dit que son œuf a éclos dans le néant et qu’il est à l’origine de la création du monde."
+        ],
         "region": "Sinnoh",
         "rate": 1,
         "rateType": "mythical"
@@ -4559,7 +5181,6 @@
         "name": "Motisma",
         "img": "img/pokemon/479.png",
         "generation": 4,
-        "displayText": "Un Pokémon longtemps étudié comme source\nd’énergie pour un moteur très spécial.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4608,6 +5229,10 @@
                 "type2": "ghost"
             }
         ],
+        "displayTexts": [
+            "Son corps est fait de plasma. Il cause de gros dégâts en infiltrant des appareils électroniques.",
+            "Son corps parcouru d’électricité lui permet de prendre le contrôle de certains appareils ménagers."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -4617,7 +5242,6 @@
         "name": "Scorplane",
         "img": "img/pokemon/207.png",
         "generation": 2,
-        "displayText": "Il fend l’air et fond sur sa proie\npour s’agripper à son visage et\nla frapper avec son dard.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4628,6 +5252,10 @@
         "type1": "ground",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il chevauche les vents en tendant ses membres pour frapper depuis le ciel. Il vise toujours au visage.",
+            "Il fend l’air et fond sur sa proie pour s’agripper à son visage et la frapper avec son dard."
+        ],
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common"
@@ -4637,7 +5265,6 @@
         "name": "Scorvol",
         "img": "img/pokemon/472.png",
         "generation": 4,
-        "displayText": "Le plus petit courant d’air peut lui\ndonner assez d’élan pour faire le\ntour du monde sans un coup d’aile.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4661,6 +5288,10 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Il guette sa proie, pendu à une branche la tête en bas, et s'en saisit à la première occasion. ",
+            "Le plus petit courant d’air peut lui donner assez d’élan pour faire le tour du monde sans un coup d’aile."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -4670,7 +5301,6 @@
         "name": "Tarinor",
         "img": "img/pokemon/299.png",
         "generation": 3,
-        "displayText": "Face au danger, il se protège en\naugmentant son magnétisme et en\nattirant tout objet métallique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4681,6 +5311,10 @@
         "type1": "rock",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Son nez est un aimant, c'est pourquoi ce Pokémon fait toujours face au nord.",
+            "Face au danger, il se protège en augmentant son magnétisme et en attirant tout objet métallique."
+        ],
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common"
@@ -4690,7 +5324,6 @@
         "name": "Tarinorme",
         "img": "img/pokemon/476.png",
         "generation": 4,
-        "displayText": "Il utilise sa force magnétique pour\ndiriger trois petites unités\nappelées Mini-nez.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4714,6 +5347,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Son corps libère une puissante force magnétique. Il dirige trois petites unités appelées Mini-nez.",
+            "Il utilise sa force magnétique pour diriger trois petites unités appelées Mini-nez."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -4723,7 +5360,6 @@
         "name": "Tarsal",
         "img": "img/pokemon/280.png",
         "generation": 3,
-        "displayText": "Quand ses cornes captent les ondes\npositives d’un Pokémon ou d’un\nhumain, son corps se réchauffe.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4734,6 +5370,10 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il perçoit les émotions humaines grâce aux cornes sur sa tête. On dit qu'il apprécie la joie de vivre.",
+            "Quand ses cornes captent les ondes positives d’un Pokémon ou d’un humain, son corps se réchauffe."
+        ],
         "region": "Sinnoh",
         "rate": 128,
         "rateType": "common"
@@ -4743,7 +5383,6 @@
         "name": "Kirlia",
         "img": "img/pokemon/281.png",
         "generation": 3,
-        "displayText": "Quand il sent la joie de son\nDresseur, il se met à danser,\ndébordant d’énergie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4754,6 +5393,10 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il est très à l'écoute des émotions de son Dresseur. Il danse quand il est d'humeur joyeuse.",
+            "Quand il sent la joie de son Dresseur, il se met à danser, débordant d’énergie."
+        ],
         "region": "Sinnoh",
         "rate": 56,
         "rateType": "common"
@@ -4763,7 +5406,6 @@
         "name": "Gardevoir",
         "img": "img/pokemon/282.png",
         "generation": 3,
-        "displayText": "Prêt à tout pour protéger son\nDresseur, il peut créer un mini trou\nnoir par sa seule force mentale.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4787,6 +5429,10 @@
                 "type2": "ghost"
             }
         ],
+        "displayTexts": [
+            "Il donnera sa vie pour protéger un Dresseur dévoué. Il a la capacité de prédire l'avenir.",
+            "Prêt à tout pour protéger son Dresseur, il peut créer un mini trou noir par sa seule force mentale."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -4796,7 +5442,6 @@
         "name": "Gallame",
         "img": "img/pokemon/475.png",
         "generation": 4,
-        "displayText": "Toujours prêt à protéger son prochain,\nil se bat férocement avec ses coudes\nen forme d’épées.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4820,6 +5465,10 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Il frappe avec les grandes lames à ses coudes. Son talent d'escrimeur n'a d'égal que sa courtoisie.",
+            "Toujours prêt à protéger son prochain, il se bat férocement avec ses coudes en forme d’épées."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -4829,7 +5478,6 @@
         "name": "Excelangue",
         "img": "img/pokemon/108.png",
         "generation": 1,
-        "displayText": "Quand il déploie sa langue de près\nde deux mètres, sa queue s’agite.\nElles seraient reliées entre elles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4840,6 +5488,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il n'utilise pas ses mains mais sa langue qui fait deux fois sa taille. Sa salive est une colle puissante.",
+            "Quand il déploie sa langue de près de deux mètres, sa queue s’agite. Elles seraient reliées entre elles."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -4849,7 +5501,6 @@
         "name": "Coudlangue",
         "img": "img/pokemon/463.png",
         "generation": 4,
-        "displayText": "Sa longue langue est couverte en\npermanence d’une épaisse couche\nde bave anesthésiante.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4873,6 +5524,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Il enroule tout dans sa langue extensible. Ceux qui l'approchent finissent couverts de bave.",
+            "Sa longue langue est couverte en permanence d’une épaisse couche de bave anesthésiante."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -4882,7 +5537,6 @@
         "name": "Évoli",
         "img": "img/pokemon/133.png",
         "generation": 1,
-        "displayText": "Son ADN particulier lui permet de\ns’adapter très rapidement à son\nenvironnement.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4900,6 +5554,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Un Pokémon rare qui s'adapte aux environnements hostiles en variant ses formes évolutives.",
+            "Son ADN particulier lui permet de s’adapter très rapidement à son environnement."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -4909,7 +5567,6 @@
         "name": "Aquali",
         "img": "img/pokemon/134.png",
         "generation": 1,
-        "displayText": "Sa composition moléculaire est\nproche de celle de l’eau, ce qui\nlui permet de se liquéfier.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4939,6 +5596,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il a évolué pour s'adapter au milieu aquatique. Il peut se fondre et disparaître dans l'élément liquide.",
+            "Sa composition moléculaire est proche de celle de l’eau, ce qui lui permet de se liquéfier."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -4948,7 +5609,6 @@
         "name": "Voltali",
         "img": "img/pokemon/135.png",
         "generation": 1,
-        "displayText": "Face au danger, il fait appel à\nl’électricité pour dresser ses\npoils et lancer des décharges.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4978,6 +5638,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il contrôle une puissance de 10 000 volts. Il peut hérisser sa fourrure comme s'il s'agissait de piquants.",
+            "Face au danger, il fait appel à l’électricité pour dresser ses poils et lancer des décharges."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -4987,7 +5651,6 @@
         "name": "Pyroli",
         "img": "img/pokemon/136.png",
         "generation": 1,
-        "displayText": "L’air qu’il inspire est chauffé par\nla glande enflammée de son corps,\natteignant les 1 700 °C.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5017,6 +5680,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Son corps contient une glande enflammée. Sa température monte à 900 °C avant le combat.",
+            "L’air qu’il inspire est chauffé par la glande enflammée de son corps, atteignant les 1 700 °C."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5026,7 +5693,6 @@
         "name": "Mentali",
         "img": "img/pokemon/196.png",
         "generation": 2,
-        "displayText": "Sa fourrure est si sensible qu’il\npeut détecter les vibrations de\nl’air et prédire le temps qu’il fera.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5056,6 +5722,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Son pelage a l'aspect et la texture du velours. L'orbe à son front luit quand il utilise ses pouvoirs psy.",
+            "Sa fourrure est si sensible qu’il peut détecter les vibrations de l’air et prédire le temps qu’il fera."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5065,7 +5735,6 @@
         "name": "Noctali",
         "img": "img/pokemon/197.png",
         "generation": 2,
-        "displayText": "Quand il s’expose à la lumière de la\nlune, ses anneaux brillent et il\nobtient un mystérieux pouvoir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5095,6 +5764,10 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "La lumière de la lune a modifié le code génétique d'EVOLI. Il hante les ombres en quête d'une proie.",
+            "Quand il s’expose à la lumière de la lune, ses anneaux brillent et il obtient un mystérieux pouvoir."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5104,7 +5777,6 @@
         "name": "Phyllali",
         "img": "img/pokemon/470.png",
         "generation": 4,
-        "displayText": "Il utilise la photosynthèse comme\nune plante et a aussi tendance à\néviter le combat à tout prix.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5128,6 +5800,10 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Il utilise la photosynthèse comme une plante. C'est pourquoi il est toujours entouré d'air pur.",
+            "Il utilise la photosynthèse comme une plante et a aussi tendance à éviter le combat à tout prix."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5137,7 +5813,6 @@
         "name": "Givrali",
         "img": "img/pokemon/471.png",
         "generation": 4,
-        "displayText": "Il ajuste la température de son\ncorps pour créer un vent de glace\nen gelant l’air qui l’entoure.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5161,6 +5836,10 @@
                 "type2": "ice"
             }
         ],
+        "displayTexts": [
+            "Il peut geler sa fourrure pour se protéger en rendant ses poils aussi durs que des piquants.",
+            "Il ajuste la température de son corps pour créer un vent de glace en gelant l’air qui l’entoure."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5170,7 +5849,6 @@
         "name": "Tylton",
         "img": "img/pokemon/333.png",
         "generation": 3,
-        "displayText": "Il ne se sent à l’aise que dans un\nmilieu propre et repousse la\npoussière avec ses ailes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5181,6 +5859,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Ses ailes sont comme des balles de coton. Perché sur la tête de quelqu'un, on dirait un chapeau.",
+            "Il ne se sent à l’aise que dans un milieu propre et repousse la poussière avec ses ailes."
+        ],
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common"
@@ -5190,7 +5872,6 @@
         "name": "Altaria",
         "img": "img/pokemon/334.png",
         "generation": 3,
-        "displayText": "Il aime enlacer ses amis dans ses\nailes cotonneuses et ronronner.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5214,6 +5895,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "En vol, il ressemble à un nuage cotonneux. Il fredonne d'une voix de soprano.",
+            "Il aime enlacer ses amis dans ses ailes cotonneuses et ronronner."
+        ],
         "region": "Sinnoh",
         "rate": 7,
         "rateType": "common"
@@ -5223,7 +5908,6 @@
         "name": "Togepi",
         "img": "img/pokemon/175.png",
         "generation": 2,
-        "displayText": "Il transforme les émotions\npositives des autres en bonheur\nqu’il stocke dans sa coquille.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 175,
@@ -5234,6 +5918,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "On prétend que sa coquille est remplie de bonheur, qu'il partage avec les êtres au cœur pur.",
+            "Il transforme les émotions positives des autres en bonheur qu’il stocke dans sa coquille."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -5243,7 +5931,6 @@
         "name": "Togetic",
         "img": "img/pokemon/176.png",
         "generation": 2,
-        "displayText": "Il parcourt le monde pour\ndistribuer de la joie aux\nêtres bons.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 175,
@@ -5254,6 +5941,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "On dit qu'il apparaît aux êtres bons pour répandre un duvet brillant appelé \"poudre de joie\".",
+            "Il parcourt le monde pour distribuer de la joie aux êtres bons."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -5263,7 +5954,6 @@
         "name": "Togekiss",
         "img": "img/pokemon/468.png",
         "generation": 4,
-        "displayText": "Il apprécie particulièrement les\ngens qui respectent les autres\net évitent les conflits inutiles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 175,
@@ -5287,6 +5977,11 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il n'apparaît jamais en temps de conflit. Récemment, il se fait plus rare.",
+            "Il n'apparaît jamais en temps de conflit. Récemment, il se fait de plus en plus rare.",
+            "Il apprécie particulièrement les gens qui respectent les autres et évitent les conflits inutiles."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -5296,7 +5991,6 @@
         "name": "Malosse",
         "img": "img/pokemon/228.png",
         "generation": 2,
-        "displayText": "Il est assez évolué pour chasser\nen meute et communiquer par\ndes séries de cris modulés.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5307,6 +6001,10 @@
         "type1": "dark",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Il exprime ses émotions en modulant son cri. Ce Pokémon rusé chasse en meute pour abattre ses proies.",
+            "Il est assez évolué pour chasser en meute et communiquer par des séries de cris modulés."
+        ],
         "region": "Sinnoh",
         "rate": 22,
         "rateType": "common"
@@ -5316,7 +6014,6 @@
         "name": "Démolosse",
         "img": "img/pokemon/229.png",
         "generation": 2,
-        "displayText": "En colère, il crache des flammes\ncontenant une toxine qui peut\ncauser des dégâts irréversibles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5346,6 +6043,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Jadis, les gens prenaient son étrange hurlement pour l'appel de la Faucheuse.",
+            "En colère, il crache des flammes contenant une toxine qui peut causer des dégâts irréversibles."
+        ],
         "region": "Sinnoh",
         "rate": 7,
         "rateType": "common"
@@ -5355,7 +6056,6 @@
         "name": "Magnéti",
         "img": "img/pokemon/81.png",
         "generation": 1,
-        "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5366,6 +6066,10 @@
         "type1": "electric",
         "type2": "steel",
         "variants": [],
+        "displayTexts": [
+            "Ses extrémités génèrent les vagues électromagnétiques qui le font voler. Il se nourrit d'électricité.",
+            "Plus la rotation de ses extrémités est rapide, plus la force du champ magnétique qu’il génère est grande."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -5375,7 +6079,6 @@
         "name": "Magnéton",
         "img": "img/pokemon/82.png",
         "generation": 1,
-        "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5386,6 +6089,10 @@
         "type1": "electric",
         "type2": "steel",
         "variants": [],
+        "displayTexts": [
+            "Il est formé de trois MAGNETI liés par magnétisme. En groupe, ils déclenchent un orage magnétique.",
+            "Des groupes apparaissent si des taches solaires couvrent le soleil. Ils brouillent les télévisions."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -5395,7 +6102,6 @@
         "name": "Magnézone",
         "img": "img/pokemon/462.png",
         "generation": 4,
-        "displayText": "Des scientifiques ont essayé de\nfaire évoluer un Magnézone en\nlaboratoire, mais ce fut un échec.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5419,6 +6125,10 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Il a évolué suite à son exposition à un champ magnétique spécial. Ses 3 unités génèrent du magnétisme.",
+            "Des scientifiques ont essayé de faire évoluer un MAGNEZONE en laboratoire, mais ce fut un échec."
+        ],
         "region": "Sinnoh",
         "rate": 6,
         "rateType": "common"
@@ -5428,7 +6138,6 @@
         "name": "Saquedeneu",
         "img": "img/pokemon/114.png",
         "generation": 1,
-        "displayText": "Il se cache derrière des lianes\nbleues recouvertes d’un fin duvet.\nIl est chatouilleux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5439,6 +6148,10 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "Il s'abrite derrière des lianes bleues. Nul n'a jamais vu le visage qu'elles dissimulent.",
+            "Il se cache derrière des lianes bleues recouvertes d’un fin duvet. Il est chatouilleux."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -5448,7 +6161,6 @@
         "name": "Bouldeneu",
         "img": "img/pokemon/465.png",
         "generation": 4,
-        "displayText": "Ses bras sont en fait des plantes\nqui s’attachent à tout ce qu’elles\ntouchent et peuvent repousser.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5472,6 +6184,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il ligote sa proie en étirant ses bras en lianes. Il ne craint pas de perdre un bras face à un ennemi.",
+            "Ses bras sont en fait des plantes qui s’attachent à tout ce qu’elles touchent et peuvent repousser."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -5481,7 +6197,6 @@
         "name": "Yanma",
         "img": "img/pokemon/193.png",
         "generation": 2,
-        "displayText": "La vitesse de ses ailes lui permet\nun vol stationnaire. Il surveille\nainsi tout son territoire.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5492,6 +6207,10 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il voit à 360 degrés sans avoir à tourner la tête. Il ne loupe jamais une proie, même dans son dos.",
+            "La vitesse de ses ailes lui permet un vol stationnaire. Il surveille ainsi tout son territoire."
+        ],
         "region": "Sinnoh",
         "rate": 40,
         "rateType": "common"
@@ -5501,7 +6220,6 @@
         "name": "Yanmega",
         "img": "img/pokemon/469.png",
         "generation": 4,
-        "displayText": "Doté de mandibules à la force\ncolossale, il excelle pour mordre\nses ennemis en plein vol.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5525,6 +6243,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Les ondes de choc qu'il génère en battant des ailes infligent de graves blessures internes.",
+            "Doté de mandibules à la force colossale, il excelle pour mordre ses ennemis en plein vol."
+        ],
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common"
@@ -5534,7 +6256,6 @@
         "name": "Tropius",
         "img": "img/pokemon/357.png",
         "generation": 3,
-        "displayText": "À force de toujours manger le même\nfruit succulent, il en pousse à la\nbase de son cou.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5558,6 +6279,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "A force de manger son fruit préféré, il a fini par pousser autour de son cou.",
+            "A force de toujours manger le même fruit succulent, il en pousse à la base de son cou."
+        ],
         "region": "Sinnoh",
         "rate": 38,
         "rateType": "common"
@@ -5567,7 +6292,6 @@
         "name": "Rhinocorne",
         "img": "img/pokemon/111.png",
         "generation": 1,
-        "displayText": "Ses puissantes charges pourraient\ndémolir n’importe quel bâtiment.\nDommage qu’il soit stupide.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5578,6 +6302,10 @@
         "type1": "ground",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Sa peau est très épaisse et sa charge peut détruire un immeuble. Dommage qu'il soit stupide.",
+            "Ses puissantes charges pourraient démolir n’importe quel bâtiment. Dommage qu’il soit stupide."
+        ],
         "region": "Sinnoh",
         "rate": 64,
         "rateType": "common"
@@ -5587,7 +6315,6 @@
         "name": "Rhinoféros",
         "img": "img/pokemon/112.png",
         "generation": 1,
-        "displayText": "La station debout a libéré ses\npattes avant et l’a rendu plus\nintelligent, mais il est distrait.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5598,6 +6325,10 @@
         "type1": "ground",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Son cerveau s'est développé depuis qu'il tient debout. Sa corne peut traverser la pierre la plus dure. ",
+            "La station debout a libéré ses pattes avant et l’a rendu plus intelligent, mais il est distrait."
+        ],
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common"
@@ -5607,7 +6338,6 @@
         "name": "Rhinastoc",
         "img": "img/pokemon/464.png",
         "generation": 4,
-        "displayText": "Il peut lancer des pierres à une\nvitesse saisissante en bandant et\nrelâchant ses muscles en un éclair.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5631,6 +6361,10 @@
                 "type2": "rock"
             }
         ],
+        "displayTexts": [
+            "Il bande ses muscles pour projeter des pierres ou des RACAILLOU depuis le creux de ses paumes. ",
+            "Il peut lancer des pierres à une vitesse saisissante en bandant et relâchant ses muscles en un éclair."
+        ],
         "region": "Sinnoh",
         "rate": 6,
         "rateType": "common"
@@ -5640,7 +6374,6 @@
         "name": "Skelénox",
         "img": "img/pokemon/355.png",
         "generation": 3,
-        "displayText": "Les cris des enfants l’amusent.\nIl effraie les moins sages d’entre\neux en traversant les murs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5651,6 +6384,10 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [],
+        "displayTexts": [
+            "Il poursuit assidûment sa proie, où qu'elle aille. Il n'abandonne sa traque qu'au lever du soleil.",
+            "Les cris des enfants l’amusent. Il effraie les moins sages d’entre eux en traversant les murs."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -5660,7 +6397,6 @@
         "name": "Téraclope",
         "img": "img/pokemon/356.png",
         "generation": 3,
-        "displayText": "Il cherche des feux follets pour\nles avaler. Ce qui se passe alors\ndans son corps est un mystère.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5684,6 +6420,10 @@
                 "type2": "ghost"
             }
         ],
+        "displayTexts": [
+            "Son corps est creux. On raconte que celui qui regarde à l'intérieur finira aspiré par le néant.",
+            "Il cherche des feux follets pour les avaler. Ce qui se passe alors dans son corps est un mystère."
+        ],
         "region": "Sinnoh",
         "rate": 42,
         "rateType": "common"
@@ -5693,7 +6433,6 @@
         "name": "Noctunoir",
         "img": "img/pokemon/477.png",
         "generation": 4,
-        "displayText": "Son corps se replie sur lui-même\npour emprisonner les esprits\nperdus et les ramener chez eux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5704,6 +6443,10 @@
         "type1": "ghost",
         "type2": "ghost",
         "variants": [],
+        "displayTexts": [
+            "L'antenne sur sa tête capte les ondes radio du monde des esprits lui ordonnant d'y porter des gens.",
+            "Son corps se replie sur lui-même pour emprisonner les esprits perdus et les ramener chez eux."
+        ],
         "region": "Sinnoh",
         "rate": 9,
         "rateType": "common"
@@ -5713,7 +6456,6 @@
         "name": "Porygon",
         "img": "img/pokemon/137.png",
         "generation": 1,
-        "displayText": "Ce Pokémon créé par des\nscientifiques peut arpenter\nlibrement le cyberespace.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5724,6 +6466,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Le premier Pokémon artificiel au monde. Il a le pouvoir d'arpenter l'espace électronique.",
+            "Ce Pokémon créé par des scientifiques peut arpenter librement le cyberespace."
+        ],
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common"
@@ -5733,7 +6479,6 @@
         "name": "Porygon2",
         "img": "img/pokemon/233.png",
         "generation": 2,
-        "displayText": "Il a subi une mise à jour censée lui\npermettre d’explorer d’autres\nplanètes... C’est un échec.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5744,6 +6489,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "On lui a installé un logiciel de terraformation pour lui permettre de travailler dans l'espace.",
+            "Il a subi une mise à jour censée lui permettre d’explorer d’autres planètes... C’est un échec."
+        ],
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common"
@@ -5753,7 +6502,6 @@
         "name": "Porygon-Z",
         "img": "img/pokemon/474.png",
         "generation": 4,
-        "displayText": "Il a été modifié pour être capable\nde travailler dans des dimensions\nparallèles, mais c’est un échec.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5777,6 +6525,10 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Un logiciel supplémentaire fut installé pour l'améliorer. Mais depuis, il se comporte bizarrement.",
+            "Il a été modifié pour être capable de travailler dans des dimensions parallèles, mais c’est un échec."
+        ],
         "region": "Sinnoh",
         "rate": 6,
         "rateType": "common"
@@ -5786,7 +6538,6 @@
         "name": "Insécateur",
         "img": "img/pokemon/123.png",
         "generation": 1,
-        "displayText": "À force de trancher des objets\nsolides, les faux de ses bras\nsont très aiguisées.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5797,6 +6548,10 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Ses coups de faux sont pratiquement imparables. Il se déplace comme un ninja.",
+            "A force de trancher des objets solides, les faux de ses bras sont très aiguisées."
+        ],
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common"
@@ -5806,7 +6561,6 @@
         "name": "Cizayox",
         "img": "img/pokemon/212.png",
         "generation": 2,
-        "displayText": "Les yeux sur ses pinces servent à\nintimider l’ennemi avant de passer\nà l’attaque.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -5836,6 +6590,10 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Son corps est dur comme l'acier. Il intimide ses ennemis en levant ses pinces pareilles à des yeux. ",
+            "Les yeux sur ses pinces servent à intimider l’ennemi avant de passer à l’attaque."
+        ],
         "region": "Sinnoh",
         "rate": 5,
         "rateType": "common"
@@ -5845,7 +6603,6 @@
         "name": "Élekid",
         "img": "img/pokemon/239.png",
         "generation": 2,
-        "displayText": "Un faible courant électrique circule\nentre ses cornes. Attention à ne\npas y mettre la main!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 239,
@@ -5856,6 +6613,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Il génère de l'électricité en battant des bras, mais il n'a aucun moyen de stocker cette énergie.",
+            "Un faible courant électrique circule entre ses cornes. Attention à ne pas y mettre la main!"
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -5865,7 +6626,6 @@
         "name": "Élektek",
         "img": "img/pokemon/125.png",
         "generation": 1,
-        "displayText": "Il fait tournoyer ses bras pour\ndonner de la force à ses coups.\nProfitez-en pour filer!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 239,
@@ -5876,6 +6636,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Ce Pokémon dévore l'électricité des centrales. Il est responsable de la majorité des coupures de courant.",
+            "Il fait tournoyer ses bras pour donner de la force à ses coups. Profitez-en pour filer!"
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -5885,7 +6649,6 @@
         "name": "Élekable",
         "img": "img/pokemon/466.png",
         "generation": 4,
-        "displayText": "Encaissant les attaques, il vient\ntoucher l’ennemi de ses queues\net lui inflige une forte décharge.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 239,
@@ -5909,6 +6672,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il place le bout de ses deux queues sur son ennemi et libère une décharge de 20 000 volts.",
+            "Encaissant les attaques, il vient toucher l’ennemi de ses queues et lui inflige une forte décharge."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -5918,7 +6685,6 @@
         "name": "Magby",
         "img": "img/pokemon/240.png",
         "generation": 2,
-        "displayText": "Son sang est chaud comme du magma\net la température de son corps\npeut atteindre 600 °C.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 240,
@@ -5929,6 +6695,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Sa température corporelle avoisine les 600 °C. Son souffle est jaune quand il est en bonne santé.",
+            "Son sang est chaud comme du magma et la température de son corps peut atteindre 600 °C."
+        ],
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby"
@@ -5938,7 +6708,6 @@
         "name": "Magmar",
         "img": "img/pokemon/126.png",
         "generation": 1,
-        "displayText": "Quand il respire profondément, des\nvagues de chaleur émanent de son\ncorps et le rendent difficile à voir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 240,
@@ -5949,6 +6718,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Il est né au milieu d'un volcan. Son corps est couvert de flammes qui flambent comme un soleil.",
+            "Quand il respire profondément, des vagues de chaleur émanent de son corps et le rendent difficile à voir."
+        ],
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby"
@@ -5958,7 +6731,6 @@
         "name": "Maganon",
         "img": "img/pokemon/467.png",
         "generation": 4,
-        "displayText": "Quand il lance des boules de feu\nà plus de 2 000 °C, son corps\nest comme chauffé à blanc.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 240,
@@ -5982,6 +6754,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Il projette des boules de feu de 2 000 °C à bout de bras. Il vit dans les cratères volcaniques.",
+            "Quand il lance des boules de feu à plus de 2 000 °C, son corps est comme chauffé à blanc."
+        ],
         "region": "Sinnoh",
         "rate": 15,
         "rateType": "baby"
@@ -5991,7 +6767,6 @@
         "name": "Marcacrin",
         "img": "img/pokemon/220.png",
         "generation": 2,
-        "displayText": "Son nez très sensible détecte\nchampignons, Baies et sources\nchaudes enfouis sous la glace.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6002,6 +6777,10 @@
         "type1": "ice",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il adore les champignons qui poussent sous l'herbe morte. Il trouve aussi des sources chaudes.",
+            "Son nez très sensible détecte champignons, Baies et sources chaudes enfouis sous la glace."
+        ],
         "region": "Sinnoh",
         "rate": 120,
         "rateType": "common"
@@ -6011,7 +6790,6 @@
         "name": "Cochignon",
         "img": "img/pokemon/221.png",
         "generation": 2,
-        "displayText": "Il est protégé du froid mordant par\nson épais manteau de fourrure. Ses\ncornes sont formées de glace.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6022,6 +6800,10 @@
         "type1": "ice",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il ne voit rien à cause de sa fourrure touffue et se repère à l'aide de son nez délicat.",
+            "Il est protégé du froid mordant par son épais manteau de fourrure. Ses cornes sont formées de glace."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -6031,7 +6813,6 @@
         "name": "Mammochon",
         "img": "img/pokemon/473.png",
         "generation": 4,
-        "displayText": "On a libéré un spécimen de sa prison\nglacée au bout de 10 000 ans.\nIl n’en revenait pas.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6055,6 +6836,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Ses défenses spectaculaires sont glacées. Il a failli disparaître dans la canicule suivant l'ère glaciaire.",
+            "On a libéré un spécimen de sa prison glacée au bout de 10 000 ans. Il n’en revenait pas."
+        ],
         "region": "Sinnoh",
         "rate": 12,
         "rateType": "common"
@@ -6064,7 +6849,6 @@
         "name": "Stalgamin",
         "img": "img/pokemon/361.png",
         "generation": 3,
-        "displayText": "On dit que des groupes entiers de\nStalgamin vivent en harmonie\nsous des feuilles gigantesques.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6075,6 +6859,10 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [],
+        "displayTexts": [
+            "Selon un vieux dicton des régions enneigées: \"STALGAMIN dans la maison, richesse à l'horizon\".",
+            "On dit que des groupes entiers de STALGAMIN vivent en harmonie sous des feuilles gigantesques."
+        ],
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common"
@@ -6084,7 +6872,6 @@
         "name": "Oniglali",
         "img": "img/pokemon/362.png",
         "generation": 3,
-        "displayText": "Il empêche ses proies de prendre\nla fuite en gelant instantanément\nl’humidité de l’air.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6108,6 +6895,10 @@
                 "type2": "steel"
             }
         ],
+        "displayTexts": [
+            "Il gèle l'humidité de l'air pour former une armure de glace protectrice autour de son corps.",
+            "Il empêche ses proies de prendre la fuite en gelant instantanément l’humidité de l’air."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -6117,7 +6908,6 @@
         "name": "Momartik",
         "img": "img/pokemon/478.png",
         "generation": 4,
-        "displayText": "On dit que Momartik gèle ses proies\ngrâce à son souffle à -50 °C avant\nde les exposer dans sa tanière.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6141,6 +6931,10 @@
                 "type2": "ghost"
             }
         ],
+        "displayTexts": [
+            "MOMARTIK gèle ses ennemis grâce à son souffle à -50 °C. Ça ne se voit pas, mais son corps est creux.",
+            "On dit que MOMARTIK gèle ses proies grâce à son souffle à -50 °C avant de les exposer dans sa tanière."
+        ],
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common"
@@ -6150,7 +6944,6 @@
         "name": "Absol",
         "img": "img/pokemon/359.png",
         "generation": 3,
-        "displayText": "La capacité de sa corne à sentir\nles catastrophes ayant trop attiré\nl’attention sur lui, il vit reclus.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -6174,6 +6967,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il pressent les catastrophes et n'apparaît aux gens que pour les prévenir d'un danger imminent.",
+            "La capacité de sa corne à sentir les catastrophes ayant trop attiré l’attention sur lui, il vit reclus."
+        ],
         "region": "Sinnoh",
         "rate": 6,
         "rateType": "common"
@@ -6183,7 +6980,6 @@
         "name": "Giratina",
         "img": "img/pokemon/487.png",
         "generation": 4,
-        "displayText": "Sa grande violence lui a valu d’être\nbanni. Il observe les hommes en\nsilence depuis le Monde Distorsion.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -6218,6 +7014,10 @@
                 "type2": "dragon"
             }
         ],
+        "displayTexts": [
+            "Un Pokémon censé vivre dans un monde à l'opposé du nôtre. Il apparaît dans un cimetière ancien.",
+            "Sa grande violence lui a valu d’être banni. Il observe les hommes en silence depuis le Monde Distorsion."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -6227,7 +7027,6 @@
         "name": "Cresselia",
         "img": "img/pokemon/488.png",
         "generation": 4,
-        "displayText": "Les nuits où le premier croissant\nde lune est visible, l’arc de sa\nqueue se déploie de façon superbe.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -6251,6 +7050,10 @@
                 "type2": "dark"
             }
         ],
+        "displayTexts": [
+            "Ses ailes libèrent un rideau de particules brillantes. Ce Pokémon symboliserait le croissant de lune.",
+            "Les nuits où le premier croissant de lune est visible, l’arc de sa queue se déploie de façon superbe."
+        ],
         "region": "Sinnoh",
         "rate": 2,
         "rateType": "legendary"
@@ -6260,7 +7063,6 @@
         "name": "Phione",
         "img": "img/pokemon/489.png",
         "generation": 4,
-        "displayText": "Ce Pokémon des mers chaudes\nrevient toujours à son lieu de\nnaissance, peu importe la distance.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -6283,6 +7085,10 @@
                 "type1": "water",
                 "type2": "water"
             }
+        ],
+        "displayTexts": [
+            "Un Pokémon des mers chaudes. Il gonfle la bouée sur sa tête et dérive en quête de vivres.",
+            "Ce Pokémon des mers chaudes revient toujours à son lieu de naissance, peu importe la distance."
         ],
         "region": "Sinnoh",
         "rate": 1,

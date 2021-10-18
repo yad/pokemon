@@ -4,7 +4,6 @@
         "name": "Bulbizarre",
         "img": "img/pokemon/1.png",
         "generation": 1,
-        "displayText": "Au matin de sa vie, la graine sur\nson dos lui fournit les éléments\ndont il a besoin pour grandir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -15,6 +14,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il a une étrange graine plantée sur son dos. Elle grandit avec lui depuis la naissance.",
+            "Il peut survivre plusieurs jours sans manger. Le bulbe sur son dos emmagasine de l'énergie."
+        ],
         "region": "Kanto",
         "rate": 30,
         "rateType": "starter"
@@ -24,7 +27,6 @@
         "name": "Herbizarre",
         "img": "img/pokemon/2.png",
         "generation": 1,
-        "displayText": "Lorsque le bourgeon sur son dos\néclot, il répand un doux parfum\npour célébrer sa floraison.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -35,6 +37,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Son bulbe dorsal devient si gros qu'il ne peut plus se tenir sur ses membres postérieurs.",
+            "En emmagasinant de l'énergie, son bulbe grossit. Il en émane un arôme quand il va éclore."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "starter"
@@ -44,7 +50,6 @@
         "name": "Florizarre",
         "img": "img/pokemon/3.png",
         "generation": 1,
-        "displayText": "Le parfum de sa fleur se fait plus\npénétrant les lendemains de pluie.\nCela appâte les autres Pokémon.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -86,6 +91,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Sa plante mûrit en absorbant les rayons du soleil. Il migre souvent vers les endroits ensoleillés.",
+            "Les pétales de sa fleur dorsale absorbent les rayons du soleil pour en faire de l'énergie."
+        ],
         "region": "Kanto",
         "rate": 5,
         "rateType": "starter"
@@ -95,7 +104,6 @@
         "name": "Salamèche",
         "img": "img/pokemon/4.png",
         "generation": 1,
-        "displayText": "La flamme de sa queue symbolise sa\nvitalité. Elle est intense quand il\nest en bonne santé.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -106,6 +114,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Il préfère les endroits chauds. En cas de pluie, de la vapeur se forme autour de sa queue.",
+            "La flammèche au bout de sa queue émet un son crépitant audible seulement dans un endroit calme."
+        ],
         "region": "Kanto",
         "rate": 30,
         "rateType": "starter"
@@ -115,7 +127,6 @@
         "name": "Reptincel",
         "img": "img/pokemon/5.png",
         "generation": 1,
-        "displayText": "La nuit, la queue ardente du Reptincel\nbrille comme une étoile dans son\nrepaire montagneux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -126,6 +137,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "En agitant sa queue, il peut élever le niveau de la température à un degré incroyable.",
+            "Ce POKéMON est violent. Dans la furie d'un combat son aura brille d'une flamme bleutée."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "starter"
@@ -135,7 +150,6 @@
         "name": "Dracaufeu",
         "img": "img/pokemon/6.png",
         "generation": 1,
-        "displayText": "On raconte que la flamme du\nDracaufeu s’intensifie après\nun combat difficile.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -183,6 +197,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il peut fondre la roche de son souffle brûlant. Il est souvent la cause de nombreux incendies.",
+            "Quand il crache son souffle brûlant, la flamme au bout de sa queue s'embrase."
+        ],
         "region": "Kanto",
         "rate": 5,
         "rateType": "starter"
@@ -192,7 +210,6 @@
         "name": "Carapuce",
         "img": "img/pokemon/7.png",
         "generation": 1,
-        "displayText": "Il se réfugie dans sa carapace\net réplique en éclaboussant\nl’ennemi à la première occasion.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -203,6 +220,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Son dos durcit avec l'âge et devient une super carapace. Il peut cracher des jets d'écume.",
+            "Caché sous l'eau, il crache un jet d'eau sur sa proie et se cache à l'intérieur de sa coquille."
+        ],
         "region": "Kanto",
         "rate": 30,
         "rateType": "starter"
@@ -212,7 +233,6 @@
         "name": "Carabaffe",
         "img": "img/pokemon/8.png",
         "generation": 1,
-        "displayText": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -223,6 +243,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il se cache au fond de l'eau pour guetter sa proie. Ses oreilles sont des gouvernails.",
+            "Attaqué, il cache sa tête dans sa carapace, mais son corps trop gros ne peut y tenir en entier."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "starter"
@@ -232,7 +256,6 @@
         "name": "Tortank",
         "img": "img/pokemon/9.png",
         "generation": 1,
-        "displayText": "Les trombes d’eau projetées par\nles canons de sa carapace peuvent\npercer le métal le plus résistant.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -274,6 +297,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Un POKéMON brutal armé de canons hydrauliques. Ses puissants jets d'eau sont dévastateurs.",
+            "Une fois sa cible alignée, il projette des jets d'eau plus puissants qu'une lance à incendie."
+        ],
         "region": "Kanto",
         "rate": 5,
         "rateType": "starter"
@@ -283,7 +310,6 @@
         "name": "Chenipan",
         "img": "img/pokemon/10.png",
         "generation": 1,
-        "displayText": "Ses antennes rouges libèrent une\npuanteur qui repousse l’ennemi.\nIl grandit par mues régulières.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -294,6 +320,10 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Ses petites pattes sont équipées de ventouses, lui permettant de grimper aux murs.",
+            "Quand on touche l'appendice sur son front, il sécrète un gaz puant pour se protéger."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -303,7 +333,6 @@
         "name": "Chrysacier",
         "img": "img/pokemon/11.png",
         "generation": 1,
-        "displayText": "Son corps frêle est protégé par sa\ncarapace d’acier. Il encaisse les\ncoups durs en attendant d’évoluer.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -314,6 +343,10 @@
         "type1": "bug",
         "type2": "bug",
         "variants": [],
+        "displayTexts": [
+            "Il est vulnérable aux attaques tant que sa carapace fragile expose son corps tendre et mou.",
+            "Il renforce sa carapace pour se protéger. Mais un coup puissant peut le déloger de son armure."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -323,7 +356,6 @@
         "name": "Papilusion",
         "img": "img/pokemon/12.png",
         "generation": 1,
-        "displayText": "Il raffole du nectar des fleurs. Il\nest capable de repérer la plus\npetite quantité de pollen.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -353,6 +385,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "En combat, il bat des ailes très rapidement pour projeter des poudres toxiques sur ses ennemis.",
+            "Ses ailes sont enduites d'une poudre toxique imperméable. Il peut voler sous la pluie."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -362,7 +398,6 @@
         "name": "Aspicot",
         "img": "img/pokemon/13.png",
         "generation": 1,
-        "displayText": "Il mange chaque jour son poids en\nfeuilles. Il utilise l’aiguillon sur sa\ntête pour repousser l’ennemi.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -373,6 +408,10 @@
         "type1": "bug",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il se nourrit de feuilles dans les forêts. L'aiguillon sur son front est empoisonné.",
+            "Prenez garde à la pique empoisonnée sur son front. Il se cache dans les buissons et les hautes herbes."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -382,7 +421,6 @@
         "name": "Coconfort",
         "img": "img/pokemon/14.png",
         "generation": 1,
-        "displayText": "Il se cache sous les feuilles et les\nbranches pour fuir les prédateurs\nen attendant d’évoluer.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -393,6 +431,10 @@
         "type1": "bug",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Incapable de se déplacer de luimême, il se défend en durcissant sa carapace.",
+            "Il se déplace très lentement. Menacé, il sort son aiguillon et empoisonne ses ennemis."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -402,7 +444,6 @@
         "name": "Dardargnan",
         "img": "img/pokemon/15.png",
         "generation": 1,
-        "displayText": "Il virevolte rapidement autour de\nl’ennemi et frappe de son dard\nempoisonné avant de décamper.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -432,6 +473,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Il vole à très grande vitesse. Il se bat avec les dards empoisonnés de ses bras.",
+            "Il se sert de ses trois aiguillons empoisonnés pour attaquer sans relâche ses adversaires."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -441,7 +486,6 @@
         "name": "Roucool",
         "img": "img/pokemon/16.png",
         "generation": 1,
-        "displayText": "Ce Pokémon docile préfère éviter\nle combat. Toutefois, il se montre\ntrès féroce quand on l’agresse.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -452,6 +496,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il est souvent vu dans les forêts. Il brasse l'air de ses ailes près du sol pour projeter du sable.",
+            "De nature très docile, il préfère jeter du sable pour se défendre plutôt qu'attaquer."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -461,7 +509,6 @@
         "name": "Roucoups",
         "img": "img/pokemon/17.png",
         "generation": 1,
-        "displayText": "Il survole son vaste territoire en\nquête d’une proie avant de fondre\nsur elle toutes griffes en avant.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -472,6 +519,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il protège son territoire avec ardeur et repousse à coups de bec tout intrus.",
+            "Ce POKéMON est très vivace. Il survole en permanence son territoire pour chasser."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -481,7 +532,6 @@
         "name": "Roucarnage",
         "img": "img/pokemon/18.png",
         "generation": 1,
-        "displayText": "En battant des ailes de toutes ses\nforces, Roucarnage génère une\nrafale à en déraciner les arbres.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -511,6 +561,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il chasse en survolant la surface de l'eau et en plongeant pour attraper des proies faciles.",
+            "Ce POKéMON vole à Mach 2 quand il chasse. Ses grandes griffes sont des armes redoutables."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -520,7 +574,6 @@
         "name": "Rattata",
         "img": "img/pokemon/19.png",
         "generation": 1,
-        "displayText": "D’une prudence extrême, sa nature\nrobuste lui permet de s’adapter à\ntous les terrains.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -531,6 +584,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Sa morsure est très puissante. Petit et rapide, on en voit un peu partout.",
+            "Il peut ronger n'importe quoi. Quand on en voit un , il y en a certainement 40 dans le coin."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -540,7 +597,6 @@
         "name": "Rattatac",
         "img": "img/pokemon/20.png",
         "generation": 1,
-        "displayText": "Il grignote sans cesse pour apaiser\nla poussée de ses crocs. Il peut\ntranspercer un mur de parpaings.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -570,6 +626,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Si ses moustaches sont coupées, il perd le sens de l'équilibre et devient moins rapide.",
+            "Ses pattes sont palmées. Il peut poursuivre sa proie à travers les cours d'eau et les rivières."
+        ],
         "region": "Kanto",
         "rate": 63,
         "rateType": "common"
@@ -579,7 +639,6 @@
         "name": "Piafabec",
         "img": "img/pokemon/21.png",
         "generation": 1,
-        "displayText": "Il est incapable de voler à haute altitude.\nIl se déplace très vite pour protéger\nson territoire.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -590,6 +649,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Il chasse les insectes dans les hautes herbes. Ses petites ailes lui permettent de voler très vite.",
+            "Incapable de voler à haute altitude, il se déplace très vite pour protéger son territoire."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -599,7 +662,6 @@
         "name": "Rapasdepic",
         "img": "img/pokemon/22.png",
         "generation": 1,
-        "displayText": "Il a assez d’énergie pour voler\ntoute la journée avec ses grandes\nailes. Il frappe de son bec acéré.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -629,6 +691,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Ses ailes géantes lui permettent de planer si longtemps qu'il ne se pose que très rarement.",
+            "Un POKéMON à qui on ne la fait pas. S'il sent du danger, il fuit instantanément et à toute vitesse."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -638,7 +704,6 @@
         "name": "Abo",
         "img": "img/pokemon/23.png",
         "generation": 1,
-        "displayText": "Il se faufile dans l’herbe sans un\nbruit et frappe dans le dos quand\nsa proie s’y attend le moins.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -649,6 +714,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il se déplace en silence pour dévorer des oeufs de ROUCOOL ou de PIAFABEC.",
+            "Plus il est âgé, plus son corps est long. Il se love autour des arbres pour se reposer."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -658,7 +727,6 @@
         "name": "Arbok",
         "img": "img/pokemon/24.png",
         "generation": 1,
-        "displayText": "Il utilise la marque sur son ventre\npour intimider l’ennemi. Il étouffe\nl’ennemi pétrifié par la peur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -688,6 +756,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Les motifs féroces peints sur son corps changent selon son environnement.",
+            "Des études menées sur les motifs effrayants de son corps ont révélé six variations différentes."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -697,7 +769,6 @@
         "name": "Pikachu",
         "img": "img/pokemon/25.png",
         "generation": 1,
-        "displayText": "Il lui arrive de remettre d’aplomb\nun Pikachu allié en lui envoyant\nune décharge électrique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 172,
@@ -740,6 +811,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Quand plusieurs de ces POKéMON se réunissent, ils provoquent de gigantesques orages.",
+            "Sa queue est dressée quand il est aux aguets. Si vous tirez dessus, il vous mordra."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -749,7 +824,6 @@
         "name": "Raichu",
         "img": "img/pokemon/26.png",
         "generation": 1,
-        "displayText": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 172,
@@ -779,6 +853,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il doit garder sa queue en contact avec le sol pour éviter toute électrocution.",
+            "Il devient tout excité quand il emmagasine de l'électricité. Il brille alors dans le noir."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "baby"
@@ -788,7 +866,6 @@
         "name": "Sabelette",
         "img": "img/pokemon/27.png",
         "generation": 1,
-        "displayText": "Il vit sur des terres arides épargnées\npar la pluie. Il se roule en boule pour\nse protéger.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -799,6 +876,10 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il s'enterre dans les régions arides et désertiques. Il émerge seulement pour chasser.",
+            "Son corps est sec. Quand la nuit déploie ses ailes de fraîcheur, son épiderme se couvre de rosée."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -808,7 +889,6 @@
         "name": "Sablaireau",
         "img": "img/pokemon/28.png",
         "generation": 1,
-        "displayText": "Il se met en boule pour percuter\nl’ennemi. Ses épines aiguisées\nfont beaucoup de dégâts.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -838,6 +918,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Il se roule en boule hérissée de piques s'il est menacé. Il peut ainsi s'enfuir ou attaquer.",
+            "Ses griffes sont redoutables. Si une d'elles se casse, elle repoussera en un jour."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -847,7 +931,6 @@
         "name": "Nidoran♀",
         "img": "img/pokemon/29.png",
         "generation": 1,
-        "displayText": "Bien qu’il rechigne à se battre, une\ngoutte du poison sécrété par ses\npiquants peut s’avérer fatale.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -858,6 +941,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Ce POKéMON est hérissé de dards empoisonnés. Les femelles ont des dards plus petits.",
+            "Un POKéMON paisible qui n'aime pas se battre. Ses petites cornes sont empoisonnées."
+        ],
         "region": "Kanto",
         "rate": 128,
         "rateType": "common"
@@ -867,7 +954,6 @@
         "name": "Nidorina",
         "img": "img/pokemon/30.png",
         "generation": 1,
-        "displayText": "Ce Pokémon dresse ses piquants\nen cas de danger. Ils poussent\nmoins vite que ceux de Nidorino.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -878,6 +964,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "La corne de la femelle grandit lentement. Elle préfère attaquer avec ses griffes et sa gueule.",
+            "Caché au fond de son terrier, ses cornes se rétractent. C'est la preuve qu'il est au repos."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -887,7 +977,6 @@
         "name": "Nidoqueen",
         "img": "img/pokemon/31.png",
         "generation": 1,
-        "displayText": "Son corps est recouvert d’écailles\nsolides. Il donnera sa vie pour\nsecourir les petits de son terrier.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -917,6 +1006,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Ses écailles très résistantes et son corps massif sont des armes dévastatrices.",
+            "Son corps musclé est recouvert de lourdes écailles Elles poussent selon un cycle et un ordre précis."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -926,7 +1019,6 @@
         "name": "Nidoran♂",
         "img": "img/pokemon/32.png",
         "generation": 1,
-        "displayText": "Il jauge le terrain en laissant\nses oreilles dépasser de l’herbe.\nIl se défend avec sa corne toxique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -937,6 +1029,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Son ouïe très fine l'avertit du danger. Plus ses cornes sont grandes, plus son poison est mortel.",
+            "Ses grandes oreilles sont toujours dressées. S'il est menacé, il se défend avec un dard venimeux."
+        ],
         "region": "Kanto",
         "rate": 128,
         "rateType": "common"
@@ -946,7 +1042,6 @@
         "name": "Nidorino",
         "img": "img/pokemon/33.png",
         "generation": 1,
-        "displayText": "D’un tempérament violent, il\nempale l’ennemi sur sa corne\nqui distille un poison puissant.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -957,6 +1052,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Très agressif, il est prompt à répondre à la violence. La corne sur sa tête est venimeuse.",
+            "Ses cornes sont venimeuses. Si elles touchent un ennemi, elles lui injectent un poison violent."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -966,7 +1065,6 @@
         "name": "Nidoking",
         "img": "img/pokemon/34.png",
         "generation": 1,
-        "displayText": "Un coup de sa puissante queue\npeut briser un poteau téléphonique\ncomme une allumette.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -996,6 +1094,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Sa queue est une arme redoutable, il s'en sert pour attraper sa proie et lui broyer les os.",
+            "Ses charges sont dévastatrices grâce à sa peau d'acier. Ses cornes percent même le diamant."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -1005,7 +1107,6 @@
         "name": "Mélofée",
         "img": "img/pokemon/35.png",
         "generation": 1,
-        "displayText": "On dit que ceux qui voient danser\nun groupe de Mélofée sous la pleine\nlune connaîtront un grand bonheur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 173,
@@ -1016,6 +1117,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Très recherché pour son aura mystique, il est très rare et ne vit que dans des endroits précis.",
+            "Adoré pour son aspect mignon et joyeux, il est considéré comme rare. On en voit très peu."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -1025,7 +1130,6 @@
         "name": "Mélodelfe",
         "img": "img/pokemon/36.png",
         "generation": 1,
-        "displayText": "Il est très farouche et se laisse\nrarement approcher. De plus, il\ndétecte les sons à plus d’1 km.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 173,
@@ -1055,6 +1159,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Une sorte de petite fée très rare. Il se cache en apercevant un être humain.",
+            "Il défend son habitat avec courage. C'est une sorte de fée qui ne se montre que rarement."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "baby"
@@ -1064,7 +1172,6 @@
         "name": "Goupix",
         "img": "img/pokemon/37.png",
         "generation": 1,
-        "displayText": "Il envoie des boules de feu. Avec\nl’âge, ses six queues en forment de\nnouvelles. ",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1075,6 +1182,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Il n'a qu'une seule queue à la naissance. Sa queue se divise à la pointe au fil des ans.",
+            "Sa fourrure et sa queue sont magnifiques. En grandissant sa queue se divise en six."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1084,7 +1195,6 @@
         "name": "Feunard",
         "img": "img/pokemon/38.png",
         "generation": 1,
-        "displayText": "On raconte que ses neuf queues\ndétiennent un pouvoir mystique.\nIl peut vivre pendant mille ans.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1114,6 +1224,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Très intelligent et rancunier. Attrapez-lui une de ses queues et il vous maudira pour 1000 ans.",
+            "Selon la légende, 9 esprits se sont unis et incarnés dans ce POKéMON mystérieux et magique."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1123,7 +1237,6 @@
         "name": "Rondoudou",
         "img": "img/pokemon/39.png",
         "generation": 1,
-        "displayText": "Lorsqu’il roule ses grands yeux\nronds, il entonne une berceuse\nqui endort son auditoire.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 174,
@@ -1134,6 +1247,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Quand ses yeux s'illuminent, il chante une mystérieuse berceuse.",
+            "Son regard déstabilise ses adversaires. Il chante ensuite une berceuse qui les endort."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -1143,7 +1260,6 @@
         "name": "Grodoudou",
         "img": "img/pokemon/40.png",
         "generation": 1,
-        "displayText": "Sa fourrure est d’une douceur\nincomparable au toucher. Il \npeut gonfler en aspirant de l’air.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 174,
@@ -1173,6 +1289,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "En cas de danger, il gonfle d'air son corps doux et potelé dans des proportions gigantesques.",
+            "Son corps est malléable. En aspirant de l'air il se gonfle dans des proportions gigantesques."
+        ],
         "region": "Kanto",
         "rate": 15,
         "rateType": "baby"
@@ -1182,7 +1302,6 @@
         "name": "Nosferapti",
         "img": "img/pokemon/41.png",
         "generation": 1,
-        "displayText": "Il se repère dans l’espace grâce\naux ultrasons émis par sa gueule.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1193,6 +1312,10 @@
         "type1": "poison",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Se déplace en colonie dans les endroits sombres. Il s'oriente grâce aux ultrasons.",
+            "Il se dirige avec des ultrasons qui lui servent de sonar pour éviter les obstacles sur son trajet."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1202,7 +1325,6 @@
         "name": "Nosferalto",
         "img": "img/pokemon/42.png",
         "generation": 1,
-        "displayText": "Ses crocs acérés et creux peuvent\npénétrer la plus épaisse des peaux\net sucer le sang de la victime.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1213,6 +1335,10 @@
         "type1": "poison",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Une fois son adversaire mordu, il absorbera son énergie même s'il devient trop gros pour voler.",
+            "Il attaque par surprise et sans crier gare. Ses longues dents lui servent à sucer le sang."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -1222,7 +1348,6 @@
         "name": "Mystherbe",
         "img": "img/pokemon/43.png",
         "generation": 1,
-        "displayText": "En journée, il plante ses pieds-racines\ndans le sol. La nuit, il se promène en\nsemant des graines.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1233,6 +1358,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Pendant la journée il se cache sous terre. Il s'aventure la nuit pour planter des graines.",
+            "Il est souvent confondu avec un radis noir. Si on essaye de le soulever du sol, il hurle."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1242,7 +1371,6 @@
         "name": "Ortide",
         "img": "img/pokemon/44.png",
         "generation": 1,
-        "displayText": "L’odeur du nectar de sa bouche est\nsi répugnante qu’elle agresse les\nnarines à deux kilomètres.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1253,6 +1381,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Le liquide qui s'écoule de sa bouche est comestible. Il sert à appâter sa proie.",
+            "Il sent très mauvais! Mais 1 personne sur 1000 aime la puanteur de son corps nauséabond."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -1262,7 +1394,6 @@
         "name": "Rafflesia",
         "img": "img/pokemon/45.png",
         "generation": 1,
-        "displayText": "Ses pétales sont les plus grands\ndu monde. Il marche en répandant\nun pollen extrêmement allergène.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1292,6 +1423,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Plus ses pétales sont grands, plus ils contiennent de pollen toxique.",
+            "Il fait un bruit sourd quand il secoue ses pétales pour disperser son pollen empoisonné."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -1301,7 +1436,6 @@
         "name": "Paras",
         "img": "img/pokemon/46.png",
         "generation": 1,
-        "displayText": "Des champignons appelés “tochukaso”\npoussent sur son dos. Ils évoluent\navec le Paras hôte.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1312,6 +1446,10 @@
         "type1": "bug",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "Les champignons sur son dos se nourrissent des nutriments de leur hôte insectoïde.",
+            "Il s'enfouit sous terre pour ronger des racines afin de nourrir le champignon sur son dos."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1321,7 +1459,6 @@
         "name": "Parasect",
         "img": "img/pokemon/47.png",
         "generation": 1,
-        "displayText": "Un champignon parasite plus gros\nque Parasect contrôle son corps.\nIl répand des spores empoisonnées.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1351,6 +1488,10 @@
                 "type2": "grass"
             }
         ],
+        "displayTexts": [
+            "Une symbiose entre un parasite et un insecte. Le champignon a pris le contrôle de son hôte.",
+            "Le champignon absorbe son hôte insectoïde. Il semble doué de facultés intellectuelles."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1360,7 +1501,6 @@
         "name": "Mimitoss",
         "img": "img/pokemon/48.png",
         "generation": 1,
-        "displayText": "Ses grands yeux sont en fait des\namas d’yeux minuscules. La nuit,\nil est attiré par la lumière.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1371,6 +1511,10 @@
         "type1": "bug",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il vit à l'ombre des grands arbres où il mange des insectes. Il est attiré par la lumière.",
+            "Ses grands yeux lui servent de radar. En pleine lumière on peut y distinguer des facettes."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1380,7 +1524,6 @@
         "name": "Aéromite",
         "img": "img/pokemon/49.png",
         "generation": 1,
-        "displayText": "Il répand ses écailles poudreuses\nen battant des ailes. Elles sont\ntoxiques au toucher.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1410,6 +1553,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Les motifs ocre de ses ailes changent en fonction de son type de poison.",
+            "Les écailles de ses ailes sont inamovibles. Elles libèrent un poison violent au contact."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1419,7 +1566,6 @@
         "name": "Taupiqueur",
         "img": "img/pokemon/50.png",
         "generation": 1,
-        "displayText": "Un Pokémon qui vit sous terre.\nHabitué aux souterrains, il fuit la\nlumière du jour.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1430,6 +1576,10 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il vit à un mètre sous la terre et se nourrit de racines. Il apparaît rarement à la surface.",
+            "Il aime les lieux sombres. Il passe la majeure partie du temps sous terre ou dans des cavernes."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1439,7 +1589,6 @@
         "name": "Triopikeur",
         "img": "img/pokemon/51.png",
         "generation": 1,
-        "displayText": "Ses trois têtes creusent le sol à\ntour de rôle. Il peut atteindre des\nprofondeurs de 100 kilomètres.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1469,6 +1618,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Un groupe de TAUPIQUEUR. Il crée des séismes en creusant à plus de 100km de profondeur.",
+            "Quand un de ces triplets creuse à plus de 90 Km/h, il provoque des tremblements de terre."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -1478,7 +1631,6 @@
         "name": "Miaouss",
         "img": "img/pokemon/52.png",
         "generation": 1,
-        "displayText": "Son regard s’anime à la vue\nd’un objet brillant. C’est un\nPokémon nocturne.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1496,6 +1648,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Il adore les pièces de monnaie. Il hante les rues à la recherche de pièces oubliées par les passants.",
+            "Il est surtout actif la nuit. Il aime chaparder les objets ronds et brillants."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1505,7 +1661,6 @@
         "name": "Persian",
         "img": "img/pokemon/53.png",
         "generation": 1,
-        "displayText": "Un Pokémon très snob. La taille du\njoyau qui orne son front alimente\nbien des débats parmi ses fans.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1535,6 +1690,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Très apprécié pour sa fourrure, il est difficile à apprivoiser en raison de son caractère rétif.",
+            "Sa démarche est souple et majestueuse. La pierre sur son front brille de mille feux."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -1544,7 +1703,6 @@
         "name": "Psykokwak",
         "img": "img/pokemon/54.png",
         "generation": 1,
-        "displayText": "Ses pouvoirs déconcertants\net mystérieux lui font subir\nde constantes migraines.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1555,6 +1713,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il distrait ses ennemis avec des grimaces débiles et les attaque ensuite avec ses pouvoirs psy.",
+            "Il est victime de violents maux de tête. Il utilise ses pouvoirs psy de façon discrète."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1564,7 +1726,6 @@
         "name": "Akwakwak",
         "img": "img/pokemon/55.png",
         "generation": 1,
-        "displayText": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1594,6 +1755,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il nage avec élégance le long des côtes. Il est souvent confondu avec le monstre japonais: Kappa.",
+            "Ses membres fins et longs sont terminés par des nageoires qui lui permettent de nager élégamment."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1603,7 +1768,6 @@
         "name": "Férosinge",
         "img": "img/pokemon/56.png",
         "generation": 1,
-        "displayText": "Ils vivent en colonies sylvestres.\nQuand un Férosinge s’énerve, toute\nla colonie suit son exemple.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1614,6 +1778,10 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Il se met en colère très vite. Calme ou furieux, son humeur change d'une seconde à l'autre.",
+            "Agile et rapide, ce POKéMON vit dans les arbres. Il est féroce et ne refuse jamais un combat."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1623,7 +1791,6 @@
         "name": "Colossinge",
         "img": "img/pokemon/57.png",
         "generation": 1,
-        "displayText": "Il grogne quand on le toise, rugit\nquand on s’enfuit et devient fou\nde rage quand on le frappe.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1653,6 +1820,10 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Agressif et teigneux, il poursuit son gibier jusqu'à épuisement complet.",
+            "Sa fureur prend fin quand il n'a plus personne à frapper. Il est difficile d'en être témoin."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1662,7 +1833,6 @@
         "name": "Caninos",
         "img": "img/pokemon/58.png",
         "generation": 1,
-        "displayText": "Un Pokémon très loyal. Il restera\nimmobile jusqu’à ce que son\nDresseur lui donne un ordre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1673,6 +1843,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Pour protéger son territoire il aboie et mord jusqu'à ce que les intrus s'enfuient.",
+            "Ce POKéMON est de nature amicale. Mais il devient hargneux quand son territoire est menacé."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -1682,7 +1856,6 @@
         "name": "Arcanin",
         "img": "img/pokemon/59.png",
         "generation": 1,
-        "displayText": "Son port altier et son attitude\nfière ont depuis longtemps\nconquis le cœur des hommes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1712,6 +1885,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Un POKéMON très recherché pour sa grâce légendaire. Son pas élégant semble glisser sur le vent.",
+            "Un POKéMON légendaire en Chine. Il est admiré pour la grâce et la beauté de sa course."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -1721,7 +1898,6 @@
         "name": "Ptitard",
         "img": "img/pokemon/60.png",
         "generation": 1,
-        "displayText": "Sa peau est si mince qu’on voit\nses organes internes. Il tient\nà peine sur ses nouveaux pieds.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1732,6 +1908,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il court mal avec ses petites pattes. Il préfère nager que de se tenir debout.",
+            "Le sens de la spirale sur son ventre diffère selon son origine. Il préfère la nage à la marche."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1741,7 +1921,6 @@
         "name": "Têtarte",
         "img": "img/pokemon/61.png",
         "generation": 1,
-        "displayText": "La spirale qui orne son ventre ondule\ndoucement. Celui qui la fixe est saisi\nd’une étrange torpeur.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1752,6 +1931,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Amphibie, il peut vivre à l'air libre mais il doit rester mouillé pour survivre.",
+            "Attaqué, il se sert de sa spirale pour endormir sa proie. Il peut ainsi s'enfuir."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -1761,7 +1944,6 @@
         "name": "Tartard",
         "img": "img/pokemon/62.png",
         "generation": 1,
-        "displayText": "Il possède de sacrés biscoteaux.\nIl peut parcourir sans relâche\nl’Océan Pacifique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1791,6 +1973,10 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Excellent nageur, il pratique le crawl ou la nage papillon mieux qu'un champion olympique.",
+            "Son corps très musclé lui permet de nager plus rapidement qu'un champion olympique."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -1800,7 +1986,6 @@
         "name": "Abra",
         "img": "img/pokemon/63.png",
         "generation": 1,
-        "displayText": "L’utilisation de ses pouvoirs\nmentaux le fatigue tellement\nqu’il dort 18 heures par jour.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1811,6 +1996,10 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Son don de télépathie lui permet de sentir le danger et de se TELEPORTER en un lieu sûr.",
+            "Il dort 18 heures par jour. En cas de danger, il se téléporte vers un lieu sûr, même s'il est assoupi."
+        ],
         "region": "Kanto",
         "rate": 112,
         "rateType": "common"
@@ -1820,7 +2009,6 @@
         "name": "Kadabra",
         "img": "img/pokemon/64.png",
         "generation": 1,
-        "displayText": "Il fixe sa cuillère d’argent afin de\nconcentrer son esprit et d’émettre\nun maximum d’ondes alpha.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1831,6 +2019,10 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Son corps émet des ondes alpha provoquant des migraines chez ceux qui se trouvent à proximité.",
+            "Sa présence cause des événements étranges, comme des pendules marchant à l'envers."
+        ],
         "region": "Kanto",
         "rate": 49,
         "rateType": "common"
@@ -1840,7 +2032,6 @@
         "name": "Alakazam",
         "img": "img/pokemon/65.png",
         "generation": 1,
-        "displayText": "On dit que les cuillères qu’il tient\nen permanence ont été créées\npar la puissance de son esprit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1870,6 +2061,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Son super cerveau peut effectuer des opérations à la vitesse d'un ordinateur. Il a un Q.I. de 5000.",
+            "Ce POKéMON est très intelligent. Sa mémoire est immense, il retient tout ce qu'il apprend."
+        ],
         "region": "Kanto",
         "rate": 12,
         "rateType": "common"
@@ -1879,7 +2074,6 @@
         "name": "Machoc",
         "img": "img/pokemon/66.png",
         "generation": 1,
-        "displayText": "Malgré sa petite taille, sa force\nlui permet de soulever plusieurs\nRacaillou à la fois.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1890,6 +2084,10 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Il adore la musculation. Il pratique les arts martiaux pour devenir encore plus fort.",
+            "Très puissant malgré sa petite taille, il est passé maître en plusieurs types d'arts martiaux."
+        ],
         "region": "Kanto",
         "rate": 96,
         "rateType": "common"
@@ -1899,7 +2097,6 @@
         "name": "Machopeur",
         "img": "img/pokemon/67.png",
         "generation": 1,
-        "displayText": "Il soulève les plus lourdes charges\navec plaisir et facilité. Il donne un\ncoup de main tout en s’entraînant!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1910,6 +2107,10 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
+        "displayTexts": [
+            "Son corps est si puissant qu'il lui faut une ceinture de force pour équilibrer ses mouvements.",
+            "Sa ceinture sert à retenir son énergie. Sans elle, il serait invincible et incontrôlable."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -1919,7 +2120,6 @@
         "name": "Mackogneur",
         "img": "img/pokemon/68.png",
         "generation": 1,
-        "displayText": "La puissance et la rapidité de ses\nquatre bras puissants font des\nravages sur ses adversaires.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1949,6 +2149,10 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Ses coups de poing sont si puissants qu'ils font voler ses adversaires jusqu'à l'horizon.",
+            "Un seul de ses bras peut bouger une montagne. Rien ne résiste aux quatre bras en même temps."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -1958,7 +2162,6 @@
         "name": "Chétiflor",
         "img": "img/pokemon/69.png",
         "generation": 1,
-        "displayText": "Il préfère les climats chauds et\nhumides. Ses lianes peuvent\ncapturer une proie en un clin d’œil.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1969,6 +2172,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON carnivore qui se nourrit de petits insectes. Ses racines servent d'attaches.",
+            "Il préfère les endroits chauds et humides. Il capture sa proie avec ses lianes pour la dévorer."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -1978,7 +2185,6 @@
         "name": "Boustiflor",
         "img": "img/pokemon/70.png",
         "generation": 1,
-        "displayText": "Un Pokémon végétal. Il capture les\nproies étourdies en les endormant\nà l’aide d’une poudre toxique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -1989,6 +2195,10 @@
         "type1": "grass",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il crache de la POUDRE TOXIK pour immobiliser sa proie et il l'achève avec de l'ACIDE.",
+            "Il peut avaler et digérer n'importe quoi grâce à l'hyperacidité de son estomac vorace."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -1998,7 +2208,6 @@
         "name": "Empiflor",
         "img": "img/pokemon/71.png",
         "generation": 1,
-        "displayText": "Sa bouche sécrète un fluide à\nl’odeur de miel, qui s’avère être\nun acide extrêmement corrosif.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2028,6 +2237,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Il vit en colonie dans la jungle mais personne n'en est jamais revenu vivant.",
+            "Il attire sa proie avec une odeur de miel et l'avale en entier. Il la digère en un seul jour."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -2037,7 +2250,6 @@
         "name": "Tentacool",
         "img": "img/pokemon/72.png",
         "generation": 1,
-        "displayText": "Son corps est principalement composé d’eau.\nSes yeux cristallins projettent d’étranges rayons.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2048,6 +2260,10 @@
         "type1": "water",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Flottant au bord des côtes, les pêcheurs se font souvent arroser d'acide quand ils en accrochent un.",
+            "Certains échouent sur la plage et sèchent sur le sable. Poussez -les dans l'eau et ils revivent."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2057,7 +2273,6 @@
         "name": "Tentacruel",
         "img": "img/pokemon/73.png",
         "generation": 1,
-        "displayText": "Ses 80 tentacules lui permettent\nd’emprisonner ses adversaires\ndans un redoutable filet venimeux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2087,6 +2302,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Ses tentacules sont rétractés au repos. En situation de chasse, ils s'allongent.",
+            "Ses 80 tentacules sont extensibles et autonomes. Ils innoculent un poison au contact."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2096,7 +2315,6 @@
         "name": "Racaillou",
         "img": "img/pokemon/74.png",
         "generation": 1,
-        "displayText": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2107,6 +2325,10 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il vit dans les plaines ou les montagnes. On le confond souvent avec un petit caillou.",
+            "On en trouve près des sentiers de montagne. Si vous marchez dessus, ils s'énervent et attaquent."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -2116,7 +2338,6 @@
         "name": "Gravalanch",
         "img": "img/pokemon/75.png",
         "generation": 1,
-        "displayText": "Il dévale les montagnes pour se\ndéplacer. Une fois qu’il a pris tout\nson élan, dur dur de l’arrêter!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2127,6 +2348,10 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Pour se déplacer il dégringole le long des pentes. Il pulvérise tout obstacle sur son passage.",
+            "Il dévale les pentes le long des montagnes, et traverse les obstacles en les pulvérisant."
+        ],
         "region": "Kanto",
         "rate": 56,
         "rateType": "common"
@@ -2136,7 +2361,6 @@
         "name": "Grolem",
         "img": "img/pokemon/76.png",
         "generation": 1,
-        "displayText": "Aucun explosif ne pourrait entamer\nsa carapace de pierre. Il mue une\nfois par an.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2166,6 +2390,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "Son corps de pierre est indestructible. Il peut supporter des explosions de dynamite.",
+            "Son corps est blanc et tendre. Au contact de l'air sa peau se solidifie en une armure."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -2175,7 +2403,6 @@
         "name": "Ponyta",
         "img": "img/pokemon/77.png",
         "generation": 1,
-        "displayText": "Chancelantes à la naissance, ses\npattes deviennent très vite sûres\net solides à force de galoper.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2186,6 +2413,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Ses sabots sont plus résistants que le diamant. Il peut aplatir n'importe quoi en le piétinant.",
+            "Capable de sauter très haut, ses sabots et ses pattes peuvent absorber l'impact de l'atterissage."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2195,7 +2426,6 @@
         "name": "Galopa",
         "img": "img/pokemon/78.png",
         "generation": 1,
-        "displayText": "Au grand galop, sa crinière de feu\ndisperse au vent une myriade\nd’étincelles ardentes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2225,6 +2455,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Doté d'un esprit de compétition, il poursuit toute créature rapide pour faire la course.",
+            "Il aime la course. Il poursuit tout ce qui va plus vite que lui. Question d'honneur."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2234,7 +2468,6 @@
         "name": "Ramoloss",
         "img": "img/pokemon/79.png",
         "generation": 1,
-        "displayText": "Bien que lent, c’est un pêcheur\nadroit qui utilise sa queue. Elle\nest insensible aux morsures.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2245,6 +2478,10 @@
         "type1": "water",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Très lent et endormi, il lui faut 5 secondes pour ressentir la douleur d'une attaque.",
+            "Lent et stupide, il aime se la couler douce en observant l'activité autour de lui."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2254,7 +2491,6 @@
         "name": "Flagadoss",
         "img": "img/pokemon/80.png",
         "generation": 1,
-        "displayText": "Ce grand benêt connaît des éclairs\nde lucidité lorsque le Kokiyas de sa\nqueue se met à mordre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2284,6 +2520,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Le KOKIYAS accroché à la queue du RAMOLOSS se nourrit des restes de son hôte.",
+            "Il se prélasse au soleil. Si le KOKIYAS, accroché à sa queue s'en va, il redevient un RAMOLOSS."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -2293,7 +2533,6 @@
         "name": "Magnéti",
         "img": "img/pokemon/81.png",
         "generation": 1,
-        "displayText": "Plus la rotation de ses extrémités\nest rapide, plus la force du champ\nmagnétique qu’il génère est grande.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2304,6 +2543,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Il contrôle la gravité pour pouvoir voler. Il attaque avec des CAGE-ECLAIR.",
+            "Sa nature défie les lois de la gravité. Il flotte grâce à un champ électromagnétique."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2313,7 +2556,6 @@
         "name": "Magnéton",
         "img": "img/pokemon/82.png",
         "generation": 1,
-        "displayText": "Des groupes apparaissent si des\ntaches solaires couvrent le soleil.\nIls brouillent les télévisions.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2324,6 +2566,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Constitué de MAGNETI reliés les uns aux autres, il apparaît lorsque le soleil brille.",
+            "Il émet un signal radio étrange. Sa présence augmente la température de 1 degré dans un rayon de 1000 m."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2333,7 +2579,6 @@
         "name": "Canarticho",
         "img": "img/pokemon/83.png",
         "generation": 1,
-        "displayText": "Il ne peut pas vivre sans son\nlégume, c’est pourquoi il le\nprotégera au péril de sa vie.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2351,6 +2596,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il utilise Le poireau qu'il a dans la bouche comme une épée d'acier.",
+            "Ils vivent près des roseaux. On en voit peu, ils sont peutêtre en voie d'extinction."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -2360,7 +2609,6 @@
         "name": "Doduo",
         "img": "img/pokemon/84.png",
         "generation": 1,
-        "displayText": "Ses deux cerveaux semblent\ncommuniquer leurs émotions\ngrâce à un lien télépathique.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2371,6 +2619,10 @@
         "type1": "normal",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Cet oiseau vole très mal mais court très vite. Il laisse de gigantesques empreintes de pas.",
+            "Ses petites ailes ne lui permettent pas de voler, mais il peut courir très rapidement."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2380,7 +2632,6 @@
         "name": "Dodrio",
         "img": "img/pokemon/85.png",
         "generation": 1,
-        "displayText": "Quand Doduo connaît cette étrange\névolution, l’une de ses têtes se\ndédouble. Il atteint les 60 km/h.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2410,6 +2661,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Il élabore des plans complexes avec ses trois cerveaux. Une de ses têtes reste toujours éveillée.",
+            "Quand une des 2 têtes d'un DODUO se divise, il devient un DODRIO capable de courir à 60 Km/h."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -2419,7 +2674,6 @@
         "name": "Otaria",
         "img": "img/pokemon/86.png",
         "generation": 1,
-        "displayText": "Un habitant des icebergs.\nEn mer, il utilise la corne sur\nsa tête pour briser la banquise.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2430,6 +2684,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "La corne sur son front est très résistante. Elle lui sert à percer des blocs de glace.",
+            "Il est à l'aise dans les endroits froids et gelés. Il peut nager dans de l'eau à 0 degré."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2439,7 +2697,6 @@
         "name": "Lamantine",
         "img": "img/pokemon/87.png",
         "generation": 1,
-        "displayText": "Son corps est couvert d’un grand\nmanteau blanc qui, dans la neige, le\ndissimule aux yeux des prédateurs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2469,6 +2726,10 @@
                 "type2": "ice"
             }
         ],
+        "displayTexts": [
+            "Il emmagasine la chaleur dans son corps. Il peut nager dans l'eau glacée à plus de 8 noeuds.",
+            "Son corps entier est d'une couleur blanc neige. Il peut nager au milieu des icebergs."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -2478,7 +2739,6 @@
         "name": "Tadmorv",
         "img": "img/pokemon/88.png",
         "generation": 1,
-        "displayText": "Il est né d’un torrent de boue\nexposé aux rayons X de la lune.\nIl vit dans les ordures.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2489,6 +2749,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Vivant dans des tas d'ordures, il se nourrit des déchets polluants rejetés par les usines.",
+            "Ce tas d'ordures concentrées sent très mauvais. Rien ne peut pousser dans son sillage putride."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2498,7 +2762,6 @@
         "name": "Grotadmorv",
         "img": "img/pokemon/89.png",
         "generation": 1,
-        "displayText": "Son corps exsude un fluide toxique\nqui tue instantanément les plantes\net les arbres au contact.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2528,6 +2791,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Il est recouvert d'une épaisse couche toxique. Il laisse une trace empoisonnée derrière lui.",
+            "Son odeur immonde provoque des évanouissements. Son odorat s'est atrophié par sa propre puanteur."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -2537,7 +2804,6 @@
         "name": "Kokiyas",
         "img": "img/pokemon/90.png",
         "generation": 1,
-        "displayText": "Il nage à reculons en ouvrant et en\nrefermant ses deux coquilles. Il\nlaisse traîner sa large langue.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2548,6 +2814,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Protégé par une carapace très résistante, il est vulnérable quand celle-ci s'ouvre.",
+            "Sa coquille le protège de toute attaque. Si elle s'ouvre son corps fragile devient vulnérable."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2557,7 +2827,6 @@
         "name": "Crustabri",
         "img": "img/pokemon/91.png",
         "generation": 1,
-        "displayText": "Il se défend en fermant sa coquille\net projette des piquants qui\nrepoussent ses agresseurs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2587,6 +2856,10 @@
                 "type2": "ice"
             }
         ],
+        "displayTexts": [
+            "Une fois menacé, il envoie de rapides volées de dards. Sa partie interne est inconnue.",
+            "Sa coquille plus dure que le diamant le protège. Il peut envoyer des volées de dards."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2596,7 +2869,6 @@
         "name": "Fantominus",
         "img": "img/pokemon/92.png",
         "generation": 1,
-        "displayText": "Son corps composé de gaz toxique\npourrait asphyxier n’importe qui\nen quelques secondes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2607,6 +2879,10 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Ce POKéMON gazeux plonge ses victimes dans un profond sommeil sans qu'elles ne s'en aperçoivent.",
+            "On en trouve dans les maisons en ruine. Il n'a pas de forme bien définie car il est fait de gaz."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2616,7 +2892,6 @@
         "name": "Spectrum",
         "img": "img/pokemon/93.png",
         "generation": 1,
-        "displayText": "Il adore se tapir dans l’ombre et\nfaire frissonner ses proies en leur\ntouchant l’épaule.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2627,6 +2902,10 @@
         "type1": "ghost",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Il peut se glisser à travers les murs comme une créature d'une autre dimension.",
+            "Les tremblements provoqués par le contact de sa langue éthérée ne s'arrêtent qu'à l'évanouissement."
+        ],
         "region": "Kanto",
         "rate": 42,
         "rateType": "common"
@@ -2636,7 +2915,6 @@
         "name": "Ectoplasma",
         "img": "img/pokemon/94.png",
         "generation": 1,
-        "displayText": "Si vous croisez un regard\ninquiétant qui perce la nuit,\nc’est sûrement un Ectoplasma.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2666,6 +2944,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Les nuits de pleine lune, il imite l'ombre des passants et se moque de leur effroi.",
+            "Quand il lance une malédiction, il émet une aura malveillante qui provoque des frissons."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -2675,7 +2957,6 @@
         "name": "Onix",
         "img": "img/pokemon/95.png",
         "generation": 1,
-        "displayText": "Il se nourrit des pierres qu’il\nrencontre en creusant le sol.\nIl peut creuser à 80 km/h!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2686,6 +2967,10 @@
         "type1": "rock",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Les parties en pierre de son corps durcissent pour devenir comme un diamant de couleur noire.",
+            "Il creuse sous terre en quête de nourriture. Ses tunnels servent de maison aux TAUPIQUEUR."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -2695,7 +2980,6 @@
         "name": "Soporifik",
         "img": "img/pokemon/96.png",
         "generation": 1,
-        "displayText": "Son grand nez lui permet de lire\nles rêves d’autrui. Il adore les\nsonges amusants.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2706,6 +2990,10 @@
         "type1": "psychic",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Il endort ses ennemis et dévore leurs songes. En mangeant de mauvais rêves, il devient malade.",
+            "Si vous dormez près de lui, il influencera vos rêves avec les songes qu'il a dévorés."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2715,7 +3003,6 @@
         "name": "Hypnomade",
         "img": "img/pokemon/97.png",
         "generation": 1,
-        "displayText": "La vue de son pendule oscillant\nendort en trois secondes, même\nquand on vient de se réveiller.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2745,6 +3032,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "En fixant son adversaire, il l'assaille avec les attaques PSY d'HYPNOSE et de CHOC MENTAL.",
+            "Evitez son regard quand vous en croisez un, ou il essayera de vous hypnotiser avec son pendule."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -2754,7 +3045,6 @@
         "name": "Krabby",
         "img": "img/pokemon/98.png",
         "generation": 1,
-        "displayText": "Il creuse son terrier sur des plages\nsablonneuses. Ses pinces repoussent\nsi on les brise.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2765,6 +3055,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Ses pinces sont des armes très puissantes. Elles lui servent aussi à garder son équilibre.",
+            "Ses pinces sont de puissantes armes. Si une se casse durant un combat,elle repoussera vite."
+        ],
         "region": "Kanto",
         "rate": 120,
         "rateType": "common"
@@ -2774,7 +3068,6 @@
         "name": "Krabboss",
         "img": "img/pokemon/99.png",
         "generation": 1,
-        "displayText": "Sa grande pince possède une puissance\nde 10 000 chevaux. Son poids la rend\ndifficile à manier.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2804,6 +3097,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Son énorme pince peut déployer une puissance de 10000 CV. Mais elle est très encombrante.",
+            "Sa pince, grosse et dure comme de l'acier, peut déployer une pression de 100 tonnes."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2813,7 +3110,6 @@
         "name": "Voltorbe",
         "img": "img/pokemon/100.png",
         "generation": 1,
-        "displayText": "Il ressemble à une Poké Ball. Ce\nPokémon dangereux peut exploser\nou s’électrifier au toucher.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2824,6 +3120,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Vivant dans les centrales, ce POKéMON survolté est souvent confondu avec une POKé BALL.",
+            "On dit qu'il se déguise en POKé BALL. Il s'autodétruira à la moindre stimulation."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2833,7 +3133,6 @@
         "name": "Électrode",
         "img": "img/pokemon/101.png",
         "generation": 1,
-        "displayText": "Il se laisse porter par les vents\nlorsque son corps est gonflé\nd’électricité à en éclater.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2863,6 +3162,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il emmagasine des quantités énormes de courant électrique sous pression pouvant exploser.",
+            "Il stocke de l'énergie électrique dans son corps, ce qui le rend instable et explosif."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -2872,7 +3175,6 @@
         "name": "Noeunoeuf",
         "img": "img/pokemon/102.png",
         "generation": 1,
-        "displayText": "Ces six œufs communiquent par\ntélépathie. Ils peuvent se réunir\nrapidement si on les sépare.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2883,6 +3185,10 @@
         "type1": "grass",
         "type2": "psychic",
         "variants": [],
+        "displayTexts": [
+            "Souvent pris pour des oeufs, ils attaquent en groupe comme un essaim.",
+            "Les têtes sont attirées les unes vers les autres. Il en faut 6 pour qu'il établisse son équilibre."
+        ],
         "region": "Kanto",
         "rate": 48,
         "rateType": "common"
@@ -2892,7 +3198,6 @@
         "name": "Noadkoko",
         "img": "img/pokemon/103.png",
         "generation": 1,
-        "displayText": "On l’appelle “jungle sur pattes”.\nSi une tête devient trop grosse,\nelle tombe et produit un Noeunoeuf.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2922,6 +3227,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "On raconte que si une de ses têtes se détache, elle se transforme en un NOEUNOEUF.",
+            "Son hurlement est strident car ses 3 têtes se chamaillent tout le temps."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -2931,7 +3240,6 @@
         "name": "Osselait",
         "img": "img/pokemon/104.png",
         "generation": 1,
-        "displayText": "Il pleure en pensant à sa mère\ndisparue, et ses larmes résonnent\ndans son crâne creux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2942,6 +3250,10 @@
         "type1": "ground",
         "type2": "ground",
         "variants": [],
+        "displayTexts": [
+            "Il ne retire jamais son casque en os. Personne n'a jamais vu le visage de ce POKéMON.",
+            "Il porte le crâne de sa défunte mère. Ses pleurs résonnent dans son casque en une triste mélodie."
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -2951,7 +3263,6 @@
         "name": "Ossatueur",
         "img": "img/pokemon/105.png",
         "generation": 1,
-        "displayText": "Ce Pokémon sauvage possède des os\ndepuis sa naissance. Il s’en sert\npour combattre avec dextérité.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -2981,6 +3292,10 @@
                 "type2": "ground"
             }
         ],
+        "displayTexts": [
+            "L'os qu'il tient dans sa main est une arme. Il peut le lancer avec adresse pour assommer sa proie.",
+            "Petit et faible, ce POKéMON est habile avec sa masse en os. Il devient vicieux avec l'âge."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -2990,7 +3305,6 @@
         "name": "Kicklee",
         "img": "img/pokemon/106.png",
         "generation": 1,
-        "displayText": "Ses pattes élastiques s’allongent, ce\nqui ne manque jamais de surprendre\nau premier combat.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 236,
@@ -3020,6 +3334,10 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "S'il est pressé, ses jambes s'allongent progressivement. Il court alors très rapidement.",
+            "Quand il donne des coups de pied, ceux-ci deviennent durs comme le diamant."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3029,7 +3347,6 @@
         "name": "Tygnon",
         "img": "img/pokemon/107.png",
         "generation": 1,
-        "displayText": "Même le béton cède sous ses \npoings dévastateurs. Au combat, il\ns’essouffle au bout de 3 minutes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 236,
@@ -3059,6 +3376,10 @@
                 "type2": "fighting"
             }
         ],
+        "displayTexts": [
+            "Il distribue des séries de coups de poing rapides comme l'éclair, invisibles à l'oeil nu.",
+            "Ses coups de poings rotatifs sont si puissants qu'il peut forer le béton comme un marteau-piqueur."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3068,7 +3389,6 @@
         "name": "Excelangue",
         "img": "img/pokemon/108.png",
         "generation": 1,
-        "displayText": "Quand il déploie sa langue de près\nde deux mètres, sa queue s’agite.\nElles seraient reliées entre elles.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3079,6 +3399,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Il peut projeter sa langue comme un caméléon. Tout contact avec elle provoque une irritation.",
+            "Sa langue mesure 2m et elle est plus maniable que ses pattes. Son contact provoque la paralysie."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3088,7 +3412,6 @@
         "name": "Smogo",
         "img": "img/pokemon/109.png",
         "generation": 1,
-        "displayText": "Il flotte en retenant des gaz plus\nlégers que l’air. Ceux-ci sont\nexplosifs, en plus d’être fétides.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3099,6 +3422,10 @@
         "type1": "poison",
         "type2": "poison",
         "variants": [],
+        "displayTexts": [
+            "Son corps, constitué de gaz toxiques et instables, peut exploser soudainement.",
+            "Dans des endroits chauds, son corps fait de gaz devient instable et peut exploser. Attention!"
+        ],
         "region": "Kanto",
         "rate": 104,
         "rateType": "common"
@@ -3108,7 +3435,6 @@
         "name": "Smogogo",
         "img": "img/pokemon/110.png",
         "generation": 1,
-        "displayText": "Il grandit en absorbant les gaz des\ndétritus. Des triplés existent, bien\nqu’ils soient fort rares.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3138,6 +3464,10 @@
                 "type2": "poison"
             }
         ],
+        "displayTexts": [
+            "Deux SMOGO peuvent se combiner en un SMOGOGO en mélangeant leurs gaz.",
+            "Ce POKéMON se nourrit de gaz, de poisons, et de germes que l'on peut trouver dans des tas d'ordures."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -3147,7 +3477,6 @@
         "name": "Rhinocorne",
         "img": "img/pokemon/111.png",
         "generation": 1,
-        "displayText": "Ses puissantes charges pourraient\ndémolir n’importe quel bâtiment.\nDommage qu’il soit stupide.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3158,6 +3487,10 @@
         "type1": "ground",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Avec une ossature 1000 fois plus résistante que celle de l'homme, ses charges sont dévastatrices.",
+            "Un POKéMON qui a des oeillères. S'il se met à charger, il ne s'arrêtera qu'à l'épuisement."
+        ],
         "region": "Kanto",
         "rate": 64,
         "rateType": "common"
@@ -3167,7 +3500,6 @@
         "name": "Rhinoféros",
         "img": "img/pokemon/112.png",
         "generation": 1,
-        "displayText": "La station debout a libéré ses\npattes avant et l’a rendu plus\nintelligent, mais il est distrait.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3178,6 +3510,10 @@
         "type1": "ground",
         "type2": "rock",
         "variants": [],
+        "displayTexts": [
+            "Son épiderme très épais lui permet de survivre dans un environnement de plus de 2000 degrés.",
+            "Il peut se tenir debout. Il semble un peu intelligent. Son épiderme résiste même à la lave."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -3187,7 +3523,6 @@
         "name": "Leveinard",
         "img": "img/pokemon/113.png",
         "generation": 1,
-        "displayText": "Ce Pokémon très serviable distribue\nses œufs hautement nutritifs aux\nhumains et Pokémon blessés.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 440,
@@ -3198,6 +3533,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON rare et difficile à capturer qui porte chance et bien-être à son possesseur.",
+            "Il est gentil et aimable, et il partage ses oeufs nourrissants avec les POKéMON blessés."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3207,7 +3546,6 @@
         "name": "Saquedeneu",
         "img": "img/pokemon/114.png",
         "generation": 1,
-        "displayText": "Il se cache derrière des lianes\nbleues recouvertes d’un fin duvet.\nIl est chatouilleux.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3218,6 +3556,10 @@
         "type1": "grass",
         "type2": "grass",
         "variants": [],
+        "displayTexts": [
+            "Son corps est recouvert de lianes similaires à des algues. Elles bougent quand il marche.",
+            "Son corps est masqué par une masse épaisse de lianes bleues qui poussent en permanence."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3227,7 +3569,6 @@
         "name": "Kangourex",
         "img": "img/pokemon/115.png",
         "generation": 1,
-        "displayText": "Il élève ses petits dans sa poche\nventrale. Il attend d’être en lieu\nsûr pour les laisser jouer dehors.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3257,6 +3598,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Son enfant ne quitte la poche ventrale protectrice qu'à l'âge de 3 ans.",
+            "Il élève son petit dans sa poche ventrale. Il ne l'abandonne jamais dans un combat."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3266,7 +3611,6 @@
         "name": "Hypotrempe",
         "img": "img/pokemon/116.png",
         "generation": 1,
-        "displayText": "Il niche à l’ombre du corail. Quand\nil se sent menacé, il disparaît\ndans un nuage d’encre opaque.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3277,6 +3621,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Réputé pour tirer avec précision un jet d'encre sur des insectes volants depuis la surface de l'eau.",
+            "Menacé, il crache un jet d'encre ou d'eau de sa bouche pour se défendre."
+        ],
         "region": "Kanto",
         "rate": 120,
         "rateType": "common"
@@ -3286,7 +3634,6 @@
         "name": "Hypocéan",
         "img": "img/pokemon/117.png",
         "generation": 1,
-        "displayText": "Son épine dorsale le protège.\nSes os et ses nageoires sont très\nprisés en médecine traditionnelle.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3297,6 +3644,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Il peut nager à l'envers en agitant ses petites nageoires pectorales.",
+            "Le contact de sa nageoire provoque une irritation. Il ancre sa queue au corail pour dormir."
+        ],
         "region": "Kanto",
         "rate": 35,
         "rateType": "common"
@@ -3306,7 +3657,6 @@
         "name": "Poissirène",
         "img": "img/pokemon/118.png",
         "generation": 1,
-        "displayText": "Malgré son élégance quand il\nnage, ses coups de corne sont\nredoutables.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3317,6 +3667,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Sa queue ondule gracieusement comme un voile. On l'appelle: Reine Des Océans.",
+            "Quand survient la saison de ponte, on peut en voir dans les rivières et les cascades en larges groupes."
+        ],
         "region": "Kanto",
         "rate": 120,
         "rateType": "common"
@@ -3326,7 +3680,6 @@
         "name": "Poissoroy",
         "img": "img/pokemon/119.png",
         "generation": 1,
-        "displayText": "En automne, à la saison des amours,\nil fait des réserves de graisse et\narbore des couleurs chatoyantes.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3356,6 +3709,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Pendant la saison des amours, on peut le voir nager dans les rivières et les lacs.",
+            "Le mâle utilise la corne placée sur son front pour creuser un nid dans la rivière."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -3365,7 +3722,6 @@
         "name": "Stari",
         "img": "img/pokemon/120.png",
         "generation": 1,
-        "displayText": "Même amoché, son corps se régénère\ntant que le noyau rouge est intact.\nLe noyau s’illumine à minuit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3376,6 +3732,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON bien curieux qui peut régénérer ses appendices sectionnés lors d'un combat.",
+            "Tant que sa partie centrale est indemne, il peut régénérer les parties de son corps."
+        ],
         "region": "Kanto",
         "rate": 120,
         "rateType": "common"
@@ -3385,7 +3745,6 @@
         "name": "Staross",
         "img": "img/pokemon/121.png",
         "generation": 1,
-        "displayText": "Un noyau rouge trône en son centre.\nIl envoie des signaux radio mystérieux\nvers le ciel nocturne.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3415,6 +3774,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Son coeur brille des couleurs de l'arc-en-ciel. On raconte que c'est une pierre précieuse.",
+            "Quand le centre de son corps, appelé le coeur, brille de 7 couleurs, il essaie de parler."
+        ],
         "region": "Kanto",
         "rate": 28,
         "rateType": "common"
@@ -3424,7 +3787,6 @@
         "name": "M. Mime",
         "img": "img/pokemon/122.png",
         "generation": 1,
-        "displayText": "En modifiant les molécules de l’air\ndu bout de ses doigts, il parvient\nà créer un mur invisible devant lui.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 439,
@@ -3448,6 +3810,10 @@
                 "type2": "fairy"
             }
         ],
+        "displayTexts": [
+            "Dérangez-le pendant qu'il mime et il se battra en distribuant des volées de claques.",
+            "Il est toujours en train de mimer. Il leurre ses ennemis en mimant des actions irréelles."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3457,7 +3823,6 @@
         "name": "Insécateur",
         "img": "img/pokemon/123.png",
         "generation": 1,
-        "displayText": "À force de trancher des objets\nsolides, les faux de ses bras\nsont très aiguisées.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3468,6 +3833,10 @@
         "type1": "bug",
         "type2": "flying",
         "variants": [],
+        "displayTexts": [
+            "Rapide et agile comme un ninja, il se déplace si vite qu'il crée l'illusion d'être en groupe.",
+            "Bondissant hors de l'herbe comme un ninja, il lacère sa proie de ses griffes acérées."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3477,7 +3846,6 @@
         "name": "Lippoutou",
         "img": "img/pokemon/124.png",
         "generation": 1,
-        "displayText": "Son cri ressemble à des paroles\nhumaines. Mais nul n’est jamais\nparvenu à les comprendre.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 238,
@@ -3507,6 +3875,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Il ondule ses hanches en marchant et entraîne les gens dans des danses frénétiques.",
+            "Il bouge en rythme comme s'il dansait. Il ondule du popotin quand il marche."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3516,7 +3888,6 @@
         "name": "Élektek",
         "img": "img/pokemon/125.png",
         "generation": 1,
-        "displayText": "Il fait tournoyer ses bras pour\ndonner de la force à ses coups.\nProfitez-en pour filer!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 239,
@@ -3527,6 +3898,10 @@
         "type1": "electric",
         "type2": "electric",
         "variants": [],
+        "displayTexts": [
+            "Vivant dans les centrales, il provoque des pannes de courant en s'aventurant en ville.",
+            "Il provoque des pannes de courant dans les centrales en mangeant de l'électricité."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3536,7 +3911,6 @@
         "name": "Magmar",
         "img": "img/pokemon/126.png",
         "generation": 1,
-        "displayText": "Quand il respire profondément, des\nvagues de chaleur émanent de son\ncorps et le rendent difficile à voir.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 240,
@@ -3547,6 +3921,10 @@
         "type1": "fire",
         "type2": "fire",
         "variants": [],
+        "displayTexts": [
+            "Son corps en fusion brûle d'une flamme orangée, le rendant invisible dans le feu.",
+            "Né dans un volcan en fusion, son corps est recouvert de flammes, comme une boule de feu."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -3556,7 +3934,6 @@
         "name": "Scarabrute",
         "img": "img/pokemon/127.png",
         "generation": 1,
-        "displayText": "Il serre les proies dans ses pinces\npour les trancher en deux. S’il n’y\narrive pas, il les jette au loin.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3586,6 +3963,10 @@
                 "type2": "bug"
             }
         ],
+        "displayTexts": [
+            "Quand il ne peut écraser sa proie avec sa pince, il la secoue et l'envoie dans les airs.",
+            "Il enserre sa proie de sa puissante pince. Il ne peut se déplacer dans les milieux froids."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3595,7 +3976,6 @@
         "name": "Tauros",
         "img": "img/pokemon/128.png",
         "generation": 1,
-        "displayText": "Après avoir choisi sa cible, il fonce\ndessus tête baissée. Il est réputé\npour sa nature violente.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3625,6 +4005,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Une fois sa cible en vue, il la charge furieusement en fouettant l'air de sa queue.",
+            "C'est un POKéMON très endurant. Il n'achève sa charge qu'une fois sa cible pulvérisée."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3634,7 +4018,6 @@
         "name": "Magicarpe",
         "img": "img/pokemon/129.png",
         "generation": 1,
-        "displayText": "Un vénérable Magicarpe peut\nfranchir une montagne en utilisant\nTrempette. Mais c’est tout...",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3645,6 +4028,10 @@
         "type1": "water",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Autrefois, il était beaucoup plus puissant que cette créature minablement faible.",
+            "Célèbre pour son inutilité, on en trouve beaucoup dans les océans, les étangs et les rivières."
+        ],
         "region": "Kanto",
         "rate": 136,
         "rateType": "common"
@@ -3654,7 +4041,6 @@
         "name": "Léviator",
         "img": "img/pokemon/130.png",
         "generation": 1,
-        "displayText": "Quand il se laisse emporter par la\nrage, il ne se calme qu’après avoir\ndétruit tout ce qui l’entoure.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3684,6 +4070,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Gigantesque et maléfique, il est capable de raser une ville dans un accès de rage terrifiante.",
+            "Brutal, vicieux et dangereux, il est connu pour avoir rasé des villes entières par le passé."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -3693,7 +4083,6 @@
         "name": "Lokhlass",
         "img": "img/pokemon/131.png",
         "generation": 1,
-        "displayText": "Il aime naviguer en portant des\nhumains et des Pokémon sur son\ndos. Il comprend le langage humain.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3723,6 +4112,10 @@
                 "type2": "ice"
             }
         ],
+        "displayTexts": [
+            "Ce POKéMON en voie d'extinction peut transporter des passagers sur son dos par-delà les océans.",
+            "D'une âme noble, il peut lire dans les esprits. Il transporte les humains sur son dos."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3732,7 +4125,6 @@
         "name": "Métamorph",
         "img": "img/pokemon/132.png",
         "generation": 1,
-        "displayText": "Il a la capacité de modifier sa\nstructure cellulaire pour prendre\nl’apparence de ce qu’il voit.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3762,6 +4154,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Il est capable de copier le code génétique d'un ennemi pour se transformer en son double.",
+            "Quand il repère un ennemi, il adapte sa forme pour en faire une copie parfaite."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3771,7 +4167,6 @@
         "name": "Évoli",
         "img": "img/pokemon/133.png",
         "generation": 1,
-        "displayText": "Son ADN particulier lui permet de\ns’adapter très rapidement à son\nenvironnement.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3789,6 +4184,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Sa génétique particulière lui permet d'évoluer s'il est exposé aux radiations d'une pierre.",
+            "Sa génétique instable lui permet d'évoluer de plusieurs façons. Très peu sont en vie."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3798,7 +4197,6 @@
         "name": "Aquali",
         "img": "img/pokemon/134.png",
         "generation": 1,
-        "displayText": "Sa composition moléculaire est\nproche de celle de l’eau, ce qui\nlui permet de se liquéfier.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3828,6 +4226,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Il vit au bord de l'eau. Sa queue lui donne l'apparence d'une sirène.",
+            "Sa structure cellulaire est semblable à celle de l'eau. Il est invisible en milieu aquatique."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -3837,7 +4239,6 @@
         "name": "Voltali",
         "img": "img/pokemon/135.png",
         "generation": 1,
-        "displayText": "Face au danger, il fait appel à\nl’électricité pour dresser ses\npoils et lancer des décharges.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3867,6 +4268,10 @@
                 "type2": "electric"
             }
         ],
+        "displayTexts": [
+            "Il se charge d'électricité statique pour envoyer des décharges de 10000 volts.",
+            "Un POKéMON très sensible et lunatique. Il se charge en énergie selon son humeur."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -3876,7 +4281,6 @@
         "name": "Pyroli",
         "img": "img/pokemon/136.png",
         "generation": 1,
-        "displayText": "L’air qu’il inspire est chauffé par\nla glande enflammée de son corps,\natteignant les 1 700 °C.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3906,6 +4310,10 @@
                 "type2": "fire"
             }
         ],
+        "displayTexts": [
+            "Il peut accumuler suffisamment de chaleur pour atteindre une température de 900 degrés.",
+            "Une flamme brûle en permanence dans son corps. Il crache un feu de plus de 1000 degrés."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -3915,7 +4323,6 @@
         "name": "Porygon",
         "img": "img/pokemon/137.png",
         "generation": 1,
-        "displayText": "Ce Pokémon créé par des\nscientifiques peut arpenter\nlibrement le cyberespace.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3926,6 +4333,10 @@
         "type1": "normal",
         "type2": "normal",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON fait de programmes et d'algorithmes. Il peut survivre en milieu virtuel.",
+            "Conçu pour voler dans l'espace, on ne lui a toujours pas trouvé une autre utilité."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3935,7 +4346,6 @@
         "name": "Amonita",
         "img": "img/pokemon/138.png",
         "generation": 1,
-        "displayText": "Un Pokémon ramené à la vie par\nla science à partir d’un fossile. Il\npeuplait autrefois les mers.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3946,6 +4356,10 @@
         "type1": "rock",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Disparu depuis longtemps, il peut être réanimé génétiquement à partir d'anciens fossiles.",
+            "Un ancien POKéMON régénéré à partir d'un fossile. Il nage grâce à ses 10 tentacules."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -3955,7 +4369,6 @@
         "name": "Amonistar",
         "img": "img/pokemon/139.png",
         "generation": 1,
-        "displayText": "On pense que ce Pokémon a disparu\nparce que sa coquille en spirale\nétait devenue trop grosse.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -3985,6 +4398,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Un POKéMON préhistorique qui disparut quand sa coquille devint trop lourde à déplacer.",
+            "Sa bouche est formée de becs aiguisés. Sa coquille trop lourde l'empêche de se déplacer."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -3994,7 +4411,6 @@
         "name": "Kabuto",
         "img": "img/pokemon/140.png",
         "generation": 1,
-        "displayText": "On pense qu’il peuplait les plages\nil y a 300 millions d’années. Il est\nprotégé par une coquille robuste.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4005,6 +4421,10 @@
         "type1": "rock",
         "type2": "water",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON reconstitué à partir d'un fossile trouvé dans un site préhistorique.",
+            "Créé à partir d'un fossile, il se sert des yeux dans son dos quand il se cache au fond de l'eau."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -4014,7 +4434,6 @@
         "name": "Kabutops",
         "img": "img/pokemon/141.png",
         "generation": 1,
-        "displayText": "On pense que ce Pokémon est\nvenu sur la terre ferme pour\nsuivre l’évolution de ses proies.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4044,6 +4463,10 @@
                 "type2": "water"
             }
         ],
+        "displayTexts": [
+            "Sa forme élancée lui permet de nager rapidement. Il lacère sa proie avant d'en absorber la vie.",
+            "C'est un très bon nageur. Il lacère sa proie de ses longues griffes et en absorbe les fluides corporels."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -4053,7 +4476,6 @@
         "name": "Ptéra",
         "img": "img/pokemon/142.png",
         "generation": 1,
-        "displayText": "Un Pokémon qui arpentait le ciel\nau temps des dinosaures. Ses\ncrocs sont pareils à des scies.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4083,6 +4505,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Un POKéMON préhistorique qui attaque son ennemi à la gorge avec ses crocs acérés.",
+            "Un POKéMON sauvage disparu il y a longtemps. Il est créé à partir d'ADN fossilisé dans de l'ambre."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -4092,7 +4518,6 @@
         "name": "Ronflex",
         "img": "img/pokemon/143.png",
         "generation": 1,
-        "displayText": "Une fois le ventre plein, il est trop\namorphe pour lever le petit doigt.\nSautez sur son ventre!",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 446,
@@ -4122,6 +4547,10 @@
                 "type2": "normal"
             }
         ],
+        "displayTexts": [
+            "Très paresseux, il ne fait que manger et dormir. Plus il est gros, plus il devient fainéant.",
+            "Il peut tout manger, même de la nourriture avariée. Il n'a jamais mal au ventre."
+        ],
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby"
@@ -4131,7 +4560,6 @@
         "name": "Artikodin",
         "img": "img/pokemon/144.png",
         "generation": 1,
-        "displayText": "Un Pokémon Oiseau légendaire.\nIl peut provoquer des blizzards\nen gelant l’humidité de l’air.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4161,6 +4589,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Le légendaire oiseau des glaces. On dit qu'il apparaît aux gens perdus dans les sommets.",
+            "Un POKéMON légendaire. Il glace la vapeur d'eau contenue dans l'air pour faire de la neige."
+        ],
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -4170,7 +4602,6 @@
         "name": "Électhor",
         "img": "img/pokemon/145.png",
         "generation": 1,
-        "displayText": "Un Pokémon Oiseau légendaire dont\non dit qu’il vit dans les nuages\nd’orage. Il contrôle la foudre.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4200,6 +4631,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "L'oiseau légendaire de la foudre. Il surgit hors des nuages en lançant d'énormes éclairs.",
+            "Ce POKéMON légendaire annonce l'arrivée de nuages noirs, d'éclairs et d'averses."
+        ],
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -4209,7 +4644,6 @@
         "name": "Sulfura",
         "img": "img/pokemon/146.png",
         "generation": 1,
-        "displayText": "L’un des Pokémon Oiseaux légendaires.\nOn dit que sa venue annonce l’arrivée\ndu printemps.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4239,6 +4673,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Le légendaire oiseau du feu. Une pluie de flammes surgit à chaque battement de ses ailes.",
+            "Quand ce POKéMON légendaire agite ses ailes de feu, même la nuit noire s'embrase et rougeoie."
+        ],
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -4248,7 +4686,6 @@
         "name": "Minidraco",
         "img": "img/pokemon/147.png",
         "generation": 1,
-        "displayText": "On l’appelle “Pokémon mirage”\nen raison de sa rareté. On a\ndécouvert sa mue.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4259,6 +4696,10 @@
         "type1": "dragon",
         "type2": "dragon",
         "variants": [],
+        "displayTexts": [
+            "Longtemps considéré comme légendaire, une colonie fut découverte dans les océans.",
+            "L'existence de ce POKéMON mythique ne fut confirmée que récemment par un pêcheur."
+        ],
         "region": "Kanto",
         "rate": 24,
         "rateType": "common"
@@ -4268,7 +4709,6 @@
         "name": "Draco",
         "img": "img/pokemon/148.png",
         "generation": 1,
-        "displayText": "La météo change brusquement quand\nil est entouré d’une aura. On dit\nqu’il peuple les mers et les lacs.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4279,6 +4719,10 @@
         "type1": "dragon",
         "type2": "dragon",
         "variants": [],
+        "displayTexts": [
+            "Un POKéMON légendaire plein de charme. Il peut contrôler les variations climatiques.",
+            "Selon certains, son corps est baigné d'une étrange aura, lui donnant un air mystique."
+        ],
         "region": "Kanto",
         "rate": 21,
         "rateType": "common"
@@ -4288,7 +4732,6 @@
         "name": "Dracolosse",
         "img": "img/pokemon/149.png",
         "generation": 1,
-        "displayText": "On raconte qu’il vit quelque part\nen mer. Il guide les équipages\nnaufragés jusqu’à la terre ferme.",
         "isLegendary": false,
         "isMythical": false,
         "fromBaby": 0,
@@ -4318,6 +4761,10 @@
                 "type2": "flying"
             }
         ],
+        "displayTexts": [
+            "Un POKéMON marin extrêmement rare. On dit qu'il est aussi intelligent que l'homme.",
+            "On raconte que ce POKéMON vit quelque part dans la mer et qu'il peut voler. Rien n'est moins sûr."
+        ],
         "region": "Kanto",
         "rate": 9,
         "rateType": "common"
@@ -4327,7 +4774,6 @@
         "name": "Mewtwo",
         "img": "img/pokemon/150.png",
         "generation": 1,
-        "displayText": "Un Pokémon conçu en réorganisant\nles gènes de Mew. On raconte qu’il\ns’agit du Pokémon le plus féroce.",
         "isLegendary": true,
         "isMythical": false,
         "fromBaby": 0,
@@ -4351,6 +4797,10 @@
                 "type2": "psychic"
             }
         ],
+        "displayTexts": [
+            "Il est le fruit de nombreuses expériences génétiques horribles et malsaines.",
+            "Son ADN est le même que celui de MEW mais sa taille et son aspect sont très différents."
+        ],
         "region": "Kanto",
         "rate": 2,
         "rateType": "legendary"
@@ -4360,7 +4810,6 @@
         "name": "Mew",
         "img": "img/pokemon/151.png",
         "generation": 1,
-        "displayText": "Nombre de scientifiques voient en\nlui l’ancêtre des Pokémon car il\nmaîtrise toutes leurs capacités.",
         "isLegendary": false,
         "isMythical": true,
         "fromBaby": 0,
@@ -4389,6 +4838,10 @@
                 "type1": "psychic",
                 "type2": "psychic"
             }
+        ],
+        "displayTexts": [
+            "Unique et rare, son existence est remise en cause par les experts. Peu nombreux sont ceux qui l'ont vu.",
+            "Vu au microscope, le pelage de ce POKéMON est fin, soyeux et très délicat."
         ],
         "region": "Kanto",
         "rate": 1,
