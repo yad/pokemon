@@ -414,6 +414,9 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             <CardContent className={classes.cardContent}>
               {renderName(pokemon)}
             </CardContent>
+            <CardContent style={{position:"absolute", left: "150px", top: "60px"}}>
+              Niv. {pokemon.minLevel}
+            </CardContent>
           </Card>
         </Button>
       );

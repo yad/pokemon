@@ -62,7 +62,6 @@ export const registerRefresh = (setters, states, routes) => {
                     }
 
                     if (mustSave) {
-                        console.log(pokeball, addAmount, pastTime)
                         let amount = settings[pokeball] + addAmount;
                         amount = amount > 100 ? 100 : amount;
                         settings[pokeball] = amount;

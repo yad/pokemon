@@ -12,26 +12,36 @@ const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" +
 const galar = require("./Galar");
 const mega = require("./Mega");
 const pokedexTexts = require("./pokedexTexts");
+const minLevels = require("./MinLevels");
 
 const result = {};
 
 const allRegions = {};
 regionsData.results.forEach((region) => {
     const details = require(`../api-data/data${region.url}`);
-    const {name} = details.names.find(({language}) => language.name === "fr") || details.names.find(({language}) => language.name === "en");
+    const { name } = details.names.find(({ language }) => language.name === "fr") || details.names.find(({ language }) => language.name === "en");
     allRegions[region.name] = name;
 });
 
 const allTypes = {};
 typesData.results.forEach((type) => {
     const details = require(`../api-data/data${type.url}`);
-    const {name} = details.names.find(({language}) => language.name === "fr") || details.names.find(({language}) => language.name === "en");
+    const { name } = details.names.find(({ language }) => language.name === "fr") || details.names.find(({ language }) => language.name === "en");
     allTypes[type.name] = name;
 });
 
 const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
     if (evolutionChain.species.name === name) {
-        return {"form": index, chain};
+        const levels = Array.from(new Set(evolutionChain.evolution_details.map(({ min_level }) => min_level).filter(Boolean)));
+        if (levels.length > 1) {
+            throw levels;
+        }
+        const [minLevel] = levels;
+        if (minLevel === null) {
+            throw levels;
+        }
+
+        return { "form": index, chain, minLevel };
     }
 
     for (let i = 0; i < evolutionChain.evolves_to.length; i++) {
@@ -41,7 +51,7 @@ const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
         }
     }
 
-    return {"form": 0, chain};
+    return { "form": 0, chain };
 }
 
 const getDisplayTexts = (url, region) => {
@@ -66,16 +76,15 @@ const getDisplayTexts = (url, region) => {
     }
 
     const species = require(`../api-data/data${url}`);
-    const {id} = species;
+    const { id } = species;
 
-    const {pokemonTexts} = pokedexTexts.find(pokemon => pokemon.id === id) || {};
+    const { pokemonTexts } = pokedexTexts.find(pokemon => pokemon.id === id) || {};
     if (!pokemonTexts) {
         console.log("pokemonTexts", id, region);
     }
 
-    const displayTexts = Array.from(new Set(pokemonTexts.filter(text => text.region === region).map(({text}) => text)));
-    if (id === 182 && displayTexts.length === 0)
-    {
+    const displayTexts = Array.from(new Set(pokemonTexts.filter(text => text.region === region).map(({ text }) => text)));
+    if (id === 182 && displayTexts.length === 0) {
         displayTexts.push(...[
             "Ce Pokémon vit en nombre dans les tropiques. Quand il danse, ses pétales frottent les uns contre les autres et émettent un son mélodieux.",
             "Les Joliflor se réunissent parfois pour danser. On pense que c'est un rituel pour invoquer le soleil."
@@ -85,13 +94,13 @@ const getDisplayTexts = (url, region) => {
         console.log("displayTexts", id, region);
     }
 
-    return {displayTexts};
+    return { displayTexts };
 }
 
 const getSpecieInfo = (url) => {
     const species = require(`../api-data/data${url}`);
-    const {id, names = [], is_legendary, is_mythical, evolution_chain, capture_rate} = species;
-    const {name} = names.find(({language}) => language.name === "fr") || {};
+    const { id, names = [], is_legendary, is_mythical, evolution_chain, capture_rate } = species;
+    const { name } = names.find(({ language }) => language.name === "fr") || {};
 
     const generation = species.generation && Number.parseInt(species.generation.url.split("/")[4], 10);
     const img = `img/pokemon/${id}.png`;
@@ -99,14 +108,16 @@ const getSpecieInfo = (url) => {
     let form = 1;
     let chain = null;
     let fromBaby = 0;
+    let minLevel = undefined;
     if (evolution_chain) {
-        const {chain: evolutionChain} = require(`../api-data/data${evolution_chain.url}`);
+        const { chain: evolutionChain } = require(`../api-data/data${evolution_chain.url}`);
         const evolutionChainId = evolution_chain.url.split("/")[4];
         if (evolutionChain.is_baby) {
             fromBaby = Number.parseInt(evolutionChain.species.url.split("/")[4], 10);
         }
 
         const pokemonForm = getPokemonForm(evolutionChain, evolutionChainId, species.name);
+
         if (id === 489 || id === 490) {
             form = 1;
             chain = id.toString();
@@ -115,6 +126,7 @@ const getSpecieInfo = (url) => {
             chain = pokemonForm.chain;
         }
 
+        minLevel = pokemonForm.minLevel;
     }
 
     const buildStarter = (first) => [
@@ -145,12 +157,13 @@ const getSpecieInfo = (url) => {
         isStarter,
         form,
         chain,
+        minLevel,
         captureRate: Math.ceil(capture_rate / 15)
     };
 };
 
 const getTypes = types => {
-    const typesNames = types.map(({type}) => type.name);
+    const typesNames = types.map(({ type }) => type.name);
 
     return {
         "type1": typesNames[0],
@@ -160,7 +173,7 @@ const getTypes = types => {
 
 const getVarietyForRegion = (url, region, name) => {
     const species = require(`../api-data/data${url}`);
-    const {id, varieties} = species;
+    const { id, varieties } = species;
 
     const details = require(`../api-data/data/api/v2/pokemon/${id}`);
     let useTypes = details.types;
@@ -173,7 +186,7 @@ const getVarietyForRegion = (url, region, name) => {
         const pastTypesGenerationId = pastTypes[0].generation.url.split('/')[4];
         const generationId = Object.keys(allRegions).indexOf(region) + 1;
 
-        if(generationId <= pastTypesGenerationId) {
+        if (generationId <= pastTypesGenerationId) {
             useTypes = pastTypes[0].types;
         }
     }
@@ -184,15 +197,15 @@ const getVarietyForRegion = (url, region, name) => {
     variety.variants = [];
 
     varieties
-        .filter(({is_default}) => !is_default)
-        .forEach(({pokemon}) => {
+        .filter(({ is_default }) => !is_default)
+        .forEach(({ pokemon }) => {
             const varietyName = pokemon.name;
             const varietyParts = varietyName.split("-");
             varietyParts.shift(); // remove first part
             const varietySuffix = varietyParts.join("-");
             const variantId = pokemon.url.split('/')[4];
             const variant = require(`../api-data/data/api/v2/pokemon/${variantId}`);
-            const {type1, type2} = getTypes(variant.types);
+            const { type1, type2 } = getTypes(variant.types);
 
             if (varietyName.includes("-mega")) {
                 // const suffix = varietyName.includes("-mega-x") ?
@@ -236,7 +249,7 @@ const getVarietyForRegion = (url, region, name) => {
             }
 
             if (variety.variants) {
-                variety.variants.forEach(({img}) => {
+                variety.variants.forEach(({ img }) => {
                     fs.access("./public/" + img, fs.F_OK, (err) => {
                         if (err) {
                             console.log("!variants:", img);
@@ -268,7 +281,7 @@ const getVarietyForRegion = (url, region, name) => {
                 return;
             }
 
-            if (!variety.variants.some(({img}) => img === file)) {
+            if (!variety.variants.some(({ img }) => img === file)) {
                 variety.variants.push({
                     "name": variety.name,
                     "img": file,
@@ -305,7 +318,7 @@ const getVarietyForRegion = (url, region, name) => {
 }
 
 const calcRates = (generationId, pokemon) => {
-    const {id, name, isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img} = pokemon;
+    const { id, name, isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img } = pokemon;
 
     let useMaxRate = generation === generationId;
     if (img.includes("galar") || img.includes("alola")) {
@@ -357,7 +370,7 @@ pokedexData.results.forEach((pokedex) => {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
 
-            const pokemons = details.pokemon_entries.map(({pokemon_species}) => {
+            const pokemons = details.pokemon_entries.map(({ pokemon_species }) => {
                 const pokemon = getSpecieInfo(pokemon_species.url);
                 return {
                     ...pokemon,
@@ -370,8 +383,8 @@ pokedexData.results.forEach((pokedex) => {
             if (!result[regionName]) {
                 result[regionName] = pokemons;
             } else if (regionName === "Kalos") {
-                const existingIds = result[regionName].map(({id}) => id);
-                const newIds = pokemons.map(({id}) => id);
+                const existingIds = result[regionName].map(({ id }) => id);
+                const newIds = pokemons.map(({ id }) => id);
                 if (newIds.some(id => existingIds.includes(id))) {
                     throw "Duplicated id detected."
                 }
@@ -384,7 +397,7 @@ pokedexData.results.forEach((pokedex) => {
 });
 
 const missingPokemon = [];
-pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
+pokedexFullData.pokemon_entries.forEach(({ entry_number, pokemon_species }) => {
     let found = false;
     Object.values(result).forEach(region => {
         region.forEach(pokemon => {
@@ -443,7 +456,7 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
             808, 809
         ]
     }
-].forEach(({region, pokemonIds}) => pokemonIds.forEach((id) => {
+].forEach(({ region, pokemonIds }) => pokemonIds.forEach((id) => {
     const pokemonSpeciesUrl = "/api/v2/pokemon-species/" + id + "/";
     const specieInfo = getSpecieInfo(pokemonSpeciesUrl);
     const [regionId, regionName] = Object.entries(allRegions).find((infoRegion) => infoRegion[1] === region);
@@ -459,9 +472,9 @@ pokedexFullData.pokemon_entries.forEach(({entry_number, pokemon_species}) => {
 
 missingPokemon.forEach(pokemon => {
     const pokedexRegion = result[pokemon.region];
-    const previousPokemon = pokedexRegion.find(({id}) => id === (pokemon.id - 1));
+    const previousPokemon = pokedexRegion.find(({ id }) => id === (pokemon.id - 1));
     if (!previousPokemon) {
-        const nextPokemon = pokedexRegion.find(({id}) => id === (pokemon.id + 1));
+        const nextPokemon = pokedexRegion.find(({ id }) => id === (pokemon.id + 1));
         if (!nextPokemon) {
             if (pokemon.rate > 0) {
                 console.warn("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
@@ -486,7 +499,7 @@ Object.values(result).forEach((data) => {
     }, {});
 
     Object.values(chains).forEach((chain) => {
-        if (!chain.map(({form}) => form).includes(1)) {
+        if (!chain.map(({ form }) => form).includes(1)) {
             chain.forEach((evolution) => {
                 evolution.form -= 1;
             })
@@ -494,7 +507,7 @@ Object.values(result).forEach((data) => {
     });
 
     Object.values(chains).forEach((chain) => {
-        if (!chain.map(({form}) => form).includes(1)) {
+        if (!chain.map(({ form }) => form).includes(1)) {
             console.log("Missing evolution form info", chain);
         }
     });
@@ -504,7 +517,7 @@ images.forEach(file => {
     let found = false;
     Object.values(result).forEach((data) => {
         Object.values(data).forEach((pokemon) => {
-            if (pokemon.img === file || pokemon.variants.map(({img}) => img).includes(file)) {
+            if (pokemon.img === file || pokemon.variants.map(({ img }) => img).includes(file)) {
                 found = true;
                 return;
             }
@@ -532,14 +545,15 @@ images.forEach(file => {
     }
 });
 
+const missingPokemonMinLevel = [];
 Object.entries(result).forEach(([region, data]) => {
     const generationId = Object.values(allRegions).indexOf(region) + 1;
     Object.values(data).forEach((pokemon) => {
         const babyId = pokemon.fromBaby;
-        if (babyId && !data.some(({id}) => id === babyId)) {
+        if (babyId && !data.some(({ id }) => id === babyId)) {
             pokemon.form += 1;
         }
-        let generation = Math.max(...data.filter(({chain}) => pokemon.chain === chain).map(({generation}) => generation));
+        let generation = Math.max(...data.filter(({ chain }) => pokemon.chain === chain).map(({ generation }) => generation));
         if (pokemon.id === 808 || pokemon.id === 809) {
             generation += 1;
         }
@@ -547,17 +561,73 @@ Object.entries(result).forEach(([region, data]) => {
             ...pokemon,
             generation
         }));
-        if (babyId && !data.some(({id}) => id === babyId)) {
+        if (babyId && !data.some(({ id }) => id === babyId)) {
             pokemon.form -= 1;
+        }
+
+        if (!pokemon.minLevel) {
+            const { location_area_encounters } = require(`../api-data/data/api/v2/pokemon/${pokemon.id}`);
+            const encounters = require(`../api-data/data${location_area_encounters}`);
+            const levels = Array.from(new Set(
+                encounters.flatMap(({ version_details }) =>
+                    version_details.flatMap(({ encounter_details }) =>
+                        encounter_details.map(({ min_level }) => min_level)))
+            ));
+
+            let minLevel;
+            if (levels.length > 0) {
+                minLevel = Math.min(...levels)
+            } else {
+                if (!pokemon.isMythical && !pokemon.isLegendary) {
+                    if (!pokemon.fromBaby) {
+                        if (pokemon.form === 3) {
+                            minLevel = 36;
+                        } else if (pokemon.form === 2) {
+                            minLevel = 24;
+                        }
+                    } else {
+                        if (pokemon.form === 3) {
+                            minLevel = 32;
+                        } else if (pokemon.form === 2) {
+                            minLevel = 28;
+                        }
+                    }
+                }
+            }
+
+            if (minLevel === 0) {
+                console.log(pokemon.name, minLevel);
+            }
+
+            if (!minLevel) {
+                const confLevels = minLevels.find(({ id }) => pokemon.id === id) || {};
+                if (confLevels.minLevel !== 999) {
+                    minLevel = confLevels.minLevel;
+                }
+            }
+
+            pokemon.minLevel = minLevel;
+        }
+
+        if (!pokemon.minLevel) {
+            if (!missingPokemonMinLevel.find(({ id }) => pokemon.id === id)) {
+                missingPokemonMinLevel.push({
+                    id: pokemon.id,
+                    name: pokemon.name,
+                    minLevel: 999
+                })
+            }
         }
     });
 });
+
+missingPokemonMinLevel.length && console.log(missingPokemonMinLevel);
 
 const index = {
     "regions": Object.keys(result),
     "types": allTypes,
     badges,
-    "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({id}) => id)).size
+    "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({ id }) => id)).size
 }
 
 fs.writeFile("./src/core/pokedex/index.json", JSON.stringify(index, null, 4), (err) => {
@@ -567,7 +637,7 @@ fs.writeFile("./src/core/pokedex/index.json", JSON.stringify(index, null, 4), (e
 });
 
 Object.entries(result).forEach(([region, data]) => {
-    fs.writeFile("./src/core/pokedex/pokedex."+region+".json", JSON.stringify(data.filter(({rate}) => rate > 0), null, 4), (err) => {
+    fs.writeFile("./src/core/pokedex/pokedex." + region + ".json", JSON.stringify(data.filter(({ rate }) => rate > 0), null, 4), (err) => {
         if (err) {
             return console.log(err);
         }
