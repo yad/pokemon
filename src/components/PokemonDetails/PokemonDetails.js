@@ -101,6 +101,8 @@ const PokemonDetails = ({ pokemon, region, action }) => {
         region
     });
 
+    const [displayText, ...displayTexts] = pokemon.displayTexts;
+
     return (
         <Grid className={classes.grid} container spacing={4}>
             <Grid item className={classes.grid} xs={12} sm={12} md={12}>
@@ -116,9 +118,18 @@ const PokemonDetails = ({ pokemon, region, action }) => {
                             <Typography variant="h4" component="h2">
                                 {pokemon.name}
                             </Typography>
-                            {pokemon.displayTexts.map((displayText, index) => (
+                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                                {displayText}
+                            </Typography>
+                        </CardContent>
+                    </Card>
+                </Button>
+                <Button className={classes.button} onClick={action}>
+                    <Card className={classes.card}>
+                        <CardContent className={classes.cardContent}>
+                            {displayTexts.map((text, index) => (
                                 <Typography key={index} variant="body1" component="h3" className={classes.typographyBody}>
-                                    {displayText}
+                                    {text}
                                 </Typography>
                             ))}
                         </CardContent>
