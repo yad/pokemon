@@ -35,7 +35,10 @@ export const registerRefresh = (setters, states, routes) => {
                     now.setMilliseconds(0);
                     const reFill = now.getTime();
 
-                    const key = `lastReFill${pokeball}`;
+                    const oldKey = `lastReFill${pokeball}`;
+                    delete settings[oldKey];
+
+                    const key = `lastReFill-${pokeball}`;
                     if (!settings[key]) {
                         const defaultRefill = new Date();
                         defaultRefill.setDate(defaultRefill.getDate() - ((defaultRefill.getDay() + (7 - 3)) % 7))
