@@ -1182,7 +1182,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 25,
@@ -1195,7 +1195,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "10",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
@@ -1415,7 +1415,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 4
+        "maxLevel": 5
     },
     {
         "id": 183,
@@ -1428,7 +1428,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "90",
-        "minLevel": 4,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "water",
         "type2": "fairy",
@@ -6601,7 +6601,7 @@
         "region": "Kalos",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 48
     },
     {
         "id": 464,
@@ -6614,7 +6614,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "50",
-        "minLevel": 36,
+        "minLevel": 48,
         "captureRate": 2,
         "type1": "ground",
         "type2": "rock",
@@ -9697,7 +9697,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 15
+        "maxLevel": 28
     },
     {
         "id": 226,
@@ -9710,7 +9710,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "116",
-        "minLevel": 15,
+        "minLevel": 28,
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
@@ -11080,7 +11080,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 36
     },
     {
         "id": 94,
@@ -11093,7 +11093,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "40",
-        "minLevel": 16,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "poison",
@@ -12142,7 +12142,7 @@
         "region": "Kalos",
         "rate": 64,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 42
     },
     {
         "id": 711,
@@ -12155,7 +12155,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "365",
-        "minLevel": 24,
+        "minLevel": 42,
         "captureRate": 4,
         "type1": "ghost",
         "type2": "grass",
@@ -12230,7 +12230,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 48
     },
     {
         "id": 609,
@@ -12243,7 +12243,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "308",
-        "minLevel": 36,
+        "minLevel": 48,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fire",
@@ -12670,7 +12670,7 @@
         "region": "Kalos",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": 37
+        "maxLevel": 48
     },
     {
         "id": 713,
@@ -12683,7 +12683,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "366",
-        "minLevel": 37,
+        "minLevel": 48,
         "captureRate": 4,
         "type1": "ice",
         "type2": "ice",
@@ -13991,7 +13991,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 39,
@@ -14004,7 +14004,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "16",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 12,
         "type1": "normal",
         "type2": "fairy",

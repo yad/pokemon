@@ -823,7 +823,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "10",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
@@ -1319,7 +1319,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "16",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",
@@ -3094,7 +3094,7 @@
         "region": "Kanto",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 36
     },
     {
         "id": 94,
@@ -3107,7 +3107,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "40",
-        "minLevel": 16,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "poison",

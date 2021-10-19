@@ -722,7 +722,7 @@
         "region": "Johto",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 25,
@@ -735,7 +735,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "10",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
@@ -1476,7 +1476,7 @@
         "region": "Johto",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 39,
@@ -1489,7 +1489,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "16",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",
@@ -2013,7 +2013,7 @@
         "region": "Johto",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 36
     },
     {
         "id": 94,
@@ -2026,7 +2026,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "40",
-        "minLevel": 16,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "poison",
@@ -4682,7 +4682,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "90",
-        "minLevel": 4,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
@@ -7106,7 +7106,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "116",
-        "minLevel": 15,
+        "minLevel": 28,
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
@@ -7748,7 +7748,7 @@
         "region": "Johto",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 28
     },
     {
         "id": 233,
@@ -7761,7 +7761,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "68",
-        "minLevel": 24,
+        "minLevel": 28,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",

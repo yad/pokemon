@@ -1831,7 +1831,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 4
+        "maxLevel": 5
     },
     {
         "id": 183,
@@ -1844,7 +1844,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "90",
-        "minLevel": 4,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
@@ -4811,7 +4811,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 39,
@@ -4824,7 +4824,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "16",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",
@@ -5513,7 +5513,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 25,
@@ -5526,7 +5526,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "10",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",

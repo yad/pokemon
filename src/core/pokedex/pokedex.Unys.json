@@ -967,7 +967,7 @@
         "region": "Unys",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 4
+        "maxLevel": 5
     },
     {
         "id": 183,
@@ -980,7 +980,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "90",
-        "minLevel": 4,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
@@ -5783,7 +5783,7 @@
         "region": "Unys",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 44
     },
     {
         "id": 604,
@@ -5796,7 +5796,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "306",
-        "minLevel": 36,
+        "minLevel": 44,
         "captureRate": 2,
         "type1": "electric",
         "type2": "electric",
@@ -6214,7 +6214,7 @@
         "region": "Unys",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 48
     },
     {
         "id": 609,
@@ -6227,7 +6227,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "308",
-        "minLevel": 36,
+        "minLevel": 48,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "fire",
@@ -7633,7 +7633,7 @@
         "region": "Unys",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 15
+        "maxLevel": 28
     },
     {
         "id": 226,
@@ -7646,7 +7646,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "116",
-        "minLevel": 15,
+        "minLevel": 28,
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
@@ -9176,7 +9176,7 @@
         "region": "Unys",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 3
+        "maxLevel": 5
     },
     {
         "id": 39,
@@ -9189,7 +9189,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "16",
-        "minLevel": 3,
+        "minLevel": 5,
         "captureRate": 12,
         "type1": "normal",
         "type2": "normal",

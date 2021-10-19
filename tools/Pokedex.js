@@ -589,14 +589,12 @@ Object.entries(result).forEach(([region, data]) => {
                 console.log(pokemon.name, minLevel);
             }
 
-            if (!minLevel) {
-                const confLevels = minLevels.find(({ id }) => pokemon.id === id) || {};
-                if (confLevels.minLevel !== 999) {
-                    minLevel = confLevels.minLevel;
-                }
-            }
-
             pokemon.minLevel = minLevel;
+        }
+
+        const confLevels = minLevels.find(({ id }) => pokemon.id === id);
+        if (confLevels) {
+            pokemon.minLevel = confLevels.minLevel;
         }
 
         if (!pokemon.minLevel) {
@@ -611,16 +609,27 @@ Object.entries(result).forEach(([region, data]) => {
     });
 });
 
-Object.entries(result).forEach(([region, data]) => {
+Object.values(result).forEach((data) => {
     Object.values(data).forEach((pokemon) => {
-        const minLevels = data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form)
+        let minLevels = data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form)
             .map(({ minLevel }) => minLevel).filter(Boolean);
         pokemon.maxLevel = minLevels.length === 0 ? 100 : Math.min(...minLevels);
+
+        if (pokemon.maxLevel < pokemon.minLevel) {
+            const mustFix = data.find(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form);
+            if (!missingPokemonMinLevel.find(({ id }) => mustFix.id === id)) {
+                missingPokemonMinLevel.push({
+                    id: mustFix.id,
+                    name: mustFix.name,
+                    minLevel: 999
+                })
+            }
+        }
     })
 });
 
 missingPokemonMinLevel.length && console.log(missingPokemonMinLevel);
-console.log(longestPokemonName);
+console.log("=============", longestPokemonName);
 
 const index = {
     "regions": Object.keys(result),
