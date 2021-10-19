@@ -34,7 +34,8 @@
         ],
         "region": "Unys",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 495,
@@ -58,7 +59,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 17
     },
     {
         "id": 496,
@@ -82,7 +84,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 497,
@@ -125,7 +128,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 498,
@@ -149,7 +153,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 17
     },
     {
         "id": 499,
@@ -173,7 +178,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 500,
@@ -216,7 +222,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 501,
@@ -240,7 +247,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 17
     },
     {
         "id": 502,
@@ -264,7 +272,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 503,
@@ -307,7 +316,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 504,
@@ -331,7 +341,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 505,
@@ -368,7 +379,8 @@
         ],
         "region": "Unys",
         "rate": 119,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 509,
@@ -392,7 +404,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 510,
@@ -429,7 +442,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 519,
@@ -453,7 +467,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 520,
@@ -477,7 +492,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 521,
@@ -525,7 +541,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 540,
@@ -549,7 +566,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 541,
@@ -573,7 +591,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 542,
@@ -610,7 +629,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 191,
@@ -633,7 +653,8 @@
         ],
         "region": "Unys",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 192,
@@ -675,7 +696,8 @@
         ],
         "region": "Unys",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 506,
@@ -699,7 +721,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 16
     },
     {
         "id": 507,
@@ -723,7 +746,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 508,
@@ -760,7 +784,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 179,
@@ -783,7 +808,8 @@
         ],
         "region": "Unys",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 15
     },
     {
         "id": 180,
@@ -806,7 +832,8 @@
         ],
         "region": "Unys",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 181,
@@ -848,7 +875,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 54,
@@ -871,7 +899,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 55,
@@ -913,7 +942,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 298,
@@ -936,7 +966,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 183,
@@ -959,7 +990,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 18
     },
     {
         "id": 184,
@@ -1001,7 +1033,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 447,
@@ -1024,7 +1057,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 448,
@@ -1060,7 +1094,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 206,
@@ -1102,7 +1137,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 531,
@@ -1139,7 +1175,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 511,
@@ -1163,7 +1200,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 512,
@@ -1200,7 +1238,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 513,
@@ -1224,7 +1263,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 514,
@@ -1261,7 +1301,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 515,
@@ -1285,7 +1326,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 516,
@@ -1322,7 +1364,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 543,
@@ -1346,7 +1389,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 544,
@@ -1370,7 +1414,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 545,
@@ -1407,7 +1452,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 109,
@@ -1430,7 +1476,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 110,
@@ -1472,7 +1519,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 81,
@@ -1495,7 +1543,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 82,
@@ -1518,7 +1567,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 462,
@@ -1554,7 +1604,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 58,
@@ -1577,7 +1628,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 59,
@@ -1619,7 +1671,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 240,
@@ -1642,7 +1695,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 126,
@@ -1665,7 +1719,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 467,
@@ -1701,7 +1756,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 239,
@@ -1724,7 +1780,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 125,
@@ -1747,7 +1804,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 466,
@@ -1783,7 +1841,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 19,
@@ -1806,7 +1865,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 20,
@@ -1848,7 +1908,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 41,
@@ -1871,7 +1932,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 42,
@@ -1894,7 +1956,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 169,
@@ -1936,7 +1999,8 @@
         ],
         "region": "Unys",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 88,
@@ -1959,7 +2023,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 89,
@@ -2001,7 +2066,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 527,
@@ -2025,7 +2091,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 528,
@@ -2062,7 +2129,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 524,
@@ -2086,7 +2154,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 525,
@@ -2110,7 +2179,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 526,
@@ -2147,7 +2217,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 95,
@@ -2170,7 +2241,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 208,
@@ -2212,7 +2284,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 532,
@@ -2236,7 +2309,8 @@
         ],
         "region": "Unys",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 533,
@@ -2260,7 +2334,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 534,
@@ -2297,7 +2372,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 529,
@@ -2321,7 +2397,8 @@
         ],
         "region": "Unys",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 530,
@@ -2358,7 +2435,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 300,
@@ -2381,7 +2459,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 301,
@@ -2417,7 +2496,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 427,
@@ -2440,7 +2520,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 428,
@@ -2476,7 +2557,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 546,
@@ -2500,7 +2582,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 547,
@@ -2537,7 +2620,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 548,
@@ -2561,7 +2645,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 549,
@@ -2598,7 +2683,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 517,
@@ -2622,7 +2708,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 518,
@@ -2659,7 +2746,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 173,
@@ -2682,7 +2770,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 35,
@@ -2705,7 +2794,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 36,
@@ -2747,7 +2837,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 133,
@@ -2777,7 +2868,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 134,
@@ -2819,7 +2911,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 135,
@@ -2861,7 +2954,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 136,
@@ -2903,7 +2997,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 196,
@@ -2945,7 +3040,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 197,
@@ -2987,7 +3083,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 470,
@@ -3023,7 +3120,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 471,
@@ -3059,7 +3157,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 551,
@@ -3083,7 +3182,8 @@
         ],
         "region": "Unys",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 29
     },
     {
         "id": 552,
@@ -3107,7 +3207,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 553,
@@ -3144,7 +3245,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 554,
@@ -3168,7 +3270,8 @@
         ],
         "region": "Unys",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 555,
@@ -3205,7 +3308,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 550,
@@ -3259,7 +3363,8 @@
         ],
         "region": "Unys",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 568,
@@ -3283,7 +3388,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 569,
@@ -3326,7 +3432,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 572,
@@ -3350,7 +3457,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 573,
@@ -3387,7 +3495,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 627,
@@ -3411,7 +3520,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 54
     },
     {
         "id": 628,
@@ -3448,7 +3558,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 629,
@@ -3472,7 +3583,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 54
     },
     {
         "id": 630,
@@ -3509,7 +3621,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 27,
@@ -3532,7 +3645,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 28,
@@ -3574,7 +3688,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 557,
@@ -3598,7 +3713,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 558,
@@ -3635,7 +3751,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 559,
@@ -3659,7 +3776,8 @@
         ],
         "region": "Unys",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 39
     },
     {
         "id": 560,
@@ -3696,7 +3814,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 556,
@@ -3733,7 +3852,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 561,
@@ -3770,7 +3890,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 328,
@@ -3793,7 +3914,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 329,
@@ -3816,7 +3938,8 @@
         ],
         "region": "Unys",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 45
     },
     {
         "id": 330,
@@ -3852,7 +3975,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 562,
@@ -3876,7 +4000,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 563,
@@ -3913,7 +4038,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 564,
@@ -3937,7 +4063,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 565,
@@ -3974,7 +4101,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 566,
@@ -3998,7 +4126,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 567,
@@ -4035,7 +4164,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 599,
@@ -4059,7 +4189,8 @@
         ],
         "region": "Unys",
         "rate": 72,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 600,
@@ -4083,7 +4214,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 49
     },
     {
         "id": 601,
@@ -4120,7 +4252,8 @@
         ],
         "region": "Unys",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 406,
@@ -4143,7 +4276,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 315,
@@ -4179,7 +4313,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 407,
@@ -4215,7 +4350,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 574,
@@ -4239,7 +4375,8 @@
         ],
         "region": "Unys",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 575,
@@ -4263,7 +4400,8 @@
         ],
         "region": "Unys",
         "rate": 49,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 576,
@@ -4300,7 +4438,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 577,
@@ -4324,7 +4463,8 @@
         ],
         "region": "Unys",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 578,
@@ -4348,7 +4488,8 @@
         ],
         "region": "Unys",
         "rate": 49,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 579,
@@ -4385,7 +4526,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 415,
@@ -4408,7 +4550,8 @@
         ],
         "region": "Unys",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 416,
@@ -4444,7 +4587,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 587,
@@ -4481,7 +4625,8 @@
         ],
         "region": "Unys",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 214,
@@ -4523,7 +4668,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 127,
@@ -4565,7 +4711,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 522,
@@ -4589,7 +4736,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 27
     },
     {
         "id": 523,
@@ -4626,7 +4774,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 418,
@@ -4649,7 +4798,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 419,
@@ -4685,7 +4835,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 570,
@@ -4709,7 +4860,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 571,
@@ -4746,7 +4898,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 580,
@@ -4770,7 +4923,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 581,
@@ -4807,7 +4961,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 588,
@@ -4831,7 +4986,8 @@
         ],
         "region": "Unys",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 589,
@@ -4868,7 +5024,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 616,
@@ -4892,7 +5049,8 @@
         ],
         "region": "Unys",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 617,
@@ -4929,7 +5087,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 585,
@@ -4969,7 +5128,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 586,
@@ -5039,7 +5199,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 590,
@@ -5063,7 +5224,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 39
     },
     {
         "id": 591,
@@ -5100,7 +5262,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 351,
@@ -5173,7 +5336,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 299,
@@ -5196,7 +5360,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 476,
@@ -5232,7 +5397,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 304,
@@ -5255,7 +5421,8 @@
         ],
         "region": "Unys",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 305,
@@ -5278,7 +5445,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 306,
@@ -5314,7 +5482,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 343,
@@ -5337,7 +5506,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 344,
@@ -5373,7 +5543,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 636,
@@ -5397,7 +5568,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 59
     },
     {
         "id": 637,
@@ -5434,7 +5606,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 595,
@@ -5458,7 +5631,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 596,
@@ -5495,7 +5669,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 597,
@@ -5519,7 +5694,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 598,
@@ -5556,7 +5732,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 602,
@@ -5580,7 +5757,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 39
     },
     {
         "id": 603,
@@ -5604,7 +5782,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 604,
@@ -5641,7 +5820,8 @@
         ],
         "region": "Unys",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 592,
@@ -5671,7 +5851,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 593,
@@ -5719,7 +5900,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 594,
@@ -5756,7 +5938,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 610,
@@ -5780,7 +5963,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 611,
@@ -5804,7 +5988,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 48
     },
     {
         "id": 612,
@@ -5841,7 +6026,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 335,
@@ -5877,7 +6063,8 @@
         ],
         "region": "Unys",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 336,
@@ -5913,7 +6100,8 @@
         ],
         "region": "Unys",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 605,
@@ -5937,7 +6125,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 606,
@@ -5974,7 +6163,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 607,
@@ -5998,7 +6188,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 608,
@@ -6022,7 +6213,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 609,
@@ -6059,7 +6251,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 631,
@@ -6096,7 +6289,8 @@
         ],
         "region": "Unys",
         "rate": 48,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 632,
@@ -6133,7 +6327,8 @@
         ],
         "region": "Unys",
         "rate": 48,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 613,
@@ -6157,7 +6352,8 @@
         ],
         "region": "Unys",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 614,
@@ -6194,7 +6390,8 @@
         ],
         "region": "Unys",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 615,
@@ -6231,7 +6428,8 @@
         ],
         "region": "Unys",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 641,
@@ -6273,7 +6471,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 642,
@@ -6315,7 +6514,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 645,
@@ -6357,7 +6557,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 451,
@@ -6380,7 +6581,8 @@
         ],
         "region": "Unys",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 452,
@@ -6416,7 +6618,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 227,
@@ -6458,7 +6661,8 @@
         ],
         "region": "Unys",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 322,
@@ -6481,7 +6685,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 323,
@@ -6517,7 +6722,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 325,
@@ -6540,7 +6746,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 326,
@@ -6576,7 +6783,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 425,
@@ -6599,7 +6807,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 426,
@@ -6635,7 +6844,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 353,
@@ -6658,7 +6868,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 354,
@@ -6694,7 +6905,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 278,
@@ -6717,7 +6929,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 279,
@@ -6753,7 +6966,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 337,
@@ -6789,7 +7003,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 338,
@@ -6825,7 +7040,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 359,
@@ -6861,7 +7077,8 @@
         ],
         "region": "Unys",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 114,
@@ -6884,7 +7101,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 465,
@@ -6920,7 +7138,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 619,
@@ -6944,7 +7163,8 @@
         ],
         "region": "Unys",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 50
     },
     {
         "id": 620,
@@ -6981,7 +7201,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 207,
@@ -7004,7 +7225,8 @@
         ],
         "region": "Unys",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 472,
@@ -7040,7 +7262,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 624,
@@ -7064,7 +7287,8 @@
         ],
         "region": "Unys",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 52
     },
     {
         "id": 625,
@@ -7101,7 +7325,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 638,
@@ -7138,7 +7363,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 639,
@@ -7175,7 +7401,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 640,
@@ -7212,7 +7439,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 535,
@@ -7236,7 +7464,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 536,
@@ -7260,7 +7489,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 537,
@@ -7297,7 +7527,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 618,
@@ -7334,7 +7565,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 213,
@@ -7376,7 +7608,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 458,
@@ -7399,7 +7632,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 226,
@@ -7441,7 +7675,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 223,
@@ -7464,7 +7699,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 224,
@@ -7506,7 +7742,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 222,
@@ -7542,7 +7779,8 @@
         ],
         "region": "Unys",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 120,
@@ -7565,7 +7803,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 121,
@@ -7607,7 +7846,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 320,
@@ -7630,7 +7870,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 321,
@@ -7666,7 +7907,8 @@
         ],
         "region": "Unys",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 131,
@@ -7708,7 +7950,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 363,
@@ -7731,7 +7974,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 364,
@@ -7754,7 +7998,8 @@
         ],
         "region": "Unys",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 44
     },
     {
         "id": 365,
@@ -7790,7 +8035,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 333,
@@ -7813,7 +8059,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 334,
@@ -7849,7 +8096,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 37,
@@ -7872,7 +8120,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 38,
@@ -7914,7 +8163,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 436,
@@ -7937,7 +8187,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 437,
@@ -7973,7 +8224,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 215,
@@ -7996,7 +8248,8 @@
         ],
         "region": "Unys",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 461,
@@ -8038,7 +8291,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 225,
@@ -8080,7 +8334,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 582,
@@ -8104,7 +8359,8 @@
         ],
         "region": "Unys",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 583,
@@ -8128,7 +8384,8 @@
         ],
         "region": "Unys",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 47
     },
     {
         "id": 584,
@@ -8165,7 +8422,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 220,
@@ -8188,7 +8446,8 @@
         ],
         "region": "Unys",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 221,
@@ -8211,7 +8470,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 473,
@@ -8247,7 +8507,8 @@
         ],
         "region": "Unys",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 132,
@@ -8289,7 +8550,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 374,
@@ -8312,7 +8574,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 375,
@@ -8335,7 +8598,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 45
     },
     {
         "id": 376,
@@ -8371,7 +8635,8 @@
         ],
         "region": "Unys",
         "rate": 1,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 86,
@@ -8394,7 +8659,8 @@
         ],
         "region": "Unys",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 87,
@@ -8436,7 +8702,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 538,
@@ -8473,7 +8740,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 539,
@@ -8510,7 +8778,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 626,
@@ -8547,7 +8816,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 621,
@@ -8584,7 +8854,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 622,
@@ -8608,7 +8879,8 @@
         ],
         "region": "Unys",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 43
     },
     {
         "id": 623,
@@ -8645,7 +8917,8 @@
         ],
         "region": "Unys",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 633,
@@ -8669,7 +8942,8 @@
         ],
         "region": "Unys",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 50
     },
     {
         "id": 634,
@@ -8693,7 +8967,8 @@
         ],
         "region": "Unys",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 64
     },
     {
         "id": 635,
@@ -8730,7 +9005,8 @@
         ],
         "region": "Unys",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 287,
@@ -8753,7 +9029,8 @@
         ],
         "region": "Unys",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 288,
@@ -8776,7 +9053,8 @@
         ],
         "region": "Unys",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 289,
@@ -8812,7 +9090,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 341,
@@ -8835,7 +9114,8 @@
         ],
         "region": "Unys",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 342,
@@ -8871,7 +9151,8 @@
         ],
         "region": "Unys",
         "rate": 26,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 174,
@@ -8894,7 +9175,8 @@
         ],
         "region": "Unys",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 39,
@@ -8917,7 +9199,8 @@
         ],
         "region": "Unys",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 40,
@@ -8959,7 +9242,8 @@
         ],
         "region": "Unys",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 108,
@@ -8982,7 +9266,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 463,
@@ -9018,7 +9303,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 193,
@@ -9041,7 +9327,8 @@
         ],
         "region": "Unys",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 469,
@@ -9077,7 +9364,8 @@
         ],
         "region": "Unys",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 357,
@@ -9113,7 +9401,8 @@
         ],
         "region": "Unys",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 455,
@@ -9149,7 +9438,8 @@
         ],
         "region": "Unys",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 453,
@@ -9172,7 +9462,8 @@
         ],
         "region": "Unys",
         "rate": 27,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 454,
@@ -9208,7 +9499,8 @@
         ],
         "region": "Unys",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 246,
@@ -9231,7 +9523,8 @@
         ],
         "region": "Unys",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 247,
@@ -9254,7 +9547,8 @@
         ],
         "region": "Unys",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 55
     },
     {
         "id": 248,
@@ -9296,7 +9590,8 @@
         ],
         "region": "Unys",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 643,
@@ -9333,7 +9628,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 644,
@@ -9370,7 +9666,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 646,
@@ -9417,7 +9714,8 @@
         ],
         "region": "Unys",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 647,
@@ -9459,7 +9757,8 @@
         ],
         "region": "Unys",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 648,
@@ -9507,7 +9806,8 @@
         ],
         "region": "Unys",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 649,
@@ -9544,6 +9844,7 @@
         ],
         "region": "Unys",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     }
 ]

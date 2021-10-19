@@ -23,7 +23,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 16
     },
     {
         "id": 153,
@@ -49,7 +50,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 32
     },
     {
         "id": 154,
@@ -99,7 +101,8 @@
         ],
         "region": "Johto",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 155,
@@ -124,7 +127,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 14
     },
     {
         "id": 156,
@@ -149,7 +153,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 157,
@@ -200,7 +205,8 @@
         ],
         "region": "Johto",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 158,
@@ -226,7 +232,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 18
     },
     {
         "id": 159,
@@ -251,7 +258,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 30
     },
     {
         "id": 160,
@@ -301,7 +309,8 @@
         ],
         "region": "Johto",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 16,
@@ -327,7 +336,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 17,
@@ -352,7 +362,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 18,
@@ -397,7 +408,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 21,
@@ -422,7 +434,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 22,
@@ -466,7 +479,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 163,
@@ -492,7 +506,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 164,
@@ -536,7 +551,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 19,
@@ -561,7 +577,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 20,
@@ -605,7 +622,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 161,
@@ -631,7 +649,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 15
     },
     {
         "id": 162,
@@ -676,7 +695,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 172,
@@ -701,7 +721,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 25,
@@ -759,7 +780,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 26,
@@ -803,7 +825,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 10,
@@ -829,7 +852,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 7
     },
     {
         "id": 11,
@@ -854,7 +878,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 12,
@@ -898,7 +923,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 13,
@@ -924,7 +950,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 7
     },
     {
         "id": 14,
@@ -949,7 +976,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 15,
@@ -993,7 +1021,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 165,
@@ -1018,7 +1047,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 166,
@@ -1062,7 +1092,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 167,
@@ -1087,7 +1118,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 168,
@@ -1126,7 +1158,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 74,
@@ -1151,7 +1184,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 75,
@@ -1176,7 +1210,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 76,
@@ -1220,7 +1255,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 41,
@@ -1245,7 +1281,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 42,
@@ -1270,7 +1307,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 169,
@@ -1314,7 +1352,8 @@
         ],
         "region": "Johto",
         "rate": 18,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 173,
@@ -1339,7 +1378,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 35,
@@ -1364,7 +1404,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 36,
@@ -1408,7 +1449,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 174,
@@ -1434,7 +1476,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 39,
@@ -1460,7 +1503,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 40,
@@ -1504,7 +1548,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 175,
@@ -1530,7 +1575,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 176,
@@ -1556,7 +1602,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 27,
@@ -1581,7 +1628,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 28,
@@ -1626,7 +1674,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 23,
@@ -1651,7 +1700,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 24,
@@ -1695,7 +1745,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 206,
@@ -1739,7 +1790,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 179,
@@ -1764,7 +1816,8 @@
         ],
         "region": "Johto",
         "rate": 128,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 15
     },
     {
         "id": 180,
@@ -1790,7 +1843,8 @@
         ],
         "region": "Johto",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 181,
@@ -1834,7 +1888,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 194,
@@ -1860,7 +1915,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 195,
@@ -1905,7 +1961,8 @@
         ],
         "region": "Johto",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 92,
@@ -1930,7 +1987,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 93,
@@ -1956,7 +2014,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 94,
@@ -2001,7 +2060,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 201,
@@ -2180,7 +2240,8 @@
         ],
         "region": "Johto",
         "rate": 120,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 95,
@@ -2206,7 +2267,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 208,
@@ -2250,7 +2312,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 69,
@@ -2276,7 +2339,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 70,
@@ -2302,7 +2366,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 71,
@@ -2347,7 +2412,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 187,
@@ -2373,7 +2439,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 188,
@@ -2398,7 +2465,8 @@
         ],
         "region": "Johto",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 27
     },
     {
         "id": 189,
@@ -2443,7 +2511,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 46,
@@ -2468,7 +2537,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 47,
@@ -2513,7 +2583,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 60,
@@ -2539,7 +2610,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 61,
@@ -2564,7 +2636,8 @@
         ],
         "region": "Johto",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 62,
@@ -2609,7 +2682,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 186,
@@ -2653,7 +2727,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 129,
@@ -2679,7 +2754,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 130,
@@ -2724,7 +2800,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 118,
@@ -2749,7 +2826,8 @@
         ],
         "region": "Johto",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 119,
@@ -2794,7 +2872,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 79,
@@ -2819,7 +2898,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 80,
@@ -2863,7 +2943,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 199,
@@ -2908,7 +2989,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 43,
@@ -2934,7 +3016,8 @@
         ],
         "region": "Johto",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 44,
@@ -2959,7 +3042,8 @@
         ],
         "region": "Johto",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 45,
@@ -3004,7 +3088,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 182,
@@ -3049,7 +3134,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 96,
@@ -3074,7 +3160,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 97,
@@ -3118,7 +3205,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 63,
@@ -3144,7 +3232,8 @@
         ],
         "region": "Johto",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 16
     },
     {
         "id": 64,
@@ -3170,7 +3259,8 @@
         ],
         "region": "Johto",
         "rate": 17,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 65,
@@ -3215,7 +3305,8 @@
         ],
         "region": "Johto",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 132,
@@ -3259,7 +3350,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 204,
@@ -3284,7 +3376,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 205,
@@ -3328,7 +3421,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 29,
@@ -3354,7 +3448,8 @@
         ],
         "region": "Johto",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 16
     },
     {
         "id": 30,
@@ -3379,7 +3474,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 31,
@@ -3423,7 +3519,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 32,
@@ -3449,7 +3546,8 @@
         ],
         "region": "Johto",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 16
     },
     {
         "id": 33,
@@ -3475,7 +3573,8 @@
         ],
         "region": "Johto",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 34,
@@ -3519,7 +3618,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 193,
@@ -3545,7 +3645,8 @@
         ],
         "region": "Johto",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 191,
@@ -3571,7 +3672,8 @@
         ],
         "region": "Johto",
         "rate": 128,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 192,
@@ -3615,7 +3717,8 @@
         ],
         "region": "Johto",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 102,
@@ -3641,7 +3744,8 @@
         ],
         "region": "Johto",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 103,
@@ -3686,7 +3790,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 185,
@@ -3730,7 +3835,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 202,
@@ -3775,7 +3881,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 48,
@@ -3800,7 +3907,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 49,
@@ -3844,7 +3952,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 123,
@@ -3870,7 +3979,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 212,
@@ -3915,7 +4025,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 127,
@@ -3960,7 +4071,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 214,
@@ -4005,7 +4117,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 109,
@@ -4030,7 +4143,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 110,
@@ -4075,7 +4189,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 88,
@@ -4100,7 +4215,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 89,
@@ -4145,7 +4261,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 81,
@@ -4171,7 +4288,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 82,
@@ -4196,7 +4314,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 100,
@@ -4221,7 +4340,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 101,
@@ -4266,7 +4386,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 190,
@@ -4291,7 +4412,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 209,
@@ -4317,7 +4439,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 23
     },
     {
         "id": 210,
@@ -4361,7 +4484,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 37,
@@ -4387,7 +4511,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 38,
@@ -4431,7 +4556,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 58,
@@ -4456,7 +4582,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 59,
@@ -4501,7 +4628,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 234,
@@ -4545,7 +4673,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 183,
@@ -4570,7 +4699,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 18
     },
     {
         "id": 184,
@@ -4615,7 +4745,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 50,
@@ -4641,7 +4772,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 51,
@@ -4686,7 +4818,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 56,
@@ -4712,7 +4845,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 57,
@@ -4756,7 +4890,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 52,
@@ -4789,7 +4924,8 @@
         ],
         "region": "Johto",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 53,
@@ -4833,7 +4969,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 54,
@@ -4859,7 +4996,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 55,
@@ -4904,7 +5042,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 66,
@@ -4929,7 +5068,8 @@
         ],
         "region": "Johto",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 67,
@@ -4955,7 +5095,8 @@
         ],
         "region": "Johto",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 68,
@@ -4999,7 +5140,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 236,
@@ -5024,7 +5166,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 20
     },
     {
         "id": 106,
@@ -5069,7 +5212,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 107,
@@ -5114,7 +5258,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 237,
@@ -5140,7 +5285,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 203,
@@ -5185,7 +5331,8 @@
         ],
         "region": "Johto",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 128,
@@ -5230,7 +5377,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 241,
@@ -5275,7 +5423,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 240,
@@ -5300,7 +5449,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 126,
@@ -5326,7 +5476,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 238,
@@ -5350,7 +5501,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 124,
@@ -5394,7 +5546,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 239,
@@ -5419,7 +5572,8 @@
         ],
         "region": "Johto",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 125,
@@ -5444,7 +5598,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 122,
@@ -5483,7 +5638,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 235,
@@ -5527,7 +5683,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 83,
@@ -5560,7 +5717,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 177,
@@ -5586,7 +5744,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 178,
@@ -5630,7 +5789,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 211,
@@ -5674,7 +5834,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 72,
@@ -5699,7 +5860,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 73,
@@ -5742,7 +5904,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 98,
@@ -5767,7 +5930,8 @@
         ],
         "region": "Johto",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 99,
@@ -5812,7 +5976,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 213,
@@ -5857,7 +6022,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 120,
@@ -5882,7 +6048,8 @@
         ],
         "region": "Johto",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 121,
@@ -5926,7 +6093,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 90,
@@ -5951,7 +6119,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 91,
@@ -5995,7 +6164,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 222,
@@ -6034,7 +6204,8 @@
         ],
         "region": "Johto",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 223,
@@ -6059,7 +6230,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 224,
@@ -6103,7 +6275,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 170,
@@ -6128,7 +6301,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 27
     },
     {
         "id": 171,
@@ -6173,7 +6347,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 86,
@@ -6198,7 +6373,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 87,
@@ -6242,7 +6418,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 108,
@@ -6268,7 +6445,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 114,
@@ -6294,7 +6472,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 133,
@@ -6326,7 +6505,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 134,
@@ -6370,7 +6550,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 135,
@@ -6414,7 +6595,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 136,
@@ -6459,7 +6641,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 196,
@@ -6503,7 +6686,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 197,
@@ -6548,7 +6732,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 116,
@@ -6573,7 +6758,8 @@
         ],
         "region": "Johto",
         "rate": 120,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 117,
@@ -6599,7 +6785,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 230,
@@ -6644,7 +6831,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 207,
@@ -6669,7 +6857,8 @@
         ],
         "region": "Johto",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 225,
@@ -6713,7 +6902,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 220,
@@ -6739,7 +6929,8 @@
         ],
         "region": "Johto",
         "rate": 120,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 221,
@@ -6764,7 +6955,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 216,
@@ -6790,7 +6982,8 @@
         ],
         "region": "Johto",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 217,
@@ -6835,7 +7028,8 @@
         ],
         "region": "Johto",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 231,
@@ -6860,7 +7054,8 @@
         ],
         "region": "Johto",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 232,
@@ -6905,7 +7100,8 @@
         ],
         "region": "Johto",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 226,
@@ -6949,7 +7145,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 227,
@@ -6993,7 +7190,8 @@
         ],
         "region": "Johto",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 84,
@@ -7019,7 +7217,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 85,
@@ -7064,7 +7263,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 77,
@@ -7090,7 +7290,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 78,
@@ -7135,7 +7336,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 104,
@@ -7160,7 +7362,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 105,
@@ -7205,7 +7408,8 @@
         ],
         "region": "Johto",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 115,
@@ -7250,7 +7454,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 111,
@@ -7276,7 +7481,8 @@
         ],
         "region": "Johto",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 112,
@@ -7302,7 +7508,8 @@
         ],
         "region": "Johto",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 198,
@@ -7327,7 +7534,8 @@
         ],
         "region": "Johto",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 228,
@@ -7352,7 +7560,8 @@
         ],
         "region": "Johto",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 229,
@@ -7396,7 +7605,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 218,
@@ -7421,7 +7631,8 @@
         ],
         "region": "Johto",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 219,
@@ -7465,7 +7676,8 @@
         ],
         "region": "Johto",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 215,
@@ -7490,7 +7702,8 @@
         ],
         "region": "Johto",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 200,
@@ -7516,7 +7729,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 137,
@@ -7541,7 +7755,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 233,
@@ -7567,7 +7782,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 113,
@@ -7593,7 +7809,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 242,
@@ -7636,7 +7853,8 @@
         ],
         "region": "Johto",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 131,
@@ -7681,7 +7899,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 138,
@@ -7707,7 +7926,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 139,
@@ -7751,7 +7971,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 140,
@@ -7776,7 +7997,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 141,
@@ -7820,7 +8042,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 142,
@@ -7865,7 +8088,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 143,
@@ -7909,7 +8133,8 @@
         ],
         "region": "Johto",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 243,
@@ -7953,7 +8178,8 @@
         ],
         "region": "Johto",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 244,
@@ -7998,7 +8224,8 @@
         ],
         "region": "Johto",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 245,
@@ -8043,7 +8270,8 @@
         ],
         "region": "Johto",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 147,
@@ -8068,7 +8296,8 @@
         ],
         "region": "Johto",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 148,
@@ -8094,7 +8323,8 @@
         ],
         "region": "Johto",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 55
     },
     {
         "id": 149,
@@ -8139,7 +8369,8 @@
         ],
         "region": "Johto",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 246,
@@ -8165,7 +8396,8 @@
         ],
         "region": "Johto",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 247,
@@ -8190,7 +8422,8 @@
         ],
         "region": "Johto",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 55
     },
     {
         "id": 248,
@@ -8234,7 +8467,8 @@
         ],
         "region": "Johto",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 249,
@@ -8278,7 +8512,8 @@
         ],
         "region": "Johto",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 250,
@@ -8322,7 +8557,8 @@
         ],
         "region": "Johto",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 251,
@@ -8367,6 +8603,7 @@
         ],
         "region": "Johto",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     }
 ]

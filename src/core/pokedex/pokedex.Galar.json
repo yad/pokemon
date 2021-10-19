@@ -21,7 +21,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 16
     },
     {
         "id": 811,
@@ -45,7 +46,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 35
     },
     {
         "id": 812,
@@ -94,7 +96,8 @@
         ],
         "region": "Galar",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 813,
@@ -118,7 +121,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 16
     },
     {
         "id": 814,
@@ -142,7 +146,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 35
     },
     {
         "id": 815,
@@ -191,7 +196,8 @@
         ],
         "region": "Galar",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 816,
@@ -215,7 +221,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 16
     },
     {
         "id": 817,
@@ -239,7 +246,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 35
     },
     {
         "id": 818,
@@ -288,7 +296,8 @@
         ],
         "region": "Galar",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 824,
@@ -312,7 +321,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 825,
@@ -336,7 +346,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 826,
@@ -379,7 +390,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 10,
@@ -403,7 +415,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 7
     },
     {
         "id": 11,
@@ -427,7 +440,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 12,
@@ -470,7 +484,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 736,
@@ -494,7 +509,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 737,
@@ -518,7 +534,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 738,
@@ -555,7 +572,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 163,
@@ -579,7 +597,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 164,
@@ -622,7 +641,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 821,
@@ -646,7 +666,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 822,
@@ -670,7 +691,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 823,
@@ -713,7 +735,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 819,
@@ -737,7 +760,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 820,
@@ -774,7 +798,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 519,
@@ -798,7 +823,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 520,
@@ -822,7 +848,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 521,
@@ -870,7 +897,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 827,
@@ -894,7 +922,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 828,
@@ -931,7 +960,8 @@
         ],
         "region": "Galar",
         "rate": 63,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 263,
@@ -955,7 +985,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 264,
@@ -979,7 +1010,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 862,
@@ -1016,7 +1048,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 831,
@@ -1040,7 +1073,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 832,
@@ -1077,7 +1111,8 @@
         ],
         "region": "Galar",
         "rate": 63,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 270,
@@ -1101,7 +1136,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 14
     },
     {
         "id": 271,
@@ -1125,7 +1161,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 272,
@@ -1162,7 +1199,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 273,
@@ -1186,7 +1224,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 14
     },
     {
         "id": 274,
@@ -1210,7 +1249,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 275,
@@ -1247,7 +1287,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 833,
@@ -1271,7 +1312,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 834,
@@ -1314,7 +1356,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 509,
@@ -1338,7 +1381,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 510,
@@ -1375,7 +1419,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 835,
@@ -1399,7 +1444,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 836,
@@ -1436,7 +1482,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 659,
@@ -1460,7 +1507,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 660,
@@ -1497,7 +1545,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 572,
@@ -1521,7 +1570,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 573,
@@ -1558,7 +1608,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 761,
@@ -1582,7 +1633,8 @@
         ],
         "region": "Galar",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 762,
@@ -1606,7 +1658,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 763,
@@ -1643,7 +1696,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 43,
@@ -1667,7 +1721,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 44,
@@ -1691,7 +1746,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 45,
@@ -1734,7 +1790,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 182,
@@ -1777,7 +1834,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 406,
@@ -1801,7 +1859,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 315,
@@ -1838,7 +1897,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 407,
@@ -1875,7 +1935,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 278,
@@ -1899,7 +1960,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 279,
@@ -1936,7 +1998,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 595,
@@ -1960,7 +2023,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 596,
@@ -1997,7 +2061,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 309,
@@ -2021,7 +2086,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 310,
@@ -2058,7 +2124,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 37,
@@ -2082,7 +2149,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 38,
@@ -2125,7 +2193,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 58,
@@ -2149,7 +2218,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 59,
@@ -2192,7 +2262,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 582,
@@ -2216,7 +2287,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 583,
@@ -2240,7 +2312,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 47
     },
     {
         "id": 584,
@@ -2277,7 +2350,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 220,
@@ -2301,7 +2375,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 221,
@@ -2325,7 +2400,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 473,
@@ -2362,7 +2438,8 @@
         ],
         "region": "Galar",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 225,
@@ -2405,7 +2482,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 361,
@@ -2429,7 +2507,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 362,
@@ -2466,7 +2545,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 478,
@@ -2503,7 +2583,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 343,
@@ -2527,7 +2608,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 344,
@@ -2564,7 +2646,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 749,
@@ -2588,7 +2671,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 750,
@@ -2625,7 +2709,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 557,
@@ -2649,7 +2734,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 558,
@@ -2686,7 +2772,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 622,
@@ -2710,7 +2797,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 43
     },
     {
         "id": 623,
@@ -2747,7 +2835,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 517,
@@ -2771,7 +2860,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 518,
@@ -2808,7 +2898,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 177,
@@ -2832,7 +2923,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 178,
@@ -2875,7 +2967,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 759,
@@ -2899,7 +2992,8 @@
         ],
         "region": "Galar",
         "rate": 27,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 27
     },
     {
         "id": 760,
@@ -2936,7 +3030,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 459,
@@ -2960,7 +3055,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 460,
@@ -2997,7 +3093,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 98,
@@ -3021,7 +3118,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 99,
@@ -3064,7 +3162,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 194,
@@ -3088,7 +3187,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 195,
@@ -3131,7 +3231,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 341,
@@ -3155,7 +3256,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 342,
@@ -3192,7 +3294,8 @@
         ],
         "region": "Galar",
         "rate": 26,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 290,
@@ -3216,7 +3319,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 291,
@@ -3253,7 +3357,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 292,
@@ -3290,7 +3395,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 236,
@@ -3314,7 +3420,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 20
     },
     {
         "id": 106,
@@ -3357,7 +3464,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 107,
@@ -3400,7 +3508,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 237,
@@ -3424,7 +3533,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 674,
@@ -3448,7 +3558,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 675,
@@ -3485,7 +3596,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 599,
@@ -3509,7 +3621,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 600,
@@ -3533,7 +3646,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 49
     },
     {
         "id": 601,
@@ -3570,7 +3684,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 415,
@@ -3594,7 +3709,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 416,
@@ -3631,7 +3747,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 436,
@@ -3655,7 +3772,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 437,
@@ -3692,7 +3810,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 280,
@@ -3716,7 +3835,8 @@
         ],
         "region": "Galar",
         "rate": 43,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 281,
@@ -3740,7 +3860,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 282,
@@ -3777,7 +3898,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 475,
@@ -3814,7 +3936,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 425,
@@ -3838,7 +3961,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 426,
@@ -3875,7 +3999,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 829,
@@ -3899,7 +4024,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 830,
@@ -3936,7 +4062,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 420,
@@ -3960,7 +4087,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 421,
@@ -4002,7 +4130,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 434,
@@ -4026,7 +4155,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 435,
@@ -4063,7 +4193,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 535,
@@ -4087,7 +4218,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 536,
@@ -4111,7 +4243,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 537,
@@ -4148,7 +4281,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 355,
@@ -4172,7 +4306,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 356,
@@ -4209,7 +4344,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 477,
@@ -4233,7 +4369,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 66,
@@ -4257,7 +4394,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 67,
@@ -4281,7 +4419,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 68,
@@ -4324,7 +4463,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 92,
@@ -4348,7 +4488,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 93,
@@ -4372,7 +4513,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 94,
@@ -4415,7 +4557,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 129,
@@ -4439,7 +4582,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 130,
@@ -4482,7 +4626,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 118,
@@ -4506,7 +4651,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 119,
@@ -4549,7 +4695,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 223,
@@ -4573,7 +4720,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 224,
@@ -4616,7 +4764,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 90,
@@ -4640,7 +4789,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 91,
@@ -4683,7 +4833,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 349,
@@ -4707,7 +4858,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 350,
@@ -4744,7 +4896,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 550,
@@ -4798,7 +4951,8 @@
         ],
         "region": "Galar",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 746,
@@ -4840,7 +4994,8 @@
         ],
         "region": "Galar",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 771,
@@ -4877,7 +5032,8 @@
         ],
         "region": "Galar",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 568,
@@ -4901,7 +5057,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 569,
@@ -4944,7 +5101,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 850,
@@ -4968,7 +5126,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 851,
@@ -5011,7 +5170,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 837,
@@ -5035,7 +5195,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 18
     },
     {
         "id": 838,
@@ -5059,7 +5220,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 839,
@@ -5102,7 +5264,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 50,
@@ -5126,7 +5289,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 51,
@@ -5169,7 +5333,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 529,
@@ -5193,7 +5358,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 530,
@@ -5230,7 +5396,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 524,
@@ -5254,7 +5421,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 525,
@@ -5278,7 +5446,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 526,
@@ -5315,7 +5484,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 532,
@@ -5339,7 +5509,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 533,
@@ -5363,7 +5534,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 534,
@@ -5400,7 +5572,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 527,
@@ -5424,7 +5597,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 528,
@@ -5461,7 +5635,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 714,
@@ -5485,7 +5660,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 48
     },
     {
         "id": 715,
@@ -5522,7 +5698,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 95,
@@ -5546,7 +5723,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 208,
@@ -5589,7 +5767,8 @@
         ],
         "region": "Galar",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 846,
@@ -5613,7 +5792,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 847,
@@ -5650,7 +5830,8 @@
         ],
         "region": "Galar",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 52,
@@ -5674,7 +5855,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 863,
@@ -5711,7 +5893,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 53,
@@ -5754,7 +5937,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 868,
@@ -5778,7 +5962,8 @@
         ],
         "region": "Galar",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 869,
@@ -5821,7 +6006,8 @@
         ],
         "region": "Galar",
         "rate": 49,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 742,
@@ -5845,7 +6031,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 743,
@@ -5882,7 +6069,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 597,
@@ -5906,7 +6094,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 598,
@@ -5943,7 +6132,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 710,
@@ -5967,7 +6157,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 711,
@@ -6004,7 +6195,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 172,
@@ -6028,7 +6220,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 25,
@@ -6084,7 +6277,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 26,
@@ -6127,7 +6321,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 133,
@@ -6158,7 +6353,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 134,
@@ -6201,7 +6397,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 135,
@@ -6244,7 +6441,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 136,
@@ -6287,7 +6485,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 196,
@@ -6330,7 +6529,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 197,
@@ -6373,7 +6573,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 470,
@@ -6410,7 +6611,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 471,
@@ -6447,7 +6649,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 700,
@@ -6484,7 +6687,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 840,
@@ -6508,7 +6712,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 841,
@@ -6551,7 +6756,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 842,
@@ -6594,7 +6800,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 677,
@@ -6618,7 +6825,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 678,
@@ -6672,7 +6880,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 684,
@@ -6696,7 +6905,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 685,
@@ -6733,7 +6943,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 682,
@@ -6757,7 +6968,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 683,
@@ -6794,7 +7006,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 751,
@@ -6818,7 +7031,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 752,
@@ -6855,7 +7069,8 @@
         ],
         "region": "Galar",
         "rate": 17,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 360,
@@ -6879,7 +7094,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 15
     },
     {
         "id": 202,
@@ -6922,7 +7138,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 83,
@@ -6946,7 +7163,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 865,
@@ -6983,7 +7201,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 170,
@@ -7007,7 +7226,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 27
     },
     {
         "id": 171,
@@ -7050,7 +7270,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 453,
@@ -7074,7 +7295,8 @@
         ],
         "region": "Galar",
         "rate": 27,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 454,
@@ -7111,7 +7333,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 559,
@@ -7135,7 +7358,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 39
     },
     {
         "id": 560,
@@ -7172,7 +7396,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 618,
@@ -7203,7 +7428,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 213,
@@ -7246,7 +7472,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 339,
@@ -7270,7 +7497,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 340,
@@ -7307,7 +7535,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 422,
@@ -7337,7 +7566,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 423,
@@ -7385,7 +7615,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 767,
@@ -7409,7 +7640,8 @@
         ],
         "region": "Galar",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 768,
@@ -7446,7 +7678,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 688,
@@ -7470,7 +7703,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 39
     },
     {
         "id": 689,
@@ -7507,7 +7741,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 222,
@@ -7531,7 +7766,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 864,
@@ -7568,7 +7804,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 859,
@@ -7592,7 +7829,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 860,
@@ -7616,7 +7854,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 861,
@@ -7659,7 +7898,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 856,
@@ -7683,7 +7923,8 @@
         ],
         "region": "Galar",
         "rate": 128,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 857,
@@ -7707,7 +7948,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 858,
@@ -7750,7 +7992,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 757,
@@ -7774,7 +8017,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 758,
@@ -7811,7 +8055,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 624,
@@ -7835,7 +8080,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 52
     },
     {
         "id": 625,
@@ -7872,7 +8118,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 538,
@@ -7909,7 +8156,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 539,
@@ -7946,7 +8194,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 109,
@@ -7970,7 +8219,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 110,
@@ -8001,7 +8251,8 @@
         ],
         "region": "Galar",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 438,
@@ -8025,7 +8276,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 185,
@@ -8068,7 +8320,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 173,
@@ -8092,7 +8345,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 35,
@@ -8116,7 +8370,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 36,
@@ -8159,7 +8414,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 175,
@@ -8183,7 +8439,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 176,
@@ -8207,7 +8464,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 468,
@@ -8244,7 +8502,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 446,
@@ -8268,7 +8527,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 143,
@@ -8311,7 +8571,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 144,
@@ -8348,7 +8609,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 145,
@@ -8385,7 +8647,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 146,
@@ -8422,7 +8685,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 546,
@@ -8446,7 +8710,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 547,
@@ -8483,7 +8748,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 111,
@@ -8507,7 +8773,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 112,
@@ -8531,7 +8798,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 464,
@@ -8568,7 +8836,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 574,
@@ -8592,7 +8861,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 575,
@@ -8616,7 +8886,8 @@
         ],
         "region": "Galar",
         "rate": 17,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 576,
@@ -8653,7 +8924,8 @@
         ],
         "region": "Galar",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 577,
@@ -8677,7 +8949,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 32
     },
     {
         "id": 578,
@@ -8701,7 +8974,8 @@
         ],
         "region": "Galar",
         "rate": 17,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 579,
@@ -8738,7 +9012,8 @@
         ],
         "region": "Galar",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 588,
@@ -8762,7 +9037,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 589,
@@ -8799,7 +9075,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 616,
@@ -8823,7 +9100,8 @@
         ],
         "region": "Galar",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 617,
@@ -8860,7 +9138,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 605,
@@ -8884,7 +9163,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 606,
@@ -8921,7 +9201,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 613,
@@ -8945,7 +9226,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 614,
@@ -8982,7 +9264,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 627,
@@ -9006,7 +9289,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 54
     },
     {
         "id": 628,
@@ -9043,7 +9327,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 629,
@@ -9067,7 +9352,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 54
     },
     {
         "id": 630,
@@ -9104,7 +9390,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 451,
@@ -9128,7 +9415,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 452,
@@ -9165,7 +9453,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 607,
@@ -9189,7 +9478,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 41
     },
     {
         "id": 608,
@@ -9213,7 +9503,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 609,
@@ -9250,7 +9541,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 686,
@@ -9274,7 +9566,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 687,
@@ -9311,7 +9604,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 215,
@@ -9335,7 +9629,8 @@
         ],
         "region": "Galar",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 461,
@@ -9378,7 +9673,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 302,
@@ -9415,7 +9711,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 303,
@@ -9452,7 +9749,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 556,
@@ -9489,7 +9787,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 561,
@@ -9526,7 +9825,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 447,
@@ -9550,7 +9850,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 448,
@@ -9587,7 +9888,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 324,
@@ -9624,7 +9926,8 @@
         ],
         "region": "Galar",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 778,
@@ -9661,7 +9964,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 878,
@@ -9685,7 +9989,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 879,
@@ -9728,7 +10033,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 211,
@@ -9771,7 +10077,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 592,
@@ -9801,7 +10108,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 593,
@@ -9849,7 +10157,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 747,
@@ -9873,7 +10182,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 748,
@@ -9910,7 +10220,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 845,
@@ -9947,7 +10258,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 848,
@@ -9971,7 +10283,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 849,
@@ -10025,7 +10338,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 843,
@@ -10049,7 +10363,8 @@
         ],
         "region": "Galar",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 36
     },
     {
         "id": 844,
@@ -10092,7 +10407,8 @@
         ],
         "region": "Galar",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 449,
@@ -10116,7 +10432,8 @@
         ],
         "region": "Galar",
         "rate": 27,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 450,
@@ -10153,7 +10470,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 632,
@@ -10190,7 +10508,8 @@
         ],
         "region": "Galar",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 631,
@@ -10227,7 +10546,8 @@
         ],
         "region": "Galar",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 694,
@@ -10251,7 +10571,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 695,
@@ -10282,7 +10603,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 701,
@@ -10319,7 +10641,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 328,
@@ -10343,7 +10666,8 @@
         ],
         "region": "Galar",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 329,
@@ -10367,7 +10691,8 @@
         ],
         "region": "Galar",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 45
     },
     {
         "id": 330,
@@ -10404,7 +10729,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 610,
@@ -10428,7 +10754,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 611,
@@ -10452,7 +10779,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 48
     },
     {
         "id": 612,
@@ -10489,7 +10817,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 562,
@@ -10513,7 +10842,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 867,
@@ -10550,7 +10880,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 563,
@@ -10587,7 +10918,8 @@
         ],
         "region": "Galar",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 679,
@@ -10611,7 +10943,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 680,
@@ -10635,7 +10968,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 681,
@@ -10682,7 +11016,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 77,
@@ -10706,7 +11041,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 78,
@@ -10737,7 +11073,8 @@
         ],
         "region": "Galar",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 79,
@@ -10761,7 +11098,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 80,
@@ -10792,7 +11130,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 854,
@@ -10816,7 +11155,8 @@
         ],
         "region": "Galar",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 855,
@@ -10853,7 +11193,8 @@
         ],
         "region": "Galar",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 876,
@@ -10901,7 +11242,8 @@
         ],
         "region": "Galar",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 708,
@@ -10925,7 +11267,8 @@
         ],
         "region": "Galar",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 709,
@@ -10962,7 +11305,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 755,
@@ -10986,7 +11330,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 756,
@@ -11023,7 +11368,8 @@
         ],
         "region": "Galar",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 765,
@@ -11060,7 +11406,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 766,
@@ -11097,7 +11444,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 877,
@@ -11145,7 +11493,8 @@
         ],
         "region": "Galar",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 870,
@@ -11182,7 +11531,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 780,
@@ -11219,7 +11569,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 776,
@@ -11256,7 +11607,8 @@
         ],
         "region": "Galar",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 777,
@@ -11293,7 +11645,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 872,
@@ -11317,7 +11670,8 @@
         ],
         "region": "Galar",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 873,
@@ -11354,7 +11708,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 852,
@@ -11378,7 +11733,8 @@
         ],
         "region": "Galar",
         "rate": 96,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 853,
@@ -11415,7 +11771,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 871,
@@ -11452,7 +11809,8 @@
         ],
         "region": "Galar",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 458,
@@ -11476,7 +11834,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 226,
@@ -11519,7 +11878,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 320,
@@ -11543,7 +11903,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 321,
@@ -11580,7 +11941,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 712,
@@ -11604,7 +11966,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 713,
@@ -11641,7 +12004,8 @@
         ],
         "region": "Galar",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 781,
@@ -11678,7 +12042,8 @@
         ],
         "region": "Galar",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 131,
@@ -11721,7 +12086,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 337,
@@ -11758,7 +12124,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 338,
@@ -11795,7 +12162,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 439,
@@ -11819,7 +12187,8 @@
         ],
         "region": "Galar",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 122,
@@ -11843,7 +12212,8 @@
         ],
         "region": "Galar",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 42
     },
     {
         "id": 866,
@@ -11880,7 +12250,8 @@
         ],
         "region": "Galar",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 554,
@@ -11904,7 +12275,8 @@
         ],
         "region": "Galar",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 555,
@@ -11941,7 +12313,8 @@
         ],
         "region": "Galar",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 874,
@@ -11978,7 +12351,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 875,
@@ -12021,7 +12395,8 @@
         ],
         "region": "Galar",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 884,
@@ -12064,7 +12439,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 479,
@@ -12126,7 +12502,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 132,
@@ -12169,7 +12546,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 880,
@@ -12206,7 +12584,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 881,
@@ -12237,7 +12616,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 882,
@@ -12274,7 +12654,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 883,
@@ -12311,7 +12692,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 772,
@@ -12335,7 +12717,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 773,
@@ -12372,7 +12755,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 246,
@@ -12396,7 +12780,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 247,
@@ -12420,7 +12805,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 55
     },
     {
         "id": 248,
@@ -12463,7 +12849,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 633,
@@ -12487,7 +12874,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 50
     },
     {
         "id": 634,
@@ -12511,7 +12899,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 64
     },
     {
         "id": 635,
@@ -12548,7 +12937,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 704,
@@ -12572,7 +12962,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 705,
@@ -12596,7 +12987,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 50
     },
     {
         "id": 706,
@@ -12633,7 +13025,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 782,
@@ -12657,7 +13050,8 @@
         ],
         "region": "Galar",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 783,
@@ -12681,7 +13075,8 @@
         ],
         "region": "Galar",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 45
     },
     {
         "id": 784,
@@ -12718,7 +13113,8 @@
         ],
         "region": "Galar",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 885,
@@ -12742,7 +13138,8 @@
         ],
         "region": "Galar",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 50
     },
     {
         "id": 886,
@@ -12766,7 +13163,8 @@
         ],
         "region": "Galar",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 60
     },
     {
         "id": 887,
@@ -12803,7 +13201,8 @@
         ],
         "region": "Galar",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 888,
@@ -12845,7 +13244,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 889,
@@ -12887,7 +13287,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 890,
@@ -12924,7 +13325,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 891,
@@ -12948,7 +13350,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 892,
@@ -13002,7 +13405,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 893,
@@ -13039,7 +13443,8 @@
         ],
         "region": "Galar",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 894,
@@ -13076,7 +13481,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 895,
@@ -13113,7 +13519,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 896,
@@ -13150,7 +13557,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 897,
@@ -13187,7 +13595,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 898,
@@ -13234,7 +13643,8 @@
         ],
         "region": "Galar",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 199,
@@ -13265,7 +13675,8 @@
         ],
         "region": "Galar",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 808,
@@ -13289,7 +13700,8 @@
         ],
         "region": "Galar",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 809,
@@ -13332,6 +13744,7 @@
         ],
         "region": "Galar",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     }
 ]

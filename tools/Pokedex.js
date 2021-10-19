@@ -617,6 +617,9 @@ Object.entries(result).forEach(([region, data]) => {
                     minLevel: 999
                 })
             }
+        } else {
+            const maxLevel = Math.min(...data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form).map(({minLevel}) => minLevel));
+            pokemon.maxLevel = maxLevel;
         }
     });
 });

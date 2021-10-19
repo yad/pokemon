@@ -22,7 +22,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 18
     },
     {
         "id": 388,
@@ -47,7 +48,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 32
     },
     {
         "id": 389,
@@ -91,7 +93,8 @@
         ],
         "region": "Sinnoh",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 390,
@@ -116,7 +119,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 14
     },
     {
         "id": 391,
@@ -141,7 +145,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 392,
@@ -185,7 +190,8 @@
         ],
         "region": "Sinnoh",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 393,
@@ -210,7 +216,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 16
     },
     {
         "id": 394,
@@ -254,7 +261,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": 36
     },
     {
         "id": 395,
@@ -279,7 +287,8 @@
         ],
         "region": "Sinnoh",
         "rate": 5,
-        "rateType": "starter"
+        "rateType": "starter",
+        "maxLevel": null
     },
     {
         "id": 396,
@@ -304,7 +313,8 @@
         ],
         "region": "Sinnoh",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 14
     },
     {
         "id": 397,
@@ -329,7 +339,8 @@
         ],
         "region": "Sinnoh",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 398,
@@ -367,7 +378,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 399,
@@ -392,7 +404,8 @@
         ],
         "region": "Sinnoh",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 15
     },
     {
         "id": 400,
@@ -430,7 +443,8 @@
         ],
         "region": "Sinnoh",
         "rate": 63,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 401,
@@ -455,7 +469,8 @@
         ],
         "region": "Sinnoh",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 402,
@@ -493,7 +508,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 403,
@@ -518,7 +534,8 @@
         ],
         "region": "Sinnoh",
         "rate": 128,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 15
     },
     {
         "id": 404,
@@ -543,7 +560,8 @@
         ],
         "region": "Sinnoh",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 405,
@@ -581,7 +599,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 63,
@@ -606,7 +625,8 @@
         ],
         "region": "Sinnoh",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 16
     },
     {
         "id": 64,
@@ -631,7 +651,8 @@
         ],
         "region": "Sinnoh",
         "rate": 17,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 65,
@@ -675,7 +696,8 @@
         ],
         "region": "Sinnoh",
         "rate": 4,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 129,
@@ -700,7 +722,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 130,
@@ -744,7 +767,8 @@
         ],
         "region": "Sinnoh",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 406,
@@ -769,7 +793,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 315,
@@ -807,7 +832,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 407,
@@ -845,7 +871,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 41,
@@ -870,7 +897,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 22
     },
     {
         "id": 42,
@@ -895,7 +923,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 169,
@@ -939,7 +968,8 @@
         ],
         "region": "Sinnoh",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 74,
@@ -964,7 +994,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 75,
@@ -989,7 +1020,8 @@
         ],
         "region": "Sinnoh",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 76,
@@ -1033,7 +1065,8 @@
         ],
         "region": "Sinnoh",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 95,
@@ -1058,7 +1091,8 @@
         ],
         "region": "Sinnoh",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 208,
@@ -1102,7 +1136,8 @@
         ],
         "region": "Sinnoh",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 408,
@@ -1127,7 +1162,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 409,
@@ -1165,7 +1201,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 410,
@@ -1190,7 +1227,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 411,
@@ -1228,7 +1266,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 66,
@@ -1253,7 +1292,8 @@
         ],
         "region": "Sinnoh",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 67,
@@ -1278,7 +1318,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 68,
@@ -1322,7 +1363,8 @@
         ],
         "region": "Sinnoh",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 54,
@@ -1347,7 +1389,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 55,
@@ -1391,7 +1434,8 @@
         ],
         "region": "Sinnoh",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 412,
@@ -1427,7 +1471,8 @@
         ],
         "region": "Sinnoh",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 413,
@@ -1463,7 +1508,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 414,
@@ -1501,7 +1547,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 265,
@@ -1526,7 +1573,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 7
     },
     {
         "id": 266,
@@ -1551,7 +1599,8 @@
         ],
         "region": "Sinnoh",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 267,
@@ -1589,7 +1638,8 @@
         ],
         "region": "Sinnoh",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 268,
@@ -1614,7 +1664,8 @@
         ],
         "region": "Sinnoh",
         "rate": 19,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 10
     },
     {
         "id": 269,
@@ -1652,7 +1703,8 @@
         ],
         "region": "Sinnoh",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 415,
@@ -1677,7 +1729,8 @@
         ],
         "region": "Sinnoh",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 21
     },
     {
         "id": 416,
@@ -1715,7 +1768,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 417,
@@ -1753,7 +1807,8 @@
         ],
         "region": "Sinnoh",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 418,
@@ -1778,7 +1833,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 26
     },
     {
         "id": 419,
@@ -1816,7 +1872,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 420,
@@ -1841,7 +1898,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 421,
@@ -1884,7 +1942,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 422,
@@ -1915,7 +1974,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 423,
@@ -1964,7 +2024,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 214,
@@ -2008,7 +2069,8 @@
         ],
         "region": "Sinnoh",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 190,
@@ -2033,7 +2095,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 424,
@@ -2071,7 +2134,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 425,
@@ -2096,7 +2160,8 @@
         ],
         "region": "Sinnoh",
         "rate": 72,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 28
     },
     {
         "id": 426,
@@ -2134,7 +2199,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 427,
@@ -2159,7 +2225,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 428,
@@ -2197,7 +2264,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 92,
@@ -2222,7 +2290,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 93,
@@ -2247,7 +2316,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 94,
@@ -2291,7 +2361,8 @@
         ],
         "region": "Sinnoh",
         "rate": 3,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 200,
@@ -2316,7 +2387,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 429,
@@ -2360,7 +2432,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 198,
@@ -2385,7 +2458,8 @@
         ],
         "region": "Sinnoh",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 430,
@@ -2423,7 +2497,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 431,
@@ -2448,7 +2523,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 38
     },
     {
         "id": 432,
@@ -2486,7 +2562,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 118,
@@ -2511,7 +2588,8 @@
         ],
         "region": "Sinnoh",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 119,
@@ -2555,7 +2633,8 @@
         ],
         "region": "Sinnoh",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 339,
@@ -2580,7 +2659,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 340,
@@ -2618,7 +2698,8 @@
         ],
         "region": "Sinnoh",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 433,
@@ -2643,7 +2724,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 358,
@@ -2681,7 +2763,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 434,
@@ -2706,7 +2789,8 @@
         ],
         "region": "Sinnoh",
         "rate": 120,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 435,
@@ -2744,7 +2828,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 307,
@@ -2769,7 +2854,8 @@
         ],
         "region": "Sinnoh",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 308,
@@ -2807,7 +2893,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 436,
@@ -2832,7 +2919,8 @@
         ],
         "region": "Sinnoh",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 437,
@@ -2870,7 +2958,8 @@
         ],
         "region": "Sinnoh",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 77,
@@ -2895,7 +2984,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 78,
@@ -2939,7 +3029,8 @@
         ],
         "region": "Sinnoh",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 438,
@@ -2964,7 +3055,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 185,
@@ -3008,7 +3100,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 439,
@@ -3033,7 +3126,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 122,
@@ -3071,7 +3165,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 440,
@@ -3096,7 +3191,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 113,
@@ -3121,7 +3217,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 242,
@@ -3165,7 +3262,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 173,
@@ -3190,7 +3288,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 35,
@@ -3215,7 +3314,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 36,
@@ -3259,7 +3359,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 441,
@@ -3297,7 +3398,8 @@
         ],
         "region": "Sinnoh",
         "rate": 16,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 172,
@@ -3322,7 +3424,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 25,
@@ -3379,7 +3482,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 26,
@@ -3423,7 +3527,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 163,
@@ -3448,7 +3553,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 164,
@@ -3492,7 +3598,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 442,
@@ -3530,7 +3637,8 @@
         ],
         "region": "Sinnoh",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 443,
@@ -3555,7 +3663,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 444,
@@ -3580,7 +3689,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 48
     },
     {
         "id": 445,
@@ -3618,7 +3728,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 446,
@@ -3643,7 +3754,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 143,
@@ -3687,7 +3799,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 201,
@@ -3866,7 +3979,8 @@
         ],
         "region": "Sinnoh",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 447,
@@ -3891,7 +4005,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 448,
@@ -3929,7 +4044,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 194,
@@ -3954,7 +4070,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 195,
@@ -3998,7 +4115,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 278,
@@ -4023,7 +4141,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 279,
@@ -4061,7 +4180,8 @@
         ],
         "region": "Sinnoh",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 203,
@@ -4105,7 +4225,8 @@
         ],
         "region": "Sinnoh",
         "rate": 11,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 449,
@@ -4130,7 +4251,8 @@
         ],
         "region": "Sinnoh",
         "rate": 80,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 34
     },
     {
         "id": 450,
@@ -4168,7 +4290,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 298,
@@ -4193,7 +4316,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 183,
@@ -4218,7 +4342,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 18
     },
     {
         "id": 184,
@@ -4262,7 +4387,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 451,
@@ -4287,7 +4413,8 @@
         ],
         "region": "Sinnoh",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 452,
@@ -4325,7 +4452,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 453,
@@ -4350,7 +4478,8 @@
         ],
         "region": "Sinnoh",
         "rate": 80,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 454,
@@ -4388,7 +4517,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 455,
@@ -4426,7 +4556,8 @@
         ],
         "region": "Sinnoh",
         "rate": 112,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 223,
@@ -4451,7 +4582,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 25
     },
     {
         "id": 224,
@@ -4495,7 +4627,8 @@
         ],
         "region": "Sinnoh",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 456,
@@ -4520,7 +4653,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 31
     },
     {
         "id": 457,
@@ -4558,7 +4692,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 72,
@@ -4583,7 +4718,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 73,
@@ -4627,7 +4763,8 @@
         ],
         "region": "Sinnoh",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 349,
@@ -4652,7 +4789,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 350,
@@ -4690,7 +4828,8 @@
         ],
         "region": "Sinnoh",
         "rate": 10,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 458,
@@ -4715,7 +4854,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 226,
@@ -4759,7 +4899,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 459,
@@ -4784,7 +4925,8 @@
         ],
         "region": "Sinnoh",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 40
     },
     {
         "id": 460,
@@ -4822,7 +4964,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 215,
@@ -4847,7 +4990,8 @@
         ],
         "region": "Sinnoh",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 461,
@@ -4891,7 +5035,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 480,
@@ -4929,7 +5074,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 481,
@@ -4967,7 +5113,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 482,
@@ -5005,7 +5152,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 483,
@@ -5049,7 +5197,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 484,
@@ -5093,7 +5242,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 485,
@@ -5130,7 +5280,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 486,
@@ -5167,7 +5318,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 490,
@@ -5205,7 +5357,8 @@
         ],
         "region": "Sinnoh",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 491,
@@ -5243,7 +5396,8 @@
         ],
         "region": "Sinnoh",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 492,
@@ -5286,7 +5440,8 @@
         ],
         "region": "Sinnoh",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 493,
@@ -5330,7 +5485,8 @@
         ],
         "region": "Sinnoh",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     },
     {
         "id": 479,
@@ -5392,7 +5548,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 207,
@@ -5416,7 +5573,8 @@
         ],
         "region": "Sinnoh",
         "rate": 32,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 472,
@@ -5453,7 +5611,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 299,
@@ -5477,7 +5636,8 @@
         ],
         "region": "Sinnoh",
         "rate": 136,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 476,
@@ -5514,7 +5674,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 280,
@@ -5538,7 +5699,8 @@
         ],
         "region": "Sinnoh",
         "rate": 128,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 20
     },
     {
         "id": 281,
@@ -5562,7 +5724,8 @@
         ],
         "region": "Sinnoh",
         "rate": 56,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 282,
@@ -5599,7 +5762,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 475,
@@ -5636,7 +5800,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 108,
@@ -5660,7 +5825,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 463,
@@ -5697,7 +5863,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 133,
@@ -5728,7 +5895,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 134,
@@ -5771,7 +5939,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 135,
@@ -5814,7 +5983,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 136,
@@ -5857,7 +6027,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 196,
@@ -5900,7 +6071,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 197,
@@ -5943,7 +6115,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 470,
@@ -5980,7 +6153,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 471,
@@ -6017,7 +6191,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 333,
@@ -6041,7 +6216,8 @@
         ],
         "region": "Sinnoh",
         "rate": 46,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 35
     },
     {
         "id": 334,
@@ -6078,7 +6254,8 @@
         ],
         "region": "Sinnoh",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 175,
@@ -6102,7 +6279,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 176,
@@ -6126,7 +6304,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 468,
@@ -6164,7 +6343,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 228,
@@ -6188,7 +6368,8 @@
         ],
         "region": "Sinnoh",
         "rate": 22,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 24
     },
     {
         "id": 229,
@@ -6231,7 +6412,8 @@
         ],
         "region": "Sinnoh",
         "rate": 7,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 81,
@@ -6255,7 +6437,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 30
     },
     {
         "id": 82,
@@ -6279,7 +6462,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 462,
@@ -6316,7 +6500,8 @@
         ],
         "region": "Sinnoh",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 114,
@@ -6340,7 +6525,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 465,
@@ -6377,7 +6563,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 193,
@@ -6401,7 +6588,8 @@
         ],
         "region": "Sinnoh",
         "rate": 40,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 469,
@@ -6438,7 +6626,8 @@
         ],
         "region": "Sinnoh",
         "rate": 14,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 357,
@@ -6475,7 +6664,8 @@
         ],
         "region": "Sinnoh",
         "rate": 38,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 111,
@@ -6499,7 +6689,8 @@
         ],
         "region": "Sinnoh",
         "rate": 64,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 42
     },
     {
         "id": 112,
@@ -6523,7 +6714,8 @@
         ],
         "region": "Sinnoh",
         "rate": 28,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 464,
@@ -6560,7 +6752,8 @@
         ],
         "region": "Sinnoh",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 355,
@@ -6584,7 +6777,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 37
     },
     {
         "id": 356,
@@ -6621,7 +6815,8 @@
         ],
         "region": "Sinnoh",
         "rate": 42,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 477,
@@ -6645,7 +6840,8 @@
         ],
         "region": "Sinnoh",
         "rate": 9,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 137,
@@ -6669,7 +6865,8 @@
         ],
         "region": "Sinnoh",
         "rate": 24,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 233,
@@ -6693,7 +6890,8 @@
         ],
         "region": "Sinnoh",
         "rate": 21,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 474,
@@ -6730,7 +6928,8 @@
         ],
         "region": "Sinnoh",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 123,
@@ -6754,7 +6953,8 @@
         ],
         "region": "Sinnoh",
         "rate": 8,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 212,
@@ -6797,7 +6997,8 @@
         ],
         "region": "Sinnoh",
         "rate": 5,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 239,
@@ -6821,7 +7022,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 125,
@@ -6845,7 +7047,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 466,
@@ -6882,7 +7085,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 240,
@@ -6906,7 +7110,8 @@
         ],
         "region": "Sinnoh",
         "rate": 30,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": 30
     },
     {
         "id": 126,
@@ -6930,7 +7135,8 @@
         ],
         "region": "Sinnoh",
         "rate": 45,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 467,
@@ -6967,7 +7173,8 @@
         ],
         "region": "Sinnoh",
         "rate": 15,
-        "rateType": "baby"
+        "rateType": "baby",
+        "maxLevel": null
     },
     {
         "id": 220,
@@ -6991,7 +7198,8 @@
         ],
         "region": "Sinnoh",
         "rate": 120,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": 33
     },
     {
         "id": 221,
@@ -7015,7 +7223,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 473,
@@ -7052,7 +7261,8 @@
         ],
         "region": "Sinnoh",
         "rate": 12,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 361,
@@ -7076,7 +7286,8 @@
         ],
         "region": "Sinnoh",
         "rate": 104,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 362,
@@ -7113,7 +7324,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 478,
@@ -7150,7 +7362,8 @@
         ],
         "region": "Sinnoh",
         "rate": 35,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 359,
@@ -7187,7 +7400,8 @@
         ],
         "region": "Sinnoh",
         "rate": 6,
-        "rateType": "common"
+        "rateType": "common",
+        "maxLevel": null
     },
     {
         "id": 487,
@@ -7235,7 +7449,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 488,
@@ -7272,7 +7487,8 @@
         ],
         "region": "Sinnoh",
         "rate": 2,
-        "rateType": "legendary"
+        "rateType": "legendary",
+        "maxLevel": null
     },
     {
         "id": 489,
@@ -7309,6 +7525,7 @@
         ],
         "region": "Sinnoh",
         "rate": 1,
-        "rateType": "mythical"
+        "rateType": "mythical",
+        "maxLevel": null
     }
 ]
