@@ -652,7 +652,7 @@
         "region": "Sinnoh",
         "rate": 17,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 65,
@@ -794,7 +794,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 315,
@@ -833,7 +833,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 407,
@@ -924,7 +924,7 @@
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 169,
@@ -1021,7 +1021,7 @@
         "region": "Sinnoh",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 76,
@@ -1092,7 +1092,7 @@
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 208,
@@ -1319,7 +1319,7 @@
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 68,
@@ -2096,7 +2096,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 424,
@@ -2226,7 +2226,7 @@
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 428,
@@ -2317,7 +2317,7 @@
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 94,
@@ -2388,7 +2388,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 429,
@@ -2459,7 +2459,7 @@
         "region": "Sinnoh",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 430,
@@ -2725,7 +2725,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 358,
@@ -3056,7 +3056,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 185,
@@ -3127,7 +3127,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 122,
@@ -3192,7 +3192,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 113,
@@ -3218,7 +3218,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 242,
@@ -3289,7 +3289,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 35,
@@ -3315,7 +3315,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 36,
@@ -3425,7 +3425,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 25,
@@ -3483,7 +3483,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 26,
@@ -3755,7 +3755,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 143,
@@ -4006,7 +4006,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 448,
@@ -4317,7 +4317,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 183,
@@ -4790,7 +4790,7 @@
         "region": "Sinnoh",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 350,
@@ -4855,7 +4855,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 226,
@@ -4991,7 +4991,7 @@
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 461,
@@ -5574,7 +5574,7 @@
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 472,
@@ -5637,7 +5637,7 @@
         "region": "Sinnoh",
         "rate": 136,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 476,
@@ -5725,7 +5725,7 @@
         "region": "Sinnoh",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 282,
@@ -5826,7 +5826,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 463,
@@ -5896,7 +5896,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 134,
@@ -6280,7 +6280,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 176,
@@ -6305,7 +6305,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 468,
@@ -6463,7 +6463,7 @@
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 462,
@@ -6526,7 +6526,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 465,
@@ -6589,7 +6589,7 @@
         "region": "Sinnoh",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 469,
@@ -6715,7 +6715,7 @@
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 464,
@@ -6816,7 +6816,7 @@
         "region": "Sinnoh",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 477,
@@ -6866,7 +6866,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 233,
@@ -6891,7 +6891,7 @@
         "region": "Sinnoh",
         "rate": 21,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 474,
@@ -6954,7 +6954,7 @@
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 212,
@@ -7048,7 +7048,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 466,
@@ -7136,7 +7136,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 467,
@@ -7224,7 +7224,7 @@
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 473,
@@ -7287,7 +7287,7 @@
         "region": "Sinnoh",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 362,

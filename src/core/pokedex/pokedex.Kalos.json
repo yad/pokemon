@@ -993,7 +993,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 512,
@@ -1056,7 +1056,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 514,
@@ -1119,7 +1119,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 516,
@@ -1182,7 +1182,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 25,
@@ -1239,7 +1239,7 @@
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 26,
@@ -1415,7 +1415,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 183,
@@ -2127,7 +2127,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 448,
@@ -2215,7 +2215,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 282,
@@ -2341,7 +2341,7 @@
         "region": "Kalos",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 671,
@@ -2404,7 +2404,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 315,
@@ -2442,7 +2442,7 @@
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 407,
@@ -2637,7 +2637,7 @@
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 301,
@@ -3175,7 +3175,7 @@
         "region": "Kalos",
         "rate": 17,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 65,
@@ -3269,7 +3269,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 45,
@@ -3451,7 +3451,7 @@
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 291,
@@ -3695,7 +3695,7 @@
         "region": "Kalos",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 681,
@@ -4064,7 +4064,7 @@
         "region": "Kalos",
         "rate": 112,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 683,
@@ -4127,7 +4127,7 @@
         "region": "Kalos",
         "rate": 112,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 685,
@@ -4360,7 +4360,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 143,
@@ -4605,7 +4605,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 169,
@@ -4825,7 +4825,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 428,
@@ -6054,7 +6054,7 @@
         "region": "Kalos",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 121,
@@ -6123,7 +6123,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 91,
@@ -6261,7 +6261,7 @@
         "region": "Kalos",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 230,
@@ -6456,7 +6456,7 @@
         "region": "Kalos",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 695,
@@ -6601,7 +6601,7 @@
         "region": "Kalos",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 464,
@@ -6664,7 +6664,7 @@
         "region": "Kalos",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 208,
@@ -6733,7 +6733,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 528,
@@ -6821,7 +6821,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 68,
@@ -7482,7 +7482,7 @@
         "region": "Kalos",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 134,
@@ -7879,7 +7879,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 469,
@@ -8081,7 +8081,7 @@
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 476,
@@ -8459,7 +8459,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 31,
@@ -8553,7 +8553,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 34,
@@ -8660,7 +8660,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 358,
@@ -8723,7 +8723,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 122,
@@ -9031,7 +9031,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 526,
@@ -9477,7 +9477,7 @@
         "region": "Kalos",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 80,
@@ -9590,7 +9590,7 @@
         "region": "Kalos",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 103,
@@ -9697,7 +9697,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 226,
@@ -9766,7 +9766,7 @@
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 367,
@@ -10395,7 +10395,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 76,
@@ -10797,7 +10797,7 @@
         "region": "Kalos",
         "rate": 38,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 589,
@@ -10860,7 +10860,7 @@
         "region": "Kalos",
         "rate": 38,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 617,
@@ -10948,7 +10948,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 71,
@@ -11080,7 +11080,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 94,
@@ -11174,7 +11174,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 62,
@@ -11747,7 +11747,7 @@
         "region": "Kalos",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 430,
@@ -11898,7 +11898,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 272,
@@ -12079,7 +12079,7 @@
         "region": "Kalos",
         "rate": 64,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 709,
@@ -12142,7 +12142,7 @@
         "region": "Kalos",
         "rate": 64,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 711,
@@ -12230,7 +12230,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 609,
@@ -12381,7 +12381,7 @@
         "region": "Kalos",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 462,
@@ -12607,7 +12607,7 @@
         "region": "Kalos",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 473,
@@ -13060,7 +13060,7 @@
         "region": "Kalos",
         "rate": 11,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 461,
@@ -13154,7 +13154,7 @@
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 534,
@@ -13859,7 +13859,7 @@
         "region": "Kalos",
         "rate": 11,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 472,
@@ -13991,7 +13991,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 39,
@@ -14016,7 +14016,7 @@
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 40,
@@ -14299,7 +14299,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 185,
@@ -14475,7 +14475,7 @@
         "region": "Kalos",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 463,
@@ -14538,7 +14538,7 @@
         "region": "Kalos",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 212,

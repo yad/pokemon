@@ -666,7 +666,7 @@
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 272,
@@ -763,7 +763,7 @@
         "region": "Hoenn",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 275,
@@ -1330,7 +1330,7 @@
         "region": "Hoenn",
         "rate": 17,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 65,
@@ -1405,7 +1405,7 @@
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 291,
@@ -1831,7 +1831,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 183,
@@ -1962,7 +1962,7 @@
         "region": "Hoenn",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 76,
@@ -2065,7 +2065,7 @@
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 301,
@@ -2162,7 +2162,7 @@
         "region": "Hoenn",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 169,
@@ -2519,7 +2519,7 @@
         "region": "Hoenn",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 68,
@@ -3055,7 +3055,7 @@
         "region": "Hoenn",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 45,
@@ -4811,7 +4811,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 39,
@@ -4839,7 +4839,7 @@
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 40,
@@ -4914,7 +4914,7 @@
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 350,
@@ -5061,7 +5061,7 @@
         "region": "Hoenn",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 121,
@@ -5438,7 +5438,7 @@
         "region": "Hoenn",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 38,
@@ -5513,7 +5513,7 @@
         "region": "Hoenn",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 25,
@@ -5573,7 +5573,7 @@
         "region": "Hoenn",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 26,
@@ -6311,7 +6311,7 @@
         "region": "Hoenn",
         "rate": 136,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 367,
@@ -6647,7 +6647,7 @@
         "region": "Hoenn",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 230,

@@ -302,7 +302,7 @@ const getVarietyForRegion = (url, region, name) => {
 }
 
 const calcRates = (generationId, pokemon) => {
-    const { id, name, isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img } = pokemon;
+    const { isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img } = pokemon;
 
     let useMaxRate = generation === generationId;
     if (img.includes("galar") || img.includes("alola")) {
@@ -603,7 +603,7 @@ Object.entries(result).forEach(([region, data]) => {
             }
         } else {
             const maxLevel = Math.min(...data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form).map(({minLevel}) => minLevel));
-            pokemon.maxLevel = maxLevel;
+            pokemon.maxLevel = maxLevel || 100;
         }
     });
 });

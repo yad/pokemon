@@ -867,7 +867,7 @@
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 26,
@@ -1030,7 +1030,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 31,
@@ -1124,7 +1124,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 34,
@@ -1193,7 +1193,7 @@
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 36,
@@ -1262,7 +1262,7 @@
         "region": "Kanto",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 38,
@@ -1331,7 +1331,7 @@
         "region": "Kanto",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 40,
@@ -1475,7 +1475,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 45,
@@ -1965,7 +1965,7 @@
         "region": "Kanto",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 59,
@@ -2059,7 +2059,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 62,
@@ -2153,7 +2153,7 @@
         "region": "Kanto",
         "rate": 49,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 65,
@@ -2247,7 +2247,7 @@
         "region": "Kanto",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 68,
@@ -2341,7 +2341,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 71,
@@ -2504,7 +2504,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 76,
@@ -3000,7 +3000,7 @@
         "region": "Kanto",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 91,
@@ -3094,7 +3094,7 @@
         "region": "Kanto",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 94,
@@ -3395,7 +3395,7 @@
         "region": "Kanto",
         "rate": 48,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 103,
@@ -3978,7 +3978,7 @@
         "region": "Kanto",
         "rate": 120,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 121,
@@ -4456,7 +4456,7 @@
         "region": "Kanto",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 134,
