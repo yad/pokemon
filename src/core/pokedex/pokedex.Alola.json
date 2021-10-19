@@ -1058,6 +1058,41 @@
                 "type2": "electric"
             },
             {
+                "img": "img/pokemon/25-cap-hoenn.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-johto.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-kalos.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-kanto.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-sinnoh.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-unys.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/25-cap-world.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
                 "img": "img/pokemon/25-libre.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -9669,6 +9704,41 @@
         "type1": "rock",
         "type2": "flying",
         "variants": [
+            {
+                "img": "img/pokemon/774-core-blue.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-green.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-indigo.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-orange.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-purple.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-red.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/774-core-yellow.png",
+                "type1": "rock",
+                "type2": "flying"
+            },
             {
                 "img": "img/pokemon/774-core.png",
                 "type1": "rock",
