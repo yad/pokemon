@@ -773,10 +773,9 @@
             }
         ],
         "displayTexts": [
-            "Ce POKéMON rusé électrifie les fruits pas assez mûrs pour les rendre tendres et bons à manger.",
+            "Ce Pokémon rusé électrifie les fruits pas assez mûrs pour les rendre tendres et bons à manger.",
             "Il élève sa queue pour surveiller les environs. Elle attire souvent la foudre dans cette position.",
-            "Enervé, il envoie instantanément l'énergie emmagasinée dans ses joues. ",
-            "Ce Pokémon rusé électrifie les fruits pas assez mûrs pour les rendre tendres et bons à manger."
+            "Enervé, il envoie instantanément l'énergie emmagasinée dans ses joues. "
         ],
         "region": "Johto",
         "rate": 45,
@@ -1954,10 +1953,9 @@
             }
         ],
         "displayTexts": [
-            "Ce POKéMON est très insouciant. Quand il nage, il fonce tête la première dans la coque des bateaux.",
+            "Ce Pokémon est très insouciant. Quand il nage, il fonce tête la première dans la coque des bateaux.",
             "Très distrait, il se cogne souvent la tête sur des rochers ou sur des coques de bateaux.",
-            "Il est toujours gluant. Il se cogne souvent la tête au fond des rivières mais semble s'en moquer.",
-            "Ce Pokémon est très insouciant. Quand il nage, il fonce tête la première dans la coque des bateaux."
+            "Il est toujours gluant. Il se cogne souvent la tête au fond des rivières mais semble s'en moquer."
         ],
         "region": "Johto",
         "rate": 42,
@@ -2675,10 +2673,9 @@
             }
         ],
         "displayTexts": [
-            "Ce puissant nageur pourrait traverser l'Océan Pacifique en quelques battements de pieds.",
+            "Ce puissant nageur pourrait traverser l'océan Pacifique en quelques battements de pieds.",
             "Nageur émérite se servant du moindre de ses muscles, il préfère cependant vivre sur la terre ferme.",
-            "Il peut, grâce à ses puissants membres, courir à la surface de l'eau pendant une demiseconde.",
-            "Ce puissant nageur pourrait traverser l'océan Pacifique en quelques battements de pieds."
+            "Il peut, grâce à ses puissants membres, courir à la surface de l'eau pendant une demiseconde."
         ],
         "region": "Johto",
         "rate": 9,
@@ -3252,10 +3249,9 @@
         "type2": "psychic",
         "variants": [],
         "displayTexts": [
-            "Il est doté de puissants pouvoirs PSY qui s'adaptent à la force des ennemis qu'il rencontre.",
+            "Il est doté de puissants pouvoirs psy qui s'adaptent à la force des ennemis qu'il rencontre.",
             "En utilisant ses pouvoirs, il émet des ondes alpha et cause des distortions électroniques.",
-            "En fermant les yeux, le double de particules alpha se dégage de son corps. ",
-            "Il est doté de puissants pouvoirs psy qui s'adaptent à la force des ennemis qu'il rencontre."
+            "En fermant les yeux, le double de particules alpha se dégage de son corps. "
         ],
         "region": "Johto",
         "rate": 17,
@@ -4281,10 +4277,9 @@
         "type2": "steel",
         "variants": [],
         "displayTexts": [
-            "Il est attiré par les ondes électromagnétiques et le POKéMATOS des dresseurs en chasse.",
+            "Il est attiré par les ondes électromagnétiques et le Pokématos des Dresseurs en chasse.",
             "Les parties sur les côtés de son corps génèrent une énergie lui permettant de léviter.",
-            "Le courant émis par les unités de chaque côté de son corps fait de lui un très puissant aimant.",
-            "Il est attiré par les ondes électromagnétiques et le Pokématos des Dresseurs en chasse."
+            "Le courant émis par les unités de chaque côté de son corps fait de lui un très puissant aimant."
         ],
         "region": "Johto",
         "rate": 35,
@@ -4989,10 +4984,9 @@
         "type2": "water",
         "variants": [],
         "displayTexts": [
-            "Il ne se souvient pas qu'il a des pouvoirs PSY. C'est pour cela qu'il a l'air si confus.",
+            "Il ne se souvient pas qu'il a des pouvoirs psy. C'est pour cela qu'il a l'air si confus.",
             "Plus sa migraine devient forte, plus il gagne d'étranges pouvoirs. Mais il oublie tout après.",
-            "Il ne peut utiliser ses pouvoirs PSY que lorsque ses neurones se réveillent. ",
-            "Il ne se souvient pas qu'il a des pouvoirs psy. C'est pour cela qu'il a l'air si confus."
+            "Il ne peut utiliser ses pouvoirs PSY que lorsque ses neurones se réveillent. "
         ],
         "region": "Johto",
         "rate": 35,
@@ -6015,10 +6009,9 @@
             }
         ],
         "displayTexts": [
-            "Les BAIES qu'il stocke dans sa coquille se décomposent et deviennent un liquide gluant.",
+            "Les Baies qu'il stocke dans sa coquille se décomposent et deviennent un liquide gluant.",
             "Il garde des BAIES dans sa coquille. Pour éviter les attaques, il s'immobilise sous un rocher.",
-            "Le fluide sécrété par ses pattes perce la roche pour créer un nid et peut se boire avec des BAIES.",
-            "Les Baies qu'il stocke dans sa coquille se décomposent et deviennent un liquide gluant."
+            "Le fluide sécrété par ses pattes perce la roche pour créer un nid et peut se boire avec des BAIES."
         ],
         "region": "Johto",
         "rate": 104,
@@ -7093,10 +7086,9 @@
             }
         ],
         "displayTexts": [
-            "Il a des défenses aiguisées et une peau épaisse. Ses CHARGES peuvent détruire une maison.",
+            "Il a des défenses aiguisées et une peau épaisse. Ses charges peuvent détruire une maison.",
             "Plus grandes sont ses défenses, plus haut est son rang dans le troupeau. Ses défenses poussent lentement.",
-            "Sa peau est si épaisse et résistante qu'une attaque normale ne peut l'atteindre. ",
-            "Il a des défenses aiguisées et une peau épaisse. Ses charges peuvent détruire une maison."
+            "Sa peau est si épaisse et résistante qu'une attaque normale ne peut l'atteindre. "
         ],
         "region": "Johto",
         "rate": 28,
@@ -8263,10 +8255,9 @@
             }
         ],
         "displayTexts": [
-            "Il serait la réincarnation du vent du Nord. Il peut purifier instantanément les eaux polluées.",
+            "Il serait la réincarnation du vent du nord. Il peut purifier instantanément les eaux polluées.",
             "Un POKéMON qui parcourt les plaines. Le vent du nord souffle à chaque fois qu'il apparaît.",
-            "Ce POKéMON divin file autour du monde, à la recherche d'un point d'eau pure. ",
-            "Il serait la réincarnation du vent du nord. Il peut purifier instantanément les eaux polluées."
+            "Ce POKéMON divin file autour du monde, à la recherche d'un point d'eau pure. "
         ],
         "region": "Johto",
         "rate": 2,
@@ -8362,10 +8353,9 @@
             }
         ],
         "displayTexts": [
-            "Il paraît que ce POKéMON survole en permanence les océans pour sauver les innocents qui se noient.",
+            "Il paraît que ce Pokémon survole en permanence les océans pour sauver les innocents qui se noient.",
             "Ce POKéMON marin a une carrure impressionnante qui lui permet de voler où bon lui semble.",
-            "On dit qu'il existe une île dans l'océan où ces POKéMON se réunissent pour vivre paisiblement.",
-            "Il paraît que ce Pokémon survole en permanence les océans pour sauver les innocents qui se noient."
+            "On dit qu'il existe une île dans l'océan où ces POKéMON se réunissent pour vivre paisiblement."
         ],
         "region": "Johto",
         "rate": 3,

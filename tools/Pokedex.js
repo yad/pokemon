@@ -55,25 +55,6 @@ const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
 }
 
 const getDisplayTexts = (url, region) => {
-    const versions = {
-        "Kanto": "red",
-        "Johto": "gold",
-        "Hoenn": "ruby",
-        "Sinnoh": "pearl",
-        "Unys": "black",
-        "Kalos": "x",
-        "Alola": "sun",
-        "Galar": "sword"
-    };
-
-    const getVersionForRegion = () => {
-        const version = versions[region];
-        if (!version) {
-            throw region;
-        }
-
-        return version;
-    }
 
     const species = require(`../api-data/data${url}`);
     const { id } = species;
@@ -94,7 +75,10 @@ const getDisplayTexts = (url, region) => {
         console.log("displayTexts", id, region);
     }
 
-    return { displayTexts };
+    return { "displayTexts": Object.values(displayTexts.reduce((acc, curr) => {
+        acc[curr.toLowerCase()] = curr;
+        return acc;
+    }, {})) };
 }
 
 const getSpecieInfo = (url) => {
