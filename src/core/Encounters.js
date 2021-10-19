@@ -239,17 +239,21 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
     };
 };
 
-const getLevel = ({uuid, minLevel, maxLevel}) => {
-    // const playerLevel = 10;
-    const useMinLevel = minLevel;
-    // if (playerLevel >= minLevel) {
-    //     useMinLevel = playerLevel - 2;
-    // }
+const getLevel = ({uuid, minLevel, maxLevel, isLegendary, isMythical}) => {
+    const playerLevel = -50;
+    let useMinLevel = minLevel;
+    let useMaxLevel = maxLevel;
 
-    const useMaxLevel = maxLevel;
-    // if (playerLevel < 70) {
-    //     useMaxLevel = Math.min(70, maxLevel);
-    // }
+    if (playerLevel < minLevel) {
+        useMinLevel = minLevel;
+        useMaxLevel = Math.min(minLevel + (isLegendary || isMythical ? 0 : 2), maxLevel);
+    } else if (playerLevel > maxLevel) {
+        useMinLevel = maxLevel;
+        useMaxLevel = maxLevel;
+    } else {
+        useMinLevel = Math.max(playerLevel - 2, minLevel);
+        useMaxLevel = Math.min(playerLevel + 10, maxLevel);
+    }
 
     const random = seedrandom(uuid);
     const level = Math.floor(random() * (useMaxLevel - useMinLevel)) + useMinLevel;
