@@ -97,7 +97,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "starter",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 725,
@@ -197,7 +197,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "starter",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 728,
@@ -297,7 +297,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "starter",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 731,
@@ -391,7 +391,7 @@
         "region": "Alola",
         "rate": 9,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 734,
@@ -458,7 +458,7 @@
         "region": "Alola",
         "rate": 63,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 19,
@@ -525,7 +525,7 @@
         "region": "Alola",
         "rate": 63,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 10,
@@ -625,7 +625,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 165,
@@ -698,7 +698,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 167,
@@ -765,7 +765,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 427,
@@ -790,7 +790,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 18
     },
     {
         "id": 428,
@@ -828,7 +828,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 686,
@@ -891,7 +891,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 570,
@@ -954,7 +954,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 676,
@@ -1007,7 +1007,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 172,
@@ -1034,7 +1034,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 3
     },
     {
         "id": 25,
@@ -1087,7 +1087,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 33
     },
     {
         "id": 26,
@@ -1127,7 +1127,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 736,
@@ -1181,7 +1181,7 @@
         "region": "Alola",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 738,
@@ -1221,7 +1221,7 @@
         "region": "Alola",
         "rate": 9,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 438,
@@ -1248,7 +1248,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 20
     },
     {
         "id": 185,
@@ -1294,7 +1294,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 440,
@@ -1321,7 +1321,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 7
     },
     {
         "id": 113,
@@ -1348,7 +1348,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 32
     },
     {
         "id": 242,
@@ -1394,7 +1394,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 446,
@@ -1421,7 +1421,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 30
     },
     {
         "id": 143,
@@ -1467,7 +1467,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 79,
@@ -1494,7 +1494,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 35
     },
     {
         "id": 80,
@@ -1540,7 +1540,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 199,
@@ -1586,7 +1586,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 278,
@@ -1653,7 +1653,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 63,
@@ -1707,7 +1707,7 @@
         "region": "Alola",
         "rate": 17,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 65,
@@ -1753,7 +1753,7 @@
         "region": "Alola",
         "rate": 4,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 52,
@@ -1820,7 +1820,7 @@
         "region": "Alola",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 81,
@@ -1874,7 +1874,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 59
     },
     {
         "id": 462,
@@ -1914,7 +1914,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 88,
@@ -1981,7 +1981,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 439,
@@ -2006,7 +2006,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 22
     },
     {
         "id": 122,
@@ -2044,7 +2044,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 23,
@@ -2113,7 +2113,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 206,
@@ -2157,7 +2157,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 58,
@@ -2184,7 +2184,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 59,
@@ -2230,7 +2230,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 96,
@@ -2303,7 +2303,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 296,
@@ -2370,7 +2370,7 @@
         "region": "Alola",
         "rate": 33,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 235,
@@ -2416,7 +2416,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 739,
@@ -2443,7 +2443,7 @@
         "region": "Alola",
         "rate": 120,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 740,
@@ -2483,7 +2483,7 @@
         "region": "Alola",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 92,
@@ -2537,7 +2537,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 16
     },
     {
         "id": 94,
@@ -2583,7 +2583,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 425,
@@ -2650,7 +2650,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 198,
@@ -2677,7 +2677,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 50
     },
     {
         "id": 430,
@@ -2717,7 +2717,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 41,
@@ -2771,7 +2771,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 50
     },
     {
         "id": 169,
@@ -2817,7 +2817,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 714,
@@ -2880,7 +2880,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 50,
@@ -2947,7 +2947,7 @@
         "region": "Alola",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 21,
@@ -3020,7 +3020,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 627,
@@ -3087,7 +3087,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 629,
@@ -3154,7 +3154,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 56,
@@ -3227,7 +3227,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 225,
@@ -3273,7 +3273,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 701,
@@ -3311,7 +3311,7 @@
         "region": "Alola",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 741,
@@ -3366,7 +3366,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 742,
@@ -3433,7 +3433,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 669,
@@ -3483,7 +3483,7 @@
         "region": "Alola",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 671,
@@ -3521,7 +3521,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 548,
@@ -3548,7 +3548,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 17
     },
     {
         "id": 549,
@@ -3588,7 +3588,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 546,
@@ -3615,7 +3615,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 17
     },
     {
         "id": 547,
@@ -3655,7 +3655,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 54,
@@ -3728,7 +3728,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 238,
@@ -3797,7 +3797,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 129,
@@ -3870,7 +3870,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 339,
@@ -3937,7 +3937,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 86,
@@ -4006,7 +4006,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 66,
@@ -4060,7 +4060,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 68,
@@ -4106,7 +4106,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 524,
@@ -4160,7 +4160,7 @@
         "region": "Alola",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 526,
@@ -4200,7 +4200,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 703,
@@ -4240,7 +4240,7 @@
         "region": "Alola",
         "rate": 11,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 302,
@@ -4280,7 +4280,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 303,
@@ -4318,7 +4318,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 744,
@@ -4419,7 +4419,7 @@
         "region": "Alola",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 327,
@@ -4459,7 +4459,7 @@
         "region": "Alola",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 72,
@@ -4532,7 +4532,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 456,
@@ -4599,7 +4599,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 746,
@@ -4644,7 +4644,7 @@
         "region": "Alola",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 370,
@@ -4684,7 +4684,7 @@
         "region": "Alola",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 222,
@@ -4724,7 +4724,7 @@
         "region": "Alola",
         "rate": 11,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 747,
@@ -4791,7 +4791,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 90,
@@ -4818,7 +4818,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 35
     },
     {
         "id": 91,
@@ -4864,7 +4864,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 366,
@@ -4889,7 +4889,7 @@
         "region": "Alola",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 35
     },
     {
         "id": 367,
@@ -4927,7 +4927,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 368,
@@ -4965,7 +4965,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 223,
@@ -5034,7 +5034,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 458,
@@ -5059,7 +5059,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 15
     },
     {
         "id": 226,
@@ -5103,7 +5103,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 371,
@@ -5197,7 +5197,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 506,
@@ -5291,7 +5291,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 133,
@@ -5325,7 +5325,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 134,
@@ -5371,7 +5371,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 135,
@@ -5417,7 +5417,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 136,
@@ -5463,7 +5463,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 196,
@@ -5509,7 +5509,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 197,
@@ -5555,7 +5555,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 470,
@@ -5595,7 +5595,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 471,
@@ -5635,7 +5635,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 700,
@@ -5675,7 +5675,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 179,
@@ -5769,7 +5769,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 749,
@@ -5836,7 +5836,7 @@
         "region": "Alola",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 174,
@@ -5863,7 +5863,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 3
     },
     {
         "id": 39,
@@ -5890,7 +5890,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 50
     },
     {
         "id": 40,
@@ -5936,7 +5936,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 128,
@@ -5982,7 +5982,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 241,
@@ -6028,7 +6028,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 283,
@@ -6095,7 +6095,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 751,
@@ -6162,7 +6162,7 @@
         "region": "Alola",
         "rate": 49,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 753,
@@ -6229,7 +6229,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 755,
@@ -6296,7 +6296,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 46,
@@ -6369,7 +6369,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 60,
@@ -6423,7 +6423,7 @@
         "region": "Alola",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 35
     },
     {
         "id": 62,
@@ -6469,7 +6469,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 186,
@@ -6515,7 +6515,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 118,
@@ -6588,7 +6588,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 550,
@@ -6643,7 +6643,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 349,
@@ -6670,7 +6670,7 @@
         "region": "Alola",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 45
     },
     {
         "id": 350,
@@ -6710,7 +6710,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 594,
@@ -6750,7 +6750,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 661,
@@ -6844,7 +6844,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 757,
@@ -6911,7 +6911,7 @@
         "region": "Alola",
         "rate": 21,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 104,
@@ -6978,7 +6978,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 115,
@@ -7024,7 +7024,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 240,
@@ -7078,7 +7078,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 32
     },
     {
         "id": 467,
@@ -7118,7 +7118,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 636,
@@ -7181,7 +7181,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 759,
@@ -7248,7 +7248,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 761,
@@ -7302,7 +7302,7 @@
         "region": "Alola",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 763,
@@ -7342,7 +7342,7 @@
         "region": "Alola",
         "rate": 9,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 764,
@@ -7382,7 +7382,7 @@
         "region": "Alola",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 127,
@@ -7428,7 +7428,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 163,
@@ -7497,7 +7497,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 352,
@@ -7535,7 +7535,7 @@
         "region": "Alola",
         "rate": 38,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 765,
@@ -7575,7 +7575,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 766,
@@ -7615,7 +7615,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 704,
@@ -7709,7 +7709,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 351,
@@ -7786,7 +7786,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 767,
@@ -7853,7 +7853,7 @@
         "region": "Alola",
         "rate": 21,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 120,
@@ -7880,7 +7880,7 @@
         "region": "Alola",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 30
     },
     {
         "id": 121,
@@ -7926,7 +7926,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 769,
@@ -7993,7 +7993,7 @@
         "region": "Alola",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 138,
@@ -8062,7 +8062,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 140,
@@ -8131,7 +8131,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 345,
@@ -8194,7 +8194,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 347,
@@ -8257,7 +8257,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 408,
@@ -8324,7 +8324,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 410,
@@ -8391,7 +8391,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 566,
@@ -8458,7 +8458,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 564,
@@ -8525,7 +8525,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 696,
@@ -8588,7 +8588,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 698,
@@ -8651,7 +8651,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 246,
@@ -8745,7 +8745,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 708,
@@ -8772,7 +8772,7 @@
         "region": "Alola",
         "rate": 22,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 48
     },
     {
         "id": 709,
@@ -8812,7 +8812,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 177,
@@ -8881,7 +8881,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 299,
@@ -8908,7 +8908,7 @@
         "region": "Alola",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 476,
@@ -8948,7 +8948,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 771,
@@ -8988,7 +8988,7 @@
         "region": "Alola",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 170,
@@ -9061,7 +9061,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 772,
@@ -9088,7 +9088,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 773,
@@ -9128,7 +9128,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 803,
@@ -9153,7 +9153,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 804,
@@ -9191,7 +9191,7 @@
         "region": "Alola",
         "rate": 21,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 568,
@@ -9264,7 +9264,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 572,
@@ -9289,7 +9289,7 @@
         "region": "Alola",
         "rate": 46,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 22
     },
     {
         "id": 573,
@@ -9327,7 +9327,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 204,
@@ -9396,7 +9396,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 227,
@@ -9442,7 +9442,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 132,
@@ -9488,7 +9488,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 173,
@@ -9515,7 +9515,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 6
     },
     {
         "id": 35,
@@ -9542,7 +9542,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 47
     },
     {
         "id": 36,
@@ -9588,7 +9588,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 605,
@@ -9651,7 +9651,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 774,
@@ -9696,7 +9696,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 374,
@@ -9790,7 +9790,7 @@
         "region": "Alola",
         "rate": 1,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 137,
@@ -9817,7 +9817,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 233,
@@ -9844,7 +9844,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 474,
@@ -9884,7 +9884,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 674,
@@ -9951,7 +9951,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 775,
@@ -9991,7 +9991,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 324,
@@ -10031,7 +10031,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 776,
@@ -10071,7 +10071,7 @@
         "region": "Alola",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 228,
@@ -10140,7 +10140,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 702,
@@ -10178,7 +10178,7 @@
         "region": "Alola",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 777,
@@ -10218,7 +10218,7 @@
         "region": "Alola",
         "rate": 96,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 309,
@@ -10281,7 +10281,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 239,
@@ -10335,7 +10335,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 32
     },
     {
         "id": 466,
@@ -10375,7 +10375,7 @@
         "region": "Alola",
         "rate": 15,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 74,
@@ -10429,7 +10429,7 @@
         "region": "Alola",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 76,
@@ -10469,7 +10469,7 @@
         "region": "Alola",
         "rate": 9,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 551,
@@ -10563,7 +10563,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 328,
@@ -10657,7 +10657,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 443,
@@ -10751,7 +10751,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 343,
@@ -10814,7 +10814,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 622,
@@ -10877,7 +10877,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 707,
@@ -10917,7 +10917,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 778,
@@ -10957,7 +10957,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 353,
@@ -11020,7 +11020,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 592,
@@ -11100,7 +11100,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 779,
@@ -11140,7 +11140,7 @@
         "region": "Alola",
         "rate": 48,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 780,
@@ -11180,7 +11180,7 @@
         "region": "Alola",
         "rate": 40,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 359,
@@ -11220,7 +11220,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 361,
@@ -11247,7 +11247,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 362,
@@ -11287,7 +11287,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 478,
@@ -11327,7 +11327,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 215,
@@ -11354,7 +11354,7 @@
         "region": "Alola",
         "rate": 11,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 461,
@@ -11400,7 +11400,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 27,
@@ -11467,7 +11467,7 @@
         "region": "Alola",
         "rate": 42,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 37,
@@ -11494,7 +11494,7 @@
         "region": "Alola",
         "rate": 104,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 36
     },
     {
         "id": 38,
@@ -11534,7 +11534,7 @@
         "region": "Alola",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 582,
@@ -11628,7 +11628,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 559,
@@ -11691,7 +11691,7 @@
         "region": "Alola",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 624,
@@ -11754,7 +11754,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 209,
@@ -11827,7 +11827,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 422,
@@ -11911,7 +11911,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 369,
@@ -11951,7 +11951,7 @@
         "region": "Alola",
         "rate": 6,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 781,
@@ -11991,7 +11991,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 318,
@@ -12058,7 +12058,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 690,
@@ -12121,7 +12121,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 692,
@@ -12184,7 +12184,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 320,
@@ -12251,7 +12251,7 @@
         "region": "Alola",
         "rate": 10,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 131,
@@ -12297,7 +12297,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 357,
@@ -12335,7 +12335,7 @@
         "region": "Alola",
         "rate": 38,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 102,
@@ -12362,7 +12362,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 103,
@@ -12402,7 +12402,7 @@
         "region": "Alola",
         "rate": 21,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 341,
@@ -12465,7 +12465,7 @@
         "region": "Alola",
         "rate": 26,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 619,
@@ -12528,7 +12528,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 782,
@@ -12622,7 +12622,7 @@
         "region": "Alola",
         "rate": 9,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 587,
@@ -12662,7 +12662,7 @@
         "region": "Alola",
         "rate": 38,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 123,
@@ -12689,7 +12689,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 212,
@@ -12735,7 +12735,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 214,
@@ -12779,7 +12779,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 190,
@@ -12804,7 +12804,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 24
     },
     {
         "id": 424,
@@ -12842,7 +12842,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 667,
@@ -12922,7 +12922,7 @@
         "region": "Alola",
         "rate": 12,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 200,
@@ -12949,7 +12949,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 50
     },
     {
         "id": 429,
@@ -12995,7 +12995,7 @@
         "region": "Alola",
         "rate": 7,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 621,
@@ -13033,7 +13033,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 108,
@@ -13058,7 +13058,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 100
+        "maxLevel": 59
     },
     {
         "id": 463,
@@ -13096,7 +13096,7 @@
         "region": "Alola",
         "rate": 5,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 447,
@@ -13123,7 +13123,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 100
+        "maxLevel": 32
     },
     {
         "id": 448,
@@ -13163,7 +13163,7 @@
         "region": "Alola",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 147,
@@ -13263,7 +13263,7 @@
         "region": "Alola",
         "rate": 3,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 142,
@@ -13309,7 +13309,7 @@
         "region": "Alola",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 785,
@@ -13349,7 +13349,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 786,
@@ -13389,7 +13389,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 787,
@@ -13429,7 +13429,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 788,
@@ -13469,7 +13469,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 789,
@@ -13563,7 +13563,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 792,
@@ -13603,7 +13603,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 793,
@@ -13643,7 +13643,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 805,
@@ -13681,7 +13681,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 806,
@@ -13719,7 +13719,7 @@
         "region": "Alola",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 794,
@@ -13759,7 +13759,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 795,
@@ -13799,7 +13799,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 796,
@@ -13839,7 +13839,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 797,
@@ -13879,7 +13879,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 798,
@@ -13919,7 +13919,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 799,
@@ -13959,7 +13959,7 @@
         "region": "Alola",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 800,
@@ -14026,7 +14026,7 @@
         "region": "Alola",
         "rate": 2,
         "rateType": "legendary",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 801,
@@ -14066,7 +14066,7 @@
         "region": "Alola",
         "rate": 1,
         "rateType": "mythical",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 802,
@@ -14106,7 +14106,7 @@
         "region": "Alola",
         "rate": 1,
         "rateType": "mythical",
-        "maxLevel": null
+        "maxLevel": 100
     },
     {
         "id": 807,
@@ -14144,6 +14144,6 @@
         "region": "Alola",
         "rate": 1,
         "rateType": "mythical",
-        "maxLevel": null
+        "maxLevel": 100
     }
 ]

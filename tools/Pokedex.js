@@ -75,10 +75,12 @@ const getDisplayTexts = (url, region) => {
         console.log("displayTexts", id, region);
     }
 
-    return { "displayTexts": Object.values(displayTexts.reduce((acc, curr) => {
-        acc[curr.toLowerCase()] = curr;
-        return acc;
-    }, {})) };
+    return {
+        "displayTexts": Object.values(displayTexts.reduce((acc, curr) => {
+            acc[curr.toLowerCase()] = curr;
+            return acc;
+        }, {}))
+    };
 }
 
 const getSpecieInfo = (url) => {
@@ -605,11 +607,16 @@ Object.entries(result).forEach(([region, data]) => {
                     minLevel: 999
                 })
             }
-        } else {
-            const maxLevel = Math.min(...data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form).map(({minLevel}) => minLevel));
-            pokemon.maxLevel = maxLevel || 100;
         }
     });
+});
+
+Object.entries(result).forEach(([region, data]) => {
+    Object.values(data).forEach((pokemon) => {
+        const minLevels = data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form)
+            .map(({ minLevel }) => minLevel).filter(Boolean);
+        pokemon.maxLevel = minLevels.length === 0 ? 100 : Math.min(...minLevels);
+    })
 });
 
 missingPokemonMinLevel.length && console.log(missingPokemonMinLevel);

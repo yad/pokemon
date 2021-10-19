@@ -239,6 +239,23 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
     };
 };
 
+const getLevel = ({uuid, minLevel, maxLevel}) => {
+    // const playerLevel = 10;
+    const useMinLevel = minLevel;
+    // if (playerLevel >= minLevel) {
+    //     useMinLevel = playerLevel - 2;
+    // }
+
+    const useMaxLevel = maxLevel;
+    // if (playerLevel < 70) {
+    //     useMaxLevel = Math.min(70, maxLevel);
+    // }
+
+    const random = seedrandom(uuid);
+    const level = Math.floor(random() * (useMaxLevel - useMinLevel)) + useMinLevel;
+    return {level};
+};
+
 const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trainerVariants, regions, currentRegion) => {
     if (pokedex.length === 0) {
         return []
@@ -264,16 +281,20 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
                 uuid,
                 ...pokemon,
                 "status": getStatus(trainerStatsPokedex, pokemon.id),
-            }
+            };
             const variantPokemon = {
                 ...statusPokemon,
                 ...getVariantInfo(regions, trainerVariants, statusPokemon)
-            }
+            };
             const evolvePokemon = {
                 ...variantPokemon,
                 "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, variantPokemon, regions, currentRegion)
-            }
-            selectedPokemon.push(evolvePokemon);
+            };
+            const pokemonWithLevel = {
+                ...evolvePokemon,
+                ...getLevel(evolvePokemon)
+            };
+            selectedPokemon.push(pokemonWithLevel);
         }
     }
 

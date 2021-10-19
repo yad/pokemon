@@ -425,7 +425,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
               {pokemon.modifier}
             </CardContent>
             <CardContent style={{position:"absolute", right: "0px", top: "35px"}}>
-              Niv. {pokemon.minLevel}
+              Niv. {pokemon.level}
             </CardContent>
           </Card>
         </Button>
