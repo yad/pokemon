@@ -118,6 +118,9 @@ const PokemonDetails = ({ pokemon, region, action }) => {
                             <Typography variant="h4" component="h2">
                                 {pokemon.name}
                             </Typography>
+                            <Typography variant="h5" component="h3">
+                                {pokemon.modifier}
+                            </Typography>
                             <Typography variant="body1" component="h3" className={classes.typographyBody}>
                                 {displayText}
                             </Typography>

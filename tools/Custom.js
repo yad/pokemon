@@ -3,13 +3,6 @@ const path = require("path");
 
 const { types, regions } = require("../src/core/pokedex/index.json");
 
-const getName = id => {
-    const species = require(`../api-data/data/api/v2/pokemon-species/${id}`);
-    const { names = [] } = species;
-    const { name } = names.find(({ language }) => language.name === "fr") || {};
-    return name;
-};
-
 const result = [];
 
 const fakemonDir = "./tools/fakemon";
@@ -29,7 +22,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             type1,
             type2,
-            "name": `Méga-${getName(id)} ${alt.toUpperCase()}`
+            "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -42,7 +35,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             type1,
             type2,
-            "name": `Méga-${getName(id)} ${alt.toUpperCase()}`
+            "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -55,7 +48,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             type1,
             type2,
-            "name": `Méga-${getName(id)} ${alt.toUpperCase()}`
+            "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -81,7 +74,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             "type1": "unknown",
             "type2": "unknown",
-            "name": `${getName(id)} Gigamax`
+            "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -94,7 +87,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             "type1": "unknown",
             "type2": "unknown",
-            "name": `${getName(id)} Gigamax ${alt.toUpperCase()}`
+            "modifier": `Gigamax ${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -107,7 +100,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             "type1": "unknown",
             "type2": "unknown",
-            "name": `${getName(id)} Gigamax`
+            "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);
@@ -120,7 +113,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             img,
             "type1": "unknown",
             "type2": "unknown",
-            "name": `${getName(id)} Gigamax`
+            "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
         const dst = path.join("public", img);

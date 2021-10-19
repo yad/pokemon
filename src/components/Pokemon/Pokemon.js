@@ -219,11 +219,18 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     ...config
   });
 
-  const renderId = (id) => {
-    if (id) {
-      const identifier = Number.parseInt(id.toString(), 10);
+  const renderSubLabel = (subLabel, modifier) => {
+    if (subLabel) {
+      const identifier = Number.parseInt(subLabel.toString(), 10);
       const isInteger = Number.isInteger(identifier);
-      const displayId = isInteger ? `#${id}` : id;
+      let displayId = subLabel;
+      if (isInteger) {
+        if (modifier) {
+          displayId = `#${subLabel} ${modifier}`;
+        } else {
+          displayId = `#${subLabel}`;
+        }
+      }
       return (
         <Typography gutterBottom variant="subtitle1" component="h3">
           <div>{displayId}</div>
@@ -234,7 +241,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     return null;
   };
 
-  const renderName = ({ id, name, date, rarity }) => {
+  const renderName = ({ id, modifier, name, date, rarity }) => {
     const { displayMode } = config;
 
     if (displayMode === "pokedex") {
@@ -243,7 +250,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
           <Typography gutterBottom variant="h5" component="h2">
             <div>{name}</div>
           </Typography>
-          {renderId(id)}
+          {renderSubLabel(id, modifier)}
         </div>
       );
     }
@@ -252,7 +259,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       return (
         <div>
           <Typography gutterBottom variant="h5" component="h2">
-            <div>{name}</div>
+            <div>{name} {modifier}</div>
           </Typography>
           <Typography gutterBottom variant="subtitle1" component="h3">
             <div>{date}</div>
@@ -414,7 +421,10 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             <CardContent className={classes.cardContent}>
               {renderName(pokemon)}
             </CardContent>
-            <CardContent style={{position:"absolute", left: "150px", top: "60px"}}>
+            <CardContent style={{position:"absolute", left: "150px", top: "35px"}}>
+              {pokemon.modifier}
+            </CardContent>
+            <CardContent style={{position:"absolute", right: "0px", top: "35px"}}>
               Niv. {pokemon.minLevel}
             </CardContent>
           </Card>

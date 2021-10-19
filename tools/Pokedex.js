@@ -291,7 +291,7 @@ const getVarietyForRegion = (url, region, name) => {
         }
 
         variety.variants.push({
-            "name": custom.name,
+            "modifier": custom.modifier,
             "img": custom.img,
             "type1": custom.type1,
             "type2": custom.type2,
@@ -529,10 +529,14 @@ images.forEach(file => {
     }
 });
 
+let longestPokemonName = "";
 const missingPokemonMinLevel = [];
 Object.entries(result).forEach(([region, data]) => {
     const generationId = Object.values(allRegions).indexOf(region) + 1;
     Object.values(data).forEach((pokemon) => {
+        if (pokemon.name.length > longestPokemonName.length) {
+            longestPokemonName = pokemon.name;
+        }
         const babyId = pokemon.fromBaby;
         if (babyId && !data.some(({ id }) => id === babyId)) {
             pokemon.form += 1;
@@ -609,6 +613,7 @@ Object.entries(result).forEach(([region, data]) => {
 });
 
 missingPokemonMinLevel.length && console.log(missingPokemonMinLevel);
+console.log(longestPokemonName);
 
 const index = {
     "regions": Object.keys(result),

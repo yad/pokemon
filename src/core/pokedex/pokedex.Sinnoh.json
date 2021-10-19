@@ -68,19 +68,19 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Torterra X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/389-mega-x.png",
                 "type1": "grass",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Torterra Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/389-mega-y.png",
                 "type1": "grass",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Torterra Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/389-mega-z.png",
                 "type1": "grass",
                 "type2": "dragon"
@@ -165,19 +165,19 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Simiabraz X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/392-mega-x.png",
                 "type1": "fire",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Simiabraz Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/392-mega-y.png",
                 "type1": "fire",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Simiabraz Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/392-mega-z.png",
                 "type1": "fire",
                 "type2": "water"
@@ -236,19 +236,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Prinplouf X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/394-mega-x.png",
                 "type1": "water",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Prinplouf Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/394-mega-y.png",
                 "type1": "water",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Prinplouf Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/394-mega-z.png",
                 "type1": "water",
                 "type2": "electric"
@@ -359,13 +359,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Étouraptor X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/398-mega-x.png",
                 "type1": "dark",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Étouraptor Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/398-mega-y.png",
                 "type1": "normal",
                 "type2": "flying"
@@ -424,13 +424,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Castorno X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/400-mega-x.png",
                 "type1": "rock",
                 "type2": "water"
             },
             {
-                "name": "Méga-Castorno Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/400-mega-y.png",
                 "type1": "normal",
                 "type2": "water"
@@ -489,13 +489,13 @@
         "type2": "bug",
         "variants": [
             {
-                "name": "Méga-Mélokrik X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/402-mega-x.png",
                 "type1": "bug",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Mélokrik Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/402-mega-y.png",
                 "type1": "bug",
                 "type2": "steel"
@@ -580,13 +580,13 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Luxray X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/405-mega-x.png",
                 "type1": "electric",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Luxray Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/405-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -671,19 +671,19 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Alakazam X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/65-mega-x.png",
                 "type1": "psychic",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Alakazam Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/65-mega-y.png",
                 "type1": "psychic",
                 "type2": "fire"
             },
             {
-                "name": "Alakazam Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/65-gmax.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -742,19 +742,19 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Léviator X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/130-mega-x.png",
                 "type1": "water",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Léviator Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/130-mega-y.png",
                 "type1": "water",
                 "type2": "ice"
             },
             {
-                "name": "Léviator Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/130-gmax.png",
                 "type1": "water",
                 "type2": "flying"
@@ -813,13 +813,13 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Rosélia X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/315-mega-x.png",
                 "type1": "grass",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Rosélia Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/315-mega-y.png",
                 "type1": "grass",
                 "type2": "poison"
@@ -852,13 +852,13 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Roserade X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/407-mega-x.png",
                 "type1": "grass",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Roserade Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/407-mega-y.png",
                 "type1": "grass",
                 "type2": "poison"
@@ -943,19 +943,19 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Nostenfer X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/169-mega-x.png",
                 "type1": "dragon",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Nostenfer Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/169-mega-y.png",
                 "type1": "poison",
                 "type2": "flying"
             },
             {
-                "name": "Nostenfer Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/169-gmax.png",
                 "type1": "poison",
                 "type2": "flying"
@@ -1040,19 +1040,19 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Grolem X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/76-mega-x.png",
                 "type1": "rock",
                 "type2": "fire"
             },
             {
-                "name": "Méga-Grolem Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/76-mega-y.png",
                 "type1": "rock",
                 "type2": "ground"
             },
             {
-                "name": "Grolem Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/76-gmax.png",
                 "type1": "rock",
                 "type2": "ground"
@@ -1111,19 +1111,19 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Steelix X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/208-mega-x.png",
                 "type1": "steel",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Steelix Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/208-mega-y.png",
                 "type1": "steel",
                 "type2": "psychic"
             },
             {
-                "name": "Steelix Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/208-gmax.png",
                 "type1": "steel",
                 "type2": "ground"
@@ -1182,13 +1182,13 @@
         "type2": "rock",
         "variants": [
             {
-                "name": "Méga-Charkos X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/409-mega-x.png",
                 "type1": "rock",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Charkos Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/409-mega-y.png",
                 "type1": "rock",
                 "type2": "rock"
@@ -1247,13 +1247,13 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Bastiodon X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/411-mega-x.png",
                 "type1": "rock",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Bastiodon Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/411-mega-y.png",
                 "type1": "rock",
                 "type2": "steel"
@@ -1338,19 +1338,19 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Mackogneur X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/68-mega-x.png",
                 "type1": "fighting",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Mackogneur Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/68-mega-y.png",
                 "type1": "fighting",
                 "type2": "fighting"
             },
             {
-                "name": "Mackogneur Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/68-gmax.png",
                 "type1": "fighting",
                 "type2": "fighting"
@@ -1409,19 +1409,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Akwakwak X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/55-mega-x.png",
                 "type1": "water",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Akwakwak Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/55-mega-y.png",
                 "type1": "water",
                 "type2": "water"
             },
             {
-                "name": "Akwakwak Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/55-gmax.png",
                 "type1": "water",
                 "type2": "water"
@@ -1528,13 +1528,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Papilord X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/414-mega-x.png",
                 "type1": "bug",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Papilord Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/414-mega-y.png",
                 "type1": "bug",
                 "type2": "flying"
@@ -1619,13 +1619,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Charmillon X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/267-mega-x.png",
                 "type1": "bug",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Charmillon Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/267-mega-y.png",
                 "type1": "bug",
                 "type2": "flying"
@@ -1684,13 +1684,13 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Papinox X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/269-mega-x.png",
                 "type1": "bug",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Papinox Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/269-mega-y.png",
                 "type1": "bug",
                 "type2": "poison"
@@ -1749,13 +1749,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Apireine X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/416-mega-x.png",
                 "type1": "bug",
                 "type2": "fire"
             },
             {
-                "name": "Méga-Apireine Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/416-mega-y.png",
                 "type1": "bug",
                 "type2": "flying"
@@ -1788,13 +1788,13 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Pachirisu X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/417-mega-x.png",
                 "type1": "electric",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Pachirisu Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/417-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -1853,13 +1853,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Mustéflott X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/419-mega-x.png",
                 "type1": "water",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Mustéflott Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/419-mega-y.png",
                 "type1": "water",
                 "type2": "water"
@@ -1923,13 +1923,13 @@
                 "type2": "grass"
             },
             {
-                "name": "Méga-Ceriflor X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/421-mega-x.png",
                 "type1": "grass",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Ceriflor Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/421-mega-y.png",
                 "type1": "grass",
                 "type2": "grass"
@@ -1999,19 +1999,19 @@
                 "type2": "ground"
             },
             {
-                "name": "Méga-Tritosor X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/423-mega-x.png",
                 "type1": "water",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Tritosor Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/423-mega-y.png",
                 "type1": "water",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Tritosor Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/423-mega-z.png",
                 "type1": "water",
                 "type2": "ground"
@@ -2044,19 +2044,19 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Scarhino X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/214-mega-x.png",
                 "type1": "bug",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Scarhino Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/214-mega-y.png",
                 "type1": "bug",
                 "type2": "steel"
             },
             {
-                "name": "Scarhino Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/214-gmax.png",
                 "type1": "bug",
                 "type2": "fighting"
@@ -2115,13 +2115,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Capidextre X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/424-mega-x.png",
                 "type1": "normal",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Capidextre Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/424-mega-y.png",
                 "type1": "normal",
                 "type2": "fighting"
@@ -2180,13 +2180,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Grodrive X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/426-mega-x.png",
                 "type1": "ghost",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Grodrive Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/426-mega-y.png",
                 "type1": "ghost",
                 "type2": "flying"
@@ -2245,13 +2245,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Lockpin X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/428-mega-x.png",
                 "type1": "normal",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Lockpin Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/428-mega-y.png",
                 "type1": "normal",
                 "type2": "fairy"
@@ -2336,19 +2336,19 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Ectoplasma X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/94-mega-x.png",
                 "type1": "ghost",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Ectoplasma Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/94-mega-y.png",
                 "type1": "ghost",
                 "type2": "fire"
             },
             {
-                "name": "Ectoplasma Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/94-gmax.png",
                 "type1": "ghost",
                 "type2": "poison"
@@ -2407,19 +2407,19 @@
         "type2": "ghost",
         "variants": [
             {
-                "name": "Méga-Magirêve X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/429-mega-x.png",
                 "type1": "ghost",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Magirêve Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/429-mega-y.png",
                 "type1": "ghost",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Magirêve Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/429-mega-z.png",
                 "type1": "ghost",
                 "type2": "poison"
@@ -2478,13 +2478,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Corboss X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/430-mega-x.png",
                 "type1": "dark",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Corboss Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/430-mega-y.png",
                 "type1": "dark",
                 "type2": "flying"
@@ -2543,13 +2543,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Chaffreux X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/432-mega-x.png",
                 "type1": "normal",
                 "type2": "rock"
             },
             {
-                "name": "Méga-Chaffreux Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/432-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -2608,19 +2608,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Poissoroy X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/119-mega-x.png",
                 "type1": "water",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Poissoroy Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/119-mega-y.png",
                 "type1": "water",
                 "type2": "water"
             },
             {
-                "name": "Poissoroy Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/119-gmax.png",
                 "type1": "water",
                 "type2": "water"
@@ -2679,13 +2679,13 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Barbicha X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/340-mega-x.png",
                 "type1": "water",
                 "type2": "rock"
             },
             {
-                "name": "Méga-Barbicha Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/340-mega-y.png",
                 "type1": "water",
                 "type2": "ground"
@@ -2744,13 +2744,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Éoko X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/358-mega-x.png",
                 "type1": "psychic",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Éoko Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/358-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -2809,13 +2809,13 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Moufflair X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/435-mega-x.png",
                 "type1": "poison",
                 "type2": "fire"
             },
             {
-                "name": "Méga-Moufflair Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/435-mega-y.png",
                 "type1": "poison",
                 "type2": "dark"
@@ -2874,13 +2874,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Charmina X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/308-mega-x.png",
                 "type1": "fighting",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Charmina Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/308-mega-y.png",
                 "type1": "fighting",
                 "type2": "fighting"
@@ -2939,13 +2939,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Archéodong X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/437-mega-x.png",
                 "type1": "steel",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Archéodong Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/437-mega-y.png",
                 "type1": "poison",
                 "type2": "dark"
@@ -3004,19 +3004,19 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Méga-Galopa X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/78-mega-x.png",
                 "type1": "fire",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Galopa Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/78-mega-y.png",
                 "type1": "fire",
                 "type2": "flying"
             },
             {
-                "name": "Galopa Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/78-gmax.png",
                 "type1": "fire",
                 "type2": "fire"
@@ -3075,19 +3075,19 @@
         "type2": "rock",
         "variants": [
             {
-                "name": "Méga-Simularbre X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/185-mega-x.png",
                 "type1": "rock",
                 "type2": "grass"
             },
             {
-                "name": "Méga-Simularbre Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/185-mega-y.png",
                 "type1": "rock",
                 "type2": "fighting"
             },
             {
-                "name": "Simularbre Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/185-gmax.png",
                 "type1": "rock",
                 "type2": "rock"
@@ -3146,13 +3146,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-M. Mime X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/122-mega-x.png",
                 "type1": "psychic",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-M. Mime Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/122-mega-y.png",
                 "type1": "psychic",
                 "type2": "fairy"
@@ -3237,19 +3237,19 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Leuphorie X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/242-mega-x.png",
                 "type1": "normal",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Leuphorie Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/242-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
             },
             {
-                "name": "Leuphorie Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/242-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -3334,19 +3334,19 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Mélodelfe X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/36-mega-x.png",
                 "type1": "fairy",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Mélodelfe Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/36-mega-y.png",
                 "type1": "fairy",
                 "type2": "fairy"
             },
             {
-                "name": "Mélodelfe Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/36-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -3379,13 +3379,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Pijako X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/441-mega-x.png",
                 "type1": "normal",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Pijako Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/441-mega-y.png",
                 "type1": "normal",
                 "type2": "psychic"
@@ -3469,7 +3469,7 @@
                 "type2": "electric"
             },
             {
-                "name": "Pikachu Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/25-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -3502,19 +3502,19 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Raichu X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/26-mega-x.png",
                 "type1": "electric",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Raichu Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/26-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
             },
             {
-                "name": "Raichu Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/26-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -3573,19 +3573,19 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Noarfang X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/164-mega-x.png",
                 "type1": "dark",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Noarfang Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/164-mega-y.png",
                 "type1": "normal",
                 "type2": "flying"
             },
             {
-                "name": "Noarfang Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/164-gmax.png",
                 "type1": "normal",
                 "type2": "flying"
@@ -3618,13 +3618,13 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Spiritomb X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/442-mega-x.png",
                 "type1": "ghost",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Spiritomb Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/442-mega-y.png",
                 "type1": "ghost",
                 "type2": "dark"
@@ -3709,13 +3709,13 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Carchacrok X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/445-mega-x.png",
                 "type1": "dragon",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Carchacrok Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/445-mega-y.png",
                 "type1": "dragon",
                 "type2": "fighting"
@@ -3774,19 +3774,19 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Ronflex X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/143-mega-x.png",
                 "type1": "ground",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Ronflex Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/143-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
             },
             {
-                "name": "Ronflex Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/143-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -3954,19 +3954,19 @@
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Zarbi X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/201-mega-x.png",
                 "type1": "psychic",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Zarbi Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/201-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
             },
             {
-                "name": "Zarbi Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/201-gmax.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -4025,13 +4025,13 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Lucario X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/448-mega-x.png",
                 "type1": "fighting",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Lucario Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/448-mega-y.png",
                 "type1": "fighting",
                 "type2": "electric"
@@ -4090,19 +4090,19 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Maraiste X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/195-mega-x.png",
                 "type1": "water",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Maraiste Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/195-mega-y.png",
                 "type1": "water",
                 "type2": "poison"
             },
             {
-                "name": "Maraiste Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/195-gmax.png",
                 "type1": "water",
                 "type2": "ground"
@@ -4161,13 +4161,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Bekipan X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/279-mega-x.png",
                 "type1": "water",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Bekipan Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/279-mega-y.png",
                 "type1": "water",
                 "type2": "flying"
@@ -4200,19 +4200,19 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Girafarig X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/203-mega-x.png",
                 "type1": "electric",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Girafarig Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/203-mega-y.png",
                 "type1": "ghost",
                 "type2": "psychic"
             },
             {
-                "name": "Girafarig Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/203-gmax.png",
                 "type1": "normal",
                 "type2": "psychic"
@@ -4271,13 +4271,13 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Hippodocus X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/450-mega-x.png",
                 "type1": "ground",
                 "type2": "water"
             },
             {
-                "name": "Méga-Hippodocus Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/450-mega-y.png",
                 "type1": "ground",
                 "type2": "ground"
@@ -4362,19 +4362,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Azumarill X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/184-mega-x.png",
                 "type1": "water",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Azumarill Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/184-mega-y.png",
                 "type1": "water",
                 "type2": "fairy"
             },
             {
-                "name": "Azumarill Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/184-gmax.png",
                 "type1": "water",
                 "type2": "water"
@@ -4433,13 +4433,13 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Drascore X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/452-mega-x.png",
                 "type1": "poison",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Drascore Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/452-mega-y.png",
                 "type1": "poison",
                 "type2": "dark"
@@ -4498,13 +4498,13 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Coatox X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/454-mega-x.png",
                 "type1": "poison",
                 "type2": "water"
             },
             {
-                "name": "Méga-Coatox Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/454-mega-y.png",
                 "type1": "poison",
                 "type2": "fighting"
@@ -4537,13 +4537,13 @@
         "type2": "grass",
         "variants": [
             {
-                "name": "Méga-Vortente X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/455-mega-x.png",
                 "type1": "grass",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Vortente Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/455-mega-y.png",
                 "type1": "grass",
                 "type2": "ghost"
@@ -4602,19 +4602,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Octillery X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/224-mega-x.png",
                 "type1": "water",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Octillery Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/224-mega-y.png",
                 "type1": "water",
                 "type2": "ghost"
             },
             {
-                "name": "Octillery Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/224-gmax.png",
                 "type1": "water",
                 "type2": "water"
@@ -4673,13 +4673,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Luminéon X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/457-mega-x.png",
                 "type1": "water",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Luminéon Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/457-mega-y.png",
                 "type1": "water",
                 "type2": "water"
@@ -4738,19 +4738,19 @@
         "type2": "poison",
         "variants": [
             {
-                "name": "Méga-Tentacruel X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/73-mega-x.png",
                 "type1": "water",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Tentacruel Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/73-mega-y.png",
                 "type1": "water",
                 "type2": "poison"
             },
             {
-                "name": "Tentacruel Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/73-gmax.png",
                 "type1": "water",
                 "type2": "poison"
@@ -4809,13 +4809,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Milobellus X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/350-mega-x.png",
                 "type1": "water",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Milobellus Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/350-mega-y.png",
                 "type1": "water",
                 "type2": "water"
@@ -4874,19 +4874,19 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Démanta X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/226-mega-x.png",
                 "type1": "water",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Démanta Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/226-mega-y.png",
                 "type1": "water",
                 "type2": "flying"
             },
             {
-                "name": "Démanta Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/226-gmax.png",
                 "type1": "water",
                 "type2": "flying"
@@ -4945,13 +4945,13 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Blizzaroi X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/460-mega-x.png",
                 "type1": "grass",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Blizzaroi Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/460-mega-y.png",
                 "type1": "grass",
                 "type2": "rock"
@@ -5010,19 +5010,19 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Dimoret X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/461-mega-x.png",
                 "type1": "dark",
                 "type2": "electric"
             },
             {
-                "name": "Méga-Dimoret Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/461-mega-y.png",
                 "type1": "dark",
                 "type2": "fire"
             },
             {
-                "name": "Méga-Dimoret Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/461-mega-z.png",
                 "type1": "dark",
                 "type2": "ice"
@@ -5055,13 +5055,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Créhelf X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/480-mega-x.png",
                 "type1": "psychic",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Créhelf Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/480-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -5094,13 +5094,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Créfollet X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/481-mega-x.png",
                 "type1": "psychic",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Créfollet Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/481-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -5133,13 +5133,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Créfadet X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/482-mega-x.png",
                 "type1": "psychic",
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Créfadet Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/482-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -5172,19 +5172,19 @@
         "type2": "dragon",
         "variants": [
             {
-                "name": "Méga-Dialga X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/483-mega-x.png",
                 "type1": "dark",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Dialga Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/483-mega-y.png",
                 "type1": "steel",
                 "type2": "dragon"
             },
             {
-                "name": "Dialga Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/483-gmax.png",
                 "type1": "steel",
                 "type2": "dragon"
@@ -5217,19 +5217,19 @@
         "type2": "dragon",
         "variants": [
             {
-                "name": "Méga-Palkia X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/484-mega-x.png",
                 "type1": "flying",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Palkia Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/484-mega-y.png",
                 "type1": "water",
                 "type2": "dragon"
             },
             {
-                "name": "Palkia Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/484-gmax.png",
                 "type1": "water",
                 "type2": "dragon"
@@ -5262,13 +5262,13 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Heatran X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/485-mega-x.png",
                 "type1": "fire",
                 "type2": "rock"
             },
             {
-                "name": "Méga-Heatran Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/485-mega-y.png",
                 "type1": "fire",
                 "type2": "steel"
@@ -5300,13 +5300,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Regigigas X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/486-mega-x.png",
                 "type1": "normal",
                 "type2": "grass"
             },
             {
-                "name": "Méga-Regigigas Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/486-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -5338,13 +5338,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Manaphy X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/490-mega-x.png",
                 "type1": "water",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Manaphy Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/490-mega-y.png",
                 "type1": "water",
                 "type2": "water"
@@ -5377,13 +5377,13 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Darkrai X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/491-mega-x.png",
                 "type1": "dark",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Darkrai Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/491-mega-y.png",
                 "type1": "dark",
                 "type2": "dark"
@@ -5421,13 +5421,13 @@
                 "type2": "grass"
             },
             {
-                "name": "Méga-Shaymin X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/492-mega-x.png",
                 "type1": "grass",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Shaymin Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/492-mega-y.png",
                 "type1": "grass",
                 "type2": "grass"
@@ -5460,19 +5460,19 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Arceus X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/493-mega-x.png",
                 "type1": "normal",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Arceus Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/493-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
             },
             {
-                "name": "Méga-Arceus Z",
+                "modifier": "Méga-Z",
                 "img": "img/fakemon/493-mega-z.png",
                 "type1": "normal",
                 "type2": "psychic"
@@ -5530,13 +5530,13 @@
                 "type2": "ghost"
             },
             {
-                "name": "Méga-Motisma X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/479-mega-x.png",
                 "type1": "electric",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Motisma Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/479-mega-y.png",
                 "type1": "electric",
                 "type2": "ghost"
@@ -5593,13 +5593,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Scorvol X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/472-mega-x.png",
                 "type1": "ground",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Scorvol Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/472-mega-y.png",
                 "type1": "ground",
                 "type2": "dark"
@@ -5656,13 +5656,13 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Tarinorme X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/476-mega-x.png",
                 "type1": "grass",
                 "type2": "rock"
             },
             {
-                "name": "Méga-Tarinorme Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/476-mega-y.png",
                 "type1": "rock",
                 "type2": "flying"
@@ -5744,13 +5744,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Gardevoir X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/282-mega-x.png",
                 "type1": "psychic",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Gardevoir Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/282-mega-y.png",
                 "type1": "psychic",
                 "type2": "ghost"
@@ -5782,13 +5782,13 @@
         "type2": "fighting",
         "variants": [
             {
-                "name": "Méga-Gallame X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/475-mega-x.png",
                 "type1": "psychic",
                 "type2": "fighting"
             },
             {
-                "name": "Méga-Gallame Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/475-mega-y.png",
                 "type1": "psychic",
                 "type2": "grass"
@@ -5845,13 +5845,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Coudlangue X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/463-mega-x.png",
                 "type1": "normal",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Coudlangue Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/463-mega-y.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -5883,7 +5883,7 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Évoli Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/133-gmax.png",
                 "type1": "normal",
                 "type2": "normal"
@@ -5915,19 +5915,19 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Aquali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/134-mega-x.png",
                 "type1": "water",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Aquali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/134-mega-y.png",
                 "type1": "water",
                 "type2": "water"
             },
             {
-                "name": "Aquali Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/134-gmax.png",
                 "type1": "water",
                 "type2": "water"
@@ -5959,19 +5959,19 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Voltali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/135-mega-x.png",
                 "type1": "electric",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Voltali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/135-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
             },
             {
-                "name": "Voltali Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/135-gmax.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -6003,19 +6003,19 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Méga-Pyroli X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/136-mega-x.png",
                 "type1": "fire",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Pyroli Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/136-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
             },
             {
-                "name": "Pyroli Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/136-gmax.png",
                 "type1": "fire",
                 "type2": "fire"
@@ -6047,19 +6047,19 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Mentali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/196-mega-x.png",
                 "type1": "psychic",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Mentali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/196-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
             },
             {
-                "name": "Mentali Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/196-gmax.png",
                 "type1": "psychic",
                 "type2": "psychic"
@@ -6091,19 +6091,19 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Noctali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/197-mega-x.png",
                 "type1": "dark",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Noctali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/197-mega-y.png",
                 "type1": "dark",
                 "type2": "dark"
             },
             {
-                "name": "Noctali Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/197-gmax.png",
                 "type1": "dark",
                 "type2": "dark"
@@ -6135,13 +6135,13 @@
         "type2": "grass",
         "variants": [
             {
-                "name": "Méga-Phyllali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/470-mega-x.png",
                 "type1": "grass",
                 "type2": "ground"
             },
             {
-                "name": "Méga-Phyllali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/470-mega-y.png",
                 "type1": "grass",
                 "type2": "grass"
@@ -6173,13 +6173,13 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Givrali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/471-mega-x.png",
                 "type1": "ice",
                 "type2": "water"
             },
             {
-                "name": "Méga-Givrali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/471-mega-y.png",
                 "type1": "ice",
                 "type2": "ice"
@@ -6236,13 +6236,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Altaria X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/334-mega-x.png",
                 "type1": "dragon",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Altaria Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/334-mega-y.png",
                 "type1": "dragon",
                 "type2": "psychic"
@@ -6324,13 +6324,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Togekiss X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/468-mega-x.png",
                 "type1": "fairy",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Togekiss Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/468-mega-y.png",
                 "type1": "fairy",
                 "type2": "flying"
@@ -6388,19 +6388,19 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Méga-Démolosse X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/229-mega-x.png",
                 "type1": "dark",
                 "type2": "fire"
             },
             {
-                "name": "Méga-Démolosse Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/229-mega-y.png",
                 "type1": "ghost",
                 "type2": "fire"
             },
             {
-                "name": "Démolosse Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/229-gmax.png",
                 "type1": "dark",
                 "type2": "fire"
@@ -6482,13 +6482,13 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Magnézone X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/462-mega-x.png",
                 "type1": "electric",
                 "type2": "psychic"
             },
             {
-                "name": "Méga-Magnézone Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/462-mega-y.png",
                 "type1": "electric",
                 "type2": "steel"
@@ -6545,13 +6545,13 @@
         "type2": "grass",
         "variants": [
             {
-                "name": "Méga-Bouldeneu X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/465-mega-x.png",
                 "type1": "grass",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Bouldeneu Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/465-mega-y.png",
                 "type1": "grass",
                 "type2": "flying"
@@ -6608,13 +6608,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Yanmega X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/469-mega-x.png",
                 "type1": "bug",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Yanmega Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/469-mega-y.png",
                 "type1": "bug",
                 "type2": "fire"
@@ -6646,13 +6646,13 @@
         "type2": "flying",
         "variants": [
             {
-                "name": "Méga-Tropius X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/357-mega-x.png",
                 "type1": "grass",
                 "type2": "poison"
             },
             {
-                "name": "Méga-Tropius Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/357-mega-y.png",
                 "type1": "grass",
                 "type2": "flying"
@@ -6734,13 +6734,13 @@
         "type2": "rock",
         "variants": [
             {
-                "name": "Méga-Rhinastoc X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/464-mega-x.png",
                 "type1": "ground",
                 "type2": "grass"
             },
             {
-                "name": "Méga-Rhinastoc Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/464-mega-y.png",
                 "type1": "ground",
                 "type2": "rock"
@@ -6797,13 +6797,13 @@
         "type2": "ghost",
         "variants": [
             {
-                "name": "Méga-Téraclope X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/356-mega-x.png",
                 "type1": "ghost",
                 "type2": "electric"
             },
             {
-                "name": "Méga-Téraclope Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/356-mega-y.png",
                 "type1": "ghost",
                 "type2": "ghost"
@@ -6910,13 +6910,13 @@
         "type2": "normal",
         "variants": [
             {
-                "name": "Méga-Porygon-Z X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/474-mega-x.png",
                 "type1": "steel",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Porygon-Z Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/474-mega-y.png",
                 "type1": "steel",
                 "type2": "steel"
@@ -6973,19 +6973,19 @@
         "type2": "steel",
         "variants": [
             {
-                "name": "Méga-Cizayox X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/212-mega-x.png",
                 "type1": "bug",
                 "type2": "steel"
             },
             {
-                "name": "Méga-Cizayox Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/212-mega-y.png",
                 "type1": "bug",
                 "type2": "poison"
             },
             {
-                "name": "Cizayox Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/212-gmax.png",
                 "type1": "bug",
                 "type2": "steel"
@@ -7067,13 +7067,13 @@
         "type2": "electric",
         "variants": [
             {
-                "name": "Méga-Élekable X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/466-mega-x.png",
                 "type1": "electric",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Élekable Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/466-mega-y.png",
                 "type1": "electric",
                 "type2": "electric"
@@ -7155,13 +7155,13 @@
         "type2": "fire",
         "variants": [
             {
-                "name": "Méga-Maganon X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/467-mega-x.png",
                 "type1": "fire",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Maganon Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/467-mega-y.png",
                 "type1": "fire",
                 "type2": "fire"
@@ -7243,13 +7243,13 @@
         "type2": "ground",
         "variants": [
             {
-                "name": "Méga-Mammochon X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/473-mega-x.png",
                 "type1": "ice",
                 "type2": "rock"
             },
             {
-                "name": "Méga-Mammochon Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/473-mega-y.png",
                 "type1": "ice",
                 "type2": "ground"
@@ -7306,13 +7306,13 @@
         "type2": "ice",
         "variants": [
             {
-                "name": "Méga-Oniglali X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/362-mega-x.png",
                 "type1": "ice",
                 "type2": "ice"
             },
             {
-                "name": "Méga-Oniglali Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/362-mega-y.png",
                 "type1": "ice",
                 "type2": "steel"
@@ -7344,13 +7344,13 @@
         "type2": "ghost",
         "variants": [
             {
-                "name": "Méga-Momartik X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/478-mega-x.png",
                 "type1": "ice",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Momartik Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/478-mega-y.png",
                 "type1": "ice",
                 "type2": "ghost"
@@ -7382,13 +7382,13 @@
         "type2": "dark",
         "variants": [
             {
-                "name": "Méga-Absol X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/359-mega-x.png",
                 "type1": "dark",
                 "type2": "dark"
             },
             {
-                "name": "Méga-Absol Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/359-mega-y.png",
                 "type1": "dark",
                 "type2": "flying"
@@ -7425,19 +7425,19 @@
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Giratina X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/487-mega-x.png",
                 "type1": "dark",
                 "type2": "dragon"
             },
             {
-                "name": "Méga-Giratina Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/487-mega-y.png",
                 "type1": "steel",
                 "type2": "dragon"
             },
             {
-                "name": "Giratina Gigamax",
+                "modifier": "Gigamax",
                 "img": "img/fakemon/487-gmax.png",
                 "type1": "ghost",
                 "type2": "dragon"
@@ -7469,13 +7469,13 @@
         "type2": "psychic",
         "variants": [
             {
-                "name": "Méga-Cresselia X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/488-mega-x.png",
                 "type1": "psychic",
                 "type2": "fairy"
             },
             {
-                "name": "Méga-Cresselia Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/488-mega-y.png",
                 "type1": "psychic",
                 "type2": "dark"
@@ -7507,13 +7507,13 @@
         "type2": "water",
         "variants": [
             {
-                "name": "Méga-Phione X",
+                "modifier": "Méga-X",
                 "img": "img/fakemon/489-mega-x.png",
                 "type1": "water",
                 "type2": "flying"
             },
             {
-                "name": "Méga-Phione Y",
+                "modifier": "Méga-Y",
                 "img": "img/fakemon/489-mega-y.png",
                 "type1": "water",
                 "type2": "water"
