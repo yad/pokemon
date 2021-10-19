@@ -222,11 +222,12 @@ const handleNotifications = () => {
         forEach(notification => notification.close())
     });
 
-    uncaughtPokemon.forEach(({ name, img, uuid, region }) => {
+    uncaughtPokemon.forEach(({ name, modifier, img, uuid, region }) => {
       const key = `${region}_${uuid}`;
       if (!displayedNotifications.includes(key)) {
+        const label = [name, modifier].filter(Boolean).join(" ").toUpperCase();
         self.registration.showNotification(
-          name.toUpperCase(), {
+          label, {
           "body": `${trainer.toUpperCase()} ${region}`,
           "icon": `${baseUrl}/${img}`,
           "requireInteraction": true,
