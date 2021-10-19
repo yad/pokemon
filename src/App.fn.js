@@ -299,10 +299,11 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     const { setSettings } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
-    Object.assign(scanPokemon, props);
+    const modifier = scanPokemon.variants.find(({ img }) => img === props.img) || {};
     changeRegion(trainer, setSettings, settings, region);
     launchPokeball({
         ...scanPokemon,
+        ...modifier,
         "uuid": scanId
     }, goldenBall, setters, states, routes);
 };

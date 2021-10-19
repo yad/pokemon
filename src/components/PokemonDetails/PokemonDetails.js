@@ -96,8 +96,6 @@ const PokemonDetails = ({ pokemon, region, action }) => {
     const value = JSON.stringify({
         id: pokemon.id,
         img: pokemon.img,
-        type1: pokemon.type1,
-        type2: pokemon.type2,
         region
     });
 
