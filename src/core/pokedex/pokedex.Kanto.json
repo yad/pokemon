@@ -5084,6 +5084,18 @@
         "type2": "psychic",
         "variants": [
             {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/150-mega-x.png",
+                "type1": "psychic",
+                "type2": "fighting"
+            },
+            {
+                "modifier": "Méga-Y",
+                "img": "img/fakemon/150-mega-y.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
                 "modifier": "Méga-Z",
                 "img": "img/fakemon/150-mega-z.png",
                 "type1": "psychic",
