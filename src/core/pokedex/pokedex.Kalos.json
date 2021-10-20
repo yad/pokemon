@@ -12322,6 +12322,11 @@
         "type2": "ghost",
         "variants": [
             {
+                "img": "img/pokemon/479-dex.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
                 "img": "img/pokemon/479-fan.png",
                 "type1": "electric",
                 "type2": "ghost"
@@ -12338,6 +12343,11 @@
             },
             {
                 "img": "img/pokemon/479-mow.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-smart.png",
                 "type1": "electric",
                 "type2": "ghost"
             },

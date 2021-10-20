@@ -5495,6 +5495,91 @@
         "type2": "normal",
         "variants": [
             {
+                "img": "img/pokemon/493-bug.png",
+                "type1": "bug",
+                "type2": "bug"
+            },
+            {
+                "img": "img/pokemon/493-dark.png",
+                "type1": "dark",
+                "type2": "dark"
+            },
+            {
+                "img": "img/pokemon/493-dragon.png",
+                "type1": "dragon",
+                "type2": "dragon"
+            },
+            {
+                "img": "img/pokemon/493-electric.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "img": "img/pokemon/493-fairy.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            },
+            {
+                "img": "img/pokemon/493-fighting.png",
+                "type1": "fighting",
+                "type2": "fighting"
+            },
+            {
+                "img": "img/pokemon/493-fire.png",
+                "type1": "fire",
+                "type2": "fire"
+            },
+            {
+                "img": "img/pokemon/493-flying.png",
+                "type1": "flying",
+                "type2": "flying"
+            },
+            {
+                "img": "img/pokemon/493-ghost.png",
+                "type1": "ghost",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/493-grass.png",
+                "type1": "grass",
+                "type2": "grass"
+            },
+            {
+                "img": "img/pokemon/493-ground.png",
+                "type1": "ground",
+                "type2": "ground"
+            },
+            {
+                "img": "img/pokemon/493-ice.png",
+                "type1": "ice",
+                "type2": "ice"
+            },
+            {
+                "img": "img/pokemon/493-poison.png",
+                "type1": "poison",
+                "type2": "poison"
+            },
+            {
+                "img": "img/pokemon/493-psychic.png",
+                "type1": "psychic",
+                "type2": "psychic"
+            },
+            {
+                "img": "img/pokemon/493-rock.png",
+                "type1": "rock",
+                "type2": "rock"
+            },
+            {
+                "img": "img/pokemon/493-steel.png",
+                "type1": "steel",
+                "type2": "steel"
+            },
+            {
+                "img": "img/pokemon/493-water.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/493-mega-x.png",
                 "type1": "normal",
@@ -5540,6 +5625,11 @@
         "type2": "ghost",
         "variants": [
             {
+                "img": "img/pokemon/479-dex.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
                 "img": "img/pokemon/479-fan.png",
                 "type1": "electric",
                 "type2": "ghost"
@@ -5556,6 +5646,11 @@
             },
             {
                 "img": "img/pokemon/479-mow.png",
+                "type1": "electric",
+                "type2": "ghost"
+            },
+            {
+                "img": "img/pokemon/479-smart.png",
                 "type1": "electric",
                 "type2": "ghost"
             },

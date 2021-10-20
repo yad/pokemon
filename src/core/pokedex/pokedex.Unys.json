@@ -9686,7 +9686,17 @@
         "type2": "ice",
         "variants": [
             {
+                "img": "img/pokemon/646-black-overdrive.png",
+                "type1": "dragon",
+                "type2": "ice"
+            },
+            {
                 "img": "img/pokemon/646-black.png",
+                "type1": "dragon",
+                "type2": "ice"
+            },
+            {
+                "img": "img/pokemon/646-white-overdrive.png",
                 "type1": "dragon",
                 "type2": "ice"
             },

@@ -7780,6 +7780,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/479-dex.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/479-fan.png",
         "revision": null
     },
@@ -7793,6 +7797,10 @@
     },
     {
         "url": "/img/pokemon/479-mow.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/479-smart.png",
         "revision": null
     },
     {
@@ -7869,6 +7877,74 @@
     },
     {
         "url": "/img/pokemon/492.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-bug.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-dark.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-dragon.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-electric.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-fairy.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-fighting.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-fire.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-flying.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-ghost.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-grass.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-ground.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-ice.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-poison.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-psychic.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-rock.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-steel.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/493-water.png",
         "revision": null
     },
     {
@@ -8664,7 +8740,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/646-black-overdrive.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/646-black.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/646-white-overdrive.png",
         "revision": null
     },
     {

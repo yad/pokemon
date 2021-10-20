@@ -3,7 +3,7 @@ const getConfig = () => {
         maxCaughtTries: 3,
         escapeRate: 70,
         evolveCaughtRate: 5,
-        maxDisplayPokemon: 10,
+        maxDisplayPokemon: 50,
         fastCaught: false,
         ultimatesRate: 90,
     };

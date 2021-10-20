@@ -268,12 +268,23 @@ const getVarietyForRegion = (url, region, name) => {
             }
 
             if (!variety.variants.some(({ img }) => img === file)) {
-                variety.variants.push({
-                    "name": variety.name,
-                    "img": file,
-                    "type1": variety.type1,
-                    "type2": variety.type2,
-                });
+                if (id === 493) {
+                    const [type] = file.split('-')[1].split('.');
+                    variety.variants.push({
+                        "name": variety.name,
+                        "img": file,
+                        "type1": type,
+                        "type2": type,
+                    });
+                } else {
+                    variety.variants.push({
+                        "name": variety.name,
+                        "img": file,
+                        "type1": variety.type1,
+                        "type2": variety.type2,
+                    });
+                }
+
             }
         }
     });
