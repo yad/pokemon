@@ -9836,6 +9836,26 @@
         "type2": "steel",
         "variants": [
             {
+                "img": "img/pokemon/649-aqua.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
+                "img": "img/pokemon/649-cryo.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
+                "img": "img/pokemon/649-pyro.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
+                "img": "img/pokemon/649-shock.png",
+                "type1": "bug",
+                "type2": "steel"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/649-mega-x.png",
                 "type1": "bug",
