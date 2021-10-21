@@ -18,6 +18,7 @@ import ListItemText from '@material-ui/core/ListItemText';
 import CircularProgress from '@material-ui/core/CircularProgress';
 import LinearProgress from '@material-ui/core/LinearProgress';
 import { Icon } from "@material-ui/core";
+import {getConfig} from "../../core";
 
 const drawerWidth = 240;
 
@@ -79,14 +80,14 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, variantsPercent) => {
+const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVariants) => {
   if (caughtPercent === 0) {
     return null;
   }
 
   const width = Math.floor(48 * caughtPercent / 100);
 
-  const right = variantsPercent === 0 ? 0 : 64;
+  const right = displayVariants ? 64 : 0;
   const dotOffset = (56 / 2) - 6;
 
   return (
@@ -102,8 +103,8 @@ const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, variantsPe
   )
 };
 
-const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent) => {
-  if (variantsPercent === 0) {
+const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, displayVariants) => {
+  if (variantsPercent === 0 || !displayVariants) {
     return null;
   }
 
@@ -130,6 +131,9 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
   const [open, setOpen] = React.useState(false);
 
   const xpProgress = Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
+
+  const { regionUltimateEvolutionsUnlockerLevel } = getConfig();
+  const displayVariants = level >= regionUltimateEvolutionsUnlockerLevel;
 
   const handleDrawerOpen = () => {
     setOpen(true);
@@ -162,8 +166,8 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             {open ? "" : `${trainer} ${region} Niv. ${level}`}
           </Typography>
 
-          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, variantsPercent)}
-          {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent)}
+          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, displayVariants)}
+          {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent, displayVariants)}
           <LinearProgress style={{position:"absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />
         </Toolbar>
       </AppBar>
