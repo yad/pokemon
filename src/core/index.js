@@ -1,4 +1,5 @@
 import {getBadgeForTypeRegion, getBadgesForRegion} from './Badges';
+import {getLevelFromXp, getXpFormPokemonLevel} from "./Levels";
 import {getConfig} from './Config';
 import {getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve} from './Encounters';
 import {getSumRatesPokemons, getPokedex, getChainEvolution} from './Pokedex';
@@ -9,6 +10,8 @@ import {getColor, getTypeLabel} from './Types';
 export {
     getBadgeForTypeRegion,
     getBadgesForRegion,
+    getLevelFromXp,
+    getXpFormPokemonLevel,
     getConfig,
     getLastUuid,
     getTrainerPokedex,

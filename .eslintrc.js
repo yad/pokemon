@@ -53,7 +53,7 @@ module.exports = {
             "error",
             "last"
         ],
-        "complexity": "error",
+        "complexity": ["error", 21],
         "computed-property-spacing": [
             "error",
             "never"
@@ -117,7 +117,7 @@ module.exports = {
         "max-lines": "off",
         "max-lines-per-function": "off",
         "max-nested-callbacks": "error",
-        "max-params": ["error", 6],
+        "max-params": ["error", 7],
         "max-statements": "off",
         "max-statements-per-line": "error",
         "multiline-comment-style": [

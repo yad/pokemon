@@ -16,6 +16,7 @@ import ListItem from '@material-ui/core/ListItem';
 import ListItemIcon from '@material-ui/core/ListItemIcon';
 import ListItemText from '@material-ui/core/ListItemText';
 import CircularProgress from '@material-ui/core/CircularProgress';
+import LinearProgress from '@material-ui/core/LinearProgress';
 import { Icon } from "@material-ui/core";
 
 const drawerWidth = 240;
@@ -123,10 +124,12 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent) =>
   );
 }
 
-const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, menu }) => {
+const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, trainerRegionXp, level, levelXp, previousXp, menu }) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
+
+  const xpProgress = Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
 
   const handleDrawerOpen = () => {
     setOpen(true);
@@ -156,11 +159,12 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             <MenuIcon />
           </IconButton>
           <Typography style={{ textTransform: 'capitalize', marginRight: "10px" }} variant="h6" noWrap>
-            {open ? "" : `${trainer} ${region}`}
+            {open ? "" : `${trainer} ${region} Niv. ${level}`}
           </Typography>
 
           {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, variantsPercent)}
           {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent)}
+          <LinearProgress style={{position:"absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />
         </Toolbar>
       </AppBar>
       <Drawer

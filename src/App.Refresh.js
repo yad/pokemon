@@ -13,7 +13,7 @@ export const registerRefresh = (setters, states, routes) => {
                 const uuid = getLastUuid();
                 if (uuid !== lastUUID) {
                     setLastUUID(uuid);
-                    const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region);
+                    const newDisplayedPokemons = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.level);
                     if (newDisplayedPokemons.length === 0) {
                         if (route.id !== routes.noMorePokemons.id) {
                             setRoute(routes.noMorePokemons);

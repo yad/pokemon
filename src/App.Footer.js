@@ -1,5 +1,5 @@
 import { changeRegion, home } from "./App.fn";
-import { getPokedexRarity, getConfig } from "./core";
+import { getPokedexRarity, getConfig, getLevelFromXp } from "./core";
 
 export const getFooter = (setters, states, routes) => {
     const { setSettings, setListPagination } = setters;
@@ -8,7 +8,9 @@ export const getFooter = (setters, states, routes) => {
     if (route.page === routes.encounters.page) {
         const action = (region) => {
             changeRegion(trainer, setSettings, settings, region);
-            home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region]);
+            const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
+            const {level} = getLevelFromXp(trainerRegionXp);
+            home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, level]);
         };
         const [firstRegion] = regions;
         const first = {
@@ -41,13 +43,15 @@ export const getFooter = (setters, states, routes) => {
     }
 
     if ([routes.pokedex.page, routes.rarity.page].includes(route.page)) {
-        const { ultimateEvolutions } = getConfig();
+        const { ultimateEvolutions, regionUltimateEvolutionsUnlockerLevel } = getConfig();
+        const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
+        const {level: trainerLevel} = getLevelFromXp(trainerRegionXp);
 
         const trainerUnlockedUltimateEvolutions = [];
         const trainerLockedUltimateEvolutions = [];
 
         Object.entries(ultimateEvolutions).forEach(([region, value]) => {
-            if (states.regions.some(trainerRegion => trainerRegion === region)) {
+            if ((trainerLevel >= regionUltimateEvolutionsUnlockerLevel) && states.regions.some(trainerRegion => trainerRegion === region)) {
                 trainerUnlockedUltimateEvolutions.push(...value);
             } else {
                 trainerLockedUltimateEvolutions.push(...value);

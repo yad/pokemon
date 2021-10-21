@@ -1,11 +1,11 @@
 const getConfig = () => {
     const devConfig = {
         maxCaughtTries: 3,
-        escapeRate: 70,
+        escapeRate: 0,
         evolveCaughtRate: 5,
-        maxDisplayPokemon: 50,
-        fastCaught: false,
-        ultimatesRate: 90,
+        maxDisplayPokemon: 20,
+        fastCaught: true,
+        ultimatesRate: 95,
     };
 
     const config = {
@@ -14,27 +14,29 @@ const getConfig = () => {
         evolveCaughtRate: 5,
         maxDisplayPokemon: 10,
         regionUnlockerRate: 90,
+        regionUltimateEvolutionsUnlockerLevel: 80,
         radarUnlockerRate: 80,
         radarMaxDisplay: 10,
+        maxGameLevel: 100,
         ultimateEvolutions: {
             Kalos: ["-mega", "-primal"],
             Galar: ["-gmax"],
         },
         pokeballs: {
             "pokeball": {
-                rate: 60,
+                rate: 0,
                 name: "Poké Ball",
                 timer: 60 * 1000,
                 defaultAmount: 20
             },
             "superball": {
-                rate: 75,
+                rate: 15,
                 name: "Super Ball",
                 timer: 60 * 60 * 1000,
                 defaultAmount: 10
             },
             "ultra-ball": {
-                rate: 90,
+                rate: 30,
                 name: "Hyper Ball",
                 timer: 24 * 60 * 60 * 1000,
                 defaultAmount: 3
