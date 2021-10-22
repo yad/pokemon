@@ -7,7 +7,6 @@ import CardContent from '@material-ui/core/CardContent';
 import CardHeader from '@material-ui/core/CardHeader';
 import CardMedia from '@material-ui/core/CardMedia';
 import Typography from '@material-ui/core/Typography';
-import CircularProgress from '@material-ui/core/CircularProgress';
 
 import { makeStyles } from '@material-ui/core/styles';
 
@@ -301,22 +300,6 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     return null;
   };
 
-  const renderCircularProgress = (progressPokemon, index) => {
-    if (progressPokemon) {
-      const { count, evolveCaughtRate, evolvePokemon } = progressPokemon.evolveInfo;
-
-      if (evolvePokemon) {
-        let value = Math.floor(count / evolveCaughtRate * 100);
-        if (value > 100) {
-          value = 100
-        }
-        return (<CircularProgress className={classes[`circularProgressAdventure${index}`]} size={140} variant="determinate" color="inherit" value={value} />);
-      }
-    }
-
-    return null;
-  };
-
   const renderPokeball = ({ icon, rateType, mod }, useClass, form, isMini, isDisabled) => {
     const {pokeballs} = getConfig();
     const pokeballsTypes = Object.keys(pokeballs);
@@ -393,7 +376,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
         }
 
         return (<React.Fragment key={index}>
-          {isCurrentProgress && (!isDisabled) && renderCircularProgress(forms[0], index)}
+          {isCurrentProgress && !isDisabled}
           {renderPokeball(forms[0], "cardHeaderAdventure", index, isMini, isDisabled)}
         </React.Fragment>)
       }

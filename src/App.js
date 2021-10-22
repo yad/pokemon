@@ -185,7 +185,10 @@ const App = () => {
         const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
         const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
         const {level} = getLevelFromXp(trainerRegionXp);
-        return (<Evolve pokemon={route.pokemon} evolvePokemon={route.evolvePokemon} updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}
+        return (<Evolve
+          pokemon={route.pokemon}
+          evolvePokemon={route.evolvePokemon}
+          updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}
           onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, level])}
         />);
       }
