@@ -264,7 +264,8 @@ const getLevel = ({uuid, minLevel, maxLevel, isLegendary, isMythical, mod}, trai
 
     const random = seedrandom(uuid);
     const level = Math.min(Math.floor(random() * (useMaxLevel - useMinLevel)) + useMinLevel + bonusUltimate, maxGameLevel);
-    return {level};
+    const isOverTrainerLevel = level > trainerLevel + 10;
+    return {level, isOverTrainerLevel};
 };
 
 const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trainerVariants, regions, currentRegion, trainerLevel) => {
