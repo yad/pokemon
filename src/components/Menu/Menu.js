@@ -130,9 +130,8 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
 
-  const xpProgress = Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
-
-  const { regionUltimateEvolutionsUnlockerLevel } = getConfig();
+  const { regionUltimateEvolutionsUnlockerLevel, maxGameLevel } = getConfig();
+  const xpProgress = level >= maxGameLevel ? 0 : Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
   const displayVariants = level >= regionUltimateEvolutionsUnlockerLevel;
 
   const handleDrawerOpen = () => {
