@@ -225,7 +225,7 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
     const nextFormId = pokemon.form + 1;
     const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
 
-    const possiblesPokemon = regionChainEvolution.filter(({ form }) => form === nextFormId);
+    const possiblesPokemon = regionChainEvolution.filter(({ form, minLevel }) => form === nextFormId && pokemon.level >= minLevel);
 
     const ultimates = Object.values(ultimateEvolutions).flatMap((ultimate) => ultimate);
 
@@ -245,13 +245,15 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
             };
             const levelPokemon = {
                 ...variantPokemon,
-                ...getLevel(variantPokemon, trainerLevel)
+                ...getLevel({
+                    ...variantPokemon,
+                    "maxLevel": trainerLevel
+                }, trainerLevel)
             };
             evolvePokemon = {
                 ...levelPokemon,
                 "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, levelPokemon, regions, currentRegion, trainerLevel)
             };
-
         }
     }
 

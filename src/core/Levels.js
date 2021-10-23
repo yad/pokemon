@@ -16,6 +16,6 @@ const getLevelFromXp = (playerXp) => {
     return {level: maxGameLevel, levelXp: playerXp};
 };
 
-const getXpFormPokemonLevel = (pokemonLevel) => Math.ceil(table.find(({level}) => pokemonLevel === level).xp / 10);
+const getXpFormPokemonLevel = (pokemonLevel) => (Math.ceil(table.find(({level}) => pokemonLevel === level).xp / 10) * getConfig().xpBoost);
 
 export {getLevelFromXp, getXpFormPokemonLevel};
