@@ -1493,12 +1493,14 @@
             {
                 "img": "img/pokemon/413-sandy.png",
                 "type1": "bug",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/412-sandy.png"
             },
             {
                 "img": "img/pokemon/413-trash.png",
                 "type1": "bug",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/412-trash.png"
             }
         ],
         "displayTexts": [
@@ -1507,6 +1509,7 @@
             "A l’évolution, son corps absorbe les matériaux à proximité et peut ainsi présenter divers aspects."
         ],
         "region": "Sinnoh",
+        "parentImg": "img/pokemon/412.png",
         "rate": 21,
         "rateType": "common",
         "maxLevel": 100
@@ -1996,7 +1999,8 @@
             {
                 "img": "img/pokemon/423-west.png",
                 "type1": "water",
-                "type2": "ground"
+                "type2": "ground",
+                "parentImg": "img/pokemon/422-west.png"
             },
             {
                 "modifier": "Méga-X",
@@ -2023,6 +2027,7 @@
             "Ses gènes ont démontré qu’il avait jadis une carapace couvrant la totalité de son dos."
         ],
         "region": "Sinnoh",
+        "parentImg": "img/pokemon/422.png",
         "rate": 35,
         "rateType": "common",
         "maxLevel": 100

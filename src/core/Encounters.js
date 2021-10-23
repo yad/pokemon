@@ -117,7 +117,7 @@ const getPokemonFromSeed = (pokedex, ratesPokemons, seed) => {
     return cachePokemon;
 };
 
-const getVariantInfo = (trainerRegions, trainerVariants, pokemon, trainerLevel) => {
+const getVariantInfo = (trainerRegions, trainerVariants, pokemon, trainerLevel, parentImg = "") => {
     const {regionUltimateEvolutionsUnlockerLevel} = getConfig();
     const variant = {
         img: pokemon.img,
@@ -178,10 +178,17 @@ const getVariantInfo = (trainerRegions, trainerVariants, pokemon, trainerLevel) 
     variant.availableVariants += variants.length;
     if (variants.length) {
         if (!variant.mod) {
-            const useVariant = variants[Math.floor(random() * (variants.length + 1))];
-            if (useVariant) {
-                Object.assign(variant, useVariant);
+            if (pokemon.parentImg === parentImg) {
+                // Keep main form
+            } else if (variants.some(form => form.parentImg === parentImg)) {
+                Object.assign(variant, variants.find(form => form.parentImg === parentImg));
+            } else {
+                const useVariant = variants[Math.floor(random() * (variants.length + 1))];
+                if (useVariant) {
+                    Object.assign(variant, useVariant);
+                }
             }
+
             variant.mod = "other";
         }
     }
@@ -241,7 +248,7 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
             };
             const variantPokemon = {
                 ...statusPokemon,
-                ...getVariantInfo(regions, trainerVariants, statusPokemon, trainerLevel)
+                ...getVariantInfo(regions, trainerVariants, statusPokemon, trainerLevel, pokemon.img)
             };
             const levelPokemon = {
                 ...variantPokemon,

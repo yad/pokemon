@@ -177,8 +177,6 @@ const getVarietyForRegion = (url, region, name) => {
         }
     }
 
-    // TODO :
-    // textes selon la région
     const variety = getTypes(useTypes);
     variety.variants = [];
 
@@ -186,9 +184,9 @@ const getVarietyForRegion = (url, region, name) => {
         .filter(({ is_default }) => !is_default)
         .forEach(({ pokemon }) => {
             const varietyName = pokemon.name;
-            const varietyParts = varietyName.split("-");
-            varietyParts.shift(); // remove first part
-            const varietySuffix = varietyParts.join("-");
+            // const varietyParts = varietyName.split("-");
+            // varietyParts.shift(); // remove first part
+            // const varietySuffix = varietyParts.join("-");
             const variantId = pokemon.url.split('/')[4];
             const variant = require(`../api-data/data/api/v2/pokemon/${variantId}`);
             const { type1, type2 } = getTypes(variant.types);
@@ -550,6 +548,35 @@ Object.entries(result).forEach(([region, data]) => {
         if (pokemon.name.length > longestPokemonName.length) {
             longestPokemonName = pokemon.name;
         }
+
+        if ([413, 423, 586].includes(pokemon.id)) {
+            const parentsImages = {
+                "img/pokemon/413.png": "img/pokemon/412.png",
+                "img/pokemon/413-sandy.png": "img/pokemon/412-sandy.png",
+                "img/pokemon/413-trash.png": "img/pokemon/412-trash.png",
+
+                "img/pokemon/423.png": "img/pokemon/422.png",
+                "img/pokemon/423-west.png": "img/pokemon/422-west.png",
+
+                "img/pokemon/586.png": "img/pokemon/585.png",
+                "img/pokemon/586-autumn.png": "img/pokemon/585-autumn.png",
+                "img/pokemon/586-summer.png": "img/pokemon/585-summer.png",
+                "img/pokemon/586-winter.png": "img/pokemon/585-winter.png",
+            };
+
+            pokemon.parentImg = parentsImages[pokemon.img];
+            if (!pokemon.parentImg) {
+                throw pokemon.img;
+            }
+
+            pokemon.variants.filter(variant => !variant.img.includes("-mega")).forEach(variant => {
+                variant.parentImg = parentsImages[variant.img];
+                if (!variant.parentImg) {
+                    throw variant.img;
+                }
+            })
+        }
+
         const babyId = pokemon.fromBaby;
         if (babyId && !data.some(({ id }) => id === babyId)) {
             pokemon.form += 1;

@@ -4,12 +4,14 @@ const getConfig = () => {
         escapeRate: 0,
         maxDisplayPokemon: 50,
         fastCaught: false,
-        xpBoost: 1,
-        ultimatesRate: 95,
+        infiniteBalls: true,
+        xpBoost: 10,
+        ultimatesRate: 95
     };
 
     const config = {
         maxCaughtTries: 3,
+        infiniteBalls: false,
         xpBoost: 1,
         escapeRate: 70,
         maxDisplayPokemon: 10,

@@ -7623,7 +7623,8 @@
             {
                 "img": "img/pokemon/423-west.png",
                 "type1": "water",
-                "type2": "ground"
+                "type2": "ground",
+                "parentImg": "img/pokemon/422-west.png"
             },
             {
                 "modifier": "Méga-X",
@@ -7649,6 +7650,7 @@
             "Son corps est caoutchouteux, mais très résistant, car la puissance des chocs qu’il subit se répand sur toute sa surface."
         ],
         "region": "Galar",
+        "parentImg": "img/pokemon/422.png",
         "rate": 12,
         "rateType": "common",
         "maxLevel": 100

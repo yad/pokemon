@@ -11951,7 +11951,8 @@
             {
                 "img": "img/pokemon/423-west.png",
                 "type1": "water",
-                "type2": "ground"
+                "type2": "ground",
+                "parentImg": "img/pokemon/422-west.png"
             },
             {
                 "modifier": "Méga-X",
@@ -11979,6 +11980,7 @@
             "Il change de forme et de couleur selon son habitat et son alimentation. On le trouve souvent sur les plages à la faible houle."
         ],
         "region": "Alola",
+        "parentImg": "img/pokemon/422.png",
         "rate": 12,
         "rateType": "common",
         "maxLevel": 100

@@ -1576,12 +1576,14 @@
             {
                 "img": "img/pokemon/413-sandy.png",
                 "type1": "bug",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/412-sandy.png"
             },
             {
                 "img": "img/pokemon/413-trash.png",
                 "type1": "bug",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/412-trash.png"
             }
         ],
         "displayTexts": [
@@ -1589,6 +1591,7 @@
             "Quand Cheniti a évolué, sa cape a fusionné avec son corps. Cheniselle ne s’en sépare jamais."
         ],
         "region": "Kalos",
+        "parentImg": "img/pokemon/412.png",
         "rate": 7,
         "rateType": "common",
         "maxLevel": 100

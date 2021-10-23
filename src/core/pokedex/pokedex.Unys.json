@@ -5150,17 +5150,20 @@
             {
                 "img": "img/pokemon/586-autumn.png",
                 "type1": "normal",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/585-autumn.png"
             },
             {
                 "img": "img/pokemon/586-summer.png",
                 "type1": "normal",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/585-summer.png"
             },
             {
                 "img": "img/pokemon/586-winter.png",
                 "type1": "normal",
-                "type2": "grass"
+                "type2": "grass",
+                "parentImg": "img/pokemon/585-winter.png"
             },
             {
                 "modifier": "Méga-Y",
@@ -5198,6 +5201,7 @@
             "Le feuillage qui pousse sur sa ramure change au fil des saisons. Celui qui a la plus belle dirige le troupeau."
         ],
         "region": "Unys",
+        "parentImg": "img/pokemon/585.png",
         "rate": 35,
         "rateType": "common",
         "maxLevel": 100

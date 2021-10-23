@@ -280,13 +280,13 @@ const getPokeballRate = (pokeball, pokemonLevel, trainerLevel) => {
 };
 
 export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
-    const { maxCaughtTries } = getConfig();
+    const { maxCaughtTries, infiniteBalls } = getConfig();
     const { setRoute } = setters;
     let successStatus = "loose";
     let chance = 3;
 
     if (states.settings[pokeball.type]) {
-        states.settings[pokeball.type] -= 1;
+        states.settings[pokeball.type] -= (infiniteBalls ? 0 : 1);
         setters.setSettings(states.settings);
         saveTrainerSettings(states.trainer, states.settings);
     }
