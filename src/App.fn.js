@@ -15,6 +15,31 @@ export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, reg
         newTrainerAllCaught[region] = {};
     }
 
+    Object.keys(newTrainerAllCaught[region]).forEach((key) => {
+        const [timestamp] = key.split(".");
+        if ([11, 12].includes(timestamp.length)) {
+            const ts = timestamp.padStart(12, '0');
+
+            const date = new Date(
+                ts.substr(4, 4),
+                ts.substr(2, 2) - 1,
+                ts.substr(0, 2),
+                ts.substr(8, 2),
+                ts.substr(10, 2),
+            ).getTime();
+
+            const now = new Date();
+            now.setSeconds(now.getSeconds() - 3600);
+            now.getTime();
+
+            if (date < now.getTime()) {
+                delete newTrainerAllCaught[region][key];
+            }
+        } else {
+            delete newTrainerAllCaught[region][key];
+        }
+    });
+
     if (newTrainerAllCaught[region][uuid] && newTrainerAllCaught[region][uuid].id) {
         console.error("ALREADY CAUGHT:", region, uuid, pokemon)
     } else {
