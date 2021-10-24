@@ -11,7 +11,7 @@ import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
 import assets from "./assets.json";
-import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp } from "./core";
+import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants } from "./core";
 
 clientsClaim();
 
@@ -201,13 +201,19 @@ const handleNotifications = () => {
       if (regionRadarUnlocked.result) {
         const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
         const {level} = getLevelFromXp(trainerRegionXp);
+
+        const pokedex = getPokedex(region);
+        const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
+        const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, trainerRegions, level);
+
         encounters.push(...generateEncounters(
-          getPokedex(region),
+          pokedex,
           loadTrainerCaught,
           loadTrainerPokedex,
           loadTrainerVariants,
           trainerRegions,
           region,
+          variantsPercent,
           level
         ));
       }
