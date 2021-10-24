@@ -2,11 +2,10 @@ const getConfig = () => {
     const devConfig = {
         maxCaughtTries: 3,
         escapeRate: 0,
-        maxDisplayPokemon: 50,
+        maxDisplayPokemon: 10,
         fastCaught: false,
         infiniteBalls: true,
-        xpBoost: 10,
-        ultimatesRate: 95
+        xpBoost: 10
     };
 
     const config = {
@@ -54,7 +53,7 @@ const getConfig = () => {
             rate: 100
         },
         rareSkins: [25],
-        ultimatesRate: 10,
+        baseUltimatesRate: 10,
         raresRates: 50,
         ...(process.env.NODE_ENV === "production" ? {} : devConfig)
     }

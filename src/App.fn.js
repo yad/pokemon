@@ -3,7 +3,7 @@ import gitInfo from 'react-git-info/macro';
 import {
     getConfig, generateEncounters, getXpFormPokemonLevel, getLevelFromXp,
     getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
-    getPokedex, hasAllPokemonType, shouldEvolve,
+    getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel,
 } from "./core";
@@ -85,12 +85,12 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
     return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants };
 };
 
-export const getEncounters = (allCaught, stats, variants, currentRegion, trainerLevel) => generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, getTrainerRegions(stats), currentRegion, trainerLevel);
+export const getEncounters = (allCaught, stats, variants, currentRegion, variantsPercent, trainerLevel) => generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, getTrainerRegions(stats), currentRegion, variantsPercent, trainerLevel);
 
 export const home = (setters, routes, config) => {
-    const [allCaught, stats, variants, region, trainerLevel] = config;
+    const [allCaught, stats, variants, region, variantsPercent, trainerLevel] = config;
     const { setRoute, setDisplayedPokemons } = setters;
-    const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region, trainerLevel);
+    const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region, variantsPercent, trainerLevel);
     if (newDisplayedPokemons.length === 0) {
         setRoute(routes.noMorePokemons);
     } else {
@@ -104,7 +104,7 @@ export const getMenu = (routes, setters, states) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
     const commitDate = new Date(gitInfo().commit.date);
     const version = `${commitDate.toLocaleDateString([], { day: "2-digit", month: "2-digit", year: "2-digit" })} ${commitDate.toLocaleTimeString([], { timeStyle: 'short' })}`;
-    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, level];
+    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level];
     return [
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
         {
@@ -180,7 +180,7 @@ const eventEvolution = (action, { pokemon, evolvePokemon }, setRoute) => {
     }
 };
 
-const getEvents = (pokedex, settings, regions, setRoute) => [
+const getEvents = (pokedex, settings, regions, setRoute, variantsPercent) => [
     {
         "condition": ({ status, type1 }, { newTrainerStatsPokedex }) => (status !== "caught") && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type1),
         "action": (action, result) => eventAddBadge(action, result, settings, setRoute)
@@ -193,7 +193,7 @@ const getEvents = (pokedex, settings, regions, setRoute) => [
         "condition": (pokemon, { newSettings, newTrainerStatsPokedex, newTrainerVariants }) => {
             const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
             const {level} = getLevelFromXp(trainerRegionXp);
-            return shouldEvolve(newTrainerStatsPokedex, newTrainerVariants, pokemon, regions, newSettings.region, level)
+            return shouldEvolve(newTrainerStatsPokedex, newTrainerVariants, pokemon, regions, newSettings.region, variantsPercent, level)
         },
         "action": (action, result) => eventEvolution(action, result, setRoute)
     },
@@ -226,7 +226,7 @@ const getEvents = (pokedex, settings, regions, setRoute) => [
 export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     const { setSettings, setTrainerAllCaught, setTrainerStatsPokedex, setTrainerVariants, setRoute } = setters;
     const { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants } = newStates;
-    const { pokedex, regions } = states;
+    const { pokedex, regions, variantsPercent } = states;
 
     if (pokemon.level && pokemon.mod !== "ultimates") {
         const xp = getXpFormPokemonLevel(pokemon.level);
@@ -247,11 +247,11 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
 
     const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
     const {level} = getLevelFromXp(trainerRegionXp);
-    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, level];
+    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, states.variantsPercent, level];
 
     home(setters, routes, homeConfig);
     if (pokemon.id) {
-        const events = getEvents(pokedex, newSettings, regions, setRoute);
+        const events = getEvents(pokedex, newSettings, regions, setRoute, variantsPercent);
         const triggerEvents = events.map(event => {
             const conditionResult = event.condition(pokemon, { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants });
             return {
@@ -400,13 +400,17 @@ export const loadTrainer = (newTrainer, setters, routes) => {
     const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
     const {level} = getLevelFromXp(trainerRegionXp);
 
-    home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, level]);
+    const pokedex = loadTrainerSettings.region ? getPokedex(loadTrainerSettings.region) : [];
+    const regions = getTrainerRegions(loadTrainerPokedex);
+    const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
+    const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, regions, level);
+    home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, variantsPercent, level]);
 };
 
 export const getRoutes = (setters, states, openFileSelector) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, trainer } = states;
 
-    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region];
+    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, states.variantsPercent, settings.region];
 
     const routes = {
         "caught": { "page": "caught" },

@@ -189,7 +189,7 @@ const App = () => {
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
           updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}
-          onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, level])}
+          onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level])}
         />);
       }
       case "pokedex": {
@@ -216,7 +216,7 @@ const App = () => {
           changeRegion(trainer, setSettings, settings, region);
           const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
           const {level} = getLevelFromXp(trainerRegionXp);
-          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, level]);
+          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level]);
         };
         return withContainer(<Map regions={states.regions} action={action}></Map>);
       }
@@ -234,7 +234,7 @@ const App = () => {
       case "pokeradar": {
         const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
         const {level} = getLevelFromXp(trainerRegionXp);
-        const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region, level);
+        const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region, states.variantsPercent, level);
         const config = { key: "date", displayMode: "pokeradar" };
         return withContainer(<PokemonList displayedPokemons={uncaught} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
