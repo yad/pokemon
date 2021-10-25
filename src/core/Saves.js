@@ -1,4 +1,4 @@
-import {totalPokemon} from "./pokedex/index.json";
+import {totalPokemon, totalSkins} from "./pokedex/index.json";
 
 const SAVE_NAME = "pkmn-save";
 
@@ -59,20 +59,13 @@ const allProfiles = [
 ]
 
 const getProfiles = (allSaves = loadFromStorage()) => {
-    const savedProfiles = Object.entries(allSaves).map(([name, {caught = {}}]) => {
-        const uniquePokemon = new Set();
-        Object.values(caught).forEach(region => {
-            Object.values(region).forEach(pokemon => {
-                if (pokemon.id) {
-                    uniquePokemon.add(pokemon.id);
-                }
-            });
-        });
+    const savedProfiles = Object.entries(allSaves).map(([name, {pokedex = {}, variants = []}]) => {
+        const caughtCount = Object.values(pokedex).filter(({status}) => status === "caught");
 
         return {
             name,
-            progress: `${(uniquePokemon.size / totalPokemon * 100).toFixed(2)}%`,
-            count: uniquePokemon.size
+            progress: `${((caughtCount.length + variants.length) / (totalPokemon + totalSkins) * 100).toFixed(2)}%`,
+            count: caughtCount.length + variants.length
         }
     });
 

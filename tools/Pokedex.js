@@ -647,8 +647,10 @@ Object.entries(result).forEach(([region, data]) => {
     });
 });
 
+const skins = new Set();
 Object.values(result).forEach((data) => {
     Object.values(data).forEach((pokemon) => {
+        pokemon.variants.forEach(variant => skins.add(variant.img));
         let minLevels = data.filter(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form)
             .map(({ minLevel }) => minLevel).filter(Boolean);
         pokemon.maxLevel = minLevels.length === 0 ? 100 : Math.min(...minLevels);
@@ -673,8 +675,9 @@ const index = {
     "regions": Object.keys(result),
     "types": allTypes,
     badges,
-    "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({ id }) => id)).size
-}
+    "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({ id }) => id)).size,
+    "totalSkins": skins.size
+};
 
 fs.writeFile("./src/core/pokedex/index.json", JSON.stringify(index, null, 4), (err) => {
     if (err) {
