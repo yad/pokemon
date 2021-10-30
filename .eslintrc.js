@@ -53,7 +53,7 @@ module.exports = {
             "error",
             "last"
         ],
-        "complexity": ["error", 21],
+        "complexity": ["error", 22],
         "computed-property-spacing": [
             "error",
             "never"

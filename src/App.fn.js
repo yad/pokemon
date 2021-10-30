@@ -109,11 +109,31 @@ export const getMenu = (routes, setters, states) => {
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
         {
-            "label": "Pokedex",
+            "label": "Pokédex",
             "img": "pokedex",
             "action": () => {
                 resetListPagination();
                 setRoute(routes.pokedex);
+            }
+        },
+        {
+            "label": "Pokédex+",
+            "img": "pokedex+",
+            "action": () => {
+                const { ultimateEvolutions, regionUltimateEvolutionsUnlockerLevel } = getConfig();
+                const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
+                const {level: trainerLevel} = getLevelFromXp(trainerRegionXp);
+                const pokedexPlusUnlocked = Object.keys(ultimateEvolutions).some((region) => ((trainerLevel >= regionUltimateEvolutionsUnlockerLevel) && states.regions.some(trainerRegion => trainerRegion === region)));
+                if (pokedexPlusUnlocked) {
+                    resetListPagination();
+                    setRoute(routes.pokedexPlus);
+                } else {
+                    setRoute({
+                        "page": "character",
+                        "message": `Tu n'as pas encore capturé assez de Pokémon à ${settings.region} pour accéder au Pokédex+. Je ne sais pas encore si cette technologie est vraiment au point !`,
+                        "action": () => home(setters, routes, homeConfig)
+                    });
+                }
             }
         },
         { label: "Sac à dos", img: "backpack", action: () => setRoute(routes.backpack) },
@@ -418,6 +438,7 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "profiles": { "page": "profiles" },
         "encounters": { "page": "encounters" },
         "pokedex": { "page": "pokedex" },
+        "pokedexPlus": { "page": "pokedexPlus" },
         "backpack": { "page": "backpack" },
         "rewards": { "page": "rewards" },
         "maps": { "page": "maps" },

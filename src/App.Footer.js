@@ -42,7 +42,7 @@ export const getFooter = (setters, states, routes) => {
         };
     }
 
-    if ([routes.pokedex.page, routes.rarity.page].includes(route.page)) {
+    if ([routes.pokedex.page, routes.pokedexPlus.page, routes.rarity.page].includes(route.page)) {
         const { ultimateEvolutions, regionUltimateEvolutionsUnlockerLevel } = getConfig();
         const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
         const {level: trainerLevel} = getLevelFromXp(trainerRegionXp);
@@ -59,7 +59,8 @@ export const getFooter = (setters, states, routes) => {
         });
 
         const collections = {
-            [routes.pokedex.page]: () => trainerPokedex.flatMap(pokemon => [
+            [routes.pokedex.page]: () => trainerPokedex,
+            [routes.pokedexPlus.page]: () => trainerPokedex.flatMap(pokemon => [
                 pokemon,
                 ...pokemon.variants.
                     filter((variant) => !trainerLockedUltimateEvolutions.some(mod => variant.img.includes(mod))).

@@ -51,7 +51,7 @@ const useStyles = makeStyles(() => ({
     backgroundSize: "cover",
     height: "100%",
     minHeight: "100vh",
-    paddingBottom: [routes.encounters.page, routes.pokedex.page, routes.rarity.page].includes(route.page) ? "86px" : "0px"
+    paddingBottom: [routes.encounters.page, routes.pokedex.page, routes.pokedexPlus.page, routes.rarity.page].includes(route.page) ? "86px" : "0px"
   }),
   cardGrid: {
     display: 'flex',
@@ -195,6 +195,12 @@ const App = () => {
       case "pokedex": {
         const { pagination } = listPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
+        const config = { key: "img", displayMode: "pokedex" };
+        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+      }
+      case "pokedexPlus": {
+        const { pagination } = listPagination;
+        const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedexPlus) });
         const config = { key: "img", displayMode: "pokedex" };
         return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
       }

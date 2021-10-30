@@ -5604,6 +5604,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokedex+.svg",
+        "revision": null
+    },
+    {
         "url": "/img/pokedex.svg",
         "revision": null
     },
@@ -8773,6 +8777,22 @@
     },
     {
         "url": "/img/pokemon/648.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/649-aqua.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/649-cryo.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/649-pyro.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/649-shock.png",
         "revision": null
     },
     {
