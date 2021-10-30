@@ -106,6 +106,7 @@ export const getMenu = (routes, setters, states) => {
     const version = `${commitDate.toLocaleDateString([], { day: "2-digit", month: "2-digit", year: "2-digit" })} ${commitDate.toLocaleTimeString([], { timeStyle: 'short' })}`;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level];
     return [
+        { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
         {
             "label": "Pokedex",
@@ -138,7 +139,6 @@ export const getMenu = (routes, setters, states) => {
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
         { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
         { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
-        { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
         { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) },
         {
