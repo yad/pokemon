@@ -335,9 +335,11 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
         const { seed, date } = getSeed(today, -i);
         const pokemon = getPokemonFromSeed(pokedex, ratesPokemons, seed);
         i += 1;
+        const uuid = seed.toString();
 
         const statusPokemon = {
             ...pokemon,
+            uuid,
             "status": getStatus(trainerStatsPokedex, pokemon.id),
         }
         const variantPokemon = {
