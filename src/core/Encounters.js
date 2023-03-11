@@ -351,10 +351,8 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
             "evolveInfo": shouldEvolve(trainerStatsPokedex, trainerVariants, variantPokemon, regions, currentRegion, variantsPercent, trainerLevel)
         }
 
-        const {isLegendary, isMythical, status, evolveInfo, img} = evolvePokemon;
-        if (isLegendary ||
-            isMythical ||
-            status !== "caught" ||
+        const {status, evolveInfo, img} = evolvePokemon;
+        if (status !== "caught" ||
             evolveInfo.regionChainEvolution.some((evolution) => evolution.status !== "caught") ||
             (img.includes("-") && !trainerVariants.includes(img))) {
             pokemons.push({
