@@ -1,4 +1,5 @@
-import {types} from "./pokedex/index.json";
+import pokedexIndex from "./pokedex/index.json";
+const { types } = pokedexIndex;
 
 const colors = {
 	normal: '#A8A77A',

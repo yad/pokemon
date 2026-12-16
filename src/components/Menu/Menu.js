@@ -1,23 +1,22 @@
-import React from 'react';
+import { useState } from 'react';
 import clsx from 'clsx';
-import { makeStyles, useTheme } from '@material-ui/core/styles';
-import Drawer from '@material-ui/core/Drawer';
-import CssBaseline from '@material-ui/core/CssBaseline';
-import AppBar from '@material-ui/core/AppBar';
-import Toolbar from '@material-ui/core/Toolbar';
-import List from '@material-ui/core/List';
-import Typography from '@material-ui/core/Typography';
-import Divider from '@material-ui/core/Divider';
-import IconButton from '@material-ui/core/IconButton';
-import MenuIcon from '@material-ui/icons/Menu';
-import ChevronLeftIcon from '@material-ui/icons/ChevronLeft';
-import ChevronRightIcon from '@material-ui/icons/ChevronRight';
-import ListItem from '@material-ui/core/ListItem';
-import ListItemIcon from '@material-ui/core/ListItemIcon';
-import ListItemText from '@material-ui/core/ListItemText';
-import CircularProgress from '@material-ui/core/CircularProgress';
-import LinearProgress from '@material-ui/core/LinearProgress';
-import { Icon } from "@material-ui/core";
+import { makeStyles, useTheme } from '@mui/styles';
+import Drawer from '@mui/material/Drawer';
+import AppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import List from '@mui/material/List';
+import Typography from '@mui/material/Typography';
+import Divider from '@mui/material/Divider';
+import IconButton from '@mui/material/IconButton';
+import MenuIcon from '@mui/icons-material/Menu';
+import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import ListItemButton from '@mui/material/ListItemButton';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import CircularProgress from '@mui/material/CircularProgress';
+import LinearProgress from '@mui/material/LinearProgress';
+import { Icon } from '@mui/material';
 import {getConfig} from "../../core";
 
 const drawerWidth = 240;
@@ -31,7 +30,8 @@ const useStyles = makeStyles((theme) => ({
       easing: theme.transitions.easing.sharp,
       duration: theme.transitions.duration.leavingScreen,
     }),
-    "background-color": "#CC0000"
+    "background-color": "#CC0000",
+    backgroundColor: "#CC0000"
   },
   appBarShift: {
     width: `calc(100% - ${drawerWidth}px)`,
@@ -91,7 +91,7 @@ const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVar
   const dotOffset = (56 / 2) - 6;
 
   return (
-    <React.Fragment>
+    <>
       <Typography variant="caption" style={{ position: "absolute", right, width: "56px", textAlign: "center" }}>
         <div>{caughtNumber}</div>
         <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width }} />
@@ -99,7 +99,7 @@ const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVar
       </Typography>
       <CircularProgress size={56} style={{ position: "absolute", right, padding: "1px", transform: "rotate(180deg)" }} variant="determinate" color="inherit" value={caughtPercent} />
       <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "absolute", "right": right + dotOffset }}></div>
-    </React.Fragment>
+    </>
   )
 };
 
@@ -113,7 +113,7 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, di
   const dotOffset = (56 / 2) - 4;
 
   return (
-    <React.Fragment>
+    <>
       <Typography variant="caption" style={{ position: "absolute", right, width: "56px", textAlign: "center", padding: 2, color: "gold" }}>
         <div style={{color: "gold"}}>{variantsNumber}</div>
         <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width, color: "gold" }} />
@@ -121,14 +121,14 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, di
       </Typography>
       <CircularProgress size={56} style={{ position: "absolute", right, padding: "1px", transform: "rotate(180deg)", color: "gold" }} variant="determinate" color="inherit" value={variantsPercent} />
       <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "absolute", "right": right + dotOffset, color: "gold" }}></div>
-    </React.Fragment>
+    </>
   );
 }
 
 const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, trainerRegionXp, level, levelXp, previousXp, menu }) => {
   const classes = useStyles();
   const theme = useTheme();
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = useState(false);
 
   const { regionUltimateEvolutionsUnlockerLevel, maxGameLevel } = getConfig();
   const xpProgress = level >= maxGameLevel ? 0 : Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
@@ -144,12 +144,12 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
 
   return (
     <div className={classes.root}>
-      <CssBaseline />
       <AppBar
         position="fixed"
         className={clsx(classes.appBar, {
           [classes.appBarShift]: open,
         })}
+        sx={{ backgroundColor: "#CC0000" }}
       >
         <Toolbar>
           <IconButton
@@ -188,7 +188,7 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
         <List>
           {menu.map(({ label, img, action }) => (
             <div key={label}>
-              <ListItem button onClick={() => {
+              <ListItemButton onClick={() => {
                 handleDrawerClose();
                 action();
               }}>
@@ -198,19 +198,12 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
                   </Icon>
                 </ListItemIcon>
                 <ListItemText primary={label} />
-              </ListItem>
+              </ListItemButton>
               <Divider />
             </div>
           ))}
         </List>
       </Drawer>
-      <main
-        className={clsx(classes.content, {
-          [classes.contentShift]: open,
-        })}
-      >
-        <div className={classes.drawerHeader} />
-      </main>
     </div>
   );
 }

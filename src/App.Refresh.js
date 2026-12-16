@@ -3,12 +3,15 @@ import { useEffect } from 'react';
 import { getLastUuid, getConfig, saveTrainerSettings } from "./core";
 import { getEncounters } from "./App.fn";
 
-export const registerRefresh = (setters, states, routes) => {
+export const useRefresh = (setters, states, routes) => {
     const { setLastUUID, setRoute, setDisplayedPokemons, setSettings } = setters;
     const { lastUUID, route, trainerAllCaught, trainerStatsPokedex, trainerVariants, settings } = states;
     const { pokeballs } = getConfig();
     useEffect(() => {
         const interval = setInterval(() => {
+            const newSettings = {...settings};
+            let settingsChanged = false;
+
             if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
                 const uuid = getLastUuid();
                 if (uuid !== lastUUID) {
@@ -36,46 +39,53 @@ export const registerRefresh = (setters, states, routes) => {
                     const reFill = now.getTime();
 
                     const oldKey = `lastReFill${pokeball}`;
-                    delete settings[oldKey];
+                    if (oldKey in newSettings) {
+                        delete newSettings[oldKey];
+                        settingsChanged = true;
+                    }
 
                     const key = `lastReFill-${pokeball}`;
-                    if (!settings[key]) {
+                    if (!newSettings[key]) {
                         const defaultRefill = new Date();
                         defaultRefill.setDate(defaultRefill.getDate() - ((defaultRefill.getDay() + (7 - 3)) % 7))
                         defaultRefill.setHours(9);
                         defaultRefill.setMinutes(0);
                         defaultRefill.setSeconds(0);
                         defaultRefill.setMilliseconds(0);
-                        settings[key] = defaultRefill.getTime();
+                        newSettings[key] = defaultRefill.getTime();
+                        settingsChanged = true;
                     }
 
-                    if (!settings[pokeball]) {
-                        settings[pokeball] = defaultAmount;
+                    if (!(pokeball in newSettings)) {
+                        newSettings[pokeball] = defaultAmount;
+                        settingsChanged = true;
                     }
 
                     let addAmount = 0;
-                    let pastTime = settings[key];
-                    while (pastTime + timer < reFill) {
-                        addAmount += 1;
-                        pastTime += timer;
+                    let pastTime = newSettings[key];
+                    if (pastTime + timer < reFill) {
+                        addAmount = Math.ceil((reFill - pastTime) / timer) - 1;
+                        pastTime += addAmount * timer;
                         mustSave = true;
                     }
 
                     if (mustSave) {
-                        let amount = settings[pokeball] + addAmount;
+                        let amount = newSettings[pokeball] + addAmount;
                         amount = amount > 100 ? 100 : amount;
-                        settings[pokeball] = amount;
+                        newSettings[pokeball] = amount;
 
-                        settings[key] = pastTime;
-
-                        setSettings(settings);
-                        saveTrainerSettings(states.trainer, settings);
+                        newSettings[key] = pastTime;
+                        settingsChanged = true;
                     }
                 });
             }
+
+            if (settingsChanged) {
+                setSettings(newSettings);
+                saveTrainerSettings(states.trainer, newSettings);
+            }
         }, 100);
 
-        // returned function will be called on component unmount
         return () => {
             clearInterval(interval);
         }

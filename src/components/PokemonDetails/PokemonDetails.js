@@ -1,46 +1,35 @@
-import React from 'react';
-import { makeStyles } from '@material-ui/core/styles';
-import Grid from '@material-ui/core/Grid';
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardMedia from '@material-ui/core/CardMedia';
-import CardContent from '@material-ui/core/CardContent';
-import Typography from '@material-ui/core/Typography';
+import { makeStyles } from '@mui/styles';
+import Grid from '@mui/material/Grid';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardMedia from '@mui/material/CardMedia';
+import CardContent from '@mui/material/CardContent';
+import Typography from '@mui/material/Typography';
 import { getColor } from "../../core";
 import QrCode from "../QrCode"
 
-const useStyles = (pokemon) => makeStyles(() => ({
+const useStyles = makeStyles(() => ({
     grid: {
-        marginTop: 5,
-        padding: "0!important",
+        paddingTop: "0!important",
+        paddingBottom: "0!important",
     },
     button: {
         width: '100%',
     },
-    card: ({ type1, type2 }) => {
-        const color1 = getColor(type1);
-        const color2 = getColor(type2);
-        return {
-            display: 'flex',
-            flexDirection: 'column',
-            width: "100%",
-            color: "#FFFFFF",
-            height: "87vh",
-            background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
-        };
+    card: {
+        display: 'flex',
+        flexDirection: 'column',
+        width: "100%",
+        color: "#FFFFFF",
+        height: "87vh",
     },
-    cardQrCode: ({ type1, type2 }) => {
-        const color1 = getColor(type1);
-        const color2 = getColor(type2);
-        return {
-            display: 'flex',
-            flexDirection: 'column',
-            width: "100%",
-            color: "#FFFFFF",
-            height: "87vh",
-            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
-            alignItems: "center",
-        }
+    cardQrCode: {
+        display: 'flex',
+        flexDirection: 'column',
+        width: "100%",
+        color: "#FFFFFF",
+        height: "87vh",
+        alignItems: "center",
     },
     cardMedia: {
         backgroundSize: "contain",
@@ -88,10 +77,14 @@ const useStyles = (pokemon) => makeStyles(() => ({
     typographyBody: {
         margin: "35px"
     }
-}))(pokemon);
+}));
 
 const PokemonDetails = ({ pokemon, region, action }) => {
-    const classes = useStyles(pokemon);
+    const classes = useStyles();
+    const color1 = getColor(pokemon.type1);
+    const color2 = getColor(pokemon.type2);
+    const cardBg = `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`;
+    const cardQrBg = `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`;
 
     const value = JSON.stringify({
         id: pokemon.id,
@@ -102,34 +95,35 @@ const PokemonDetails = ({ pokemon, region, action }) => {
     const [displayText, ...displayTexts] = pokemon.displayTexts;
 
     return (
-        <Grid className={classes.grid} container spacing={4}>
-            <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+        <Grid className={classes.grid} container spacing={1} sx={{ mt: "16px", justifyContent: "center" }}>
+            <Grid className={classes.grid} size={{ xs: 12, sm: 12, md: 12 }}>
                 <Button className={classes.button} onClick={action}>
-                    <Card className={classes.card}>
+                    <Card className={classes.card} sx={{ background: cardBg, color: "#FFFFFF" }}>
                         <CardMedia
                             className={classes[`cardMedia${pokemon.mod === "ultimates" ? "Ultimates" : ""}`]}
                             image={pokemon.img}
                             title=""
                             alt=""
+                            style={{ backgroundSize: "contain" }}
                         />
                         <CardContent className={classes.cardContent}>
-                            <Typography variant="h4" component="h2">
+                            <Typography variant="h4" component="h2" color="inherit">
                                 {pokemon.name}
                             </Typography>
-                            <Typography variant="h5" component="h3">
+                            <Typography variant="h5" component="h3" color="inherit">
                                 {pokemon.modifier}
                             </Typography>
-                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                            <Typography variant="body1" component="h3" className={classes.typographyBody} color="inherit">
                                 {displayText}
                             </Typography>
                         </CardContent>
                     </Card>
                 </Button>
                 <Button className={classes.button} onClick={action}>
-                    <Card className={classes.card}>
+                    <Card className={classes.card} sx={{ background: cardBg, color: "#FFFFFF" }}>
                         <CardContent className={classes.cardContent}>
                             {displayTexts.map((text, index) => (
-                                <Typography key={index} variant="body1" component="h3" className={classes.typographyBody}>
+                                <Typography key={index} variant="body1" component="h3" className={classes.typographyBody} color="inherit">
                                     {text}
                                 </Typography>
                             ))}
@@ -137,15 +131,15 @@ const PokemonDetails = ({ pokemon, region, action }) => {
                     </Card>
                 </Button>
                 <Button className={classes.button} onClick={action}>
-                    <Card className={classes.cardQrCode}>
+                    <Card className={classes.cardQrCode} sx={{ background: cardQrBg, color: "#FFFFFF" }}>
                         <CardContent>
-                            <Typography variant="h4" component="h2">
+                            <Typography variant="h4" component="h2" color="inherit">
                                 Code Pokamera
                             </Typography>
                         </CardContent>
                         <QrCode className={classes.qrcode} text={value}></QrCode>
                         <CardContent>
-                            <Typography variant="body1" component="h3" className={classes.typographyBody}>
+                            <Typography variant="body1" component="h3" className={classes.typographyBody} color="inherit">
                                 Partage ce Pokémon à un(e) ami(e), il lui suffit de passer ce code au Pokamera !
                             </Typography>
                         </CardContent>

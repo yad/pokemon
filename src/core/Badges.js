@@ -1,4 +1,5 @@
-import {badges} from "./pokedex/index.json";
+import pokedexIndex from "./pokedex/index.json";
+const { badges } = pokedexIndex;
 import {hasAllPokemonType} from ".";
 
 const getBadgeForTypeRegion = (type, region) => badges.

@@ -55,7 +55,7 @@ const getConfig = () => {
         rareSkins: [25],
         baseUltimatesRate: 10,
         raresRates: 50,
-        ...(process.env.NODE_ENV === "production" ? {} : devConfig)
+        ...(import.meta.env.PROD ? {} : devConfig)
     }
 
     return config;

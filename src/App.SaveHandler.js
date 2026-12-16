@@ -1,14 +1,14 @@
 import { useFilePicker } from 'use-file-picker';
 
 import {
-    saveTrainerCaught, saveTrainerPokedex, saveTrainerVariants
+    saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants
 } from "./core";
 
 import { addRegionCaught } from "./App.fn";
 
-export const getSaveHandler = (states) => {
+export const useSaveHandler = (states) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, trainer } = states;
-    const [openFileSelector, { filesContent, loading }] = useFilePicker({
+    const { openFilePicker, filesContent, loading } = useFilePicker({
         accept: '.json',
     });
 
@@ -16,18 +16,39 @@ export const getSaveHandler = (states) => {
         try {
             const data = JSON.parse(filesContent[0].content);
 
+            let newTrainerAllCaught = trainerAllCaught;
+            let newTrainerStatsPokedex = data.pokedex ? {} : trainerStatsPokedex;
             if (data.caught) {
-                let newTrainerAllCaught = trainerAllCaught;
-                let newTrainerStatsPokedex = trainerStatsPokedex;
                 Object.entries(data.caught).forEach(([region, caught]) => Object.entries(caught).forEach(([uuid, pokemon]) => {
                     const result = addRegionCaught(newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon);
-                    // eslint-disable-next-line prefer-destructuring
-                    newTrainerAllCaught = result.newTrainerAllCaught;
-                    // eslint-disable-next-line prefer-destructuring
-                    newTrainerStatsPokedex = result.newTrainerStatsPokedex;
+                    ({ newTrainerAllCaught, newTrainerStatsPokedex } = result);
                 }));
                 saveTrainerCaught(trainer, newTrainerAllCaught);
+            }
+
+            if (data.pokedex) {
+                newTrainerStatsPokedex = Object.entries(data.pokedex).reduce((pokedex, [id, pokemon]) => {
+                    const current = trainerStatsPokedex[id] || {};
+                    const count = Math.max(current.count || 0, pokemon.count || 0);
+                    pokedex[id] = {
+                        ...current,
+                        ...pokemon,
+                        count,
+                        status: count ? "caught" : pokemon.status || current.status
+                    };
+                    return pokedex;
+                }, {...trainerStatsPokedex});
+            }
+
+            if (data.caught || data.pokedex) {
                 saveTrainerPokedex(trainer, newTrainerStatsPokedex);
+            }
+
+            if (data.settings) {
+                saveTrainerSettings(trainer, {
+                    ...data.settings,
+                    "lastSave": Date.now()
+                });
             }
 
             if (data.variants) {
@@ -41,5 +62,5 @@ export const getSaveHandler = (states) => {
         }
     }
 
-    return { openFileSelector };
+    return { openFilePicker };
 };

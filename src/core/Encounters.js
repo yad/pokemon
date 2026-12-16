@@ -2,7 +2,13 @@ import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
 import seedrandom from 'seedrandom';
 
 const cachePokemons = {};
-const getCacheForRegion = (region) => cachePokemons[region] || {};
+const getCacheForRegion = (region) => {
+    if (!cachePokemons[region]) {
+        cachePokemons[region] = {};
+    }
+
+    return cachePokemons[region];
+};
 
 const getSeed = (today, i) => {
     const currDate = new Date(today);
@@ -200,8 +206,8 @@ const getVariantInfo = (trainerRegions, trainerVariants, pokemon, variantsPercen
 const getLevel = ({uuid, minLevel, maxLevel, isLegendary, isMythical, mod}, trainerLevel) => {
     const {maxGameLevel} = getConfig();
 
-    let useMinLevel = minLevel;
-    let useMaxLevel = maxLevel;
+    let useMinLevel;
+    let useMaxLevel;
 
     if (trainerLevel < minLevel) {
         useMinLevel = minLevel;
@@ -327,9 +333,14 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
 };
 
 const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerVariants, regions, currentRegion, variantsPercent, trainerLevel) => {
+    if (!pokedex.length || limit <= 0) {
+        return [];
+    }
+
     const ratesPokemons = getSumRatesPokemons(pokedex);
     const today = new Date();
     const pokemons = [];
+    const maxScan = 7 * 24 * 60;
     let i = 0;
     do {
         const { seed, date } = getSeed(today, -i);
@@ -361,7 +372,7 @@ const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerV
                 "status": "view"
             })
         }
-    } while (pokemons.length < limit);
+    } while (pokemons.length < limit && i < maxScan);
 
     return pokemons;
 };

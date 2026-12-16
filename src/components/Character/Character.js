@@ -1,33 +1,26 @@
-import React from 'react';
-import { makeStyles } from '@material-ui/core/styles';
-import Grid from '@material-ui/core/Grid';
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardMedia from '@material-ui/core/CardMedia';
-import CardContent from '@material-ui/core/CardContent';
-import CardActions from '@material-ui/core/CardActions';
-import Typography from '@material-ui/core/Typography';
+import { makeStyles } from '@mui/styles';
+import Grid from '@mui/material/Grid';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardMedia from '@mui/material/CardMedia';
+import CardContent from '@mui/material/CardContent';
+import CardActions from '@mui/material/CardActions';
+import Typography from '@mui/material/Typography';
 import {getColor} from "../../core";
 
 const useStyles = makeStyles(() => ({
     grid: {
-        marginTop: 5,
-        padding: "0!important",
+        paddingTop: "0!important",
+        paddingBottom: "0!important",
     },
     button: {
         width: '100%',
     },
-    card: ({type1, type2, options}) => {
-        const color1 = getColor(type1);
-        const color2 = getColor(type2);
-        return {
-            display: 'flex',
-            flexDirection: 'column',
-            width: "100%",
-            color: "#FFFFFF",
-            height: options && options.length ? "80vh" : "90vh",
-            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
-        }
+    card: {
+        display: 'flex',
+        flexDirection: 'column',
+        width: "100%",
+        color: "#FFFFFF",
     },
     cardMedia: {
         backgroundSize: "contain",
@@ -53,14 +46,9 @@ const useStyles = makeStyles(() => ({
         top: "0px",
         left: "0px",
     },
-    cardActions: ({type1, type2}) => {
-        const color1 = getColor(type1);
-        const color2 = getColor(type2);
-        return {
-            justifyContent: "space-around",
-            color: "#FFFFFF",
-            background: `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`,
-        }
+    cardActions: {
+        justifyContent: "space-around",
+        color: "#FFFFFF",
     }
 }));
 
@@ -86,16 +74,16 @@ const Character = ({character, region, message, options, action}) => {
     };
   }
 
-  const classes = useStyles({
-    options,
-    "type1": useCharacter.characterType,
-    "type2": useCharacter.characterType,
-  });
+  const classes = useStyles();
+  const color1 = getColor(useCharacter.characterType);
+  const color2 = getColor(useCharacter.characterType);
+  const cardBg = `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`;
+  const cardHeight = options && options.length ? "80vh" : "90vh";
 
   const renderOptions = () => {
     if (options) {
         return (<Card>
-            <CardActions className={classes.cardActions}>
+            <CardActions className={classes.cardActions} style={{ background: cardBg }}>
                 {options && options.map(({label, action: optionAction}) => (
                     <Button key={label} size="medium" color="primary" style={{color: "#FFFFFF"}} onClick={optionAction}>
                         {label}
@@ -110,15 +98,16 @@ const Character = ({character, region, message, options, action}) => {
 
 
   return (
-    <Grid className={classes.grid} container spacing={4}>
-        <Grid item className={classes.grid} xs={12} sm={12} md={12}>
+    <Grid className={classes.grid} container spacing={1} sx={{ mt: "16px", justifyContent: "center" }}>
+        <Grid className={classes.grid} size={{ xs: 12, sm: 12, md: 12 }}>
             <Button className={classes.button} onClick={action}>
-                <Card className={classes.card}>
+                <Card className={classes.card} sx={{ background: cardBg, height: cardHeight }}>
                     <CardMedia
                         className={classes.cardMedia}
                         image={`img/characters/${useCharacter.characterCode}.png`}
                         title=""
                         alt=""
+                        style={{ backgroundSize: "contain" }}
                     />
                     <CardContent className={classes.cardContent}>
                         <Typography variant="h6" color="textPrimary" style={{color: "#FFFFFF"}} component="h3">

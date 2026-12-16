@@ -1,4 +1,5 @@
-import {totalPokemon, totalSkins} from "./pokedex/index.json";
+import pokedexIndex from "./pokedex/index.json";
+const { totalPokemon, totalSkins } = pokedexIndex;
 
 const SAVE_NAME = "pkmn-save";
 

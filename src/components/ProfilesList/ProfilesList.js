@@ -1,74 +1,53 @@
-import React from 'react';
-import { makeStyles } from '@material-ui/core/styles';
-import Grid from '@material-ui/core/Grid';
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardMedia from '@material-ui/core/CardMedia';
-import CardContent from '@material-ui/core/CardContent';
-import Typography from '@material-ui/core/Typography';
+import Grid from '@mui/material/Grid';
+import Card from '@mui/material/Card';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardMedia from '@mui/material/CardMedia';
+import CardContent from '@mui/material/CardContent';
+import Typography from '@mui/material/Typography';
 
-const useStyles = makeStyles(() => ({
-    grid: {
-        marginTop: 5,
-        padding: "0!important",
-        textAlign: "center"
-    },
-    button: {
-    },
-    card: {
-        height: '100%',
-        display: 'flex',
-        flexDirection: 'column',
-        // width: "40%",
-    },
-    cardMedia: {
-        backgroundSize: "contain",
-        backgroundPosition: "top",
-        width: "327px",
-        height: "200px",
-    },
-    cardContent: {
-        flexGrow: 1,
-        padding: "16px 0px 0px 0px",
-    },
-    cardHeader: {
-        display: "inline",
-        position: "absolute",
-        top: "0px",
-        left: "0px",
-    },
-}));
-
-const ProfilesList = ({trainers, action}) => {
-  const classes = useStyles();
-
-  return (
-    <Grid className={classes.grid} container spacing={4}>
-      {trainers.map((trainer) => (
-        <Grid item key={trainer.name} className={classes.grid} xs={12} sm={6}>
-            <Button className={classes.button} onClick={() => action(trainer.name)}>
-                <Card className={classes.card}>
-                    <CardMedia
-                        className={classes.cardMedia}
-                        image={`img/characters/${trainer.name}.png`}
-                        title=""
-                        alt=""
-                    />
-                    <CardContent className={classes.cardContent}>
-                        <Typography gutterBottom variant="h5" component="h2">
-                            {trainer.name}
-                        </Typography>
-                        <Typography gutterBottom variant="subtitle1" component="h3">
-                            {trainer.progress}
-                        </Typography>
-                    </CardContent>
-                </Card>
-            </Button>
-        </Grid>
-      ))}
-    </Grid>
-  );
-}
+const ProfilesList = ({trainers, action}) => (
+    <>
+      <header className="profile-list-header">
+        <Typography variant="overline" color="primary" sx={{ fontWeight: 800, letterSpacing: '0.14em' }}>
+          PokéApp
+        </Typography>
+        <Typography component="h1" variant="h4">
+          Choisir un profil
+        </Typography>
+        <Typography color="text.secondary">
+          Reprends ton aventure et retrouve ta progression.
+        </Typography>
+      </header>
+      <Grid container spacing={{ xs: 2, sm: 2.5 }} sx={{ justifyContent: 'center', pb: 4 }}>
+        {trainers.filter((trainer) => trainer.name).map((trainer) => (
+          <Grid key={trainer.name} size={{ xs: 12, sm: 6, md: 4 }}>
+            <Card sx={{ height: '100%', overflow: 'hidden', transition: 'transform 180ms ease, box-shadow 180ms ease', '&:hover': { transform: 'translateY(-3px)' }, '@media (prefers-reduced-motion: reduce)': { transition: 'none', '&:hover': { transform: 'none' } } }}>
+              <CardActionArea
+                onClick={() => action(trainer.name)}
+                aria-label={`Charger le profil ${trainer.name}`}
+                sx={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'stretch' }}
+              >
+                <CardMedia
+                  component="img"
+                  image={`/img/characters/${trainer.name}.png`}
+                  alt={`Personnage du profil ${trainer.name}`}
+                  sx={{ height: 210, objectFit: 'contain', p: 2, bgcolor: '#f8f9fc' }}
+                />
+                <CardContent sx={{ width: '100%', textAlign: 'center', py: 2 }}>
+                  <Typography component="h2" variant="h6" sx={{ fontWeight: 700, textTransform: 'capitalize' }}>
+                    {trainer.name}
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    {trainer.progress}
+                  </Typography>
+                </CardContent>
+              </CardActionArea>
+            </Card>
+          </Grid>
+        ))}
+      </Grid>
+    </>
+);
 
 
 export default ProfilesList;

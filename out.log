@@ -1,0 +1,83 @@
+
+> pokeapp@0.1.0 build
+> vite build
+
+[36mvite v8.4.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+
+PWA v2.0.0
+Building src/service-worker.js service worker ("es" format)...
+[36mvite v8.4.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 100 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/service-worker.mjs  2,036.65 kB Ôöé gzip: 421.35 kB
+
+[32mÔ£ô built in 71ms[39m
+
+PWA v2.0.0
+mode      injectManifest
+format:   es
+precache  1 entries (0.00 KiB)
+files generated
+  dist/service-worker.js
+
+
+✗ Build failed in 25ms
+
+ WARN  inlineDynamicImports option is deprecated, please use codeSplitting: false instead.
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+warnings
+  One of the glob patterns doesn't match any files. Please remove or fix the following: {
+  "globDirectory": "D:\\repo\\pokemon\\dist",
+  "globPattern": "**/*.{html,js,css,ico,json,webmanifest}",
+  "globIgnores": [
+    "**/node_modules/**/*",
+    "service-worker.js",
+    "service-worker.js"
+  ]
+}
+
+error during build:
+  Build failed with 2 errors:
+
+  [PARSE_ERROR] Unexpected JSX expression
+      ╭─[ src/index.js:37:13 ]
+      │
+   37 │ root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
+      │             ┬
+      │             ╰──
+      │
+      │ Help: JSX syntax is disabled and should be enabled via the parser options
+  ────╯
+
+  [plugin vite-plugin-pwa:build]
+  Error: Build failed with 1 error:
+
+  [PARSE_ERROR] Unexpected JSX expression
+      ╭─[ src/index.js:37:13 ]
+      │
+   37 │ root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
+      │             ┬
+      │             ╰──
+      │
+      │ Help: JSX syntax is disabled and should be enabled via the parser options
+  ────╯
+      at aggregateBindingErrorsIntoJsError (file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:142:18)
+      at plugin (file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/create-bundler-option-BpnDeInM.mjs:2144:75)
+      at file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/create-bundler-option-BpnDeInM.mjs:2687:21
+      at aggregateBindingErrorsIntoJsError (file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:142:18)
+      at unwrapBindingResult (file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:110:128)
+      at #build (file:///D:/repo/pokemon/node_modules/rolldown/dist/shared/rolldown-B338efnl.mjs:120:26)
+      at async buildEnvironment (file:///D:/repo/pokemon/node_modules/vite/dist/node/chunks/node.js:35605:66)
+      at async Object.build (file:///D:/repo/pokemon/node_modules/vite/dist/node/chunks/node.js:36045:19)
+      at async Object.buildApp (file:///D:/repo/pokemon/node_modules/vite/dist/node/chunks/node.js:36042:153)
+      at async CAC.<anonymous> (file:///D:/repo/pokemon/node_modules/vite/dist/node/cli.js:1045:3) {
+    errors: [Getter/Setter]
+  }

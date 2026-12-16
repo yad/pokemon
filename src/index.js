@@ -1,16 +1,40 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import { ThemeProvider, createTheme } from '@mui/material/styles';
+import { ThemeProvider as LegacyThemeProvider } from '@mui/styles';
+import CssBaseline from '@mui/material/CssBaseline';
 import './index.css';
 import App from './App';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 import reportWebVitals from './reportWebVitals';
 
-ReactDOM.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-  document.getElementById('root')
-);
+const theme = createTheme({
+  palette: {
+    primary: { main: '#c62828' },
+    secondary: { main: '#f0a52b' },
+    background: { default: '#f6f7fb', paper: '#ffffff' },
+    text: { primary: '#1e293b', secondary: '#64748b' },
+  },
+  shape: { borderRadius: 14 },
+  typography: {
+    fontFamily: '"Inter", "Segoe UI", "Roboto", sans-serif',
+    button: { fontWeight: 700, textTransform: 'none' },
+  },
+  components: {
+    MuiCard: {
+      styleOverrides: {
+        root: {
+          border: '1px solid #e8ebf1',
+          boxShadow: '0 8px 24px rgba(30, 41, 59, 0.06)',
+        },
+      },
+    },
+  },
+});
+
+const root = createRoot(document.getElementById('root'));
+root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
 
 // If you want your app to work offline and load faster, you can change
 // unregister() to register() below. Note this comes with some pitfalls.

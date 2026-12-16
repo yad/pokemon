@@ -1,5 +1,5 @@
-import React, {useEffect} from 'react';
-import { makeStyles } from '@material-ui/core/styles';
+import { useEffect } from 'react';
+import { makeStyles } from '@mui/styles';
 
 import {getColor} from "../../core";
 

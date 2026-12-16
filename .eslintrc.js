@@ -1,13 +1,18 @@
 module.exports = {
+    "root": true,
     "ignorePatterns": ["!**/src/*.js"],
+    "settings": {
+        "react": {
+            "version": "detect"
+        }
+    },
     "env": {
         "browser": true,
         "es2021": true,
         "node": true
     },
     "extends": [
-        "eslint:recommended",
-        "plugin:react/recommended"
+        "eslint:recommended"
     ],
     "parserOptions": {
         "ecmaFeatures": {
@@ -16,7 +21,6 @@ module.exports = {
         "ecmaVersion": 12,
         "sourceType": "module"
     },
-    "plugins": ["react"],
     "rules": {
         "accessor-pairs": "error",
         "array-bracket-newline": "error",
@@ -78,6 +82,7 @@ module.exports = {
                 "allowArrowFunctions": true
             }
         ],
+        "init-declarations": "off",
         "function-call-argument-newline": [
             "error",
             "consistent"
@@ -94,7 +99,7 @@ module.exports = {
             "beside"
         ],
         "indent": "off",
-        "init-declarations": "error",
+        "init-declarations": "off",
         "jsx-quotes": [
             "error",
             "prefer-double"
@@ -304,6 +309,5 @@ module.exports = {
             "error",
             "never"
         ],
-        "react/prop-types": "off"
     }
 };

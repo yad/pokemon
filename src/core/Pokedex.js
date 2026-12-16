@@ -1,4 +1,9 @@
-import {regions} from "./pokedex/index.json";
+import pokedexIndex from "./pokedex/index.json";
+const { regions } = pokedexIndex;
+const pokedexByRegion = import.meta.glob("./pokedex/pokedex.*.json", {
+    eager: true,
+    import: "default"
+});
 
 const getSumRatesPokemons = arr => arr.reduce((acc, curr) => {
     acc.pokemons.unshift({"id": curr.id, "min": acc.sum, "max": acc.sum + curr.rate});
@@ -9,13 +14,7 @@ const getSumRatesPokemons = arr => arr.reduce((acc, curr) => {
     "sum": 0
 });
 
-const getPokedex = (region) => {
-    try {
-        return require(`./pokedex/pokedex.${region}.json`);
-    } catch {
-        return [];
-    }
-};
+const getPokedex = (region) => pokedexByRegion[`./pokedex/pokedex.${region}.json`] || [];
 
 const getChainEvolution = (evolutionChain, unlockedRegions) => {
     const pokemon = [];

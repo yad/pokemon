@@ -1,6 +1,6 @@
-import React from 'react';
-import { makeStyles } from '@material-ui/core/styles';
-import Container from '@material-ui/core/Container';
+import { useState, useRef, useEffect } from 'react';
+import { useNavigate, useParams, Routes, Route } from 'react-router-dom';
+import Container from '@mui/material/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Caught from "./components/Caught";
@@ -39,114 +39,127 @@ import {
 } from "./App.fn";
 
 import { getFooter } from "./App.Footer";
-import { getSaveHandler } from './App.SaveHandler';
-import { registerRefresh } from "./App.Refresh";
+import { useSaveHandler } from './App.SaveHandler';
+import { useRefresh } from "./App.Refresh";
 
-const useStyles = makeStyles(() => ({
-  wrapper: ({ routes, route }) => ({
-    backgroundImage: "url('img/placeholder.jpg')",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat",
-    backgroundAttachment: "fixed",
-    backgroundSize: "cover",
-    height: "100%",
-    minHeight: "100vh",
-    paddingBottom: [routes.encounters.page, routes.pokedex.page, routes.pokedexPlus.page, routes.rarity.page].includes(route.page) ? "86px" : "0px"
-  }),
-  cardGrid: {
-    display: 'flex',
-    paddingTop: 0
-  },
-}));
+const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'rarity', 'profiles', 'default']);
 
 const App = () => {
   const { radarMaxDisplay } = getConfig();
+  const navigate = useNavigate();
+  const { trainer: trainerParam, page: pageParam } = useParams();
 
   const trainers = getProfiles();
 
-  const [trainer, setTrainer] = React.useState("");
-  const [trainerAllCaught, setTrainerAllCaught] = React.useState({});
-  const [trainerStatsPokedex, setTrainerStatsPokedex] = React.useState({});
-  const [trainerVariants, setTrainerVariants] = React.useState([]);
-  const [settings, setSettings] = React.useState({
+  const trainerRef = useRef('');
+  const [trainer, setTrainerState] = useState('');
+  const setTrainer = (name) => {
+    trainerRef.current = name;
+    setTrainerState(name);
+  };
+  const [trainerAllCaught, setTrainerAllCaught] = useState({});
+  const [trainerStatsPokedex, setTrainerStatsPokedex] = useState({});
+  const [trainerVariants, setTrainerVariants] = useState([]);
+  const [settings, setSettings] = useState({
     "region": ""
   });
-  const [route, setRoute] = React.useState("");
-  const [displayedPokemons, setDisplayedPokemons] = React.useState([]);
-  const [lastUUID, setLastUUID] = React.useState("-1");
+  const [transientRoute, setTransientRoute] = useState(null);
+  const [displayedPokemons, setDisplayedPokemons] = useState([]);
+  const [lastUUID, setLastUUID] = useState("-1");
 
   const paginationDefaults = {
     "index": 0,
     "pagination": []
   };
-  const [listPagination, setListPagination] = React.useState(paginationDefaults);
+  const [listPagination, setListPagination] = useState(paginationDefaults);
   const resetListPagination = () => setListPagination(paginationDefaults);
 
-  const { setters, states } = (() => {
-    const pokedex = settings.region ? getPokedex(settings.region) : [];
-    const regions = getTrainerRegions(trainerStatsPokedex);
-    const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
+  const pokedex = settings.region ? getPokedex(settings.region) : [];
+  const regions = getTrainerRegions(trainerStatsPokedex);
+  const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
 
-    const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
-    const {level, levelXp, previousXp} = getLevelFromXp(trainerRegionXp);
+  const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
+  const { level, levelXp, previousXp } = getLevelFromXp(trainerRegionXp);
 
-    const { variantsNumber, maxVariants, variantsPercent } = getTrainerVariants(trainerPokedex, trainerVariants, regions, level);
+  const { variantsNumber, maxVariants, variantsPercent } = getTrainerVariants(trainerPokedex, trainerVariants, regions, level);
 
-    return {
-
-      "setters": {
-        setTrainer,
-        setTrainerAllCaught,
-        setTrainerStatsPokedex,
-        setTrainerVariants,
-        setSettings,
-        setRoute,
-        setDisplayedPokemons,
-        setLastUUID,
-        setListPagination,
-        resetListPagination
-      },
-
-      "states": {
-        trainer,
-        trainerAllCaught,
-        trainerStatsPokedex,
-        trainerVariants,
-        settings,
-        route,
-        displayedPokemons,
-        lastUUID,
-        listPagination,
-
-        pokedex,
-        regions,
-
-        trainerPokedex,
-        trainerRegionXp,
-        level,
-        levelXp,
-        previousXp,
-
-        caughtNumber,
-        maxCaught,
-        caughtPercent,
-
-        variantsNumber,
-        maxVariants,
-        variantsPercent
+  const setRoute = (routeObj) => {
+    const page = routeObj?.page || routeObj || '';
+    if (STABLE_PAGES.has(page)) {
+      setTransientRoute(null);
+      const t = trainerRef.current;
+      if (page === 'profiles' || page === 'default' || !t) {
+        navigate('/');
+      } else if (page === 'encounters') {
+        navigate(`/${t}`);
+      } else {
+        navigate(`/${t}/${page}`);
       }
-    };
+    } else {
+      setTransientRoute(routeObj);
+    }
+  };
 
-  })();
+  const route = transientRoute || { page: pageParam || (trainerParam ? 'encounters' : 'default') };
 
-  const { openFileSelector } = getSaveHandler(states);
-  const routes = getRoutes(setters, states, openFileSelector);
-  const classes = useStyles({ routes, route });
+  const setters = {
+    setTrainer,
+    setTrainerAllCaught,
+    setTrainerStatsPokedex,
+    setTrainerVariants,
+    setSettings,
+    setRoute,
+    setDisplayedPokemons,
+    setLastUUID,
+    setListPagination,
+    resetListPagination
+  };
 
-  registerRefresh(setters, states, routes);
+  const states = {
+    trainer,
+    trainerAllCaught,
+    trainerStatsPokedex,
+    trainerVariants,
+    settings,
+    route,
+    displayedPokemons,
+    lastUUID,
+    listPagination,
+
+    pokedex,
+    regions,
+
+    trainerPokedex,
+    trainerRegionXp,
+    level,
+    levelXp,
+    previousXp,
+
+    caughtNumber,
+    maxCaught,
+    caughtPercent,
+
+    variantsNumber,
+    maxVariants,
+    variantsPercent
+  };
+
+  const { openFilePicker } = useSaveHandler(states);
+  const routes = getRoutes(setters, states, openFilePicker);
+
+  useEffect(() => {
+    if (trainerParam && trainerParam !== trainer) {
+      loadTrainer(trainerParam, setters, routes);
+      if (pageParam && STABLE_PAGES.has(pageParam)) {
+        navigate(`/${trainerParam}/${pageParam}`, { replace: true });
+      }
+    }
+  }, [trainerParam, trainer, pageParam, navigate]);
+
+  useRefresh(setters, states, routes);
 
   const withContainer = (component) => (
-    <Container className={classes.cardGrid} maxWidth="md">
+    <Container maxWidth="md" sx={{ pt: 0, pb: 0 }}>
       {component}
     </Container>
   );
@@ -183,8 +196,6 @@ const App = () => {
       }
       case "evolve": {
         const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
-        const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
-        const {level} = getLevelFromXp(trainerRegionXp);
         return (<Evolve
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
@@ -220,9 +231,9 @@ const App = () => {
       case "maps": {
         const action = (region) => {
           changeRegion(trainer, setSettings, settings, region);
-          const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
-          const {level} = getLevelFromXp(trainerRegionXp);
-          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level]);
+          const regionXp = (settings.levels && settings.levels[region]) || 0;
+          const { level: regionLevel } = getLevelFromXp(regionXp);
+          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, regionLevel]);
         };
         return withContainer(<Map regions={states.regions} action={action}></Map>);
       }
@@ -238,8 +249,6 @@ const App = () => {
         return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => enterCombat(pokemon, action)} config={config}></PokemonList>);
       }
       case "pokeradar": {
-        const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
-        const {level} = getLevelFromXp(trainerRegionXp);
         const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region, states.variantsPercent, level);
         const config = { key: "date", displayMode: "pokeradar" };
         return withContainer(<PokemonList displayedPokemons={uncaught} trainerVariants={trainerVariants} config={config}></PokemonList>);
@@ -258,10 +267,10 @@ const App = () => {
         return withContainer(<ProfilesList trainers={trainers} action={loadProfile}></ProfilesList>);
       }
       default: {
-        const lastSaveTrainer = getLastSaveProfile();
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);
+        const lastSaveTrainer = getLastSaveProfile();
 
-        if (lastSaveTrainer) {
+        if (lastSaveTrainer && !trainer) {
           loadProfile(lastSaveTrainer);
           return null;
         }
@@ -271,22 +280,33 @@ const App = () => {
     }
   }
 
+  const hasFooter = Boolean(getFooter(setters, states, routes));
+
   const renderFooter = () => {
     const footer = getFooter(setters, states, routes);
     return footer && (<Footer first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last}></Footer>);
   };
 
   return (
-    <React.Fragment>
-      <div className={classes.wrapper}>
+    <>
+      <div className="app-shell">
         {renderMenu()}
-        <main>
+        <main style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: hasFooter ? "64px" : "8px" }}>
           {render()}
         </main>
       </div>
       {renderFooter()}
-    </React.Fragment>
+    </>
   );
 }
 
-export default App;
+const AppRouter = () => (
+  <Routes>
+    <Route path="/" element={<App />} />
+    <Route path="/profiles" element={<App />} />
+    <Route path="/:trainer" element={<App />} />
+    <Route path="/:trainer/:page" element={<App />} />
+  </Routes>
+);
+
+export default AppRouter;

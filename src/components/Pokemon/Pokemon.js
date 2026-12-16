@@ -1,14 +1,14 @@
-import React from 'react';
-import Grid from '@material-ui/core/Grid';
-import Avatar from '@material-ui/core/Avatar';
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardContent from '@material-ui/core/CardContent';
-import CardHeader from '@material-ui/core/CardHeader';
-import CardMedia from '@material-ui/core/CardMedia';
-import Typography from '@material-ui/core/Typography';
+import { Fragment } from 'react';
+import Grid from '@mui/material/Grid';
+import Avatar from '@mui/material/Avatar';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import CardHeader from '@mui/material/CardHeader';
+import CardMedia from '@mui/material/CardMedia';
+import Typography from '@mui/material/Typography';
 
-import { makeStyles } from '@material-ui/core/styles';
+import { makeStyles } from '@mui/styles';
 
 import { getColor, getConfig } from "../../core";
 
@@ -16,43 +16,39 @@ const pokemonForms = [0, 1, 2, 3];
 
 const useStyles = makeStyles(() => ({
   "grid": {
-    padding: "0!important",
+    paddingTop: "0!important",
+    paddingBottom: "0!important",
   },
   "button": {
-    width: '100%'
+    width: '100%',
+    color: "inherit",
+    padding: "2px 0"
   },
-  "cardAdventure": (props) => {
-    const color1 = getColor(props.type1);
-    const color2 = getColor(props.type2);
-    return {
-      display: 'flex',
-      flexDirection: 'row',
-      height: "140px",
-      width: "inherit",
-      background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
-      color: "#FFFFFF"
-    }
+  "cardAdventure": {
+    display: 'flex',
+    flexDirection: 'row',
+    height: "140px",
+    width: "inherit",
+    color: "#FFFFFF"
   },
-  "cardPokedex": (props) => {
-    const color1 = getColor(props.type1);
-    const color2 = getColor(props.type2);
-    return {
-      display: 'flex',
-      flexDirection: 'row',
-      height: "70px",
-      width: "inherit",
-      background: props.status === "unk" ? "grey" : `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`,
-      color: "#FFFFFF"
-    }
+  "cardPokedex": {
+    display: 'flex',
+    flexDirection: 'row',
+    height: "66px",
+    width: "inherit",
+    alignItems: "center",
+    color: "#FFFFFF"
   },
   "cardMediaPokedex": {
+    alignSelf: "stretch",
     backgroundSize: "contain",
-    width: 64,
-    minWidth: 64,
-    margin: "7px",
+    width: 56,
+    minWidth: 56,
+    margin: "5px",
     animation: `$bounce 2s infinite linear`,
   },
   "cardMediaAdventure": {
+    alignSelf: "stretch",
     backgroundSize: "contain",
     width: 151,
     minWidth: 151,
@@ -96,7 +92,9 @@ const useStyles = makeStyles(() => ({
   },
   "cardContentMultiline": {
     flexGrow: 1,
-    padding: "3px 0px 0px 0px"
+    minWidth: 0,
+    textAlign: "left",
+    padding: "0px 8px 0px 0px!important"
   },
   ...pokemonForms.reduce((acc, index) => {
     acc[`cardHeaderPokedexAvatar${index}`] = {
@@ -213,10 +211,12 @@ const useStyles = makeStyles(() => ({
 }));
 
 const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
-  const classes = useStyles({
-    ...pokemon,
-    ...config
-  });
+  const classes = useStyles();
+
+  const color1 = getColor(pokemon.type1);
+  const color2 = getColor(pokemon.type2);
+  const adventureBg = `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`;
+  const pokedexBg = pokemon.status === "unk" ? "grey" : adventureBg;
 
   const renderSubLabel = (subLabel, modifier) => {
     if (subLabel) {
@@ -231,8 +231,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
         }
       }
       return (
-        <Typography gutterBottom variant="subtitle1" component="h3">
-          <div>{displayId}</div>
+        <Typography variant="body2" component="h3" color="inherit" sx={{ opacity: 0.85 }}>
+          {displayId}
         </Typography>
       );
     }
@@ -246,8 +246,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     if (displayMode === "pokedex") {
       return (
         <div>
-          <Typography gutterBottom variant="h5" component="h2">
-            <div>{name}</div>
+          <Typography variant="subtitle1" component="h2" noWrap color="inherit" sx={{ fontWeight: 700, lineHeight: 1.3 }}>
+            {name}
           </Typography>
           {renderSubLabel(id, modifier)}
         </div>
@@ -257,10 +257,10 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     if (displayMode === "pokeradar") {
       return (
         <div>
-          <Typography gutterBottom variant="h5" component="h2">
+          <Typography gutterBottom variant="h5" component="h2" color="inherit">
             <div>{name} {modifier}</div>
           </Typography>
-          <Typography gutterBottom variant="subtitle1" component="h3">
+          <Typography gutterBottom variant="subtitle1" component="h3" color="inherit">
             <div>{date}</div>
           </Typography>
         </div>
@@ -270,28 +270,30 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     if (displayMode === "rarity") {
       return (
         <div>
-          <Typography gutterBottom variant="h5" component="h2">
-            <div>{name}</div>
+          <Typography variant="subtitle1" component="h2" noWrap color="inherit" sx={{ fontWeight: 700, lineHeight: 1.3 }}>
+            {name}
           </Typography>
-          <Typography gutterBottom variant="subtitle1" component="h3">
-            <div>{`${(rarity).toFixed(2)}%`}</div>
+          <Typography variant="body2" component="h3" color="inherit" sx={{ opacity: 0.85 }}>
+            {`${(rarity).toFixed(2)}%`}
           </Typography>
         </div>
       );
     }
 
     return (
-      <Typography gutterBottom variant="h5" component="h2" align="left">
+      <Typography gutterBottom variant="h5" component="h2" align="left" color="inherit">
         {name}
       </Typography>
     );
   };
 
-  const renderImage = ({ img }, useClass) => {
-    if (img) {
+  const renderImage = ({ img, icon }, useClass) => {
+    const src = img || icon;
+    if (src) {
       return (<CardMedia
         className={classes[useClass]}
-        image={img}
+        image={src}
+        style={{ backgroundSize: 'contain' }}
         title=""
         alt=""
       />);
@@ -325,10 +327,25 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     const { displayMode } = config;
     const { status } = pokemon;
 
-    const pokedexCaught = () => (
-      <Button className={classes.button} onClick={() => action()}>
-        <Card className={classes.cardPokedex}>
-          {renderPokeball(pokemon, "cardHeaderPokedex", pokemon.form - 1)}
+    const backpackItem = () => (
+      <Button className={classes.button} color="inherit">
+        <Card className={classes.cardPokedex} sx={{ background: "linear-gradient(135deg, #334155, #1e293b)", color: "#FFFFFF" }}>
+          {renderImage(pokemon, "cardMediaPokedex")}
+          <CardContent className={classes.cardContentMultiline}>
+            <Typography variant="subtitle1" component="h2" noWrap color="inherit" sx={{ fontWeight: 700 }}>
+              {pokemon.name}
+            </Typography>
+          </CardContent>
+          <Typography variant="h5" component="span" sx={{ alignSelf: "center", pr: 2, fontWeight: 800 }}>
+            {pokemon.id}
+          </Typography>
+        </Card>
+      </Button>
+    );
+
+    const pokedexCaught = () => pokemon.icon && !pokemon.img ? backpackItem() : (
+      <Button className={classes.button} color="inherit" onClick={() => action()}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -338,8 +355,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     );
 
     const pokedexView = () => (
-      <Button className={classes.button}>
-        <Card className={classes.cardPokedex}>
+      <Button className={classes.button} color="inherit">
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -349,8 +366,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     );
 
     const pokedexUnk = () => (
-      <Button className={classes.button}>
-        <Card className={classes.cardPokedex}>
+      <Button className={classes.button} color="inherit">
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
           {/* {renderImage(pokemon, "cardMediaPokedex")} */}
           <CardContent className={classes.cardContentMultiline}>
           </CardContent>
@@ -370,15 +387,15 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
         if (isCurrentProgress && isLastForm && pokemon.status === "caught") {
           // If you caught multi evolution form pokemon, force enable
-          return (<React.Fragment key={index}>
+          return (<Fragment key={index}>
             {renderPokeball(forms[0], "cardHeaderAdventure", index, isMini, false)}
-          </React.Fragment>)
+          </Fragment>)
         }
 
-        return (<React.Fragment key={index}>
+        return (<Fragment key={index}>
           {isCurrentProgress && !isDisabled}
           {renderPokeball(forms[0], "cardHeaderAdventure", index, isMini, isDisabled)}
-        </React.Fragment>)
+        </Fragment>)
       }
 
       return null;
@@ -397,8 +414,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       }
 
       return (
-        <Button className={classes.button} onClick={() => action()}>
-          <Card className={classes.cardAdventure}>
+        <Button className={classes.button} color="inherit" onClick={() => action()}>
+          <Card className={classes.cardAdventure} sx={{ background: adventureBg, color: "#FFFFFF" }}>
             {renderImage(pokemon, cardMediaAdventure)}
             {pokemonForms.map((index) => renderProgress(index))}
             <CardContent className={classes.cardContent}>
@@ -416,8 +433,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     };
 
     const pokeradarView = () => (
-      <Button className={classes.button}>
-        <Card className={classes.cardPokedex}>
+      <Button className={classes.button} color="inherit">
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -427,8 +444,8 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     );
 
     const rarityView = () => (
-      <Button className={classes.button}>
-        <Card className={classes.cardPokedex}>
+      <Button className={classes.button} color="inherit">
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -463,7 +480,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
   const md = displayMode === "adventure" ? 6 : 12;
 
   return (
-    <Grid item className={classes.grid} xs={12} sm={12} md={md}>
+    <Grid className={classes.grid} size={{ xs: 12, sm: 12, md }}>
       {renderPokemon()()}
     </Grid>
   );

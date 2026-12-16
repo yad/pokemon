@@ -1,9 +1,8 @@
-import React from 'react';
-import { makeStyles, styled } from '@material-ui/core/styles';
-import AppBar from '@material-ui/core/AppBar';
-import Toolbar from '@material-ui/core/Toolbar';
-import Icon from '@material-ui/core/Icon';
-import Fab from '@material-ui/core/Fab';
+import { makeStyles } from '@mui/styles';
+import { styled } from '@mui/material/styles';
+import AppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import Fab from '@mui/material/Fab';
 
 import { getColor } from "../../core";
 
@@ -23,12 +22,10 @@ const renderButton = (pokeball, amount, action, pokemon, index) => {
   if (action) {
     return (
       <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount && action(pokemon, pokeball)}>
-        <Icon style={{ height: 40, color: "#CC0000" }}>
-          <img style={{filter: amount ? "" : "grayscale(100%)"}} src={`img/${pokeball.type}.svg`} />
-          <span style={{position: "relative", textTransform: "none", top: "-65px", fontSize: "1.5rem", color: "black"}}>
-            {amount ? `x ${amount}` : ""}
-          </span>
-        </Icon>
+        <img style={{ filter: amount ? "" : "grayscale(100%)", width: "100%", height: "100%", display: "block" }} src={`img/${pokeball.type}.svg`} />
+        <span style={{ position: "absolute", bottom: -36, left: 0, width: "100%", textAlign: "center", textTransform: "none", fontSize: "1.2rem", color: "white", fontWeight: "bold" }}>
+          {amount ? `x ${amount}` : ""}
+        </span>
       </StyledFab>
     );
   }
@@ -37,13 +34,12 @@ const renderButton = (pokeball, amount, action, pokemon, index) => {
 };
 
 const useStyles = makeStyles(() => ({
-  wrapper: ({ color2, color1 }) => ({
+  wrapper: {
     position: "fixed",
     top: "0px",
-    background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
     height: "100%",
     width: "100%",
-  }),
+  },
   center: {
     position: "absolute",
     top: "50%",
@@ -100,10 +96,10 @@ const useStyles = makeStyles(() => ({
 const Caught = ({ pokemon, pokeballs, settings, action }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
-  const classes = useStyles({ color1, color2 });
+  const classes = useStyles();
 
   return (
-    <div className={classes.wrapper}>
+    <div className={classes.wrapper} style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}>
       <img className={classes.pokemon} src={pokemon.img} />
       <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000", height: "50%" }}>
         <Toolbar>

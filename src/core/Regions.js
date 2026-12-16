@@ -1,5 +1,7 @@
-import {regions} from "./pokedex/index.json";
+import pokedexIndex from "./pokedex/index.json";
+const { regions } = pokedexIndex;
 import {getConfig, getTrainerPokedex} from ".";
+import { getPokedex } from "./Pokedex";
 
 const getRegions = () => regions;
 
@@ -7,7 +9,7 @@ const getNextRegion = (region) => regions[regions.indexOf(region) + 1];
 const getPreviousRegion = (region) => regions[regions.indexOf(region) - 1];
 
 const isRegionProgressExceeded = (trainerStatsPokedex, region, rate) => {
-    const regionPokedex = require(`./pokedex/pokedex.${region}.json`);
+    const regionPokedex = getPokedex(region);
     const {caughtNumber, maxCaught, caughtPercent} = getTrainerPokedex(regionPokedex, trainerStatsPokedex);
 
     if (rate === 100) {

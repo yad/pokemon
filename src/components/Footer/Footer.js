@@ -1,10 +1,8 @@
-import React from 'react';
-import { styled } from '@material-ui/core/styles';
-import AppBar from '@material-ui/core/AppBar';
-import Toolbar from '@material-ui/core/Toolbar';
-import Icon from '@material-ui/core/Icon';
-import Fab from '@material-ui/core/Fab';
-import Typography from '@material-ui/core/Typography';
+import { styled } from '@mui/material/styles';
+import AppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import Fab from '@mui/material/Fab';
+import Typography from '@mui/material/Typography';
 
 const StyledFab = styled(Fab)({
     position: 'absolute',
@@ -50,8 +48,8 @@ const heights = {
 const renderButton = ({action, text}) => {
     if (action) {
         return (
-            <StyledFab color="inherit" aria-label="next" style={{ display: "block", left: positions[text], top: tops[text], width: sizes[text], height: sizes[text] }} onClick={() => action()}>
-                <Icon style={{ height: heights[text], color: "#CC0000" }}>{text}</Icon>
+            <StyledFab color="inherit" aria-label="next" style={{ display: "flex", alignItems: "center", justifyContent: "center", left: positions[text], top: tops[text], width: sizes[text], height: sizes[text] }} onClick={() => action()}>
+                <span style={{ color: "#CC0000", fontSize: heights[text] * 0.5, lineHeight: 1, display: "flex", alignItems: "center" }}>{text}</span>
             </StyledFab>
         );
     }

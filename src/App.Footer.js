@@ -75,10 +75,10 @@ export const getFooter = (setters, states, routes) => {
         };
         const collection = collections[route.page]();
         const { index, pagination } = listPagination;
-        const maxPokemonPerPokedexPages = Math.floor((window.innerHeight - 64 - 64) / 82);
+        const maxPokemonPerPokedexPages = Math.floor((window.innerHeight - 64 - 64 - 8) / 70);
         const maxPages = Math.ceil(collection.length / maxPokemonPerPokedexPages);
 
-        if (index === 0 && pagination.length === 0) {
+        if (index === 0 && pagination.length === 0 && collection.length > 0) {
             const newPagination = collection.filter((pokemon, idx) => idx >= maxPokemonPerPokedexPages * index && idx < maxPokemonPerPokedexPages * (index + 1));
             setListPagination({
                 index,

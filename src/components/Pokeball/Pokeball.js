@@ -1,5 +1,5 @@
-import React, {useEffect} from 'react';
-import { makeStyles } from '@material-ui/core/styles';
+import { useEffect } from 'react';
+import { makeStyles } from '@mui/styles';
 
 import {getColor, getConfig} from "../../core";
 
@@ -26,8 +26,7 @@ const getTimeoutDuration = (chance, successStatus) => {
 };
 
 const useStyles = makeStyles(() => {
-  const buildPokeballClasses = (chance, successStatus, type) => ({
-    backgroundImage: `url('img/${type}.svg')`,
+  const buildPokeballClasses = (chance, successStatus) => ({
     position: "relative",
     top: "-1000px",
     width: "200px",
@@ -46,11 +45,8 @@ const useStyles = makeStyles(() => {
   });
 
   const pokeballClasses = [1, 2, 3].reduce((acc, chance) => {
-    const config = getConfig();
     ["win", "loose", "escaped"].forEach(successStatus => {
-      Object.keys({...config.pokeballs, "golden-ball": config["golden-ball"]}).forEach(pokeball => {
-        acc[`pokeball-${chance}-${successStatus}-${pokeball}`] = buildPokeballClasses(chance, successStatus, pokeball)
-      });
+      acc[`pokeball-${chance}-${successStatus}`] = buildPokeballClasses(chance, successStatus);
     });
     return acc;
   }, {});
@@ -63,13 +59,12 @@ const useStyles = makeStyles(() => {
   }, {});
 
   return {
-    wrapper: ({color2, color1}) => ({
+    wrapper: {
       position: "fixed",
       top: "0px",
-      background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
       height: "100%",
       width: "100%",
-    }),
+    },
     center: {
         position: "absolute",
         top: "50%",
@@ -159,7 +154,7 @@ const useStyles = makeStyles(() => {
 const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, action}) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
-  const classes = useStyles({chance, successStatus, color1, color2});
+  const classes = useStyles();
 
   useEffect(() => {
     const timeout = setTimeout(() => {
@@ -173,10 +168,11 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
   });
 
   return (
-    <div className={classes.wrapper}>
+    <div className={classes.wrapper} style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}>
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img}/>
       <div className={classes.center}>
-          <div className={classes[`pokeball-${chance}-${successStatus}-${pokeball.type}`]}>
+          <div className={classes[`pokeball-${chance}-${successStatus}`]}>
+              <img src={`img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
               <div className={classes.button}></div>
           </div>
       </div>

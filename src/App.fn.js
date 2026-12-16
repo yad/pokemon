@@ -1,4 +1,4 @@
-import gitInfo from 'react-git-info/macro';
+import packageJson from "../package.json";
 
 import {
     getConfig, generateEncounters, getXpFormPokemonLevel, getLevelFromXp,
@@ -102,8 +102,7 @@ export const home = (setters, routes, config) => {
 export const getMenu = (routes, setters, states) => {
     const { setRoute, resetListPagination } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
-    const commitDate = new Date(gitInfo().commit.date);
-    const version = `${commitDate.toLocaleDateString([], { day: "2-digit", month: "2-digit", year: "2-digit" })} ${commitDate.toLocaleTimeString([], { timeStyle: 'short' })}`;
+    const { version } = packageJson;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level];
     return [
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
@@ -343,7 +342,8 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
         const score = Math.floor(Math.random() * 100) + 1;
         const segment = Math.floor(rate / maxCaughtTries);
         for (let i = 1; i <= maxCaughtTries; i++) {
-            if (score <= segment * i) {
+            const threshold = i === maxCaughtTries ? rate : segment * i;
+            if (score <= threshold) {
                 successStatus = "win";
                 chance = i;
                 break;
@@ -357,18 +357,16 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
         successStatus = escape < escapeRate ? "escaped" : successStatus
     }
 
-    let savePokemon = null;
+    let savePokemon = pokemon;
     let action = (pokemonAction, save) => updateCaught(pokemonAction, setters, save, states, routes);
-    if (successStatus === "win") {
-        savePokemon = pokemon;
-    } else if (successStatus === "escaped") {
+    if (successStatus === "escaped") {
         // Set escaped, revoke uuid
         savePokemon = {
             "escaped": pokemon.id,
             "img": pokemon.img,
             "variants": pokemon.variants
         };
-    } else {
+    } else if (successStatus !== "win") {
         savePokemon = {
             "retry": pokemon.id,
             "img": pokemon.img,
@@ -387,6 +385,10 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     const { setSettings } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
+    if (!scanPokemon) {
+        throw new Error(`Pokémon ${scanId} introuvable dans la région ${region}`);
+    }
+
     const modifier = scanPokemon.variants.find(({ img }) => img === props.img) || {};
     changeRegion(trainer, setSettings, settings, region);
     launchPokeball({
