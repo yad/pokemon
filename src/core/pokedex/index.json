@@ -8,6 +8,7 @@
         "Kalos",
         "Alola",
         "Galar",
+        "Hisui",
         "Paldea"
     ],
     "types": {
@@ -595,6 +596,6 @@
             "characterType": "ice"
         }
     ],
-    "totalPokemon": 1022,
+    "totalPokemon": 1025,
     "totalSkins": 1399
 }

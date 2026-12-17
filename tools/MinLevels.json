@@ -1,4 +1,8 @@
 [
+    { "id": 186, "name": "Tarpaud", "minLevel": 36 },
+    { "id": 62, "name": "Tartard", "minLevel": 36 },
+    { "id": 76, "name": "Grolem", "minLevel": 40 },
+    { "id": 122, "name": "M. Mime", "minLevel": 18 },
     { "id": 251, "name": "Celebi", "minLevel": 30 },
     { "id": 385, "name": "Jirachi", "minLevel": 30 },
     { "id": 480, "name": "Créhelf", "minLevel": 50 },
@@ -34,6 +38,7 @@
     { "id": 719, "name": "Diancie", "minLevel": 50 },
     { "id": 720, "name": "Hoopa", "minLevel": 50 },
     { "id": 721, "name": "Volcanion", "minLevel": 70 },
+    { "id": 905, "name": "Amovénus", "minLevel": 68 },
     { "id": 785, "name": "Tokorico", "minLevel": 60 },
     { "id": 786, "name": "Tokopiyon", "minLevel": 60 },
     { "id": 787, "name": "Tokotoro", "minLevel": 60 },

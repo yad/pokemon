@@ -6,6 +6,7 @@ const pokedexFullData = require("../api-data/data/api/v2/pokedex/1");
 const regionsData = require("../api-data/data/api/v2/region/");
 const typesData = require("../api-data/data/api/v2/type/");
 const badges = require("./Badges.json");
+const { todo } = require("./_log");
 
 const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" + f);
 
@@ -31,13 +32,13 @@ typesData.results.forEach((type) => {
     allTypes[type.name] = name;
 });
 
-// Hisui n'est pas intégré : il ne doit pas compter comme une génération
+// Hisui n'est pas une génération : ses espèces propres (899-905) sont de génération 8
 const generationRegions = Object.entries(allRegions).filter(([regionId]) => regionId !== "hisui");
-const getRegionGeneration = (regionId) => generationRegions.findIndex(([id]) => id === regionId) + 1;
+const HISUI_GENERATION = 8;
+const getRegionGeneration = (regionId) => regionId === "hisui" ? HISUI_GENERATION : generationRegions.findIndex(([id]) => id === regionId) + 1;
 const paldeaForms = paldea.flatMap(({ variants = [] }) => variants);
 const MAX_ID = 1025;
 const MAX_ID_KALOS = 898;
-// 899 à 905 : espèces de Hisui, non intégrées
 const FIRST_PALDEA_ID = 906;
 
 const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
@@ -70,12 +71,13 @@ const getDisplayTexts = (url, region) => {
     const species = require(`../api-data/data${url}`);
     const { id } = species;
 
-    const { pokemonTexts } = pokedexTexts.find(pokemon => pokemon.id === id) || {};
-    if (!pokemonTexts) {
-        console.log("pokemonTexts", id, region);
-    }
+    const { pokemonTexts = [] } = pokedexTexts.find(pokemon => pokemon.id === id) || {};
 
     const displayTexts = Array.from(new Set(pokemonTexts.filter(text => text.region === region).map(({ text }) => text)));
+    if (displayTexts.length === 0) {
+        // pas de texte pour cette région (ex. Hisui, espèces d'une autre région intégrées à Kalos) : repli sur les autres régions
+        displayTexts.push(...new Set(pokemonTexts.map(({ text }) => text)));
+    }
     if (id === 182 && displayTexts.length === 0) {
         displayTexts.push(...[
             "Ce Pokémon vit en nombre dans les tropiques. Quand il danse, ses pétales frottent les uns contre les autres et émettent un son mélodieux.",
@@ -83,7 +85,7 @@ const getDisplayTexts = (url, region) => {
         ])
     }
     if (displayTexts.length === 0) {
-        console.log("displayTexts", id, region);
+        todo(`aucun texte de Pokédex pour #${id} en ${region}`);
     }
 
     return {
@@ -221,6 +223,10 @@ const getVarietyForRegion = (url, region, name) => {
                 variety.img = `img/pokemon/${id}-alola.png`;
                 variety.type1 = type1;
                 variety.type2 = type2;
+            } else if (varietyName.includes("-hisui") && region === "hisui") {
+                variety.img = `img/pokemon/${id}-hisui.png`;
+                variety.type1 = type1;
+                variety.type2 = type2;
             } else if (varietyName.includes("-gmax")) {
                 // const variant = {
                 //     name: `${name} Gigamax`,
@@ -239,7 +245,7 @@ const getVarietyForRegion = (url, region, name) => {
             if (variety.img) {
                 fs.access("./public/" + variety.img, fs.F_OK, (err) => {
                     if (err) {
-                        console.log("!img:", variety.img);
+                        todo(`image absente : public/${variety.img}`);
                     }
                 })
             }
@@ -248,7 +254,7 @@ const getVarietyForRegion = (url, region, name) => {
                 variety.variants.forEach(({ img }) => {
                     fs.access("./public/" + img, fs.F_OK, (err) => {
                         if (err) {
-                            console.log("!variants:", img);
+                            todo(`image absente : public/${img}`);
                         }
                     })
                 })
@@ -284,7 +290,7 @@ const getVarietyForRegion = (url, region, name) => {
 
     images.forEach(file => {
         if (file.includes("/" + id + "-")) {
-            if (["-mega", "-alola", "-gmax", "-galar", "-paldea"].some(pattern => file.includes(pattern))) {
+            if (["-mega", "-alola", "-gmax", "-galar", "-paldea", "-hisui"].some(pattern => file.includes(pattern))) {
                 return;
             }
 
@@ -339,7 +345,7 @@ const calcRates = (generationId, pokemon) => {
     const { isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img } = pokemon;
 
     let useMaxRate = generation === generationId;
-    if (img.includes("galar") || img.includes("alola") || img.includes("paldea")) {
+    if (img.includes("galar") || img.includes("alola") || img.includes("paldea") || img.includes("hisui")) {
         useMaxRate = true;
     }
 
@@ -383,7 +389,7 @@ const calcRates = (generationId, pokemon) => {
 
 pokedexData.results.forEach((pokedex) => {
     const details = require(`../api-data/data${pokedex.url}`);
-    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white", "legends-arceus", "champions"].includes(version.name))) {
+    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white", "champions"].includes(version.name))) {
         if (details.region) {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
@@ -398,9 +404,9 @@ pokedexData.results.forEach((pokedex) => {
                 if (id > maxId || existingIds.includes(id)) {
                     return false;
                 }
-                // les légendaires d'une autre génération auraient un taux nul
+                // les légendaires d'une autre génération auraient un taux nul (ils restent dans leur région d'origine)
                 const { isLegendary, isMythical, generation } = getSpecieInfo(pokemon_species.url);
-                return !isAddition || !(isLegendary || isMythical) || generation === getRegionGeneration(regionId);
+                return !(isAddition || regionId === "hisui") || !(isLegendary || isMythical) || generation === getRegionGeneration(regionId);
             }).map(({ pokemon_species }) => {
                 const pokemon = getSpecieInfo(pokemon_species.url);
                 return {
@@ -443,7 +449,7 @@ pokedexFullData.pokemon_entries.forEach(({ entry_number, pokemon_species }) => {
         }
     })
 
-    if (!found && entry_number <= MAX_ID && !(entry_number > MAX_ID_KALOS && entry_number < FIRST_PALDEA_ID)) {
+    if (!found && entry_number <= MAX_ID) {
         const specieInfo = getSpecieInfo(pokemon_species.url)
         const [regionId, regionName] = generationRegions[specieInfo.generation - 1];
 
@@ -508,11 +514,9 @@ missingPokemon.forEach(pokemon => {
         const nextPokemon = pokedexRegion.find(({ id }) => id === (pokemon.id + 1));
         if (!nextPokemon) {
             if (pokemon.rate > 0) {
-                console.warn("Missing " + pokemon.id + " " + pokemon.name + " on region " + pokemon.region);
+                todo(`#${pokemon.id} ${pokemon.name} absent du Pokédex ${pokemon.region}`);
             }
             pokedexRegion.push(pokemon);
-        } else {
-            console.log(nextPokemon)
         }
     } else {
         const index = pokedexRegion.indexOf(previousPokemon) + 1;
@@ -539,7 +543,7 @@ Object.values(result).forEach((data) => {
 
     Object.values(chains).forEach((chain) => {
         if (!chain.map(({ form }) => form).includes(1)) {
-            console.log("Missing evolution form info", chain);
+            todo(`chaîne d'évolution sans forme 1 : ${chain.map(({ id, name }) => `#${id} ${name}`).join(", ")}`);
         }
     });
 });
@@ -560,18 +564,8 @@ images.forEach(file => {
     });
 
     if (!found) {
-        if (file.includes("/25-")) {
-            console.error(file);
-        } else if (file.includes("-galar")) {
-            console.error(file);
-        } else if (file.includes("-gmax")) {
-            // console.error(file);
-        } else if (file.includes("-alola")) {
-            console.error(file);
-        } else if (file.includes("-mega")) {
-            // console.error(file);
-        } else {
-            console.error(file);
+        if (!["-gmax", "-mega", "-cap"].some(pattern => file.includes(pattern))) {
+            todo(`image non utilisée par un Pokédex : public/${file}`);
         }
     }
 });
@@ -660,7 +654,7 @@ Object.entries(result).forEach(([region, data]) => {
             }
 
             if (minLevel === 0) {
-                console.log(pokemon.name, minLevel);
+                todo(`niveau minimum nul pour ${pokemon.name}`);
             }
 
             pokemon.minLevel = minLevel;
@@ -697,23 +691,25 @@ Object.values(result).forEach((data) => {
         pokemon.maxLevel = minLevels.length === 0 ? 100 : Math.min(...minLevels);
 
         if (pokemon.maxLevel < pokemon.minLevel) {
-            const mustFix = data.find(({ chain, form }) => pokemon.chain === chain && (pokemon.form + 1) === form);
-            if (!missingPokemonMinLevel.find(({ id }) => mustFix.id === id)) {
-                missingPokemonMinLevel.push({
-                    id: mustFix.id,
-                    name: mustFix.name,
-                    minLevel: 999
-                })
-            }
+            data.filter(({ chain, form, minLevel }) => pokemon.chain === chain && (pokemon.form + 1) === form && minLevel < pokemon.minLevel)
+                .filter(mustFix => !missingPokemonMinLevel.find(({ id }) => mustFix.id === id))
+                .forEach(({ id, name }) => missingPokemonMinLevel.push({ id, name, minLevel: 999 }));
         }
     })
 });
 
-missingPokemonMinLevel.length && console.log(missingPokemonMinLevel);
-console.log("=============", longestPokemonName);
+missingPokemonMinLevel.forEach(({ id, name }) => todo(`niveau minimum à définir pour #${id} ${name} (tools/MinLevels.json)`));
+console.log("Nom le plus long :", longestPokemonName);
+
+// Ordre de progression (sortie des jeux) ; Safari est ajouté en dernier à l'exécution (Regions.js)
+const regionsOrder = ["Kanto", "Johto", "Hoenn", "Sinnoh", "Unys", "Kalos", "Alola", "Galar", "Hisui", "Paldea"];
+const unorderedRegions = Object.keys(result).filter(region => !regionsOrder.includes(region));
+if (unorderedRegions.length) {
+    throw new Error("Région absente de regionsOrder : " + unorderedRegions.join(", "));
+}
 
 const index = {
-    "regions": Object.keys(result),
+    "regions": regionsOrder.filter(region => result[region]),
     "types": allTypes,
     badges,
     "totalPokemon": new Set(Object.values(result).flatMap(u => u).map(({ id }) => id)).size,

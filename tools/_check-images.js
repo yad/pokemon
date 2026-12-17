@@ -3,6 +3,7 @@
 // Vérifie et corrige la taille des images de public/img.
 //   node tools/check-images.js           mode interactif
 //   node tools/check-images.js --check   liste seulement (code de sortie 1 s'il y a des écarts)
+//   node tools/check-images.js --auto    corrige automatiquement les écarts (code de sortie 1 s'il y a des écarts)
 
 const fs = require("fs");
 const path = require("path");
@@ -225,7 +226,7 @@ async function main() {
     }
 
     const prompt = createPrompt();
-    let all = false;
+    let all = process.argv.includes("--auto");
     let fixed = 0;
 
     for (const issue of issues) {
@@ -275,7 +276,7 @@ async function main() {
     if (fixed) {
         console.log(`\n${fixed} image(s) corrigée(s). Originaux dans .img-backup/`);
         const answer = await prompt.ask("Mettre à jour src/assets.json ? [o]ui, [n]on : ", ["o", "n"], "n");
-        if (answer === "o") {
+        if (answer === "o" || process.argv.includes("--auto")) {
             execFileSync(process.execPath, [path.join(ROOT, "tools", "Assets.js")], { cwd: ROOT, stdio: "inherit" });
             console.log("src/assets.json mis à jour.");
         }

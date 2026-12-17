@@ -1,7 +1,7 @@
 import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
 import { getPokedex } from "./Pokedex";
 import pokedexIndex from "./pokedex/index.json";
-import { getSafariDailyUuid, SAFARI_REGION, selectSafariPokemon } from "./Safari.mjs";
+import { getSafariDailyUuid, SAFARI_REGION, selectSafariPokemon } from "./Safari.js";
 import seedrandom from 'seedrandom';
 
 const { regions: regionalNames } = pokedexIndex;

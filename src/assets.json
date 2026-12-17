@@ -440,6 +440,10 @@
         "revision": null
     },
     {
+        "url": "/img/characters/florian.png",
+        "revision": null
+    },
+    {
         "url": "/img/characters/fredo.png",
         "revision": null
     },
@@ -460,6 +464,10 @@
         "revision": null
     },
     {
+        "url": "/img/characters/harmony.png",
+        "revision": null
+    },
+    {
         "url": "/img/characters/hector.png",
         "revision": null
     },
@@ -473,6 +481,10 @@
     },
     {
         "url": "/img/characters/jasmine.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/juliana.png",
         "revision": null
     },
     {
@@ -501,6 +513,10 @@
     },
     {
         "url": "/img/characters/laim.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/laventon.png",
         "revision": null
     },
     {
@@ -597,6 +613,10 @@
     },
     {
         "url": "/img/characters/orme.png",
+        "revision": null
+    },
+    {
+        "url": "/img/characters/paxton.png",
         "revision": null
     },
     {
@@ -5628,6 +5648,10 @@
         "revision": null
     },
     {
+        "url": "/img/maps/hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/maps/hoenn.png",
         "revision": null
     },
@@ -5641,6 +5665,10 @@
     },
     {
         "url": "/img/maps/kanto.png",
+        "revision": null
+    },
+    {
+        "url": "/img/maps/paldea.png",
         "revision": null
     },
     {
@@ -5688,6 +5716,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/100-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/100.png",
         "revision": null
     },
@@ -5729,6 +5761,10 @@
     },
     {
         "url": "/img/pokemon/1009.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/101-hisui.png",
         "revision": null
     },
     {
@@ -6144,6 +6180,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/157-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/157.png",
         "revision": null
     },
@@ -6524,6 +6564,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/211-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/211.png",
         "revision": null
     },
@@ -6545,6 +6589,10 @@
     },
     {
         "url": "/img/pokemon/214.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/215-hisui.png",
         "revision": null
     },
     {
@@ -8212,6 +8260,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/503-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/503.png",
         "revision": null
     },
@@ -8440,6 +8492,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/549-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/549.png",
         "revision": null
     },
@@ -8556,7 +8612,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/570-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/570.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/571-hisui.png",
         "revision": null
     },
     {
@@ -8593,6 +8657,10 @@
     },
     {
         "url": "/img/pokemon/579.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/58-hisui.png",
         "revision": null
     },
     {
@@ -8661,6 +8729,10 @@
     },
     {
         "url": "/img/pokemon/589.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/59-hisui.png",
         "revision": null
     },
     {
@@ -8857,6 +8929,10 @@
     },
     {
         "url": "/img/pokemon/627.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/628-hisui.png",
         "revision": null
     },
     {
@@ -9376,7 +9452,15 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/705-hisui.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/705.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/706-hisui.png",
         "revision": null
     },
     {
@@ -9409,6 +9493,10 @@
     },
     {
         "url": "/img/pokemon/712.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/713-hisui.png",
         "revision": null
     },
     {
@@ -9473,6 +9561,10 @@
     },
     {
         "url": "/img/pokemon/723.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/724-hisui.png",
         "revision": null
     },
     {
@@ -10476,6 +10568,10 @@
         "revision": null
     },
     {
+        "url": "/img/pokemon/899.png",
+        "revision": null
+    },
+    {
         "url": "/img/pokemon/9-gmax.png",
         "revision": null
     },
@@ -10489,6 +10585,30 @@
     },
     {
         "url": "/img/pokemon/90.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/900.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/901.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/902.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/903.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/904.png",
+        "revision": null
+    },
+    {
+        "url": "/img/pokemon/905.png",
         "revision": null
     },
     {

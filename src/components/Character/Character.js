@@ -62,6 +62,7 @@ const profs = {
     "Kalos": "platane",
     "Alola": "euphorbe",
     "Galar": "magnolia",
+    "Hisui": "laventon",
     "Paldea": "turo",
 }
 

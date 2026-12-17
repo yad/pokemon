@@ -1829,8 +1829,20 @@
             }
         ],
         "displayTexts": [
-            "Ce Pokémon vit en nombre dans les tropiques. Quand il danse, ses pétales frottent les uns contre les autres et émettent un son mélodieux.",
-            "Les Joliflor se réunissent parfois pour danser. On pense que c'est un rituel pour invoquer le soleil."
+            "JOLIFLOR danse la majorité du temps. Certains pensent que c'est un rituel pour appeler le soleil.",
+            "Fréquent dans les tropiques. Quand il danse, ses pétales se frottent, créant un son mélodieux.",
+            "Si des JOLIFLOR dansent ensemble, le frottement de leurs feuilles produit un doux son apaisant.",
+            "Lorsque JOLIFLOR reste exposé à la lumière du soleil, les feuilles autour de son corps se mettent à tournoyer. La danse de ce POKéMON est très célèbre dans les régions du sud.",
+            "Les fleurs de JOLIFLOR sont encore plus jolies s'il s'agit d'une évolution d'un ORTIDE qui sentait vraiment très mauvais. La nuit, ce POKéMON ferme ses pétales pour dormir.",
+            "La couleur de ses pétales se renforce s'ils sont exposés à la lumière. Quand le temps est couvert, il pratique une danse rituelle pour appeler le soleil.",
+            "A la fin de la saison des pluies, il sort danser en plein air, attiré par la chaleur du soleil.",
+            "Les JOLIFLOR se réunissent souvent pour danser. On pense que c'est un rituel pour appeler le soleil.",
+            "Les Joliflor se réunissent souvent pour danser. On pense que c’est un rituel pour appeler le soleil.",
+            "À la fin de la saison des pluies, il sort danser en plein air, attiré par la chaleur du soleil.",
+            "Lorsque Joliflor reste exposé à la lumière du soleil, les feuilles\nautour de son corps se mettent à tournoyer. La danse de ce\nPokémon est très célèbre dans les régions du sud.",
+            "Les fleurs de Joliflor sont encore plus jolies s’il s’agit\nd’une évolution d’un Ortide qui sentait vraiment très mauvais.\nLa nuit, ce Pokémon ferme ses pétales pour dormir.",
+            "Influencé par la Pierre Soleil, il est devenu diurne. Il aime particulièrement danser à la lumière du jour.",
+            "Il a quitté la forêt qui l’a vu naître et grandir pour former un groupe avec d’autres Joliflor. Quand il est excité, il se met à danser."
         ],
         "region": "Galar",
         "rate": 3,
@@ -12225,7 +12237,7 @@
         "region": "Galar",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 5
+        "maxLevel": 18
     },
     {
         "id": 122,
@@ -12238,7 +12250,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "57",
-        "minLevel": 5,
+        "minLevel": 18,
         "captureRate": 3,
         "type1": "ice",
         "type2": "psychic",

@@ -57,6 +57,12 @@ const allProfiles = [
 
     "victor",
     "gloria",
+
+    "florian",
+    "juliana",
+
+    "paxton",
+    "harmony",
 ]
 
 const getProfiles = (allSaves = loadFromStorage()) => {

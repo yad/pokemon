@@ -2094,7 +2094,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 36
     },
     {
         "id": 62,
@@ -2107,7 +2107,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
@@ -2539,7 +2539,7 @@
         "region": "Kanto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 40
     },
     {
         "id": 76,
@@ -2552,7 +2552,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 16,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -4070,7 +4070,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "57",
-        "minLevel": 5,
+        "minLevel": 18,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",

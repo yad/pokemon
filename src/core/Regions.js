@@ -2,7 +2,7 @@ import pokedexIndex from "./pokedex/index.json";
 const { regions } = pokedexIndex;
 import {getConfig, getTrainerPokedex} from ".";
 import { getPokedex } from "./Pokedex";
-import { getSafariProgress, SAFARI_REGION } from "./Safari.mjs";
+import { getSafariProgress, SAFARI_REGION } from "./Safari.js";
 
 const getRegions = () => regions;
 const regionalPokedexes = regions.map(getPokedex);

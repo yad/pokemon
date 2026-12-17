@@ -45,7 +45,7 @@
         "displayTexts": [
             "Une odeur épicée provient de son cou. Si on la respire, cette odeur donne envie de se battre.",
             "Un arôme épicé émane de son cou. Cet arôme agit comme un stimulant et lui fait récupérer son énergie.",
-            "L'odeur épicée des feuilles sur son cou est considérée par les humains comme énergisante. ",
+            "L'odeur épicée des feuilles sur son cou est considérée par les humains comme énergisante.",
             "Une odeur épicée provient de son cou. Si on la respire, elle donne envie de se battre."
         ],
         "region": "Johto",
@@ -149,7 +149,7 @@
         "displayTexts": [
             "Attention! Quand il tourne le dos dans un combat, c'est qu'il va attaquer avec ses flammes dorsales.",
             "Ce POKéMON est couvert de fourrure ininflammable. Il résiste à toute attaque de type feu.",
-            "Avant chaque combat, il tourne le dos et montre la puissance de ses flammes. "
+            "Avant chaque combat, il tourne le dos et montre la puissance de ses flammes."
         ],
         "region": "Johto",
         "rate": 15,
@@ -200,7 +200,7 @@
         "displayTexts": [
             "Quand il est furieux, il devient si chaud que tout ce qui le touche s'enflamme instantanément.",
             "Il a un coup secret dévastateur. En frottant sa fourrure ardente il crée une forte explosion.",
-            "Quand la chaleur de son corps fait miroiter l'air, c'est qu'il est prêt à combattre. ",
+            "Quand la chaleur de son corps fait miroiter l'air, c'est qu'il est prêt à combattre.",
             "Quand il est furieux, il devient si chaud que tout ce qu'il touche s'enflamme instantanément."
         ],
         "region": "Johto",
@@ -254,7 +254,7 @@
         "displayTexts": [
             "Quand il perd un croc, il en repousse un autre. Sa bouche est en permanence composée de 48 dents.",
             "Il ouvre grand ses machoires quand il attaque. Si ses crocs se cassent, ils repoussent très vite.",
-            "Ses crocs sont inclinés vers l'arrière, si bien qu'il emprisonne celui qu'il mord. "
+            "Ses crocs sont inclinés vers l'arrière, si bien qu'il emprisonne celui qu'il mord."
         ],
         "region": "Johto",
         "rate": 15,
@@ -331,7 +331,7 @@
         "displayTexts": [
             "Il se cache dans les hautes herbes. Il n'aime pas se battre. Il se défend en jetant du sable.",
             "Commun dans les forêts et les plaines, docile, il fait fuir ses ennemis en envoyant du sable.",
-            "Il bat vite des ailes au-dessus de l'herbe pour faire sortir tous les insectes. ",
+            "Il bat vite des ailes au-dessus de l'herbe pour faire sortir tous les insectes.",
             "Il se cache dans les hautes herbes et n'aime pas se battre. Il se défend en jetant du sable."
         ],
         "region": "Johto",
@@ -430,7 +430,7 @@
         "displayTexts": [
             "Il bat des ailes pour éjecter les insectes réfugiés dans les herbes et les picore ensuite avec son bec.",
             "Très protecteur de son territoire, il bat vite des ailes pour se déplacer à toute allure.",
-            "Pour protéger son territoire, il vole sans répit et pousse de grands cris aigus. "
+            "Pour protéger son territoire, il vole sans répit et pousse de grands cris aigus."
         ],
         "region": "Johto",
         "rate": 46,
@@ -475,7 +475,7 @@
         "displayTexts": [
             "Il se propulse en l'air d'un coup d'aile pour fondre en un piqué foudroyant sur sa proie.",
             "Il se sert habilement de son bec pour dénicher de petits insectes enfouis dans le sol.",
-            "Il se sert de son long bec pour attaquer. Il a une portée impressionnante. "
+            "Il se sert de son long bec pour attaquer. Il a une portée impressionnante."
         ],
         "region": "Johto",
         "rate": 14,
@@ -573,7 +573,7 @@
         "displayTexts": [
             "Ils s'installent en colonies dans des endroits qui regorgent de nourriture et se multiplient.",
             "Vivant là où se trouve la nourriture, ce charognard passe ses journées à sa recherche.",
-            "Son incroyable constitution lui permet de vivre et de se reproduire n'importe où. "
+            "Son incroyable constitution lui permet de vivre et de se reproduire n'importe où."
         ],
         "region": "Johto",
         "rate": 46,
@@ -690,7 +690,7 @@
         "displayTexts": [
             "Il fabrique un nid qui convient à son corps très fin. Il est le seul à pouvoir entrer dans ce nid.",
             "On ne peut déterminer l'endroit où commence la queue. Il est aussi bon chasseur qu'un RATTATA.",
-            "Il fabrique un nid souterrain très étroit et constitué de galeries labyrinthiques. ",
+            "Il fabrique un nid souterrain très étroit et constitué de galeries labyrinthiques.",
             "Il fabrique un nid qui convient à son corps très fin, et où lui seul peut entrer."
         ],
         "region": "Johto",
@@ -810,7 +810,7 @@
         "displayTexts": [
             "Ce Pokémon rusé électrifie les fruits pas assez mûrs pour les rendre tendres et bons à manger.",
             "Il élève sa queue pour surveiller les environs. Elle attire souvent la foudre dans cette position.",
-            "Enervé, il envoie instantanément l'énergie emmagasinée dans ses joues. "
+            "Enervé, il envoie instantanément l'énergie emmagasinée dans ses joues."
         ],
         "region": "Johto",
         "rate": 45,
@@ -1006,7 +1006,7 @@
         "displayTexts": [
             "Bien qu'il ne soit qu'un cocon, il peut se déplacer lentement. Il se défend avec une pique empoisonnée.",
             "De cette forme, il deviendra adulte. Son corps plus tendre est protégé par sa carapace.",
-            "Pratiquement incapable de bouger, il se colle aux arbres et attend d'évoluer. "
+            "Pratiquement incapable de bouger, il se colle aux arbres et attend d'évoluer."
         ],
         "region": "Johto",
         "rate": 19,
@@ -1122,7 +1122,7 @@
         "displayTexts": [
             "Quand les étoiles brillent dans le ciel, il volette partout en semant derrière lui une poudre brillante.",
             "Les étoiles sur son dos deviennent plus grandes ou plus petites selon le nombre d'étoiles dans le ciel.",
-            "Pendant la journée, quand il fait chaud, il se roule dans une feuille et fait un somme. "
+            "Pendant la journée, quand il fait chaud, il se roule dans une feuille et fait un somme."
         ],
         "region": "Johto",
         "rate": 42,
@@ -1245,7 +1245,7 @@
         "region": "Johto",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 40
     },
     {
         "id": 76,
@@ -1258,7 +1258,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 16,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -1285,7 +1285,7 @@
         "displayTexts": [
             "Il change de peau une fois par an. Sa vieille armure se durcit alors et tombe en poussière.",
             "Capable de se faire exploser, il se sert de ce pouvoir pour sauter de montagne en montagne.",
-            "Sa peau de pierre est si dure que même de la dynamite ne peut la fendre. "
+            "Sa peau de pierre est si dure que même de la dynamite ne peut la fendre."
         ],
         "region": "Johto",
         "rate": 3,
@@ -1337,7 +1337,7 @@
         "displayTexts": [
             "Sa morsure peut percer l'épiderme le plus dur. Il peut ainsi boire le sang de ses ennemis.",
             "Il peut boire plus de 300 cl de sang en une fois. S'il en a trop bu, il s'alourdit et vole plus lentement.",
-            "S'il plante ses crocs dans sa proie, il aspire plus de 300cl de sang. "
+            "S'il plante ses crocs dans sa proie, il aspire plus de 300cl de sang."
         ],
         "region": "Johto",
         "rate": 42,
@@ -1408,7 +1408,7 @@
         "displayTexts": [
             "Il ressemble un peu à une étoile. On suppose qu'il est venu sur terre accroché à une météorite.",
             "Quand de nombreux météores illuminent le ciel, on arrive à voir plus de MELO que d'habitude.",
-            "Si l'on découvre un cratère de météorite, ce POKéMON se trouve dans les environs. "
+            "Si l'on découvre un cratère de météorite, ce POKéMON se trouve dans les environs."
         ],
         "region": "Johto",
         "rate": 30,
@@ -1434,7 +1434,7 @@
         "displayTexts": [
             "La lumière de la lune qu'il emmagasine dans ses ailes dorsales lui permet de flotter dans les airs.",
             "Son comportement adorable le rend très populaire. Malheureusement, il est très très rare.",
-            "Bien que rarement aperçu, on le croise plus souvent les nuits de pleine lune. "
+            "Bien que rarement aperçu, on le croise plus souvent les nuits de pleine lune."
         ],
         "region": "Johto",
         "rate": 45,
@@ -1479,7 +1479,7 @@
         "displayTexts": [
             "Son ouïe très fine lui permet d'entendre des sons distants. Il se cache dans des endroits isolés.",
             "Ses oreilles très sensibles lui permettent d'entendre de très loin, il préfère donc les endroits calmes.",
-            "On dit qu'il vit dans de lointaines montagnes. Il déteste être vu. "
+            "On dit qu'il vit dans de lointaines montagnes. Il déteste être vu."
         ],
         "region": "Johto",
         "rate": 15,
@@ -1578,7 +1578,7 @@
         "displayTexts": [
             "Leur fourrure est si douce que s'ils se font des câlins ils ne voudront plus se séparer.",
             "Il a une très belle fourrure. Ne jamais le mettre en colère ou il gonflera et fera un PLAQUAGE.",
-            "Sa fourrure est si douce et riche que si on la caresse, on ne veut ni ne peut s'arrêter. "
+            "Sa fourrure est si douce et riche que si on la caresse, on ne veut ni ne peut s'arrêter."
         ],
         "region": "Johto",
         "rate": 15,
@@ -1604,7 +1604,7 @@
         "displayTexts": [
             "Sa coquille est remplie de joie. On dit que s'il est bien traité, il est porteur de chance.",
             "Un proverbe nous enseigne que le bonheur touchera celui qui peut faire tenir debout un TOGEPI endormi.",
-            "Il est connu pour être un symbole de chance. On dit que sa coquille est remplie de joie. ",
+            "Il est connu pour être un symbole de chance. On dit que sa coquille est remplie de joie.",
             "Sa coquille est remplie de joie. On dit que s'il est bien traité, il porte chance."
         ],
         "region": "Johto",
@@ -1730,7 +1730,7 @@
         "displayTexts": [
             "Sa mâchoire peut se désarticuler afin d'avaler de larges proies. Il devient alors trop gros pour bouger.",
             "Il se cache dans les hautes herbes. A sa naissance, il n'a pas de poison mais sa morsure est douloureuse.",
-            "Il agite le bout de sa langue pour sentir sa proie avant de l'avaler toute entière. "
+            "Il agite le bout de sa langue pour sentir sa proie avant de l'avaler toute entière."
         ],
         "region": "Johto",
         "rate": 46,
@@ -2016,7 +2016,7 @@
         "displayTexts": [
             "Son corps gazéiforme lui permet de se dissimuler n'importe où, mais le vent peut le déloger.",
             "Son corps est composé de gaz. Il peut ainsi envelopper un adversaire et le faire suffoquer.",
-            "Il enferme ses proies dans un nuage de gaz et les empoisonne à travers leur peau. "
+            "Il enferme ses proies dans un nuage de gaz et les empoisonne à travers leur peau."
         ],
         "region": "Johto",
         "rate": 35,
@@ -2295,7 +2295,7 @@
         "displayTexts": [
             "Il se trémousse et se convulse sur le sol. Le son qu'il produit en creusant la terre résonne très loin.",
             "Il creuse dans le sol à une vitesse de 80 km/h en contorsionnant son immense corps de pierre.",
-            "En creusant le sol il absorbe des éléments solides, ce qui lui donne de la consistance. ",
+            "En creusant le sol il absorbe des éléments solides, ce qui lui donne de la consistance.",
             "Il se trémousse et se convulse dans le sol. Le son qu'il produit en creusant la terre résonne très loin."
         ],
         "region": "Johto",
@@ -2341,7 +2341,7 @@
         "displayTexts": [
             "Son corps a été compressé sous la terre. Il est devenu plus résistant que le diamant.",
             "On raconte qu'il s'agit d'un ONIX de plus de 100 ans d'une matière proche du diamant.",
-            "Il est recouvert d'une infinité de particules d'acier qui reflètent la lumière. "
+            "Il est recouvert d'une infinité de particules d'acier qui reflètent la lumière."
         ],
         "region": "Johto",
         "rate": 14,
@@ -2394,7 +2394,7 @@
         "displayTexts": [
             "Il sécrète de l'ACIDE mais il ne se consume pas car il produit aussi un élément qui le neutralise.",
             "Si sa proie est plus grande que sa bouche, il la découpe avec ses feuilles acérées puis la dévore.",
-            "Affamé, il remue ses feuilles acérées et tranche sans scrupule tout ce qui l'entoure. ",
+            "Affamé, il remue ses feuilles acérées et tranche sans scrupule tout ce qui l'entoure.",
             "Il sécrète de l'acide qui ne le consume pas car il produite aussi un élément qui le neutralise."
         ],
         "region": "Johto",
@@ -2440,7 +2440,7 @@
         "displayTexts": [
             "Son ACIDE devient avec le temps plus doux, ce qui le rend plus attractif pour son gibier.",
             "Ce terrible POKéMON des plantes attire ses proies avec un miel onctueux puis les avale tout rond.",
-            "Tout corps ingéré par ce POKéMON est systématiquement dissout en bouillie. ",
+            "Tout corps ingéré par ce POKéMON est systématiquement dissout en bouillie.",
             "Son acide devient plus doux avec le temps, ce qui le rend plus attractif pour son gibier."
         ],
         "region": "Johto",
@@ -2467,7 +2467,7 @@
         "displayTexts": [
             "Pour éviter d'être balayés par les vents, ils se rassemblent en petits groupes.",
             "Son corps est si léger qu'il doit s'agripper au sol pour éviter de s'envoler les jours de brise.",
-            "Même la plus légère des brises peut le balayer et l'envoyer vers une ville voisine. ",
+            "Même la plus légère des brises peut le balayer et l'envoyer vers une ville voisine.",
             "Pour éviter d'être balayés par les vents, ils se rassemblent en groupes. Ils adorent flotter dans la brise."
         ],
         "region": "Johto",
@@ -2539,7 +2539,7 @@
         "displayTexts": [
             "Quand il est pris dans le vent il utilise ses appendices de coton pour voler autour du monde.",
             "Il se laisse porter par le vent et répand ses spores duveteuses dans le monde pour se multiplier.",
-            "Même sous un vent très violent, il contrôle sa destination en bougeant ses appendices. ",
+            "Même sous un vent très violent, il contrôle sa destination en bougeant ses appendices.",
             "Quand il est pris dans le vent, il utilise ses appendices de coton pour voler autour du monde."
         ],
         "region": "Johto",
@@ -2566,7 +2566,7 @@
         "displayTexts": [
             "Il est couvert de spores à la naissance qui se transforment en champignons quand il grandit.",
             "Quand son corps grandit des champignons orientaux, des Tochukasos, se mettent à pousser sur son dos.",
-            "Le Tochukaso sur son dos l'incite à aspirer la sève des arbres pour se nourrir. "
+            "Le Tochukaso sur son dos l'incite à aspirer la sève des arbres pour se nourrir."
         ],
         "region": "Johto",
         "rate": 35,
@@ -2670,7 +2670,7 @@
         "region": "Johto",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 36
     },
     {
         "id": 62,
@@ -2683,7 +2683,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
@@ -2728,7 +2728,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
@@ -2781,7 +2781,7 @@
         "displayTexts": [
             "Un POKéMON tout à fait pathétique. Il peut juste sauter haut en de rares occasions.",
             "Il effectue des bonds hors de l'eau, faisant de lui une proie facile pour les ROUCOUPS.",
-            "Un POKéMON tout à fait pathétique. Il ne peut que subir les courants. ",
+            "Un POKéMON tout à fait pathétique. Il ne peut que subir les courants.",
             "Un Pokémon tout à fait pathétique. C'est à peine s'il peut sauter plus de 2 mètres en hauteur."
         ],
         "region": "Johto",
@@ -2827,7 +2827,7 @@
         "displayTexts": [
             "On dit que pendant les guerres il serait apparu et il aurait semé chaos et destruction sur le monde.",
             "Quand il apparaît, il se lance dans une rage destructrice jusqu'à ce que tout soit détruit.",
-            "Il apparaît à chaque conflit mondial, semant chaos et destruction sur son passage. ",
+            "Il apparaît à chaque conflit mondial, semant chaos et destruction sur son passage.",
             "On dit que pendant les guerres, il serait apparu et il aurait semé chaos et destruction sur le monde."
         ],
         "region": "Johto",
@@ -2854,7 +2854,7 @@
         "displayTexts": [
             "Ses nageoires dorsales et pectorales bougent avec élégance. Il est surnommé le danseur des flots.",
             "Un bon nageur, capable de remonter un torrent à la vitesse impressionnante de 5 noeuds.",
-            "Pendant la saison des amours, il nage avec grâce et cherche le partenaire idéal. "
+            "Pendant la saison des amours, il nage avec grâce et cherche le partenaire idéal."
         ],
         "region": "Johto",
         "rate": 40,
@@ -2899,7 +2899,7 @@
         "displayTexts": [
             "Pendant la saison des pontes, POISSOROY explore les environs, colorant les rivières en rouge.",
             "Il fait des trous dans les rochers des berges pour y faire son joli petit nid.",
-            "A l'automne, le mâle fait sa ronde autour du nid pour protéger les petits. ",
+            "A l'automne, le mâle fait sa ronde autour du nid pour protéger les petits.",
             "Pendant la saison du frai, les POISSOROY se regroupent en bancs, colorant les rivières en rouge."
         ],
         "region": "Johto",
@@ -2971,7 +2971,7 @@
         "displayTexts": [
             "Si pendant un combat le KOKIYAS accroché à sa queue est arraché, il redevient un RAMOLOSS.",
             "D'une nature assez léthargique, il ne ressent plus la douleur à cause du poison injecté par le KOKIYAS.",
-            "Le KOKIYAS accroché à sa queue est friand de ce qu'il dévore et ne veut pas lâcher prise. "
+            "Le KOKIYAS accroché à sa queue est friand de ce qu'il dévore et ne veut pas lâcher prise."
         ],
         "region": "Johto",
         "rate": 35,
@@ -3115,7 +3115,7 @@
         "displayTexts": [
             "Il possède des pétales énormes. A chaque pas ils sèment des épais nuages de pollen toxique.",
             "Le bourgeon éclôt en détonant. Il commence alors à disperser son pollen empoisonné irritant la peau.",
-            "En gigotant ses pétales, il émet du pollen toxique et s'entoure ainsi d'un nuage jaune. ",
+            "En gigotant ses pétales, il émet du pollen toxique et s'entoure ainsi d'un nuage jaune.",
             "Il possède des pétales énormes. A chaque pas ils sèment d'épais nuages de pollen toxique."
         ],
         "region": "Johto",
@@ -3188,7 +3188,7 @@
         "displayTexts": [
             "Si vous pensez avoir rêvé mais que vous ne vous en souvenez pas, c'est que SOPORIFIK a tout mangé.",
             "Il se souvient de tous les rêves qu'il a avalés. Il préfère les rêves plus goûtus des enfants.",
-            "Quand il remue son nez, il devine où sont les dormeurs et à quoi ils rêvent. "
+            "Quand il remue son nez, il devine où sont les dormeurs et à quoi ils rêvent."
         ],
         "region": "Johto",
         "rate": 35,
@@ -3233,7 +3233,7 @@
         "displayTexts": [
             "S'il est affamé, il endort les humains qu'il rencontre pour se repaître de leurs rêves.",
             "Il a un pendule qui va et vient de façon régulière et qui peut endormir les ennemis aux alentours.",
-            "Plus il balance son pendule, plus il maintient ses adversaires endormis. "
+            "Plus il balance son pendule, plus il maintient ses adversaires endormis."
         ],
         "region": "Johto",
         "rate": 12,
@@ -3259,7 +3259,7 @@
         "displayTexts": [
             "Il prévoit les attaques futures et lance TELEPORT pour se mettre à l'abri et éviter le combat.",
             "En utilisant TELEPORT d'une façon aléatoire, il donne l'impression d'avoir des doubles.",
-            "Il s'hypnotise et peut lancer TELEPORT, même endormi, pour éviter tout danger. ",
+            "Il s'hypnotise et peut lancer TELEPORT, même endormi, pour éviter tout danger.",
             "Il prévoit les attaques futures et se téléporte pour se mettre à l'abri et éviter le combat."
         ],
         "region": "Johto",
@@ -3286,7 +3286,7 @@
         "displayTexts": [
             "Il est doté de puissants pouvoirs psy qui s'adaptent à la force des ennemis qu'il rencontre.",
             "En utilisant ses pouvoirs, il émet des ondes alpha et cause des distortions électroniques.",
-            "En fermant les yeux, le double de particules alpha se dégage de son corps. "
+            "En fermant les yeux, le double de particules alpha se dégage de son corps."
         ],
         "region": "Johto",
         "rate": 17,
@@ -3377,7 +3377,7 @@
         "displayTexts": [
             "Il peut se transformer en tout. Quand il dort, il se change en pierre pour éviter d'être attaqué.",
             "Sa capacité de transformation est parfaite. Si vous le faites rire, il ne pourra rester déguisé.",
-            "S'il rencontre un autre METAMORPH, il se dépêchera de se transformer en premier. "
+            "S'il rencontre un autre METAMORPH, il se dépêchera de se transformer en premier."
         ],
         "region": "Johto",
         "rate": 8,
@@ -3474,7 +3474,7 @@
         "displayTexts": [
             "Un poison très puissant suinte de ses cornes. Une égratignure peut causer un empoisonnement fatal.",
             "Peu combatif, il préfère tourmenter ses ennemis à l'aide de dards empoisonnés s'il est menacé.",
-            "Petit et docile, il se protège avec sa minuscule corne empoisonnée lorsqu'il est attaqué. ",
+            "Petit et docile, il se protège avec sa minuscule corne empoisonnée lorsqu'il est attaqué.",
             "Un poison très puissant suinte de ses piquants. Une égratignure peut causer un empoisonnement fatal."
         ],
         "region": "Johto",
@@ -3546,7 +3546,7 @@
         "displayTexts": [
             "Son corps est couvert de pointes formant une carapace très résistante qui le protège en combat.",
             "Il se sert de son corps lourdement protégé pour empêcher les prédateurs d'accéder à son nid.",
-            "Son corps est couvert d'écailles le protégeant des éventuelles attaques ennemies. "
+            "Son corps est couvert d'écailles le protégeant des éventuelles attaques ennemies."
         ],
         "region": "Johto",
         "rate": 3,
@@ -3572,7 +3572,7 @@
         "displayTexts": [
             "Il est tout petit, mais ses cornes sont enduites d'un poison fulgurant qu'il inocule en chargeant.",
             "Il soulève ses oreilles pour surveiller les environs et frappe en premier en cas de danger.",
-            "Il bouge ses grandes oreilles dans tous les sens pour détecter un éventuel danger. ",
+            "Il bouge ses grandes oreilles dans tous les sens pour détecter un éventuel danger.",
             "Il est tout petit, mais ses piquants sont enduits d'un poison fulgurant qu'il inocule en chargeant."
         ],
         "region": "Johto",
@@ -3599,7 +3599,7 @@
         "displayTexts": [
             "Il dresse ses oreilles à l'affût d'un bruit suspect et attaque toute menace se rapprochant de lui.",
             "Rapidement énervé, il frappe ses adversaires de sa corne qui injecte un puissant poison.",
-            "Il s'agite facilement et utilise sa corne pour attaquer s'il repère un ennemi. ",
+            "Il s'agite facilement et utilise sa corne pour attaquer s'il repère un ennemi.",
             "Il dresses ses oreilles à l'affût d'un bruit suspect et attaque toute menace se rapprochant de lui."
         ],
         "region": "Johto",
@@ -3671,7 +3671,7 @@
         "displayTexts": [
             "En battant des ailes très vite, il peut générer une onde de choc très violente.",
             "Ses immenses yeux peuvent voir à 360 degrés. Il regarde partout pour trouver ses proies, les insectes.",
-            "Il peut voir dans toutes les directions sans avoir à bouger la tête. ",
+            "Il peut voir dans toutes les directions sans avoir à bouger la tête.",
             "En battant des ailes très vite, il peut générer une violente onde de choc qui peut briser les fenêtres."
         ],
         "region": "Johto",
@@ -3744,7 +3744,7 @@
         "displayTexts": [
             "Il convertit la lumière du soleil en énergie. Quand la nuit tombe, ses pétales se referment.",
             "Durant la journée, il erre sans but, mais dès la tombée de la nuit, il s'arrête complètement.",
-            "A l'approche des beaux jours, les pétales entourant sa tête deviennent plus chatoyants. "
+            "A l'approche des beaux jours, les pétales entourant sa tête deviennent plus chatoyants."
         ],
         "region": "Johto",
         "rate": 56,
@@ -3816,7 +3816,7 @@
         "displayTexts": [
             "Ses trois têtes sont autonomes. Elles semblent, toutefois, en harmonie et ne se disputent jamais.",
             "Si une des têtes tombe, il émet un appel télépathique pour reconstituer la grappe de NOEUNOEUF.",
-            "En grandissant dans un environnement propice, il développe plusieurs têtes. ",
+            "En grandissant dans un environnement propice, il développe plusieurs têtes.",
             "Ses trois têtes sont autonomes. Elles semblent toutefois en harmonie et ne se disputent jamais."
         ],
         "region": "Johto",
@@ -3979,7 +3979,7 @@
         "displayTexts": [
             "Il bat des ailes violemment pour projeter des poudres empoisonnées vers ses adversaires.",
             "Si la poudre sur ses ailes est sombre, elle empoisonne. Si elle est claire, elle paralyse.",
-            "Les écailles qu'il sème ont le pouvoir de paralyser totalement un ennemi. "
+            "Les écailles qu'il sème ont le pouvoir de paralyser totalement un ennemi."
         ],
         "region": "Johto",
         "rate": 12,
@@ -4143,7 +4143,7 @@
         "displayTexts": [
             "Ce POKéMON puissant attaque avec ses cornes sous le ventre de ses ennemis pour les soulever ensuite.",
             "Le plus souvent docile, il chasse les intrus avec sa corne s'il est attaqué quand il mange du miel.",
-            "Sa force herculéenne lui permet de soulever et de jeter plus de 100 fois son poids. ",
+            "Sa force herculéenne lui permet de soulever et de jeter plus de 100 fois son poids.",
             "Ce Pokémon est si puissant qu'il peut projeter ses ennemis en l'air grâce à ses cornes."
         ],
         "region": "Johto",
@@ -4242,7 +4242,7 @@
         "displayTexts": [
             "En se déplaçant il sème des parties de son corps qui deviendront plus tard des TADMORV.",
             "Là où TADMORV passe, les plantes trépassent et ne repoussent plus jamais.",
-            "Quand les corps de 2 TADMORV se combinent, de nouveaux poisons sont créés. "
+            "Quand les corps de 2 TADMORV se combinent, de nouveaux poisons sont créés."
         ],
         "region": "Johto",
         "rate": 35,
@@ -4464,7 +4464,7 @@
         "displayTexts": [
             "Bien qu'il ait l'air menaçant, il est gentil et très affectueux. Il est très populaire chez les femmes.",
             "Il est d'une nature joviale. De nombreuses femmes l'apprécient pour sa gentillesse.",
-            "C'est en fait un POKéMON peureux. Il aboie fort pour cacher sa peur. ",
+            "C'est en fait un POKéMON peureux. Il aboie fort pour cacher sa peur.",
             "Malgré son air menaçant, il est gentil et très affectueux. Il est très populaire chez les femmes."
         ],
         "region": "Johto",
@@ -4510,7 +4510,7 @@
         "displayTexts": [
             "Il est en fait très timide et un peu hésitant. S'il est attaqué, il se défend avec énergie.",
             "Ses crocs sont trop lourds, ce qui lui fait pencher la tête. Attention à sa MORSURE.",
-            "Il peut faire fuir presque tous les POKéMON en ouvrant très largement sa mâchoire. "
+            "Il peut faire fuir presque tous les POKéMON en ouvrant très largement sa mâchoire."
         ],
         "region": "Johto",
         "rate": 35,
@@ -4582,7 +4582,7 @@
         "displayTexts": [
             "Selon la légende, chacune de ses neuf queues possède un pouvoir magique, unique et spécial.",
             "Ses neufs magnifiques queues sont remplies d'une énergie incroyable lui assurant une vie de 1000 ans!",
-            "On dit qu'il vit 1000 ans et que chacune de ses queues a un pouvoir magique. "
+            "On dit qu'il vit 1000 ans et que chacune de ses queues a un pouvoir magique."
         ],
         "region": "Johto",
         "rate": 12,
@@ -4608,7 +4608,7 @@
         "displayTexts": [
             "Il est courageux et fier. Il se dresse vaillamment devant ses ennemis même s'ils sont plus puissants.",
             "Très fidèle, il aboiera sans peur pour protéger son maître du danger qui le guette.",
-            "Il contrôle un grand territoire. S'il sent un intrus, il HURLE pour le chasser. "
+            "Il contrôle un grand territoire. S'il sent un intrus, il HURLE pour le chasser."
         ],
         "region": "Johto",
         "rate": 35,
@@ -4699,7 +4699,7 @@
         "displayTexts": [
             "Ses bois tordus changent le flot de l'air et créent une distorsion spatiale dans la réalité.",
             "Ceux qui observent ses bois perdront progressivement leurs sens et ne pourront plus se tenir debout.",
-            "Les boules sur ses bois peuvent être réduites en poudre pour créer un somnifère. "
+            "Les boules sur ses bois peuvent être réduites en poudre pour créer un somnifère."
         ],
         "region": "Johto",
         "rate": 24,
@@ -4725,7 +4725,7 @@
         "displayTexts": [
             "Le bout de sa queue est rempli d'huile plus légère que l'eau, ce qui lui permet de ne pas couler.",
             "Le bout de sa queue lui sert de bouée, l'empêchant de se noyer même par fort courant.",
-            "Sa fourrure est imperméable, si bien qu'il reste sec même en jouant dans l'eau. "
+            "Sa fourrure est imperméable, si bien qu'il reste sec même en jouant dans l'eau."
         ],
         "region": "Johto",
         "rate": 45,
@@ -4770,7 +4770,7 @@
         "displayTexts": [
             "En ne bougeant plus et en écoutant il peut discerner ce qu'il y a au fond des fleuves.",
             "Quand il joue dans l'eau, il roule en boule ses oreilles pour éviter de les mouiller.",
-            "Les motifs sur son ventre lui permettent de se camoufler lorsqu'il est dans l'eau. ",
+            "Les motifs sur son ventre lui permettent de se camoufler lorsqu'il est dans l'eau.",
             "En ne bougeant plus et en écoutant, il peut discerner ce qu'il y a au fond des fleuves."
         ],
         "region": "Johto",
@@ -4843,7 +4843,7 @@
         "displayTexts": [
             "Ses trois têtes pilonnent le sol pour le rendre friable pour ainsi le creuser plus facilement.",
             "Terriblement puissant, il peut creuser un TUNNEL sur tout type de sol et jusqu'à 100 km de profondeur.",
-            "Ces triplés de TAUPIQUEUR creusent à plus de 100 km sous terre, vers l'inconnu. ",
+            "Ces triplés de TAUPIQUEUR creusent à plus de 100 km sous terre, vers l'inconnu.",
             "Ses trois têtes pilonnent le sol pour le rendre friable et ainsi le creuser plus facilement."
         ],
         "region": "Johto",
@@ -5021,7 +5021,7 @@
         "displayTexts": [
             "Il ne se souvient pas qu'il a des pouvoirs psy. C'est pour cela qu'il a l'air si confus.",
             "Plus sa migraine devient forte, plus il gagne d'étranges pouvoirs. Mais il oublie tout après.",
-            "Il ne peut utiliser ses pouvoirs PSY que lorsque ses neurones se réveillent. "
+            "Il ne peut utiliser ses pouvoirs PSY que lorsque ses neurones se réveillent."
         ],
         "region": "Johto",
         "rate": 35,
@@ -5066,7 +5066,7 @@
         "displayTexts": [
             "Quand il nage à vitesse maximale grâce à ses pattes palmées, son front émet une lueur étrange.",
             "Il apparaît dans les étendues d'eau au crépuscule. Si son front brille, il se sert de sa télékinésie.",
-            "Il nage avec une grande grâce le long des lacs ou des rivières calmes. ",
+            "Il nage avec une grande grâce le long des lacs ou des rivières calmes.",
             "Quand il nage à la vitesse maximale grâce à ses pattes palmées, son front émet une lueur étrange."
         ],
         "region": "Johto",
@@ -5447,7 +5447,7 @@
         "displayTexts": [
             "Son lait est plein d'énergie nutritive. C'est une boisson parfaite pour les malades et les fatigués.",
             "Si elle vient d'avoir un petit, son lait est bien plus nutritif que d'habitude.",
-            "Traire un ECREMEUH demande des trésors de patience, de douceur et de doigté. ",
+            "Traire un ECREMEUH demande des trésors de patience, de douceur et de doigté.",
             "Son lait est très nutritif. C'est une boisson parfaite pour les malades et les personnes âgées."
         ],
         "region": "Johto",
@@ -5571,7 +5571,7 @@
         "displayTexts": [
             "Il bouge son corps en cadence. Le rythme change en fonction de son humeur.",
             "Il utilise un langage proche de celui des humains. Il semble communiquer en dansant.",
-            "Il a plusieurs cris différents. Chacun d'eux semble avoir un sens propre. "
+            "Il a plusieurs cris différents. Chacun d'eux semble avoir un sens propre."
         ],
         "region": "Johto",
         "rate": 45,
@@ -5641,7 +5641,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "57",
-        "minLevel": 5,
+        "minLevel": 18,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
@@ -5708,7 +5708,7 @@
         "displayTexts": [
             "Un liquide coule du bout de sa queue. Il peint avec ce fluide pour marquer son territoire.",
             "Arrivé à l'âge adulte, il laisse ses camarades poser leur empreinte de patte sur son dos.",
-            "La couleur du mystérieux fluide de sa queue change pour chaque QUEULORIOR. "
+            "La couleur du mystérieux fluide de sa queue change pour chaque QUEULORIOR."
         ],
         "region": "Johto",
         "rate": 24,
@@ -6299,7 +6299,7 @@
         "displayTexts": [
             "Il capture ses ennemis avec ses tentacules et les écrase ensuite avec sa tête dure comme la pierre.",
             "Il s'introduit furtivement dans les rochers. S'il est fatigué, il prend le nid d'un autre OCTILLERY.",
-            "Il se cache dans des trous. Il lui arrive même de voler les trous de ses semblables. "
+            "Il se cache dans des trous. Il lui arrive même de voler les trous de ses semblables."
         ],
         "region": "Johto",
         "rate": 35,
@@ -6442,7 +6442,7 @@
         "displayTexts": [
             "Son corps hydrodynamique glisse dans l'eau. Plus l'eau est froide plus il se sent à l'aise.",
             "Il aime les mers glaciales. Sa longue queue lui permet de changer de direction très vite.",
-            "Il dort dans l'océan le jour et va chasser la nuit lorsqu'il fait bien froid. "
+            "Il dort dans l'océan le jour et va chasser la nuit lorsqu'il fait bien froid."
         ],
         "region": "Johto",
         "rate": 12,
@@ -6468,7 +6468,7 @@
         "displayTexts": [
             "Sa langue est très sensible. Il peut l'utiliser pour manipuler adroitement des objets.",
             "Sa longue langue sécrète une salive gluante qui se colle à n'importe quoi. Elle est très efficace!",
-            "Sa langue fait plus de 2 mètres. Il s'en sert notamment pour se nettoyer. ",
+            "Sa langue fait plus de 2 mètres. Il s'en sert notamment pour se nettoyer.",
             "Sa langue est très sensible. Il peut l'utiliser pour manipuler adroitement les objets."
         ],
         "region": "Johto",
@@ -6529,7 +6529,7 @@
         "displayTexts": [
             "Il a la capacité de changer la composition de son corps pour s'adapter à son environnement.",
             "Son ADN très instable s'adapte toujours à son environnement. Il évolue quand ce dernier change.",
-            "Ses multiples évolutions lui permettent de s'adapter à tout type de milieu naturel. "
+            "Ses multiples évolutions lui permettent de s'adapter à tout type de milieu naturel."
         ],
         "region": "Johto",
         "rate": 24,
@@ -6574,7 +6574,7 @@
         "displayTexts": [
             "Si ses nageoires vibrent, il y a des chances pour qu'il se mette à pleuvoir dans les prochaines heures.",
             "Il préfère les belles plages. Il peut se dissoudre dans l'eau grâce à ses cellules proches de l'eau.",
-            "En remuant sa nageoire caudale, il entre en parfaite symbiose avec l'eau. "
+            "En remuant sa nageoire caudale, il entre en parfaite symbiose avec l'eau."
         ],
         "region": "Johto",
         "rate": 21,
@@ -6619,7 +6619,7 @@
         "displayTexts": [
             "Il concentre la charge électrique créée dans chacune de ses cellules pour projeter un éclair.",
             "Chaque poil sur son corps se dresse quand il se charge en électricité.",
-            "Les ions négatifs contenus dans sa fourrure créent un sifflement continu et strident. "
+            "Les ions négatifs contenus dans sa fourrure créent un sifflement continu et strident."
         ],
         "region": "Johto",
         "rate": 21,
@@ -6782,7 +6782,7 @@
         "displayTexts": [
             "S'il est menacé par un gros adversaire, il s'enfuit en nageant rapidement grâce à ses nageoires.",
             "Ses larges nageoires lui permettent de se déplacer à reculons tout en regardant en avant.",
-            "S'ils se retrouvent en milieu amical, ils enroulent leur petite queue. "
+            "S'ils se retrouvent en milieu amical, ils enroulent leur petite queue."
         ],
         "region": "Johto",
         "rate": 120,
@@ -6881,7 +6881,7 @@
         "displayTexts": [
             "Il vole droit vers le visage de sa cible effrayée et s'y accroche pour lui injecter son poison.",
             "Il s'accroche souvent aux falaises. Sa proie repérée, il plane vers elle pour l'attaquer.",
-            "Il fait son nid sur des corniches. Après avoir plané, il retourne au nid en sautillant. "
+            "Il fait son nid sur des corniches. Après avoir plané, il retourne au nid en sautillant."
         ],
         "region": "Johto",
         "rate": 32,
@@ -6926,7 +6926,7 @@
         "displayTexts": [
             "Il transporte de la nourriture toute la journée. Il porte secours aux égarés en leur donnant à manger.",
             "Il fait son nid au bord des falaises abruptes. Il passe sa journée à nourrir ses petits.",
-            "Il transporte de la nourriture toute la journée et en jette sur tout attaquant. "
+            "Il transporte de la nourriture toute la journée et en jette sur tout attaquant."
         ],
         "region": "Johto",
         "rate": 24,
@@ -7005,7 +7005,7 @@
         "displayTexts": [
             "Quand il trouve du miel, sa marque en forme de lune brille. Il lèche ses pattes couvertes de miel.",
             "Il se fait des réserves de nourriture dans des cachettes avant l'arrivée de l'hiver.",
-            "Il aime le miel. Ses paumes sont sucrées tant il se goinfre de miel toute la journée. ",
+            "Il aime le miel. Ses paumes sont sucrées tant il se goinfre de miel toute la journée.",
             "Sa marque en forme de lune brille quand il trouve du miel. Il lèche ses pattes qui en sont toujours couvertes."
         ],
         "region": "Johto",
@@ -7078,7 +7078,7 @@
         "displayTexts": [
             "Il balance sa trompe pour s'amuser, mais il est si fort que cela peut être dangereux.",
             "Il se cogne sur celui ou celle qu'il apprécie. Il est cependant si fort qu'il fait souvent mal.",
-            "De bonne heure, il reste près d'un point d'eau pour se laver en utilisant sa trompe. "
+            "De bonne heure, il reste près d'un point d'eau pour se laver en utilisant sa trompe."
         ],
         "region": "Johto",
         "rate": 64,
@@ -7123,7 +7123,7 @@
         "displayTexts": [
             "Il a des défenses aiguisées et une peau épaisse. Ses charges peuvent détruire une maison.",
             "Plus grandes sont ses défenses, plus haut est son rang dans le troupeau. Ses défenses poussent lentement.",
-            "Sa peau est si épaisse et résistante qu'une attaque normale ne peut l'atteindre. "
+            "Sa peau est si épaisse et résistante qu'une attaque normale ne peut l'atteindre."
         ],
         "region": "Johto",
         "rate": 28,
@@ -7213,7 +7213,7 @@
         "displayTexts": [
             "Ses ailes sont en fait légères et creuses. Il vole facilement et peut atteindre de très hautes altitudes.",
             "Après avoir fait son nid dans les ronces, ses petits s'endurcissent à force d'être sans cesse éraflés.",
-            "Les plumes qu'il perd sont très aiguisées. On les utilisait autrefois comme sabres. "
+            "Les plumes qu'il perd sont très aiguisées. On les utilisait autrefois comme sabres."
         ],
         "region": "Johto",
         "rate": 16,
@@ -7239,7 +7239,7 @@
         "displayTexts": [
             "En dressant altérnativement ses deux têtes il peut courir plus vite et garder son équilibre.",
             "Il parcourt les plaines verdoyantes en laissant des empreintes de pas profondes de plus de 10 cm.",
-            "Il vit dans les plaines pour une meilleure visibilité. Il peut fuir à plus de 100km/h. ",
+            "Il vit dans les plaines pour une meilleure visibilité. Il peut fuir à plus de 100km/h.",
             "En dressant alternativement ses deux têtes il peut courir plus vite et garder son équilibre."
         ],
         "region": "Johto",
@@ -7312,7 +7312,7 @@
         "displayTexts": [
             "A la naissance il ne court pas très vite. Il devient de plus en plus rapide en courant après ses parents.",
             "Ses pattes arrières ont des sabots plus solides que le diamant. Il rue dès qu'il sent une présence.",
-            "Il est devenu un excellent sauteur de haies en s'entraînant dans les hautes herbes. ",
+            "Il est devenu un excellent sauteur de haies en s'entraînant dans les hautes herbes.",
             "A la naissance, il ne court pas très vite. Il devient de plus en plus rapide en courant après ses parents."
         ],
         "region": "Johto",
@@ -7385,7 +7385,7 @@
         "displayTexts": [
             "S'il est triste et seul, le crâne qu'il porte se met à bouger. Il émet alors un son plaintif.",
             "Il porte constamment le crâne de sa mère. Personne ne sait à quoi il ressemble sans ce crâne.",
-            "Il est orphelin à la naissance. Il porte le crâne maternel et cache son vrai visage. "
+            "Il est orphelin à la naissance. Il porte le crâne maternel et cache son vrai visage."
         ],
         "region": "Johto",
         "rate": 35,
@@ -7476,7 +7476,7 @@
         "displayTexts": [
             "Dans les endroits sécurisés, le petit quitte sa poche pour jouer sous la protection des adultes.",
             "Pour protéger ses petits, il n'abandonnera jamais un combat, quel que soit son état.",
-            "Pour ne pas écraser le petit qu'il transporte, il dort toujours debout. ",
+            "Pour ne pas écraser le petit qu'il transporte, il dort toujours debout.",
             "Dans les endroits sûrs, le petit quitte sa poche pour jouer sous la protection des adultes."
         ],
         "region": "Johto",
@@ -7725,7 +7725,7 @@
         "displayTexts": [
             "Ses griffes sont cachées dans ses pattes. S'il est attaqué, il les sort pour frapper ses ennemis.",
             "De nature agressive, il chasse les ROUCOOL de leur nid et dévore les oeufs abandonnés.",
-            "Ce POKéMON rusé se cache dans l'ombre et attend patiemment de fondre sur sa proie. "
+            "Ce POKéMON rusé se cache dans l'ombre et attend patiemment de fondre sur sa proie."
         ],
         "region": "Johto",
         "rate": 32,
@@ -7831,7 +7831,7 @@
         "displayTexts": [
             "Il marche lentement pour ne pas abîmer son oeuf. Mais il peut, toutefois, s'enfuir très vite.",
             "Extrêmement rare et difficile à trouver, il apporte joie et bonheur à celui qui le possède.",
-            "On essaie souvent de l'attraper pour ses oeufs. On a cependant du mal à le trouver. ",
+            "On essaie souvent de l'attraper pour ses oeufs. On a cependant du mal à le trouver.",
             "Il marche lentement pour ne pas abîmer son oeuf. Mais il peut toutefois s'enfuir très vite."
         ],
         "region": "Johto",
@@ -8065,7 +8065,7 @@
         "displayTexts": [
             "Dans l'eau, il se recroqueville sur ses jambes et il agite sa coquille pour nager à très grande vitesse.",
             "Avec ses griffes acérées, cet ancien POKéMON aspire les fluides vitaux de ses proies.",
-            "Il pouvait nager rapidement en pliant complètement ses griffes acérées. "
+            "Il pouvait nager rapidement en pliant complètement ses griffes acérées."
         ],
         "region": "Johto",
         "rate": 7,
@@ -8110,7 +8110,7 @@
         "displayTexts": [
             "Un POKéMON vicieux qui nous vient du passé. Il vole en étirant ses ailes pour planer dans les airs.",
             "Ce terrible POKéMON a dominé les cieux d'une autre époque, terrorisant ses ennemis.",
-            "A la préhistoire, ce POKéMON volait librement et sans crainte d'être chassé. ",
+            "A la préhistoire, ce POKéMON volait librement et sans crainte d'être chassé.",
             "Un Pokémon féroce qui nous vient du passé. Il vole en étirant ses ailes pour planer dans le ciel."
         ],
         "region": "Johto",
@@ -8292,7 +8292,7 @@
         "displayTexts": [
             "Il serait la réincarnation du vent du nord. Il peut purifier instantanément les eaux polluées.",
             "Un POKéMON qui parcourt les plaines. Le vent du nord souffle à chaque fois qu'il apparaît.",
-            "Ce POKéMON divin file autour du monde, à la recherche d'un point d'eau pure. "
+            "Ce POKéMON divin file autour du monde, à la recherche d'un point d'eau pure."
         ],
         "region": "Johto",
         "rate": 2,
@@ -8344,7 +8344,7 @@
         "displayTexts": [
             "On dit que si son corps en entier émet une aura, les conditions climatiques changeront bientôt.",
             "Ses orbes de cristal donnent le pouvoir de contrôler le climat.",
-            "On l'appelle le POKéMON divin. Quand son corps brille légèrement, le climat change. ",
+            "On l'appelle le POKéMON divin. Quand son corps brille légèrement, le climat change.",
             "On dit que si tout son corps émet une aura, les conditions climatiques changeront bientôt."
         ],
         "region": "Johto",
@@ -8623,7 +8623,7 @@
         "displayTexts": [
             "Ce POKéMON voyage dans le temps. La végétation est luxuriante là où il s'installe.",
             "Quand CELEBI disparaît au fin fond de la forêt, il laisse derrière lui un oeuf venant du futur.",
-            "On l'appelle le gardien de la forêt. Il apparaît dans chaque forêt luxuriante. ",
+            "On l'appelle le gardien de la forêt. Il apparaît dans chaque forêt luxuriante.",
             "Ce Pokémon voyage dans le temps. Les forêts où il apparaît deviennent prodigieusement luxuriantes."
         ],
         "region": "Johto",

@@ -2041,7 +2041,7 @@
         "region": "Alola",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 5
+        "maxLevel": 18
     },
     {
         "id": 122,
@@ -2054,7 +2054,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "57",
-        "minLevel": 5,
+        "minLevel": 18,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
@@ -6458,7 +6458,7 @@
         "region": "Alola",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 36
     },
     {
         "id": 62,
@@ -6471,7 +6471,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
@@ -6517,7 +6517,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
@@ -10499,7 +10499,7 @@
         "region": "Alola",
         "rate": 56,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 40
     },
     {
         "id": 76,
@@ -10512,7 +10512,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 16,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "rock",
         "type2": "electric",

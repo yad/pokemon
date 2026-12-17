@@ -1,4 +1,5 @@
 const fs = require("fs");
+let skipped = 0;
 const path = require("path");
 
 const { types, regions } = require("../src/core/pokedex/index.json");
@@ -54,7 +55,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
         const dst = path.join("public", img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (!parts.includes("gmax")) {
-        console.log(parts.length, parts);
+        skipped++;
     }
 });
 
@@ -119,7 +120,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
         const dst = path.join("public", img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (!parts.includes("mega")) {
-        console.log(parts.length, parts);
+        skipped++;
     }
 });
 
@@ -173,7 +174,7 @@ result.reduce((acc, pkmn) => {
     const lastForms = list.filter(pokemon => pokemon.form === maxForm);
 
     if (!lastForms.some(pokemon => pokemon.id === id)) {
-        console.log("branch issue", img);
+        skipped++;
     }
 
     if (type1 === "unknown") {
@@ -191,7 +192,7 @@ result.reduce((acc, pkmn) => {
 
 const notHandledChains = Object.entries(chains).filter(([chain]) => !handledChains.includes(chain));
 
-console.log("not handled chains", notHandledChains.flatMap(([chain]) => chain));
+console.log(`${notHandledChains.length} chaîne(s) sans fakemon, ${skipped} image(s) ignorée(s) (formes non gérées)`);
 
 // eslint-disable-next-line no-warning-comments
 fs.writeFile("./tools/Mega.json", JSON.stringify(result, null, 4), (err) => {

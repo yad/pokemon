@@ -8880,7 +8880,7 @@
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 5
+        "maxLevel": 18
     },
     {
         "id": 122,
@@ -8893,7 +8893,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "57",
-        "minLevel": 5,
+        "minLevel": 18,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fairy",
@@ -10552,7 +10552,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 40
     },
     {
         "id": 76,
@@ -10565,7 +10565,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 16,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -11331,7 +11331,7 @@
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 36
     },
     {
         "id": 62,
@@ -11344,7 +11344,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
@@ -11388,7 +11388,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
@@ -15715,7 +15715,12 @@
                 "type2": "fighting"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "C’est une entité unique composée d’un chef et de cinq cadets. Ces derniers obéissent sans sourciller à leur supérieur hiérarchique.",
+            "À six, ils représentent un Pokémon unique. Ils peuvent changer de formation et comptent sur leur travail d’équipe en combat.",
+            "Le chef se situe en tête et donne des ordres aux autres. C’est le plus fort et le plus intelligent des six.",
+            "À l’aide de sa corne extensible, le chef donne des ordres aux autres et leur fait changer de formation."
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common",
@@ -15750,7 +15755,14 @@
                 "type2": "dragon"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "C’est une bonne pâte de nature, mais si par malheur il s’énerve, il peut détruire tout ce qui l’entoure de son souffle puissant.",
+            "Il adore les enfants rieurs. Il n’hésite pas à descendre de sa montagne pour venir en ville jouer avec ses petits amis.",
+            "S’il apprend qu’un enfant avec lequel il s’est lié d’amitié est persécuté par ses camarades, il trouve leur maison et la réduit en cendres.",
+            "Il vient en ville pour jouer avec les enfants, et les protège en cas de danger. Les parents peuvent donc avoir l’esprit tranquille !",
+            "Il vit dans les montagnes culminant à plus de 3 000 m d’altitude. Il se rend parfois en ville pour jouer avec les petits enfants.",
+            "Il est d’un naturel sociable et aimable, mais quand il se met en colère, il déchaîne des bourrasques qui emportent tout sur leur passage."
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
@@ -16018,7 +16030,10 @@
                 "type2": "steel"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "La fourrure sur sa tête s’est endurcie et a pris la forme d’un casque en fer. Il est de nature très bagarreuse.",
+            "Il s’est tant adonné au combat qu’il a évolué : il est désormais doté de griffes redoutables qui prennent la forme de dagues en s’allongeant."
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
@@ -16053,7 +16068,10 @@
                 "type2": "fighting"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Seuls les Canarticho ayant survécu à de nombreux combats atteignent ce stade d’évolution. Si son poireau se flétrit, il se retire du champ de bataille.",
+            "Il pare les attaques avec le tranchant de son solide poireau, et contre-attaque avec la pointe de la tige. Son arme est également comestible."
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common",
@@ -16163,7 +16181,16 @@
         "type1": "ghost",
         "type2": "ground",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Ce Pokémon est né de la rancœur d’un voyageur mort dans l’indifférence, laquelle s’est incarnée dans un pâté de sable.",
+            "Ceux qui ont le malheur de mettre la main dans sa gueule deviennent ses pantins. Il est prêt à tout pour agrandir son corps en forme de dune.",
+            "Il tient beaucoup à la pelle sur sa tête. Si un enfant cherche à la récupérer, il se bat sans retenir ses coups pour la garder.",
+            "Détruisez vos pâtés de sable avant de rentrer chez vous, sinon une âme pourrait les posséder et les transformer en Bacabouh.",
+            "Ce Pokémon est né lorsqu’une âme rancunière s’est incarnée dans un pâté de sable. Il tient énormément à la pelle sur sa tête.",
+            "Il vit principalement sur les plages de sable et peut agrandir son corps en prenant le contrôle des gens qui mettent la main dans sa gueule.",
+            "S’il perd sa pelle, il la remplacera par un autre objet, comme une branche, en attendant d’en trouver une nouvelle.",
+            "Il aveugle ses proies en leur jetant du sable dans les yeux, puis il tente de les approcher, mais il est si lent qu’elles parviennent souvent à s’échapper."
+        ],
         "region": "Kalos",
         "rate": 27,
         "rateType": "common",
@@ -16198,7 +16225,16 @@
                 "type2": "ground"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il a possédé un humain pour que ce dernier le remodèle en château de sable, décuplant au passage ses pouvoirs de malédiction.",
+            "On trouve de nombreux ossements sous ses tours, restes de pauvres hères capturés. Leur énergie a servi à nourrir ce Pokémon.",
+            "Chacun de ses grains de sable a sa volonté propre. Trépassable gobe de petits Pokémon pour absorber leur énergie vitale.",
+            "Ce terrifiant Pokémon déclenche des tempêtes de sable pour immobiliser ses victimes, puis absorbe leur énergie vitale.",
+            "On l’appelle aussi le « cauchemar des plages ». Il contrôle le sable pour ensevelir ses proies et aspirer leur âme.",
+            "Bien qu’il déteste l’eau, il vit sur les plages. Quand la pluie s’abat sur lui, il est incapable de conserver sa forme de château de sable.",
+            "Trépassable est terrifiant. Il attire de petits Pokémon à l’intérieur de son corps de sable afin d’aspirer leur énergie vitale à sa guise.",
+            "Il aspire l’énergie vitale de ses victimes jusqu’à les dessécher, puis il expulse leurs ossements par les meurtrières de ses tours."
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common",
@@ -16307,7 +16343,12 @@
                 "type2": "normal"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il peut sentir les émotions d’autrui avec ses cornes. Le mâle reste aux côtés de son Dresseur pour s’occuper de lui, à l’image d’un domestique.",
+            "Avec ses cornes, il peut percevoir les émotions des êtres vivants alentour. Celles qui sont positives lui servent de source d’énergie.",
+            "Il capte les émotions positives des autres êtres vivants grâce à ses cornes et s’en nourrit.",
+            "Wimessir reste toujours près de son Dresseur. Grâce à ses pouvoirs psychiques, il peut prédire ses actions et ainsi prendre soin de lui."
+        ],
         "region": "Kalos",
         "rate": 6,
         "rateType": "common",
@@ -16468,7 +16509,10 @@
                 "type2": "ghost"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Les motifs antiques qui ont été gravés en y incorporant une puissante malédiction ont aspiré l’âme de Tutafeh avant de prendre vie.",
+            "Quiconque touchera son corps semblable à une ombre devra endurer la vision des souvenirs effroyables gravés dans ses motifs."
+        ],
         "region": "Kalos",
         "rate": 14,
         "rateType": "common",
@@ -16490,7 +16534,14 @@
         "type1": "bug",
         "type2": "water",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "De nature poltronne, il prend ses nombreuses pattes à son cou au moindre danger et balaie le sol sur son passage.",
+            "Il vit aussi bien en bord de mer que dans les fonds marins. Véritable aspirateur sur pattes, il avale n’importe quelle nourriture, même pourrie.",
+            "Il ramasse tout ce qu’il trouve par terre, y compris des pièces. Cela lui vaut d’être pris pour cible par les Cornèbre et les Miaouss.",
+            "Un Pokémon timoré qui se sauve à toutes pattes dès que l’on s’approche de lui.",
+            "Ce véritable nettoyeur de la nature mange tout, même la nourriture avariée et les déchets. Les environs de son nid sont toujours impeccables.",
+            "Ils se déplacent en groupe, toujours en alerte. Dès qu’ils détectent une présence ennemie, ils s’enfuient dans toutes les directions."
+        ],
         "region": "Kalos",
         "rate": 16,
         "rateType": "common",
@@ -16525,7 +16576,14 @@
                 "type2": "water"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il fait miroiter ses énormes griffes acérées avant d’attaquer. Elles sont assez puissantes pour fendre en deux l’air comme la mer.",
+            "Il utilise ses six pattes pour se battre. Habitant des grottes sous-marines, il passe son temps plongé dans un silence méditatif.",
+            "La carapace qui recouvre son corps est aussi dure que le diamant. Il ne recule devant rien pour gagner.",
+            "Ses griffes rétractiles sont sa plus grande arme. Il se fait parfois accompagner d’une suite de Sovkipou.",
+            "Il ne recule devant rien pour gagner. Il profite de l’inattention de son adversaire pour lui administrer un coup décisif de ses petites griffes antérieures.",
+            "Il vit dans des trous ou des épaves au fond de l’océan. Il se bat souvent contre Krakos, et le perdant sert de repas au gagnant."
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common",
@@ -16547,7 +16605,10 @@
         "type1": "dark",
         "type2": "dark",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il vit en subtilisant la nourriture des autres Pokémon. Grâce à ses coussinets moelleux, il ne fait aucun bruit quand il marche.",
+            "Rusé et vigilant, il prend la poudre d’escampette après avoir volé de la nourriture en prenant soin d’effacer ses traces de pas avec sa queue."
+        ],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
@@ -16582,7 +16643,10 @@
                 "type2": "dark"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il marque sa victime pour la suivre à l’odeur. Sitôt qu’elle est distraite, il s’empresse de lui voler ses biens.",
+            "Grâce à son corps leste et ses griffes acérées, il va et vient en dérobant Œufs et nourriture. Son ennemi juré est Fulgudog."
+        ],
         "region": "Kalos",
         "rate": 21,
         "rateType": "common",
@@ -16604,7 +16668,10 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il se rend sur la terre ferme pour se nourrir. Très curieux, son premier réflexe est de frapper tout ce qu’il voit avec ses tentacules.",
+            "Il a l’intelligence d’un enfant de trois ans. Il perd souvent ses tentacules, mais comme ils repoussent, il ne s’en soucie guère."
+        ],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common",
@@ -16639,7 +16706,10 @@
                 "type2": "fighting"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Son corps est un amas de muscles. La puissance des prises d’étranglement qu’il exécute avec ses tentacules est saisissante.",
+            "Mû par le besoin de tester la force de ses bras, il se rend sur la terre ferme pour trouver un adversaire. Il retourne à l’eau après le combat."
+        ],
         "region": "Kalos",
         "rate": 7,
         "rateType": "common",
@@ -16674,7 +16744,16 @@
                 "type2": "fairy"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Sa véritable apparence est inconnue. Les chercheurs qui ont vu sous son déguisement sont littéralement morts de peur.",
+            "Son apparence est si effrayante qu’il doit se déguiser pour oser s’approcher des gens et des autres Pokémon.",
+            "Ce Pokémon docile déteste la solitude, mais il oppose une résistance acharnée si l’on essaie de jeter un coup d’œil sous son déguisement.",
+            "Une bourrasque a un jour permis à un Dresseur de voir sous le déguisement de Mimiqui. Il est mort le soir même dans d’atroces souffrances.",
+            "Il se cache sous des guenilles en forme de Pikachu pour avoir l’air moins effrayant, mais cela le rend encore plus inquiétant.",
+            "Les malheureux chercheurs qui ont regardé sous son déguisement en lambeaux ont succombé à une mystérieuse maladie.",
+            "Il vit dans les lieux sombres, à l’abri du soleil. Lorsqu’il se montre, il dissimule tout son corps sous un déguisement qui rappelle Pikachu.",
+            "Depuis peu, on sait qu’il s’agit d’un Pokémon. Avant cela, on le prenait pour un fantôme vêtu d’un drap."
+        ],
         "region": "Kalos",
         "rate": 8,
         "rateType": "common",
@@ -16720,7 +16799,12 @@
                 "type2": "dark"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il a toujours un petit creux. Il grignote les graines qu’il a mises dans ses sortes de poches pour produire de l’électricité.",
+            "Il a beau manger, il a tout le temps faim. Il a toujours des graines grillées à l’électricité sur lui.",
+            "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s’énerve et devient violent.",
+            "S’il ne mange pas constamment les graines qu’il emmagasine dans ses poches, son petit estomac se vide et il a immédiatement faim."
+        ],
         "region": "Kalos",
         "rate": 32,
         "rateType": "common",
@@ -16742,7 +16826,12 @@
         "type1": "flying",
         "type2": "flying",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Ce Pokémon brave affronte même les adversaires les plus redoutables. Il devient plus fort à mesure qu’il subit les contre-attaques.",
+            "Son petit corps lui permet de se jouer d’ennemis bien plus grands que lui en volant à toute vitesse pour les piquer où ils sont vulnérables.",
+            "Ce Pokémon est aussi courageux que téméraire. Le motif blanc autour de ses yeux a pour but d’intimider ses adversaires les plus craintifs.",
+            "Les femelles sont plus susceptibles que les mâles. Si l’on salit leurs ailes, elles se mettent dans une colère noire et donnent de furieux coups de bec."
+        ],
         "region": "Kalos",
         "rate": 46,
         "rateType": "common",
@@ -16764,7 +16853,12 @@
         "type1": "flying",
         "type2": "flying",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il est capable d’utiliser des objets avec ses serres : il peut par exemple saisir et lancer des pierres ou même enrouler une corde autour d’un ennemi.",
+            "Après avoir surmonté tant de rudes combats, il a appris à déterminer avec précision la puissance de ses adversaires.",
+            "On raconte qu’il doit sa grande intelligence à la taille de son cerveau. En effet, celui-ci est plus gros que celui des autres Pokémon oiseaux.",
+            "Ce Pokémon très intelligent apprend facilement à se servir des objets qu’il peut tenir dans son bec ou ses pattes."
+        ],
         "region": "Kalos",
         "rate": 19,
         "rateType": "common",
@@ -16805,7 +16899,12 @@
                 "type2": "steel"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il n’a aucun rival dans le ciel de Galar. L’aspect intimidant de son corps d’acier noir et lustré inspire la crainte chez ses ennemis.",
+            "Grâce à son adresse remarquable en vol et sa grande intelligence, il travaille comme taxi volant de Galar.",
+            "Il ne peut pas servir de taxi dans le ciel de Paldea en raison des attaques de ses adversaires, qui pourraient mettre sa clientèle en danger.",
+            "Une partie de ses ailes s’est transformée en acier. Malgré leur poids, il vole sans aucun problème."
+        ],
         "region": "Kalos",
         "rate": 3,
         "rateType": "common",
@@ -16827,7 +16926,14 @@
         "type1": "fighting",
         "type2": "fighting",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il protège ses points faibles avec ses pinces en guettant le moment propice pour riposter. Il crache de l’écume lorsqu’il tombe K.O.",
+            "Ses pinces se décrochent lorsqu’il s’en sert trop pour frapper, mais repoussent heureusement aussitôt. Leur chair est fine et délicieuse.",
+            "Ses robustes pinces sont aussi efficaces pour l’attaque que pour la défense. Les combats de Crabagarre ressemblent à des matchs de boxe.",
+            "Il grimpe parfois sur un Noadkoko qu’il a pris pour un cocotier. Il se fait alors éjecter puis piétiner par le Noadkoko courroucé.",
+            "Il boxe les arbres et mange les Baies qui en tombent, ce qui lui permet de s’entraîner et de se nourrir en même temps.",
+            "S’il perd ses pinces, elles repoussent rapidement. On s’en sert pour préparer de délicieux bouillons, ce qui en fait un ingrédient idéal pour les paellas."
+        ],
         "region": "Kalos",
         "rate": 40,
         "rateType": "common",
@@ -16862,7 +16968,14 @@
                 "type2": "ice"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Il rêvait d’atteindre le sommet d’un pic enneigé, mais s’est égaré en chemin. Il a dû évoluer pour survivre au froid et a acquis un pelage fourni.",
+            "Il distribue les coups de pince au petit bonheur la chance. En dernier recours, il les décroche et les envoie telles des roquettes.",
+            "Il concentre le froid dans ses pinces avant de frapper. Ses coups sont suffisamment puissants pour réduire un épais mur de glace en morceaux.",
+            "Agir ou réfléchir ? Crabominable choisit de frapper ! On raconte qu’il serait déjà parvenu à repousser une avalanche à coups de pince.",
+            "Ses pinces, qu’il perd parfois, sont délicieuses. Pour les trouver, certaines personnes emmènent leur Gourmelet dans les montagnes.",
+            "Ses coups sont puissants, mais il se déplace lentement. Il immobilise ses adversaires en leur envoyant une écume glacée."
+        ],
         "region": "Kalos",
         "rate": 10,
         "rateType": "common",
@@ -16884,7 +16997,12 @@
         "type1": "electric",
         "type2": "poison",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Sa peau sécrète les toxines accumulées dans sa poche de poison interne. Quand on le touche, on se fait électrocuter.",
+            "Par un procédé chimique, il change son poison en électricité. L’intensité du courant est faible, mais peut engourdir un ennemi.",
+            "Il peut boire de l’eau sale sans aucun problème grâce à son organe filtrant, qui transforme les liquides en un poison sans danger pour lui.",
+            "Ce Pokémon égoïste aime l’attention. Son corps contient deux poches qui lui permettent d’emmagasiner du poison et de l’électricité."
+        ],
         "region": "Kalos",
         "rate": 30,
         "rateType": "baby",
@@ -16936,7 +17054,12 @@
                 "type2": "poison"
             }
         ],
-        "displayTexts": [],
+        "displayTexts": [
+            "Lorsqu’il gratte l’excroissance sur son ventre pour produire de l’électricité, on peut entendre un son similaire à celui d’une guitare.",
+            "Impatient et bagarreur, ce Pokémon avale de grandes gorgées d’eau croupie pour en absorber toute la toxicité.",
+            "Lorsqu’il génère de l’électricité tout en projetant sa sueur toxique, on entend une mélodie qui ressemble à celle d’une guitare.",
+            "Les décharges électriques qu’il envoie lorsqu’il gratte furieusement les excroissances sur son torse dépassent sans problème les 15 000 volts."
+        ],
         "region": "Kalos",
         "rate": 45,
         "rateType": "baby",
@@ -16958,7 +17081,10 @@
         "type1": "ice",
         "type2": "psychic",
         "variants": [],
-        "displayTexts": [],
+        "displayTexts": [
+            "Véritable virtuose des claquettes, il se donne en spectacle en dansant d’un pas léger tout en jonglant avec sa canne de glace.",
+            "Ses gestes hilarants le rendent très populaire. Il peut libérer ses pouvoirs psychiques depuis le motif sur son ventre."
+        ],
         "region": "Kalos",
         "rate": 15,
         "rateType": "baby",

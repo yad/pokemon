@@ -12147,8 +12147,8 @@
             }
         ],
         "displayTexts": [
-            "Ce petit Pokémon Dragon vit dans la gueule d’Oyacata, à l’abri de ses adversaires.",
-            "Très rusé, il fait mine d’être vulnérable et attire ainsi des proies qui se font ensuite attaquer par son redoutable partenaire."
+            "Les différents motifs et couleurs de cette espèce seraient une adaptation aux préférences des proies qu’elle souhaite attirer.",
+            "Ce Pokémon trompe ses adversaires en faisant le mort. Malgré sa petite taille et sa faiblesse, il parvient à survivre grâce à son intelligence."
         ],
         "region": "Paldea",
         "rate": 56,
@@ -13683,7 +13683,7 @@
         "region": "Paldea",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 36
     },
     {
         "id": 62,
@@ -13696,7 +13696,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "fighting",
@@ -13740,7 +13740,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "26",
-        "minLevel": 24,
+        "minLevel": 36,
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
@@ -14242,7 +14242,7 @@
         "region": "Paldea",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 16
+        "maxLevel": 40
     },
     {
         "id": 76,
@@ -14255,7 +14255,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 16,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -15794,8 +15794,7 @@
         "type2": "normal",
         "variants": [],
         "displayTexts": [
-            "Il a traversé la mer pour rejoindre un nouveau territoire. Le fait d’avoir réussi à y survivre a altéré son apparence et ses compétences.",
-            "Cet Ursaking singulier peut voir dans l’obscurité grâce à son œil gauche. De la boue aussi dure que le fer protège son corps."
+            "Je pense que ce sont les étendues marécageuses de Hisui qui ont doté ce Pokémon d’un corps robuste et d’une aptitude à manipuler la tourbe."
         ],
         "region": "Paldea",
         "rate": 5,
