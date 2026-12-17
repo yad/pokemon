@@ -75,7 +75,7 @@ const App = () => {
   const resetListPagination = () => setListPagination(paginationDefaults);
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
-  const regions = getTrainerRegions(trainerStatsPokedex);
+  const regions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
   const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
 
   const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
@@ -200,7 +200,7 @@ const App = () => {
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
           updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}
-          onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level])}
+          onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels])}
         />);
       }
       case "pokedex": {
@@ -233,7 +233,7 @@ const App = () => {
           changeRegion(trainer, setSettings, settings, region);
           const regionXp = (settings.levels && settings.levels[region]) || 0;
           const { level: regionLevel } = getLevelFromXp(regionXp);
-          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, regionLevel]);
+          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, regionLevel, settings.levels]);
         };
         return withContainer(<Map regions={states.regions} action={action}></Map>);
       }

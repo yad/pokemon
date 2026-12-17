@@ -613,7 +613,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "27",
-        "minLevel": 4,
+        "minLevel": 1,
         "captureRate": 14,
         "type1": "psychic",
         "type2": "psychic",
@@ -652,7 +652,7 @@
         "region": "Sinnoh",
         "rate": 17,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 40
     },
     {
         "id": 65,
@@ -665,7 +665,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "27",
-        "minLevel": 36,
+        "minLevel": 40,
         "captureRate": 4,
         "type1": "psychic",
         "type2": "psychic",
@@ -794,7 +794,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 13
+        "maxLevel": 7
     },
     {
         "id": 315,
@@ -807,7 +807,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "158",
-        "minLevel": 13,
+        "minLevel": 7,
         "captureRate": 10,
         "type1": "grass",
         "type2": "poison",
@@ -924,7 +924,7 @@
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 50
+        "maxLevel": 41
     },
     {
         "id": 169,
@@ -937,7 +937,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "17",
-        "minLevel": 50,
+        "minLevel": 41,
         "captureRate": 6,
         "type1": "poison",
         "type2": "flying",
@@ -1021,7 +1021,7 @@
         "region": "Sinnoh",
         "rate": 19,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 16
     },
     {
         "id": 76,
@@ -1034,7 +1034,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "31",
-        "minLevel": 36,
+        "minLevel": 16,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -1079,7 +1079,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "41",
-        "minLevel": 6,
+        "minLevel": 1,
         "captureRate": 3,
         "type1": "rock",
         "type2": "ground",
@@ -1092,7 +1092,7 @@
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 23
+        "maxLevel": 1
     },
     {
         "id": 208,
@@ -1105,7 +1105,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "41",
-        "minLevel": 23,
+        "minLevel": 1,
         "captureRate": 2,
         "type1": "steel",
         "type2": "ground",
@@ -1280,7 +1280,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "28",
-        "minLevel": 5,
+        "minLevel": 1,
         "captureRate": 12,
         "type1": "fighting",
         "type2": "fighting",
@@ -1319,7 +1319,7 @@
         "region": "Sinnoh",
         "rate": 14,
         "rateType": "common",
-        "maxLevel": 36
+        "maxLevel": 45
     },
     {
         "id": 68,
@@ -1332,7 +1332,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "28",
-        "minLevel": 36,
+        "minLevel": 45,
         "captureRate": 3,
         "type1": "fighting",
         "type2": "fighting",
@@ -1720,7 +1720,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "214",
-        "minLevel": 6,
+        "minLevel": 5,
         "captureRate": 8,
         "type1": "bug",
         "type2": "flying",
@@ -2043,7 +2043,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "108",
-        "minLevel": 10,
+        "minLevel": 2,
         "captureRate": 3,
         "type1": "bug",
         "type2": "fighting",
@@ -2088,7 +2088,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "93",
-        "minLevel": 10,
+        "minLevel": 2,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
@@ -2101,7 +2101,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 40
     },
     {
         "id": 424,
@@ -2114,7 +2114,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "93",
-        "minLevel": 24,
+        "minLevel": 40,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
@@ -2153,7 +2153,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "219",
-        "minLevel": 13,
+        "minLevel": 6,
         "captureRate": 9,
         "type1": "ghost",
         "type2": "flying",
@@ -2218,7 +2218,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "220",
-        "minLevel": 8,
+        "minLevel": 2,
         "captureRate": 13,
         "type1": "normal",
         "type2": "normal",
@@ -2380,7 +2380,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "98",
-        "minLevel": 10,
+        "minLevel": 7,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "ghost",
@@ -2393,7 +2393,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 50
+        "maxLevel": 49
     },
     {
         "id": 429,
@@ -2406,7 +2406,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "98",
-        "minLevel": 50,
+        "minLevel": 49,
         "captureRate": 3,
         "type1": "ghost",
         "type2": "ghost",
@@ -2451,7 +2451,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "97",
-        "minLevel": 10,
+        "minLevel": 6,
         "captureRate": 2,
         "type1": "dark",
         "type2": "flying",
@@ -2464,7 +2464,7 @@
         "region": "Sinnoh",
         "rate": 16,
         "rateType": "common",
-        "maxLevel": 50
+        "maxLevel": 49
     },
     {
         "id": 430,
@@ -2477,7 +2477,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "97",
-        "minLevel": 50,
+        "minLevel": 49,
         "captureRate": 2,
         "type1": "dark",
         "type2": "flying",
@@ -2652,7 +2652,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "173",
-        "minLevel": 10,
+        "minLevel": 7,
         "captureRate": 13,
         "type1": "water",
         "type2": "ground",
@@ -2782,7 +2782,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "223",
-        "minLevel": 14,
+        "minLevel": 10,
         "captureRate": 15,
         "type1": "poison",
         "type2": "dark",
@@ -3048,7 +3048,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "91",
-        "minLevel": 16,
+        "minLevel": 10,
         "captureRate": 17,
         "type1": "rock",
         "type2": "rock",
@@ -3061,7 +3061,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 20
+        "maxLevel": 10
     },
     {
         "id": 185,
@@ -3074,7 +3074,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "91",
-        "minLevel": 20,
+        "minLevel": 10,
         "captureRate": 5,
         "type1": "rock",
         "type2": "rock",
@@ -3119,7 +3119,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "57",
-        "minLevel": 16,
+        "minLevel": 6,
         "captureRate": 10,
         "type1": "psychic",
         "type2": "psychic",
@@ -3132,7 +3132,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 22
+        "maxLevel": 5
     },
     {
         "id": 122,
@@ -3145,7 +3145,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "57",
-        "minLevel": 22,
+        "minLevel": 5,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
@@ -3197,7 +3197,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 7
+        "maxLevel": 5
     },
     {
         "id": 113,
@@ -3210,7 +3210,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "51",
-        "minLevel": 7,
+        "minLevel": 5,
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
@@ -3223,7 +3223,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 32
+        "maxLevel": 10
     },
     {
         "id": 242,
@@ -3236,7 +3236,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "51",
-        "minLevel": 32,
+        "minLevel": 10,
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
@@ -3294,7 +3294,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 6
+        "maxLevel": 5
     },
     {
         "id": 35,
@@ -3307,7 +3307,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "14",
-        "minLevel": 6,
+        "minLevel": 5,
         "captureRate": 10,
         "type1": "normal",
         "type2": "normal",
@@ -3320,7 +3320,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 47
+        "maxLevel": 5
     },
     {
         "id": 36,
@@ -3333,7 +3333,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "14",
-        "minLevel": 47,
+        "minLevel": 5,
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
@@ -3378,7 +3378,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "228",
-        "minLevel": 3,
+        "minLevel": 1,
         "captureRate": 2,
         "type1": "normal",
         "type2": "flying",
@@ -3417,7 +3417,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "10",
-        "minLevel": 5,
+        "minLevel": 2,
         "captureRate": 13,
         "type1": "electric",
         "type2": "electric",
@@ -3523,7 +3523,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 33
+        "maxLevel": 26
     },
     {
         "id": 26,
@@ -3536,7 +3536,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "10",
-        "minLevel": 33,
+        "minLevel": 26,
         "captureRate": 5,
         "type1": "electric",
         "type2": "electric",
@@ -3795,7 +3795,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 30
+        "maxLevel": 10
     },
     {
         "id": 143,
@@ -3808,7 +3808,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "72",
-        "minLevel": 30,
+        "minLevel": 10,
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
@@ -4441,7 +4441,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "234",
-        "minLevel": 30,
+        "minLevel": 10,
         "captureRate": 8,
         "type1": "poison",
         "type2": "bug",
@@ -4506,7 +4506,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "235",
-        "minLevel": 12,
+        "minLevel": 10,
         "captureRate": 10,
         "type1": "poison",
         "type2": "fighting",
@@ -4610,7 +4610,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "114",
-        "minLevel": 10,
+        "minLevel": 7,
         "captureRate": 13,
         "type1": "water",
         "type2": "water",
@@ -4817,7 +4817,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "178",
-        "minLevel": 35,
+        "minLevel": 10,
         "captureRate": 17,
         "type1": "water",
         "type2": "water",
@@ -4882,7 +4882,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "116",
-        "minLevel": 25,
+        "minLevel": 15,
         "captureRate": 2,
         "type1": "water",
         "type2": "flying",
@@ -4953,7 +4953,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "239",
-        "minLevel": 32,
+        "minLevel": 8,
         "captureRate": 8,
         "type1": "grass",
         "type2": "ice",
@@ -5018,7 +5018,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "109",
-        "minLevel": 22,
+        "minLevel": 15,
         "captureRate": 4,
         "type1": "dark",
         "type2": "ice",
@@ -5031,7 +5031,7 @@
         "region": "Sinnoh",
         "rate": 32,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 35
     },
     {
         "id": 461,
@@ -5044,7 +5044,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "109",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "dark",
         "type2": "ice",
@@ -5823,7 +5823,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "140",
-        "minLevel": 4,
+        "minLevel": 2,
         "captureRate": 16,
         "type1": "psychic",
         "type2": "psychic",
@@ -5911,7 +5911,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "140",
-        "minLevel": 36,
+        "minLevel": 32,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "fighting",
@@ -5949,7 +5949,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "48",
-        "minLevel": 20,
+        "minLevel": 10,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
@@ -5961,7 +5961,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 59
+        "maxLevel": 27
     },
     {
         "id": 463,
@@ -5974,7 +5974,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "48",
-        "minLevel": 59,
+        "minLevel": 27,
         "captureRate": 2,
         "type1": "normal",
         "type2": "normal",
@@ -6012,7 +6012,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "67",
-        "minLevel": 5,
+        "minLevel": 1,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
@@ -6031,7 +6031,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 11
     },
     {
         "id": 134,
@@ -6044,7 +6044,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "water",
         "type2": "water",
@@ -6088,7 +6088,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "electric",
         "type2": "electric",
@@ -6132,7 +6132,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "fire",
         "type2": "fire",
@@ -6176,7 +6176,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 11,
         "captureRate": 3,
         "type1": "psychic",
         "type2": "psychic",
@@ -6220,7 +6220,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 11,
         "captureRate": 3,
         "type1": "dark",
         "type2": "dark",
@@ -6264,7 +6264,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
@@ -6302,7 +6302,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "67",
-        "minLevel": 24,
+        "minLevel": 35,
         "captureRate": 3,
         "type1": "ice",
         "type2": "ice",
@@ -6340,7 +6340,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "168",
-        "minLevel": 15,
+        "minLevel": 9,
         "captureRate": 17,
         "type1": "normal",
         "type2": "flying",
@@ -6415,7 +6415,7 @@
         "region": "Sinnoh",
         "rate": 30,
         "rateType": "baby",
-        "maxLevel": 28
+        "maxLevel": 20
     },
     {
         "id": 176,
@@ -6428,7 +6428,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "87",
-        "minLevel": 28,
+        "minLevel": 20,
         "captureRate": 5,
         "type1": "normal",
         "type2": "flying",
@@ -6440,7 +6440,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 32
+        "maxLevel": 45
     },
     {
         "id": 468,
@@ -6453,7 +6453,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "87",
-        "minLevel": 32,
+        "minLevel": 45,
         "captureRate": 2,
         "type1": "normal",
         "type2": "flying",
@@ -6492,7 +6492,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "118",
-        "minLevel": 12,
+        "minLevel": 11,
         "captureRate": 8,
         "type1": "dark",
         "type2": "fire",
@@ -6561,7 +6561,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "34",
-        "minLevel": 10,
+        "minLevel": 5,
         "captureRate": 13,
         "type1": "electric",
         "type2": "steel",
@@ -6598,7 +6598,7 @@
         "region": "Sinnoh",
         "rate": 28,
         "rateType": "common",
-        "maxLevel": 59
+        "maxLevel": 36
     },
     {
         "id": 462,
@@ -6611,7 +6611,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "34",
-        "minLevel": 59,
+        "minLevel": 36,
         "captureRate": 2,
         "type1": "electric",
         "type2": "steel",
@@ -6649,7 +6649,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "52",
-        "minLevel": 17,
+        "minLevel": 5,
         "captureRate": 3,
         "type1": "grass",
         "type2": "grass",
@@ -6661,7 +6661,7 @@
         "region": "Sinnoh",
         "rate": 24,
         "rateType": "common",
-        "maxLevel": 37
+        "maxLevel": 36
     },
     {
         "id": 465,
@@ -6674,7 +6674,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "52",
-        "minLevel": 37,
+        "minLevel": 36,
         "captureRate": 2,
         "type1": "grass",
         "type2": "grass",
@@ -6712,7 +6712,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "95",
-        "minLevel": 12,
+        "minLevel": 10,
         "captureRate": 5,
         "type1": "bug",
         "type2": "flying",
@@ -6813,7 +6813,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "50",
-        "minLevel": 17,
+        "minLevel": 1,
         "captureRate": 8,
         "type1": "ground",
         "type2": "rock",
@@ -6901,7 +6901,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "182",
-        "minLevel": 17,
+        "minLevel": 11,
         "captureRate": 13,
         "type1": "ghost",
         "type2": "ghost",
@@ -6989,7 +6989,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "68",
-        "minLevel": 25,
+        "minLevel": 15,
         "captureRate": 3,
         "type1": "normal",
         "type2": "normal",
@@ -7077,7 +7077,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "58",
-        "minLevel": 15,
+        "minLevel": 10,
         "captureRate": 3,
         "type1": "bug",
         "type2": "flying",
@@ -7089,7 +7089,7 @@
         "region": "Sinnoh",
         "rate": 8,
         "rateType": "common",
-        "maxLevel": 24
+        "maxLevel": 40
     },
     {
         "id": 212,
@@ -7102,7 +7102,7 @@
         "isStarter": false,
         "form": 2,
         "chain": "58",
-        "minLevel": 24,
+        "minLevel": 40,
         "captureRate": 2,
         "type1": "bug",
         "type2": "steel",
@@ -7183,7 +7183,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 32
+        "maxLevel": 45
     },
     {
         "id": 466,
@@ -7196,7 +7196,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "60",
-        "minLevel": 32,
+        "minLevel": 45,
         "captureRate": 2,
         "type1": "electric",
         "type2": "electric",
@@ -7271,7 +7271,7 @@
         "region": "Sinnoh",
         "rate": 45,
         "rateType": "baby",
-        "maxLevel": 32
+        "maxLevel": 45
     },
     {
         "id": 467,
@@ -7284,7 +7284,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "61",
-        "minLevel": 32,
+        "minLevel": 45,
         "captureRate": 2,
         "type1": "fire",
         "type2": "fire",
@@ -7322,7 +7322,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "112",
-        "minLevel": 21,
+        "minLevel": 7,
         "captureRate": 15,
         "type1": "ice",
         "type2": "ground",
@@ -7359,7 +7359,7 @@
         "region": "Sinnoh",
         "rate": 35,
         "rateType": "common",
-        "maxLevel": 47
+        "maxLevel": 45
     },
     {
         "id": 473,
@@ -7372,7 +7372,7 @@
         "isStarter": false,
         "form": 3,
         "chain": "112",
-        "minLevel": 47,
+        "minLevel": 45,
         "captureRate": 4,
         "type1": "ice",
         "type2": "ground",
@@ -7410,7 +7410,7 @@
         "isStarter": false,
         "form": 1,
         "chain": "186",
-        "minLevel": 26,
+        "minLevel": 7,
         "captureRate": 13,
         "type1": "ice",
         "type2": "ice",

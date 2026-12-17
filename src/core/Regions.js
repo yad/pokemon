@@ -2,8 +2,10 @@ import pokedexIndex from "./pokedex/index.json";
 const { regions } = pokedexIndex;
 import {getConfig, getTrainerPokedex} from ".";
 import { getPokedex } from "./Pokedex";
+import { getSafariProgress, SAFARI_REGION } from "./Safari.mjs";
 
 const getRegions = () => regions;
+const regionalPokedexes = regions.map(getPokedex);
 
 const getNextRegion = (region) => regions[regions.indexOf(region) + 1];
 const getPreviousRegion = (region) => regions[regions.indexOf(region) - 1];
@@ -54,8 +56,8 @@ const isNextRegionUnlocked = (trainerStatsPokedex, region) => {
     return isRegionProgressExceeded(trainerStatsPokedex, region, regionUnlockerRate);
 };
 
-const getTrainerRegions = (trainerStatsPokedex) => {
-    const {regionUnlockerRate} = getConfig();
+const getTrainerRegions = (trainerStatsPokedex, trainerVariants = []) => {
+    const {regionUnlockerRate, safariUnlockerRate} = getConfig();
     const trainerRegions = new Set();
     trainerRegions.add(regions[0]);
 
@@ -67,6 +69,11 @@ const getTrainerRegions = (trainerStatsPokedex) => {
             }
         }
     });
+
+    const safariProgress = getSafariProgress(regionalPokedexes, trainerVariants, safariUnlockerRate);
+    if (safariProgress.unlocked) {
+        trainerRegions.add(SAFARI_REGION);
+    }
 
     return Array.from(trainerRegions);
 };

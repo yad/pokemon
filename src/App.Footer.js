@@ -10,7 +10,7 @@ export const getFooter = (setters, states, routes) => {
             changeRegion(trainer, setSettings, settings, region);
             const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
             const {level} = getLevelFromXp(trainerRegionXp);
-            home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level]);
+            home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level, settings.levels]);
         };
         const [firstRegion] = regions;
         const first = {

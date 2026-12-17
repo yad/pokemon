@@ -193,7 +193,7 @@ const handleNotifications = () => {
     const loadTrainerPokedex = save.pokedex || {};
     const loadTrainerVariants = save.variants || [];
     const loadTrainerSettings = save.settings || {};
-    const trainerRegions = getTrainerRegions(loadTrainerPokedex);
+    const trainerRegions = getTrainerRegions(loadTrainerPokedex, loadTrainerVariants);
 
     const encounters = [];
     trainerRegions.forEach(region => {

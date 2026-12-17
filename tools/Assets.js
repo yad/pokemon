@@ -2,8 +2,6 @@ const path = require("path");
 const fs = require("fs");
 const files = [];
 
-const replaceAll = (str, find, replace) => str.replace(new RegExp(find, 'g'), replace);
-
 const throughDirectory = (dir) => {
     fs.readdirSync(dir).forEach(file => {
         const absolutePath = path.join(dir, file);
@@ -18,7 +16,7 @@ const throughDirectory = (dir) => {
 throughDirectory("./public/img/");
 
 const assets = files.map((file) => ({
-    url: replaceAll(replaceAll(file, "public\\\\", "/"), "\\\\", "/"),
+    url: "/" + path.relative("public", file).split(path.sep).join("/"),
     revision: null
 }));
 

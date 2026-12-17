@@ -1,6 +1,10 @@
 import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
+import { getPokedex } from "./Pokedex";
+import pokedexIndex from "./pokedex/index.json";
+import { getSafariDailyUuid, SAFARI_REGION, selectSafariPokemon } from "./Safari.mjs";
 import seedrandom from 'seedrandom';
 
+const { regions: regionalNames } = pokedexIndex;
 const cachePokemons = {};
 const getCacheForRegion = (region) => {
     if (!cachePokemons[region]) {
@@ -332,6 +336,47 @@ const generateEncounters = (pokedex, trainerAllCaught, trainerStatsPokedex, trai
     return selectedPokemon;
 };
 
+const generateSafariEncounter = (trainerAllCaught, trainerStatsPokedex, trainerVariants, regions, trainerLevel) => {
+    const uuid = getSafariDailyUuid();
+    const dailyCatch = trainerAllCaught[SAFARI_REGION]?.[uuid];
+    if (dailyCatch && !dailyCatch.retry) {
+        return [];
+    }
+
+    const pokemonAcrossRegions = regionalNames.flatMap(region => getPokedex(region));
+    const pokemon = selectSafariPokemon(pokemonAcrossRegions, trainerStatsPokedex, dailyCatch?.retry, seedrandom(uuid)());
+    if (!pokemon) {
+        return [];
+    }
+
+    const statusPokemon = {
+        uuid,
+        ...pokemon,
+        region: SAFARI_REGION,
+        status: getStatus(trainerStatsPokedex, pokemon.id)
+    };
+    const variantPokemon = {
+        ...statusPokemon,
+        ...getVariantInfo(regions, trainerVariants, statusPokemon, 0, trainerLevel)
+    };
+    const levelCap = trainerLevel + 10;
+    const levelPokemon = {
+        ...variantPokemon,
+        ...getLevel({
+            ...variantPokemon,
+            minLevel: Math.min(variantPokemon.minLevel, levelCap),
+            maxLevel: Math.min(variantPokemon.maxLevel, levelCap)
+        }, trainerLevel)
+    };
+
+    return [
+        {
+            ...levelPokemon,
+            evolveInfo: shouldEvolve(trainerStatsPokedex, trainerVariants, levelPokemon, regions, SAFARI_REGION, 0, trainerLevel)
+        }
+    ];
+};
+
 const getNextUncaughtEncounters = (pokedex, trainerStatsPokedex, limit, trainerVariants, regions, currentRegion, variantsPercent, trainerLevel) => {
     if (!pokedex.length || limit <= 0) {
         return [];
@@ -408,4 +453,4 @@ const hasAllPokemonType = (pokedex, trainerStatsPokemon, type) => {
     };
 };
 
-export { getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };
+export { getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, generateSafariEncounter, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve };

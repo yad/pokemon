@@ -5,6 +5,7 @@ import Card from '@mui/material/Card';
 import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
+import { SAFARI_REGION } from "../../core";
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -50,7 +51,7 @@ const Map = ({regions, action}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         component="img"
-                        image={`img/maps/${region.toLowerCase()}.png`}
+                        image={`img/maps/${region === SAFARI_REGION ? "kanto" : region.toLowerCase()}.png`}
                         alt={region}
                         sx={{ objectFit: "cover", height: "200px", width: "100%" }}
                     />

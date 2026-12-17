@@ -32,7 +32,8 @@ typesData.results.forEach((type) => {
 
 const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
     if (evolutionChain.species.name === name) {
-        const levels = Array.from(new Set(evolutionChain.evolution_details.map(({ min_level }) => min_level).filter(Boolean)));
+        const details = evolutionChain.evolution_details.filter(({ region }) => !region);
+        const levels = Array.from(new Set((details.length ? details : evolutionChain.evolution_details).map(({ min_level }) => min_level).filter(Boolean)));
         if (levels.length > 1) {
             throw levels;
         }
@@ -360,12 +361,23 @@ const calcRates = (generationId, pokemon) => {
 
 pokedexData.results.forEach((pokedex) => {
     const details = require(`../api-data/data${pokedex.url}`);
-    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white"].includes(version.name))) {
+    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white", "legends-arceus", "scarlet-violet", "champions"].includes(version.name))) {
         if (details.region) {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
 
-            const pokemons = details.pokemon_entries.map(({ pokemon_species }) => {
+            const isZA = details.version_groups.some(({ name }) => name === "legends-za");
+            const existingKalos = isZA ? (result[regionName] || []).map(({ id }) => id) : [];
+            // shortcut: espèces > 898 ignorées tant que pokedexTexts.json ne les couvre pas
+            const pokemons = details.pokemon_entries.filter(({ entry_number, pokemon_species }) => {
+                const id = Number.parseInt(pokemon_species.url.split("/")[4], 10);
+                if (id > 898 || existingKalos.includes(id)) {
+                    return false;
+                }
+                // les légendaires d'une autre génération auraient un taux nul en Kalos
+                const { isLegendary, isMythical, generation } = getSpecieInfo(pokemon_species.url);
+                return !isZA || !(isLegendary || isMythical) || generation === 6;
+            }).map(({ pokemon_species }) => {
                 const pokemon = getSpecieInfo(pokemon_species.url);
                 return {
                     ...pokemon,
@@ -407,7 +419,7 @@ pokedexFullData.pokemon_entries.forEach(({ entry_number, pokemon_species }) => {
         }
     })
 
-    if (!found) {
+    if (!found && entry_number <= 898) {
         const specieInfo = getSpecieInfo(pokemon_species.url)
         const [regionId, regionName] = Object.entries(allRegions)[specieInfo.generation - 1];
 

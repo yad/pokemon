@@ -5,7 +5,7 @@ import {
     getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
     getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
-    getBadgeForTypeRegion, getTypeLabel,
+    getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
 } from "./core";
 
 import { saveAs } from 'file-saver';
@@ -16,6 +16,13 @@ export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, reg
     }
 
     Object.keys(newTrainerAllCaught[region]).forEach((key) => {
+        if (region === SAFARI_REGION) {
+            if (key !== getSafariDailyUuid()) {
+                delete newTrainerAllCaught[region][key];
+            }
+            return;
+        }
+
         const [timestamp] = key.split(".");
         if ([11, 12].includes(timestamp.length)) {
             const ts = timestamp.padStart(12, '0');
@@ -85,12 +92,24 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
     return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants };
 };
 
-export const getEncounters = (allCaught, stats, variants, currentRegion, variantsPercent, trainerLevel) => generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, getTrainerRegions(stats), currentRegion, variantsPercent, trainerLevel);
+const getSafariTrainerLevel = (trainerLevels, fallbackLevel) => Object.values(trainerLevels || {}).reduce(
+    (maxLevel, xp) => Math.max(maxLevel, getLevelFromXp(xp).level),
+    fallbackLevel
+);
+
+export const getEncounters = (allCaught, stats, variants, currentRegion, variantsPercent, trainerLevel, trainerLevels) => {
+    const regions = getTrainerRegions(stats, variants);
+    if (currentRegion === SAFARI_REGION) {
+        return generateSafariEncounter(allCaught, stats, variants, regions, getSafariTrainerLevel(trainerLevels, trainerLevel));
+    }
+
+    return generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, regions, currentRegion, variantsPercent, trainerLevel);
+};
 
 export const home = (setters, routes, config) => {
-    const [allCaught, stats, variants, region, variantsPercent, trainerLevel] = config;
+    const [allCaught, stats, variants, region, variantsPercent, trainerLevel, trainerLevels] = config;
     const { setRoute, setDisplayedPokemons } = setters;
-    const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region, variantsPercent, trainerLevel);
+    const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region, variantsPercent, trainerLevel, trainerLevels);
     if (newDisplayedPokemons.length === 0) {
         setRoute(routes.noMorePokemons);
     } else {
@@ -103,7 +122,7 @@ export const getMenu = (routes, setters, states) => {
     const { setRoute, resetListPagination } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
     const { version } = packageJson;
-    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level];
+    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels];
     return [
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
@@ -201,11 +220,11 @@ const eventEvolution = (action, { pokemon, evolvePokemon }, setRoute) => {
 
 const getEvents = (pokedex, settings, regions, setRoute, variantsPercent) => [
     {
-        "condition": ({ status, type1 }, { newTrainerStatsPokedex }) => (status !== "caught") && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type1),
+        "condition": ({ status, type1 }, { newTrainerStatsPokedex }) => settings.region !== SAFARI_REGION && (status !== "caught") && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type1),
         "action": (action, result) => eventAddBadge(action, result, settings, setRoute)
     },
     {
-        "condition": ({ status, type1, type2 }, { newTrainerStatsPokedex }) => (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type2),
+        "condition": ({ status, type1, type2 }, { newTrainerStatsPokedex }) => settings.region !== SAFARI_REGION && (status !== "caught") && (type1 !== type2) && hasAllPokemonType(pokedex, newTrainerStatsPokedex, type2),
         "action": (action, result) => eventAddBadge(action, result, settings, setRoute)
     },
     {
@@ -219,14 +238,14 @@ const getEvents = (pokedex, settings, regions, setRoute, variantsPercent) => [
     {
         "condition": ({ status, region }, { newTrainerStatsPokedex }) => {
             const regionCompleted = isRegionCompleted(newTrainerStatsPokedex, region);
-            return (status !== "caught") && regionCompleted && regionCompleted.isEvent && regionCompleted;
+            return region !== SAFARI_REGION && (status !== "caught") && regionCompleted && regionCompleted.isEvent && regionCompleted;
         },
         "action": (action, { "caughtNumber": count, region }) => setRoute({ "page": "character", message: `Félicitation tu as capturé les ${count} Pokemon de ${region} !`, action })
     },
     {
         "condition": ({ status, region }, { newTrainerStatsPokedex }) => {
             const nextRegionUnlocked = isNextRegionUnlocked(newTrainerStatsPokedex, region);
-            return (status !== "caught") && nextRegionUnlocked && nextRegionUnlocked.isEvent && nextRegionUnlocked;
+            return region !== SAFARI_REGION && (status !== "caught") && nextRegionUnlocked && nextRegionUnlocked.isEvent && nextRegionUnlocked;
         },
         "action": (action, { "caughtNumber": count, region, nextRegion }) => {
             if (nextRegion) {
@@ -266,7 +285,7 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
 
     const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
     const {level} = getLevelFromXp(trainerRegionXp);
-    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, states.variantsPercent, level];
+    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, states.variantsPercent, level, newSettings.levels];
 
     home(setters, routes, homeConfig);
     if (pokemon.id) {
@@ -326,6 +345,9 @@ const getPokeballRate = (pokeball, pokemonLevel, trainerLevel) => {
 export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { maxCaughtTries, infiniteBalls } = getConfig();
     const { setRoute } = setters;
+    const trainerLevel = states.settings.region === SAFARI_REGION
+        ? getSafariTrainerLevel(states.settings.levels, states.level)
+        : states.level;
     let successStatus = "loose";
     let chance = 3;
 
@@ -338,7 +360,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     if (pokemon.mod === "ultimates") {
         successStatus = "win";
     } else {
-        const rate = getPokeballRate(pokeball, pokemon.level, states.level);
+        const rate = getPokeballRate(pokeball, pokemon.level, trainerLevel);
         const score = Math.floor(Math.random() * 100) + 1;
         const segment = Math.floor(rate / maxCaughtTries);
         for (let i = 1; i <= maxCaughtTries; i++) {
@@ -413,7 +435,7 @@ export const loadTrainer = (newTrainer, setters, routes) => {
     setTrainerVariants(loadTrainerVariants);
     setSettings(loadTrainerSettings);
 
-    const region = loadTrainerSettings.region || getTrainerRegions(loadTrainerPokedex)[0];
+    const region = loadTrainerSettings.region || getTrainerRegions(loadTrainerPokedex, loadTrainerVariants)[0];
     setSettings({
         ...loadTrainerSettings,
         region
@@ -423,16 +445,16 @@ export const loadTrainer = (newTrainer, setters, routes) => {
     const {level} = getLevelFromXp(trainerRegionXp);
 
     const pokedex = loadTrainerSettings.region ? getPokedex(loadTrainerSettings.region) : [];
-    const regions = getTrainerRegions(loadTrainerPokedex);
+    const regions = getTrainerRegions(loadTrainerPokedex, loadTrainerVariants);
     const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
     const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, regions, level);
-    home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, variantsPercent, level]);
+    home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, variantsPercent, level, loadTrainerSettings.levels]);
 };
 
 export const getRoutes = (setters, states, openFileSelector) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, trainer } = states;
 
-    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, states.variantsPercent, settings.region];
+    const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, states.level, settings.levels];
 
     const routes = {
         "caught": { "page": "caught" },

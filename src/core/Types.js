@@ -20,6 +20,7 @@ const colors = {
 	dark: '#705746',
 	steel: '#B7B7CE',
 	fairy: '#D685AD',
+	stellar: '#40B5A5',
 };
 
 const getColor = type => colors[(type)] || '#777';

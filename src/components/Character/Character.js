@@ -62,6 +62,7 @@ const profs = {
     "Kalos": "platane",
     "Alola": "euphorbe",
     "Galar": "magnolia",
+    "Paldea": "turo",
 }
 
 const Character = ({character, region, message, options, action}) => {
