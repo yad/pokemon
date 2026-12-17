@@ -11,6 +11,7 @@ const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" +
 
 const galar = require("./Galar");
 const mega = require("./Mega");
+const paldea = require("./Paldea");
 const pokedexTexts = require("./pokedexTexts");
 const minLevels = require("./MinLevels");
 
@@ -29,6 +30,15 @@ typesData.results.forEach((type) => {
     const { name } = details.names.find(({ language }) => language.name === "fr") || details.names.find(({ language }) => language.name === "en");
     allTypes[type.name] = name;
 });
+
+// Hisui n'est pas intégré : il ne doit pas compter comme une génération
+const generationRegions = Object.entries(allRegions).filter(([regionId]) => regionId !== "hisui");
+const getRegionGeneration = (regionId) => generationRegions.findIndex(([id]) => id === regionId) + 1;
+const paldeaForms = paldea.flatMap(({ variants = [] }) => variants);
+const MAX_ID = 1025;
+const MAX_ID_KALOS = 898;
+// 899 à 905 : espèces de Hisui, non intégrées
+const FIRST_PALDEA_ID = 906;
 
 const getPokemonForm = (evolutionChain, chain, name, index = 1) => {
     if (evolutionChain.species.name === name) {
@@ -130,7 +140,8 @@ const getSpecieInfo = (url) => {
         ...buildStarter(495),
         ...buildStarter(650),
         ...buildStarter(722),
-        ...buildStarter(810)
+        ...buildStarter(810),
+        ...buildStarter(906)
     ].includes(id);
 
     return {
@@ -171,7 +182,7 @@ const getVarietyForRegion = (url, region, name) => {
         }
 
         const pastTypesGenerationId = pastTypes[0].generation.url.split('/')[4];
-        const generationId = Object.keys(allRegions).indexOf(region) + 1;
+        const generationId = getRegionGeneration(region);
 
         if (generationId <= pastTypesGenerationId) {
             useTypes = pastTypes[0].types;
@@ -260,9 +271,20 @@ const getVarietyForRegion = (url, region, name) => {
         // }
     }
 
+    if (region === "paldea") {
+        const pokemonPaldea = paldea.find(pokemon => pokemon.id === id);
+        if (pokemonPaldea) {
+            const { img, type1, type2, variants = [] } = pokemonPaldea;
+            if (img) {
+                Object.assign(variety, { img, type1, type2 });
+            }
+            variety.variants.push(...variants.map((variant) => ({ ...variant })));
+        }
+    }
+
     images.forEach(file => {
         if (file.includes("/" + id + "-")) {
-            if (["-mega", "-alola", "-gmax", "-galar"].some(pattern => file.includes(pattern))) {
+            if (["-mega", "-alola", "-gmax", "-galar", "-paldea"].some(pattern => file.includes(pattern))) {
                 return;
             }
 
@@ -317,7 +339,7 @@ const calcRates = (generationId, pokemon) => {
     const { isLegendary, isMythical, fromBaby, isStarter, generation, form, captureRate, img } = pokemon;
 
     let useMaxRate = generation === generationId;
-    if (img.includes("galar") || img.includes("alola")) {
+    if (img.includes("galar") || img.includes("alola") || img.includes("paldea")) {
         useMaxRate = true;
     }
 
@@ -361,22 +383,24 @@ const calcRates = (generationId, pokemon) => {
 
 pokedexData.results.forEach((pokedex) => {
     const details = require(`../api-data/data${pokedex.url}`);
-    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white", "legends-arceus", "scarlet-violet", "champions"].includes(version.name))) {
+    if (!details.version_groups.find(version => ["heartgold-soulsilver", "omega-ruby-alpha-sapphire", "lets-go", "diamond-pearl", "black-white", "legends-arceus", "champions"].includes(version.name))) {
         if (details.region) {
             const regionId = details.region.name;
             const regionName = allRegions[regionId];
 
             const isZA = details.version_groups.some(({ name }) => name === "legends-za");
-            const existingKalos = isZA ? (result[regionName] || []).map(({ id }) => id) : [];
-            // shortcut: espèces > 898 ignorées tant que pokedexTexts.json ne les couvre pas
+            // Z-A complète Kalos ; Paldea réunit les Pokédex paldea, kitakami et blueberry
+            const isAddition = isZA || regionId === "paldea";
+            const existingIds = isAddition ? (result[regionName] || []).map(({ id }) => id) : [];
+            const maxId = isZA ? MAX_ID_KALOS : MAX_ID;
             const pokemons = details.pokemon_entries.filter(({ entry_number, pokemon_species }) => {
                 const id = Number.parseInt(pokemon_species.url.split("/")[4], 10);
-                if (id > 898 || existingKalos.includes(id)) {
+                if (id > maxId || existingIds.includes(id)) {
                     return false;
                 }
-                // les légendaires d'une autre génération auraient un taux nul en Kalos
+                // les légendaires d'une autre génération auraient un taux nul
                 const { isLegendary, isMythical, generation } = getSpecieInfo(pokemon_species.url);
-                return !isZA || !(isLegendary || isMythical) || generation === 6;
+                return !isAddition || !(isLegendary || isMythical) || generation === getRegionGeneration(regionId);
             }).map(({ pokemon_species }) => {
                 const pokemon = getSpecieInfo(pokemon_species.url);
                 return {
@@ -389,7 +413,7 @@ pokedexData.results.forEach((pokedex) => {
 
             if (!result[regionName]) {
                 result[regionName] = pokemons;
-            } else if (regionName === "Kalos") {
+            } else if (isAddition || regionName === "Kalos") {
                 const existingIds = result[regionName].map(({ id }) => id);
                 const newIds = pokemons.map(({ id }) => id);
                 if (newIds.some(id => existingIds.includes(id))) {
@@ -419,9 +443,9 @@ pokedexFullData.pokemon_entries.forEach(({ entry_number, pokemon_species }) => {
         }
     })
 
-    if (!found && entry_number <= 898) {
+    if (!found && entry_number <= MAX_ID && !(entry_number > MAX_ID_KALOS && entry_number < FIRST_PALDEA_ID)) {
         const specieInfo = getSpecieInfo(pokemon_species.url)
-        const [regionId, regionName] = Object.entries(allRegions)[specieInfo.generation - 1];
+        const [regionId, regionName] = generationRegions[specieInfo.generation - 1];
 
         const pokemon = {
             ...specieInfo,
@@ -555,7 +579,7 @@ images.forEach(file => {
 let longestPokemonName = "";
 const missingPokemonMinLevel = [];
 Object.entries(result).forEach(([region, data]) => {
-    const generationId = Object.values(allRegions).indexOf(region) + 1;
+    const generationId = getRegionGeneration(Object.keys(allRegions).find((id) => allRegions[id] === region));
     Object.values(data).forEach((pokemon) => {
         if (pokemon.name.length > longestPokemonName.length) {
             longestPokemonName = pokemon.name;
@@ -645,6 +669,11 @@ Object.entries(result).forEach(([region, data]) => {
         const confLevels = minLevels.find(({ id }) => pokemon.id === id);
         if (confLevels) {
             pokemon.minLevel = confLevels.minLevel;
+        }
+
+        // Écarlate/Violet n'a pas de données de rencontre dans PokeAPI
+        if (!pokemon.minLevel && pokemon.id >= FIRST_PALDEA_ID && pokemon.form === 1) {
+            pokemon.minLevel = 5;
         }
 
         if (!pokemon.minLevel) {

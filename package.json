@@ -24,6 +24,7 @@
     "workbox-routing": "^7.4.1"
   },
   "scripts": {
+    "check-images": "node ./tools/check-images.js",
     "assets": "node ./tools/Assets.js",
     "custom": "node ./tools/Custom.js",
     "pokedex": "node ./tools/Pokedex.js",
@@ -49,6 +50,7 @@
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10.17.0",
+    "sharp": "^0.35.6",
     "vite": "^8.4.4",
     "vite-plugin-pwa": "^2.0.0",
     "workbox-build": "^7.4.1",

@@ -4,6 +4,11 @@ const files = [];
 
 const throughDirectory = (dir) => {
     fs.readdirSync(dir).forEach(file => {
+        // .DS_Store et autres fichiers cachés (macOS)
+        if (file.startsWith(".")) {
+            return;
+        }
+
         const absolutePath = path.join(dir, file);
         if (fs.statSync(absolutePath).isDirectory()) {
             throughDirectory(absolutePath);
