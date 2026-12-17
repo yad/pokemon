@@ -1,0 +1,46 @@
+[
+    {
+        "id": 128,
+        "img": "img/pokemon/128-paldea-combat-breed.png",
+        "type1": "fighting",
+        "type2": "fighting",
+        "variants": [
+            {
+                "img": "img/pokemon/128-paldea-blaze-breed.png",
+                "type1": "fighting",
+                "type2": "fire"
+            },
+            {
+                "img": "img/pokemon/128-paldea-aqua-breed.png",
+                "type1": "fighting",
+                "type2": "water"
+            }
+        ]
+    },
+    {
+        "id": 194,
+        "img": "img/pokemon/194-paldea.png",
+        "type1": "poison",
+        "type2": "ground"
+    },
+    {
+        "id": 1017,
+        "variants": [
+            {
+                "img": "img/pokemon/1017-wellspring-mask.png",
+                "type1": "grass",
+                "type2": "water"
+            },
+            {
+                "img": "img/pokemon/1017-hearthflame-mask.png",
+                "type1": "grass",
+                "type2": "fire"
+            },
+            {
+                "img": "img/pokemon/1017-cornerstone-mask.png",
+                "type1": "grass",
+                "type2": "rock"
+            }
+        ]
+    }
+]

@@ -494,5 +494,69 @@
         "characterCode": "roy",
         "characterRegion": "Galar",
         "characterType": "dragon"
+    },
+    {
+        "badgeLabel": "Badge Insecte",
+        "badgeCode": "paldea-insecte",
+        "characterName": "Éra",
+        "characterCode": "era",
+        "characterRegion": "Paldea",
+        "characterType": "bug"
+    },
+    {
+        "badgeLabel": "Badge Plante",
+        "badgeCode": "paldea-plante",
+        "characterName": "Colza",
+        "characterCode": "colza",
+        "characterRegion": "Paldea",
+        "characterType": "grass"
+    },
+    {
+        "badgeLabel": "Badge Électrik",
+        "badgeCode": "paldea-electrik",
+        "characterName": "Mashynn",
+        "characterCode": "mashynn",
+        "characterRegion": "Paldea",
+        "characterType": "electric"
+    },
+    {
+        "badgeLabel": "Badge Eau",
+        "badgeCode": "paldea-eau",
+        "characterName": "Kombu",
+        "characterCode": "kombu",
+        "characterRegion": "Paldea",
+        "characterType": "water"
+    },
+    {
+        "badgeLabel": "Badge Normal",
+        "badgeCode": "paldea-normal",
+        "characterName": "Okuba",
+        "characterCode": "okuba",
+        "characterRegion": "Paldea",
+        "characterType": "normal"
+    },
+    {
+        "badgeLabel": "Badge Spectre",
+        "badgeCode": "paldea-spectre",
+        "characterName": "Laïm",
+        "characterCode": "laim",
+        "characterRegion": "Paldea",
+        "characterType": "ghost"
+    },
+    {
+        "badgeLabel": "Badge Psy",
+        "badgeCode": "paldea-psy",
+        "characterName": "Tully",
+        "characterCode": "tully",
+        "characterRegion": "Paldea",
+        "characterType": "psychic"
+    },
+    {
+        "badgeLabel": "Badge Glace",
+        "badgeCode": "paldea-glace",
+        "characterName": "Grusha",
+        "characterCode": "grusha",
+        "characterRegion": "Paldea",
+        "characterType": "ice"
     }
 ]
