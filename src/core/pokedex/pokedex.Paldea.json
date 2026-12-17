@@ -2387,7 +2387,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/26-mega-x.png",
                 "type1": "electric",
-                "type2": "ground"
+                "type2": "electric"
             },
             {
                 "modifier": "Méga-Y",
@@ -3129,7 +3129,7 @@
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/398-mega-x.png",
-                "type1": "dark",
+                "type1": "fighting",
                 "type2": "flying"
             },
             {
@@ -3815,7 +3815,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/740-mega-x.png",
                 "type1": "fighting",
-                "type2": "poison"
+                "type2": "ice"
             },
             {
                 "modifier": "Méga-Y",
@@ -4111,6 +4111,12 @@
                 "img": "img/fakemon/445-mega-y.png",
                 "type1": "dragon",
                 "type2": "fighting"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/445-mega-z.png",
+                "type1": "dragon",
+                "type2": "dragon"
             }
         ],
         "displayTexts": [
@@ -4689,7 +4695,14 @@
         "captureRate": 8,
         "type1": "fairy",
         "type2": "fairy",
-        "variants": [],
+        "variants": [
+            {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/670-mega-x.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            }
+        ],
         "displayTexts": [
             "Ce Pokémon parvient à canaliser le peu d’énergie encore présent dans les fleurs fanées pour leur redonner du tonus. Il tient une fleur rouge.",
             "Il concentre son énergie dans une onde de couleur rouge qu’il dirige vers les fleurs afin d’en extraire la puissance cachée."
@@ -5267,6 +5280,12 @@
                 "img": "img/fakemon/448-mega-y.png",
                 "type1": "fighting",
                 "type2": "electric"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/448-mega-z.png",
+                "type1": "fighting",
+                "type2": "steel"
             }
         ],
         "displayTexts": [
@@ -7364,7 +7383,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/668-mega-x.png",
                 "type1": "fire",
-                "type2": "dark"
+                "type2": "normal"
             },
             {
                 "modifier": "Méga-Y",
@@ -8182,7 +8201,14 @@
         "captureRate": 5,
         "type1": "grass",
         "type2": "fire",
-        "variants": [],
+        "variants": [
+            {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/952-mega-x.png",
+                "type1": "grass",
+                "type2": "fire"
+            }
+        ],
         "displayTexts": [
             "Sa tête rouge convertit la substance piquante produite par son corps en énergie de type Feu et crache des flammes brûlantes.",
             "Sa tête verte est agressive à cause des substances épicées qui stimulent son cerveau. Quand elle s’énerve, rien ne peut l’arrêter."
@@ -9655,7 +9681,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/870-mega-x.png",
                 "type1": "fighting",
-                "type2": "fire"
+                "type2": "fighting"
             },
             {
                 "modifier": "Méga-Y",
@@ -9693,7 +9719,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/701-mega-x.png",
                 "type1": "fighting",
-                "type2": "steel"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -9940,7 +9966,14 @@
         "captureRate": 2,
         "type1": "rock",
         "type2": "poison",
-        "variants": [],
+        "variants": [
+            {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/970-mega-x.png",
+                "type1": "rock",
+                "type2": "poison"
+            }
+        ],
         "displayTexts": [
             "Lorsqu’il détecte un danger, il ouvre ses pétales cristallins et son corps conique tire un rayon laser.",
             "On a récemment découvert que ses pétales constitués d’énergie toxique cristallisée ressemblent à des Joyaux Téracristal."
@@ -10994,7 +11027,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/691-mega-x.png",
                 "type1": "poison",
-                "type2": "water"
+                "type2": "dragon"
             },
             {
                 "modifier": "Méga-Y",
@@ -11145,7 +11178,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/604-mega-x.png",
                 "type1": "electric",
-                "type2": "poison"
+                "type2": "electric"
             },
             {
                 "modifier": "Méga-Y",
@@ -11321,7 +11354,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/149-mega-x.png",
                 "type1": "dragon",
-                "type2": "fairy"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -11661,7 +11694,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/478-mega-x.png",
                 "type1": "ice",
-                "type2": "fairy"
+                "type2": "ghost"
             },
             {
                 "modifier": "Méga-Y",
@@ -12144,6 +12177,12 @@
                 "img": "img/pokemon/978-stretchy.png",
                 "type1": "dragon",
                 "type2": "water"
+            },
+            {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/978-mega-x.png",
+                "type1": "dragon",
+                "type2": "water"
             }
         ],
         "displayTexts": [
@@ -12520,7 +12559,14 @@
         "captureRate": 1,
         "type1": "dragon",
         "type2": "ice",
-        "variants": [],
+        "variants": [
+            {
+                "modifier": "Méga-X",
+                "img": "img/fakemon/998-mega-x.png",
+                "type1": "dragon",
+                "type2": "ice"
+            }
+        ],
         "displayTexts": [
             "L’air qu’il crache est tellement froid qu’il peut geler instantanément du magma en fusion.",
             "Il se met tête en bas et crache de l’air glacé pour se propulser dans les airs et charger ses ennemis, qu’il élimine avec sa crête dorsale acérée."
@@ -13448,7 +13494,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/71-mega-x.png",
                 "type1": "grass",
-                "type2": "ground"
+                "type2": "poison"
             },
             {
                 "modifier": "Méga-Y",
@@ -15281,7 +15327,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/358-mega-x.png",
                 "type1": "psychic",
-                "type2": "ghost"
+                "type2": "steel"
             },
             {
                 "modifier": "Méga-Y",
@@ -15438,7 +15484,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/609-mega-x.png",
                 "type1": "ghost",
-                "type2": "electric"
+                "type2": "fire"
             },
             {
                 "modifier": "Méga-Y",
@@ -15526,7 +15572,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/36-mega-x.png",
                 "type1": "fairy",
-                "type2": "dragon"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -17212,7 +17258,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/687-mega-x.png",
                 "type1": "dark",
-                "type2": "steel"
+                "type2": "psychic"
             },
             {
                 "modifier": "Méga-Y",
@@ -17475,8 +17521,8 @@
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/530-mega-x.png",
-                "type1": "rock",
-                "type2": "ground"
+                "type1": "ground",
+                "type2": "steel"
             },
             {
                 "modifier": "Méga-Y",
@@ -17556,7 +17602,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/678-mega-x.png",
                 "type1": "psychic",
-                "type2": "flying"
+                "type2": "psychic"
             },
             {
                 "modifier": "Méga-Y",
@@ -17861,7 +17907,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/227-mega-x.png",
                 "type1": "steel",
-                "type2": "dark"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -18006,7 +18052,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/560-mega-x.png",
                 "type1": "dark",
-                "type2": "psychic"
+                "type2": "fighting"
             },
             {
                 "modifier": "Méga-Y",
@@ -18069,7 +18115,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/623-mega-x.png",
                 "type1": "ground",
-                "type2": "steel"
+                "type2": "ghost"
             },
             {
                 "modifier": "Méga-Y",

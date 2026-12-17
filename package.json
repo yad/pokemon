@@ -29,6 +29,7 @@
     "assets": "node ./tools/_assets.js",
     "resources": "node ./tools/_resources.js",
     "fakemon": "node ./tools/_fakemon.js",
+    "megas": "node ./tools/_megas.js",
     "pokemon-images": "node ./tools/_pokemon-images.js",
     "pokedex": "node ./tools/_pokedex.js",
     "pokedex-texts": "node ./tools/_pokedex-texts.js",

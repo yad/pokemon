@@ -11,6 +11,7 @@ const offline = process.argv.includes("--offline");
 
 const steps = [
     ["pokemon-images", "_pokemon-images.js", []],
+    ["megas", "_megas.js", []],
     ["fakemon", "_fakemon.js", []],
     ["pokedex-texts", "_pokedex-texts.js", []],
     ["pokedex", "_pokedex.js", []],

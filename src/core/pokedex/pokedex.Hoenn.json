@@ -2444,7 +2444,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/306-mega-x.png",
                 "type1": "steel",
-                "type2": "rock"
+                "type2": "steel"
             },
             {
                 "modifier": "Méga-Y",
@@ -4014,7 +4014,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/227-mega-x.png",
                 "type1": "steel",
-                "type2": "dark"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -5083,7 +5083,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/121-mega-x.png",
                 "type1": "water",
-                "type2": "steel"
+                "type2": "psychic"
             },
             {
                 "modifier": "Méga-Y",
@@ -5350,7 +5350,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/358-mega-x.png",
                 "type1": "psychic",
-                "type2": "ghost"
+                "type2": "steel"
             },
             {
                 "modifier": "Méga-Y",
@@ -5398,6 +5398,12 @@
                 "img": "img/fakemon/359-mega-y.png",
                 "type1": "dark",
                 "type2": "flying"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/359-mega-z.png",
+                "type1": "dark",
+                "type2": "ghost"
             }
         ],
         "displayTexts": [
@@ -5630,7 +5636,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/26-mega-x.png",
                 "type1": "electric",
-                "type2": "ground"
+                "type2": "electric"
             },
             {
                 "modifier": "Méga-Y",

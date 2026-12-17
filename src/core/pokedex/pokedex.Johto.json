@@ -73,7 +73,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/154-mega-x.png",
                 "type1": "grass",
-                "type2": "ground"
+                "type2": "fairy"
             },
             {
                 "modifier": "Méga-Y",
@@ -281,7 +281,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/160-mega-x.png",
                 "type1": "water",
-                "type2": "fighting"
+                "type2": "dragon"
             },
             {
                 "modifier": "Méga-Y",
@@ -837,7 +837,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/26-mega-x.png",
                 "type1": "electric",
-                "type2": "ground"
+                "type2": "electric"
             },
             {
                 "modifier": "Méga-Y",
@@ -1461,7 +1461,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/36-mega-x.png",
                 "type1": "fairy",
-                "type2": "dragon"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -2422,7 +2422,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/71-mega-x.png",
                 "type1": "grass",
-                "type2": "ground"
+                "type2": "poison"
             },
             {
                 "modifier": "Méga-Y",
@@ -6099,7 +6099,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/121-mega-x.png",
                 "type1": "water",
-                "type2": "steel"
+                "type2": "psychic"
             },
             {
                 "modifier": "Méga-Y",
@@ -7195,7 +7195,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/227-mega-x.png",
                 "type1": "steel",
-                "type2": "dark"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
@@ -8372,7 +8372,7 @@
                 "modifier": "Méga-X",
                 "img": "img/fakemon/149-mega-x.png",
                 "type1": "dragon",
-                "type2": "fairy"
+                "type2": "flying"
             },
             {
                 "modifier": "Méga-Y",
