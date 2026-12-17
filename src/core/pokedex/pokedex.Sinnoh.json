@@ -5520,6 +5520,11 @@
         "type2": "dragon",
         "variants": [
             {
+                "img": "img/pokemon/483-origin.png",
+                "type1": "steel",
+                "type2": "dragon"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/483-mega-x.png",
                 "type1": "dark",
@@ -5566,6 +5571,11 @@
         "type1": "water",
         "type2": "dragon",
         "variants": [
+            {
+                "img": "img/pokemon/484-origin.png",
+                "type1": "water",
+                "type2": "dragon"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/484-mega-x.png",

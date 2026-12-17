@@ -2,7 +2,7 @@
 /* eslint-disable */
 // Alimente public/img/pokemon avec les artworks officiels (PokeAPI/sprites), redimensionnés en 640x640.
 // Usage : npm run pokemon-images [-- --force] [id|id-forme ...]
-//   sans argument : télécharge tous les fichiers manquants (espèces + formes alola/galar/hisui/paldea)
+//   sans argument : télécharge tous les fichiers manquants (espèces, formes alola/galar/hisui/paldea et VARIANTS)
 //   --force       : écrase les fichiers existants
 // Exemples : npm run pokemon-images -- 1010 26-alola
 
@@ -15,6 +15,25 @@ const apiDir = path.join(__dirname, "../api-data/data/api/v2/pokemon");
 const outDir = path.join(__dirname, "../public/img/pokemon");
 const SIZE = 640;
 const FORMS = ["alola", "galar", "hisui", "paldea"];
+// variantes hors formes régionales (noms PokéAPI) : retirer une ligne ne supprime pas l'image déjà téléchargée
+const VARIANTS = [
+    "dialga-origin",
+    "palkia-origin",
+    "basculin-white-striped",
+    "darmanitan-zen",
+    "darmanitan-galar-zen",
+    "floette-eternal",
+    "mimikyu-busted",
+    "magearna-original",
+    // "cramorant-gulping",
+    // "cramorant-gorging",
+    "eiscue-noice",
+    "eternatus-eternamax",
+    "zarude-dada",
+    "ursaluna-bloodmoon",
+    "basculegion-female",
+    "enamorus-therian",
+];
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
@@ -35,7 +54,7 @@ for (const dir of fs.readdirSync(apiDir)) {
     // la forme par défaut peut porter un suffixe (902-male, 905-incarnate)
     if (!suffix || isDefault) {
         targets.set(`${speciesId}.png`, url);
-    } else if (FORMS.includes(suffix)) {
+    } else if (FORMS.includes(suffix) || VARIANTS.includes(name)) {
         targets.set(`${speciesId}-${suffix}.png`, url);
     }
 }

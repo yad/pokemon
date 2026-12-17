@@ -3296,6 +3296,11 @@
         "type2": "fire",
         "variants": [
             {
+                "img": "img/pokemon/555-zen.png",
+                "type1": "fire",
+                "type2": "psychic"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/555-mega-x.png",
                 "type1": "fire",
@@ -3335,6 +3340,11 @@
         "variants": [
             {
                 "img": "img/pokemon/550-blue-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
+                "img": "img/pokemon/550-white-striped.png",
                 "type1": "water",
                 "type2": "water"
             },

@@ -4933,6 +4933,11 @@
                 "type2": "water"
             },
             {
+                "img": "img/pokemon/550-white-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/550-blue-striped-mega-x.png",
                 "type1": "water",
@@ -10001,6 +10006,11 @@
         "type2": "fairy",
         "variants": [
             {
+                "img": "img/pokemon/778-busted.png",
+                "type1": "ghost",
+                "type2": "fairy"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/778-mega-x.png",
                 "type1": "ghost",
@@ -12350,6 +12360,11 @@
         "type2": "ice",
         "variants": [
             {
+                "img": "img/pokemon/555-galar-zen.png",
+                "type1": "ice",
+                "type2": "fire"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/555-galar-mega-x.png",
                 "type1": "ice",
@@ -12425,6 +12440,11 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
+            {
+                "img": "img/pokemon/875-noice.png",
+                "type1": "ice",
+                "type2": "ice"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/875-mega-x.png",
@@ -13309,6 +13329,11 @@
         "type2": "dragon",
         "variants": [
             {
+                "img": "img/pokemon/890-eternamax.png",
+                "type1": "poison",
+                "type2": "dragon"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/890-mega-x.png",
                 "type1": "steel",
@@ -13426,6 +13451,11 @@
         "type1": "dark",
         "type2": "grass",
         "variants": [
+            {
+                "img": "img/pokemon/893-dada.png",
+                "type1": "dark",
+                "type2": "grass"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/893-mega-x.png",

@@ -3,4 +3,4 @@
 Tout est intégré ; `npm run all` régénère et liste les corrections manuelles (`⚠ À CORRIGER`).
 
 ## Optionnel
-- Images des nouvelles Méga-évolutions Z-A et des variantes cosmétiques non fournies.
+- Variantes de taille (Pitrouille, Banshitrouye) et modes de monture (Koraidon, Miraidon) non fournis.

@@ -4420,6 +4420,11 @@
                 "type2": "water"
             },
             {
+                "img": "img/pokemon/550-white-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/550-blue-striped-mega-x.png",
                 "type1": "water",
@@ -4696,6 +4701,11 @@
         "type1": "fairy",
         "type2": "fairy",
         "variants": [
+            {
+                "img": "img/pokemon/670-eternal.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/670-mega-x.png",
@@ -7827,6 +7837,11 @@
         "type2": "fairy",
         "variants": [
             {
+                "img": "img/pokemon/778-busted.png",
+                "type1": "ghost",
+                "type2": "fairy"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/778-mega-x.png",
                 "type1": "ghost",
@@ -10368,6 +10383,11 @@
         "type1": "ice",
         "type2": "ice",
         "variants": [
+            {
+                "img": "img/pokemon/875-noice.png",
+                "type1": "ice",
+                "type2": "ice"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/875-mega-x.png",
@@ -15813,7 +15833,13 @@
         "captureRate": 9,
         "type1": "water",
         "type2": "ghost",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/902-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
+        ],
         "displayTexts": [
             "Son corps est enveloppé des âmes de ses congénères qui ont perdu la vie sur le périlleux chemin menant à la rivière où ils sont nés.",
             "Ce Pokémon peut faire des bonds vertigineux. La colère de ses défunts congénères a donné à son corps une teinte rouge."
@@ -15838,7 +15864,13 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/901-bloodmoon.png",
+                "type1": "ground",
+                "type2": "normal"
+            }
+        ],
         "displayTexts": [
             "Je pense que ce sont les étendues marécageuses de Hisui qui ont doté ce Pokémon d’un corps robuste et d’une aptitude à manipuler la tourbe."
         ],

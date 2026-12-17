@@ -3433,7 +3433,13 @@
         "captureRate": 5,
         "type1": "ground",
         "type2": "normal",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/901-bloodmoon.png",
+                "type1": "ground",
+                "type2": "normal"
+            }
+        ],
         "displayTexts": [
             "Je pense que ce sont les étendues marécageuses de Hisui qui ont doté ce Pokémon d’un corps robuste et d’une aptitude à manipuler la tourbe."
         ],
@@ -5020,6 +5026,11 @@
                 "type2": "water"
             },
             {
+                "img": "img/pokemon/550-white-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/550-blue-striped-mega-x.png",
                 "type1": "water",
@@ -5078,7 +5089,13 @@
         "captureRate": 9,
         "type1": "water",
         "type2": "ghost",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/902-female.png",
+                "type1": "water",
+                "type2": "ghost"
+            }
+        ],
         "displayTexts": [
             "Ce Pokémon revêt les âmes de ses camarades qui ont péri en remontant les rivières. Dans les fleuves qui traversent Hisui, aucune autre espèce n’est à sa mesure."
         ],
@@ -6909,7 +6926,13 @@
         "captureRate": 1,
         "type1": "fairy",
         "type2": "flying",
-        "variants": [],
+        "variants": [
+            {
+                "img": "img/pokemon/905-therian.png",
+                "type1": "fairy",
+                "type2": "flying"
+            }
+        ],
         "displayTexts": [
             "Son arrivée par les mers annonce la fin des hivers rigoureux. On raconte que c’est l’amour que ce Pokémon ressent qui fait bourgeonner de nouvelles vies dans la région de Hisui."
         ],

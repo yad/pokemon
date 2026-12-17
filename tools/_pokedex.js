@@ -290,6 +290,16 @@ const getVarietyForRegion = (url, region, name) => {
 
     images.forEach(file => {
         if (file.includes("/" + id + "-")) {
+            // Darumacho : le mode Transe suit la forme (Unys ou Galar) et change de types
+            if (id === 555) {
+                const [zen, type1, type2] = variety.img && variety.img.includes("-galar") ?
+                    ["555-galar-zen", "ice", "fire"] : ["555-zen", "fire", "psychic"];
+                if (file.endsWith(`/${zen}.png`)) {
+                    variety.variants.push({ "name": variety.name, "img": file, type1, type2 });
+                }
+                return;
+            }
+
             if (["-mega", "-alola", "-gmax", "-galar", "-paldea", "-hisui"].some(pattern => file.includes(pattern))) {
                 return;
             }

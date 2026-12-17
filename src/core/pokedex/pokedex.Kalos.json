@@ -2379,6 +2379,11 @@
         "type2": "fairy",
         "variants": [
             {
+                "img": "img/pokemon/670-eternal.png",
+                "type1": "fairy",
+                "type2": "fairy"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/670-mega-x.png",
                 "type1": "fairy",
@@ -12205,6 +12210,11 @@
                 "type2": "water"
             },
             {
+                "img": "img/pokemon/550-white-striped.png",
+                "type1": "water",
+                "type2": "water"
+            },
+            {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/550-blue-striped-mega-x.png",
                 "type1": "water",
@@ -16756,6 +16766,11 @@
         "type1": "ghost",
         "type2": "fairy",
         "variants": [
+            {
+                "img": "img/pokemon/778-busted.png",
+                "type1": "ghost",
+                "type2": "fairy"
+            },
             {
                 "modifier": "Méga-X",
                 "img": "img/fakemon/778-mega-x.png",
