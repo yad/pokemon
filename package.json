@@ -35,6 +35,7 @@
     "pokedex-texts": "node ./tools/_pokedex-texts.js",
     "compare-offimon": "node ./tools/_compare-offimon.js",
     "rename-fakemon": "node ./tools/_rename-fakemon.js --",
+    "missing-fakemon": "node ./tools/_missing-fakemon.js --",
     "eslint": "eslint src",
     "start": "vite",
     "build": "vite build",
