@@ -173,9 +173,25 @@ export const getMenu = (routes, setters, states) => {
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
         { label: "Équipe", img: "pokeball", action: () => setRoute(routes.team) },
-        { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
-        { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
-        { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
+        {
+            label: "Données",
+            img: "backup",
+            group: "data",
+            submenu: [
+                { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
+                { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
+                {
+                    label: "Réinitialiser",
+                    img: "delete",
+                    danger: true,
+                    confirmName: states.trainer,
+                    action: () => {
+                        resetSave(states.trainer);
+                        document.location.reload();
+                    }
+                },
+            ]
+        },
     ]
 };
 
@@ -300,8 +316,12 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
             });
             const firstAction = actionsChain[actionsChain.length - 1];
 
-            setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
-        } else {
+            if (pokemon.status === "caught") {
+                firstAction();
+            } else {
+                setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
+            }
+        } else if (pokemon.status !== "caught") {
             setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(setters, routes, homeConfig) });
         }
     }
@@ -331,12 +351,23 @@ const getPokeballRate = (pokeball, pokemonLevel, trainerLevel) => {
     return rate;
 };
 
+const getTrainerLevelForCatch = (states) => (states.settings.region === SAFARI_REGION
+    ? getSafariTrainerLevel(states.settings.levels, states.level)
+    : states.level);
+
+export const getCatchRates = (pokemon, pokeballs, states) => {
+    if (pokemon.mod === "ultimates") {
+        return Object.fromEntries(Object.keys(pokeballs).map((type) => [type, 100]));
+    }
+
+    const trainerLevel = getTrainerLevelForCatch(states);
+    return Object.fromEntries(Object.entries(pokeballs).map(([type, pokeball]) => [type, getPokeballRate(pokeball, pokemon.level, trainerLevel)]));
+};
+
 export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { maxCaughtTries, infiniteBalls } = getConfig();
     const { setRoute } = setters;
-    const trainerLevel = states.settings.region === SAFARI_REGION
-        ? getSafariTrainerLevel(states.settings.levels, states.level)
-        : states.level;
+    const trainerLevel = getTrainerLevelForCatch(states);
     let successStatus = "loose";
     let chance = 3;
 
@@ -466,21 +497,13 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "rarity": { "page": "rarity" },
         "pokamera": { "page": "pokamera" },
         "team": { "page": "team" },
-        "noMorePokemons": { "id": "noMorePokemons", "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
+        "noMorePokemons": {
+            "id": "noMorePokemons",
+            "page": "character",
+            "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !",
+            "options": [{ "label": "Actualiser", "action": () => home(setters, routes, homeConfig) }]
+        },
         "default": { "page": "default" }
-    };
-
-    routes.delete = {
-        "page": "character", "message": "Oh, tu es sûr(e) de vouloir recommencer ton aventure ?", "options": [
-            { "label": "Non !", "action": () => home(setters, routes, homeConfig) },
-            {
-                "label": "Oui !",
-                "action": () => {
-                    resetSave(trainer);
-                    document.location.reload();
-                }
-            }
-        ]
     };
 
     routes.backup = {

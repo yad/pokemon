@@ -14,6 +14,7 @@ import DialogActions from '@mui/material/DialogActions';
 import List from '@mui/material/List';
 import Typography from '@mui/material/Typography';
 import Divider from '@mui/material/Divider';
+import TextField from '@mui/material/TextField';
 import IconButton from '@mui/material/IconButton';
 import MenuIcon from '@mui/icons-material/Menu';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
@@ -137,6 +138,9 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
   const theme = useTheme();
   const [open, setOpen] = useState(false);
   const [confirmAction, setConfirmAction] = useState(null);
+  const [dangerItem, setDangerItem] = useState(null);
+  const [submenu, setSubmenu] = useState(null);
+  const [typedName, setTypedName] = useState("");
   const confirmingProfiles = confirmAction === "profiles";
 
   const { regionUltimateEvolutionsUnlockerLevel, maxGameLevel } = getConfig();
@@ -213,24 +217,83 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
         </div>
         <Divider />
         <List>
-          {menu.map(({ label, img, action }) => (
+          {menu.map((item, index) => {
+            const { label, img, action, danger, group } = item;
+            const startsGroup = index > 0 && group !== menu[index - 1].group;
+            return (
             <div key={label}>
-              <ListItemButton onClick={() => {
+              {startsGroup && <Divider sx={{ borderBottomWidth: 2 }} />}
+              <ListItemButton sx={danger ? { color: "error.main" } : {}} onClick={() => {
                 handleDrawerClose();
-                action();
+                if (item.submenu) {
+                  setSubmenu(item);
+                } else if (item.confirmName) {
+                  setTypedName("");
+                  setDangerItem(item);
+                } else {
+                  action();
+                }
               }}>
                 <ListItemIcon>
                   <Icon style={{ overflow: "visible" }}>
-                    <img src={`img/${img}.svg`} height={24} width={24} />
+                    <img src={`img/${img}.svg`} height={24} width={24} alt="" />
                   </Icon>
                 </ListItemIcon>
                 <ListItemText primary={label} />
               </ListItemButton>
               <Divider />
             </div>
-          ))}
+            );
+          })}
         </List>
       </Drawer>
+      <Dialog open={submenu !== null} onClose={() => setSubmenu(null)} fullWidth maxWidth="xs">
+        <DialogTitle>{submenu?.label}</DialogTitle>
+        <List sx={{ pt: 0 }}>
+          {submenu?.submenu.map((entry) => (
+            <ListItemButton
+              key={entry.label}
+              sx={entry.danger ? { color: "error.main" } : {}}
+              onClick={() => {
+                setSubmenu(null);
+                if (entry.confirmName) {
+                  setTypedName("");
+                  setDangerItem(entry);
+                } else {
+                  entry.action();
+                }
+              }}
+            >
+              <ListItemIcon>
+                <img src={`img/${entry.img}.svg`} height={24} width={24} alt="" />
+              </ListItemIcon>
+              <ListItemText primary={entry.label} />
+            </ListItemButton>
+          ))}
+        </List>
+      </Dialog>
+      <Dialog open={dangerItem !== null} onClose={() => setDangerItem(null)}>
+        <DialogTitle>{dangerItem?.label} ?</DialogTitle>
+        <DialogContent>
+          <DialogContentText>
+            Toute la progression de « {dangerItem?.confirmName} » sera perdue. Tape le nom du profil pour confirmer.
+          </DialogContentText>
+          <TextField
+            autoFocus
+            fullWidth
+            margin="dense"
+            label="Nom du profil"
+            value={typedName}
+            onChange={(event) => setTypedName(event.target.value)}
+          />
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setDangerItem(null)}>Annuler</Button>
+          <Button color="error" disabled={typedName !== dangerItem?.confirmName} onClick={() => dangerItem.action()}>
+            Confirmer
+          </Button>
+        </DialogActions>
+      </Dialog>
       <Dialog open={confirmAction !== null} onClose={() => setConfirmAction(null)}>
         <DialogTitle>{confirmingProfiles ? "Revenir aux personnages ?" : "Ouvrir la carte des régions ?"}</DialogTitle>
         <DialogContent>

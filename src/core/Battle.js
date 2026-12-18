@@ -38,8 +38,8 @@ const getCatalog = () => {
             pokedex.filter(({ chain, form }) => form === lastForms.get(chain)).forEach((pokemon) => {
                 const { name, img, type1, type2, id } = pokemon;
                 const baseKey = toKey(img);
-                catalog.set(img, { key: baseKey, baseKey, id, name, img, type1, type2, region, base: true });
-                (pokemon.variants || []).forEach((variant) => catalog.set(variant.img, {
+                catalog.set(`${region}|${img}`, { key: baseKey, baseKey, id, name, img, type1, type2, region, base: true });
+                (pokemon.variants || []).forEach((variant) => catalog.set(`${region}|${variant.img}`, {
                     key: toKey(variant.img),
                     baseKey,
                     id,
@@ -55,7 +55,8 @@ const getCatalog = () => {
     return catalog;
 };
 
-const getPokemonByKey = (key) => getCatalog().get(toImg(key));
+// Une même image peut exister dans plusieurs régions (id différents) : la région est donc requise
+const getPokemonByKey = (key, region) => getCatalog().get(`${region}|${toImg(key)}`);
 
 const getCaughtPokemon = (stats, trainerVariants, regions) => [...getCatalog().values()].
     filter((pokemon) => (pokemon.base
@@ -63,19 +64,30 @@ const getCaughtPokemon = (stats, trainerVariants, regions) => [...getCatalog().v
         : trainerVariants.includes(pokemon.img))).
     sort((a, b) => a.id - b.id || a.img.localeCompare(b.img));
 
-const encodeTeam = (trainer, team) => `${encodeURIComponent(trainer)}~${team.join(",")}`;
+const encodeTeam = (trainer, team) => btoa(`${encodeURIComponent(trainer)}~${team.join(",")}`).
+    replaceAll("+", "-").
+    replaceAll("/", "_").
+    replaceAll("=", "");
+
+const fromBase64 = (value) => {
+    try {
+        return atob(value.replaceAll("-", "+").replaceAll("_", "/"));
+    } catch {
+        return "";
+    }
+};
 
 const decodeTeam = (value) => {
-    const [trainer = "", keys = ""] = (value || "").split("~");
-    const team = keys.split(",").map(getPokemonByKey);
-    if (team.length !== TEAM_SIZE || team.some((pokemon) => !pokemon)) {
+    const [trainer = "", keys = ""] = (value?.includes("~") ? value : fromBase64(value || "")).split("~");
+    const list = keys.split(",");
+    const region = pokedexIndex.regions.find((candidate) => list.every((key) => getPokemonByKey(key, candidate)));
+    if (list.length !== TEAM_SIZE || !region) {
         return null;
     }
 
-    const regions = new Set(team.map(({ region }) => region));
-    const species = new Set(team.map(({ baseKey }) => baseKey));
-    return regions.size === 1 && species.size === TEAM_SIZE
-        ? { trainer: decodeURIComponent(trainer), team, region: team[0].region }
+    const team = list.map((key) => getPokemonByKey(key, region));
+    return new Set(team.map(({ baseKey }) => baseKey)).size === TEAM_SIZE
+        ? { trainer: decodeURIComponent(trainer), team, region }
         : null;
 };
 

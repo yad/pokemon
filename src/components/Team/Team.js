@@ -74,7 +74,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   } else if (duplicateTeamName) {
     teamNameError = "Ce nom est déjà utilisé par une autre équipe.";
   }
-  const teamPokemon = team.map(getPokemonByKey);
+  const teamPokemon = team.map((key) => getPokemonByKey(key, region));
   const regionalPokemon = teamPokemon.filter((pokemon) => pokemon?.region === region);
   const members = Array.from(new Map(regionalPokemon.map((pokemon) => [pokemon.baseKey, pokemon])).values());
   const memberSpecies = new Set(members.map(({ baseKey }) => baseKey));

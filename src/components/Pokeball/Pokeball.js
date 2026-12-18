@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import {getColor, getConfig} from "../../core";
+import {getColor, getConfig, getXpFormPokemonLevel} from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -15,6 +15,12 @@ const animationPokemon = (chance, successStatus) => [
   `$pokemon-${successStatus} ${successStatus === "loose" ? 1.25 : 10}s linear ${2.5 + (chance * 1.25)}s`,
   successStatus === "loose" ? `$combat 3s linear ${2.5 + (chance * 1.25) + 1.25}s` : null,
 ].filter(u => u).join(", ");
+
+const messages = {
+  win: (name) => `Gotcha ! ${name} est capturé !`,
+  loose: (name) => `Oh non, ${name} s'est libéré !`,
+  escaped: (name) => `${name} s'est enfui !`,
+};
 
 const getTimeoutDuration = (chance, successStatus) => {
   const {fastCaught} = getConfig();
@@ -58,12 +64,26 @@ const useStyles = makeStyles(() => {
     return acc;
   }, {});
 
+  // Shadow appears when the ball lands and leaves with it when it drops away
+  const groundClasses = [1, 2, 3].reduce((acc, chance) => {
+    ["win", "loose", "escaped"].forEach(successStatus => {
+      acc[`ground-${chance}-${successStatus}`] = {
+        animation: [
+          "$shadow-in .75s ease-in 1.75s both",
+          successStatus === "win" ? null : `$shadow-out .5s ease-in ${2.5 + (chance * 1.25)}s forwards`,
+        ].filter(u => u).join(", "),
+      };
+    });
+    return acc;
+  }, {});
+
   return {
     wrapper: {
       position: "fixed",
-      top: "0px",
-      height: "100%",
+      top: "64px",
+      height: "calc(100% - 64px)",
       width: "100%",
+      overflow: "hidden",
     },
     center: {
         position: "absolute",
@@ -73,6 +93,58 @@ const useStyles = makeStyles(() => {
     },
     ...pokeballClasses,
     ...pokemonClasses,
+    ring: {
+      position: "absolute",
+      top: "50%",
+      left: "50%",
+      width: "200px",
+      height: "200px",
+      borderRadius: "50%",
+      border: "8px solid white",
+      pointerEvents: "none",
+      opacity: 0,
+      animation: "$ring .9s ease-out forwards",
+    },
+    sparkle: {
+      position: "absolute",
+      top: "50%",
+      left: "50%",
+      width: "14px",
+      height: "14px",
+      background: "gold",
+      clipPath: "polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%)",
+      pointerEvents: "none",
+      opacity: 0,
+      animation: "$sparkle 1s ease-out forwards",
+    },
+    message: {
+      position: "absolute",
+      left: "50%",
+      bottom: "12%",
+      width: "max-content",
+      maxWidth: "90%",
+      padding: "10px 22px",
+      borderRadius: "999px",
+      background: "rgba(0,0,0,.55)",
+      color: "white",
+      fontWeight: 700,
+      textAlign: "center",
+      opacity: 0,
+      animation: "$message 1.2s ease-out both",
+    },
+    ground: {
+      position: "absolute",
+      top: "calc(50% + 88px)",
+      left: "50%",
+      width: "170px",
+      height: "22px",
+      borderRadius: "50%",
+      background: "black",
+      filter: "blur(6px)",
+      opacity: 0,
+      transform: "translateX(-50%) scale(.3)",
+    },
+    ...groundClasses,
     button: {
       position: "absolute",
       top: "calc(50% - 30px)",
@@ -91,10 +163,10 @@ const useStyles = makeStyles(() => {
       to: { background: "#e74c3c" },
     },
     "@keyframes fall": {
-      "0%": { top: "-1000px" },
-      "60%": { top: 0 },
-      "80%": { top: "-20px" },
-      "100%": { top: 0 },
+      "0%": { top: "-1000px", transform: "rotate(0deg)" },
+      "60%": { top: 0, transform: "rotate(720deg)" },
+      "80%": { top: "-30px", transform: "rotate(720deg)" },
+      "100%": { top: 0, transform: "rotate(720deg)" },
     },
     "@keyframes shake": {
       "0%": { top: 0, transform: "translate(0, 0) rotate(0)" },
@@ -113,11 +185,10 @@ const useStyles = makeStyles(() => {
       "100%": { top: "1000px" },
     },
     "@keyframes pokeball-win": {
-      "0%": { top: 0, transform: "rotate(0deg)" },
-      "25%": { top: 0, transform: "rotate(360deg)" },
-      "26%": { top: 0, transform: "rotate(0deg)" },
-      "50%": { top: 0, transform: "rotate(360deg)" },
-      "100%": { top: 0, transform: "rotate(360deg)" },
+      "0%": { top: 0, transform: "scale(1)", filter: "drop-shadow(0 0 0 gold)" },
+      "30%": { top: 0, transform: "scale(1.15)", filter: "drop-shadow(0 0 30px gold)" },
+      "60%": { top: 0, transform: "scale(1)", filter: "drop-shadow(0 0 12px gold)" },
+      "100%": { top: 0, transform: "scale(1)", filter: "drop-shadow(0 0 20px gold)" },
     },
     "@keyframes combat": {
       "0%":   { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
@@ -127,9 +198,31 @@ const useStyles = makeStyles(() => {
       "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes enter-pokeball": {
-      "0%": { transform: "translate(-50%,-50%)" },
-      "10%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
-      "100%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
+      "0%": { transform: "translate(-50%,-50%)", filter: "none" },
+      "5%": { transform: "translate(-50%,-50%)", filter: "brightness(0) invert(1) drop-shadow(0 0 20px red)" },
+      "10%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px", filter: "brightness(0) invert(1) drop-shadow(0 0 20px red)" },
+      "100%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px", filter: "none" },
+    },
+    "@keyframes ring": {
+      "0%": { transform: "translate(-50%,-50%) scale(.3)", opacity: 1 },
+      "100%": { transform: "translate(-50%,-50%) scale(2.4)", opacity: 0 },
+    },
+    "@keyframes sparkle": {
+      "0%": { transform: "translate(-50%,-50%) rotate(var(--angle)) translateY(-40px) scale(1)", opacity: 1 },
+      "100%": { transform: "translate(-50%,-50%) rotate(var(--angle)) translateY(-170px) scale(0)", opacity: 0 },
+    },
+    "@keyframes message": {
+      "0%": { opacity: 0, transform: "translate(-50%, 20px)" },
+      "20%": { opacity: 1, transform: "translate(-50%, 0)" },
+      "100%": { opacity: 1, transform: "translate(-50%, 0)" },
+    },
+    "@keyframes shadow-in": {
+      "0%": { transform: "translateX(-50%) scale(.3)", opacity: 0 },
+      "100%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
+    },
+    "@keyframes shadow-out": {
+      "0%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
+      "100%": { transform: "translateX(-50%) scale(.3)", opacity: 0 },
     },
     "@keyframes pokemon-loose": {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
@@ -167,14 +260,30 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
     }
   });
 
+  const endDelay = `${2.5 + (chance * 1.25)}s`;
+  const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" ? getXpFormPokemonLevel(pokemon.level) : 0;
+
   return (
-    <div className={classes.wrapper} style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}>
-      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img}/>
+    <div
+      className={classes.wrapper}
+      style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}
+      onClick={() => action(savePokemon, save)}
+    >
+      <div className={`${classes.ground} ${classes[`ground-${chance}-${successStatus}`]}`} />
+      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img} alt=""/>
       <div className={classes.center}>
+          <div className={classes.ring} style={{ animationDelay: endDelay, borderColor: successStatus === "win" ? "gold" : "white" }} />
+          {successStatus === "win" && [0, 1, 2, 3, 4, 5, 6, 7].map(i => (
+            <span key={i} className={classes.sparkle} style={{ "--angle": `${i * 45}deg`, animationDelay: endDelay }} />
+          ))}
           <div className={classes[`pokeball-${chance}-${successStatus}`]}>
               <img src={`img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
               <div className={classes.button}></div>
           </div>
+      </div>
+      <div className={classes.message} style={{ animationDelay: endDelay }} role="status">
+        {messages[successStatus](pokemon.name)}
+        {gainedXp > 0 && <div style={{ fontSize: "0.85em", color: "gold" }}>+{gainedXp} XP</div>}
       </div>
     </div>
   );

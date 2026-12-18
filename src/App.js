@@ -1,6 +1,9 @@
 import { useState, useRef, useEffect } from 'react';
 import { useNavigate, useParams, useLocation, Routes, Route } from 'react-router-dom';
 import Container from '@mui/material/Container';
+import Paper from '@mui/material/Paper';
+import BottomNavigation from '@mui/material/BottomNavigation';
+import BottomNavigationAction from '@mui/material/BottomNavigationAction';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Caught from "./components/Caught";
@@ -12,6 +15,7 @@ import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 import Pokamera from "./components/Pokamera";
 import Team from "./components/Team";
+import Backpack from "./components/Backpack";
 import Battle from "./components/Battle";
 import Footer from "./components/Footer";
 
@@ -39,6 +43,7 @@ import {
   updateCaught,
   changeRegion,
   launchPokeball,
+  getCatchRates,
   onScan,
   loadTrainer
 } from "./App.fn";
@@ -199,10 +204,8 @@ const App = () => {
 
     if (trainerParam && trainerParam !== trainer) {
       const loadedRegion = loadTrainer(trainerParam, setters, routes, regionParam);
-      if (pageParam && STABLE_PAGES.has(pageParam)) {
-        if (pathname.startsWith('/jeu/')) {
-          navigate(getGameUrl(trainerParam, loadedRegion, pageParam), { replace: true });
-        }
+      if (pageParam && STABLE_PAGES.has(pageParam) && pageParam !== 'default') {
+        navigate(getGameUrl(trainerParam, loadedRegion, pageParam), { replace: true });
       }
     } else if (trainerParam && trainerParam === trainer && !regionParam) {
       navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
@@ -270,7 +273,12 @@ const App = () => {
           usePokeballs = {"golden-ball": config["golden-ball"]};
           useSettings = {"golden-ball": "∞"}
         }
-        return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} action={route.action} />);
+        const flee = (pokemon) => {
+          const savePokemon = { escaped: pokemon.id, img: pokemon.img, variants: pokemon.variants };
+          const save = saveRegionCaught(pokemon.uuid, savePokemon, states);
+          updateCaught(savePokemon, setters, save, states, routes);
+        };
+        return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} rates={getCatchRates(route.pokemon, usePokeballs, states)} action={route.action} onFlee={flee} />);
       }
       case "pokeball": {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
@@ -300,14 +308,8 @@ const App = () => {
         const { pokeballs } = getConfig();
 
         const items = Object.entries(pokeballs).
-          map(([pokeball, {name}]) => ({
-            "id": `x ${settings[pokeball]}`,
-            "icon": `/img/${pokeball}.svg`,
-            name,
-            "status": "caught"
-          }));
-        const config = { key: "name", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={items} trainerVariants={trainerVariants} config={config}></PokemonList>);
+          map(([type, {name}]) => ({ type, name, "quantity": settings[type] || 0 }));
+        return withContainer(<Backpack items={items} />);
       }
       case "maps": {
         const action = (region) => {
@@ -378,15 +380,41 @@ const App = () => {
     return footer && (<Footer first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last}></Footer>);
   };
 
+  const showBottomNav = Boolean(trainer) && !transientRoute && !hasFooter && STABLE_PAGES.has(route.page) && route.page !== 'profiles' && route.page !== 'default';
+  const goPokedex = () => {
+    resetListPagination();
+    setRoute(routes.pokedex);
+  };
+  const bottomNavItems = [
+    ["encounters", "Aventure", () => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels])],
+    ["pokedex", "Pokédex", goPokedex],
+    ["backpack", "Sac", () => setRoute(routes.backpack)],
+    ["maps", "Carte", () => setRoute(routes.maps)],
+  ];
+
+  let mainPaddingBottom = "8px";
+  if (hasFooter) {
+    mainPaddingBottom = "64px";
+  } else if (showBottomNav) {
+    mainPaddingBottom = "72px";
+  }
+
   return (
     <>
       <div className="app-shell">
         {renderMenu()}
-        <main style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: hasFooter ? "64px" : "8px" }}>
+        <main style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}>
           {render()}
         </main>
       </div>
       {renderFooter()}
+      {showBottomNav && (
+        <Paper elevation={8} sx={{ position: "fixed", bottom: 0, left: 0, right: 0, zIndex: 1100 }}>
+          <BottomNavigation showLabels value={route.page} onChange={(event, page) => bottomNavItems.find(([key]) => key === page)[2]()}>
+            {bottomNavItems.map(([key, label]) => <BottomNavigationAction key={key} value={key} label={label} />)}
+          </BottomNavigation>
+        </Paper>
+      )}
     </>
   );
 }

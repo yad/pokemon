@@ -1,113 +1,199 @@
 import { makeStyles } from '@mui/styles';
 import { styled } from '@mui/material/styles';
-import AppBar from '@mui/material/AppBar';
-import Toolbar from '@mui/material/Toolbar';
 import Fab from '@mui/material/Fab';
+import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
 
 import { getColor } from "../../core";
 
 const StyledFab = styled(Fab)({
-  position: 'absolute',
-  zIndex: 1,
-  top: 4,
-  left: 0,
-  right: 0,
-  margin: '0 auto',
+  width: '100%',
+  minHeight: 76,
+  height: 'auto',
+  justifyContent: 'flex-start',
+  gap: 12,
+  padding: '8px 14px',
+  borderRadius: 16,
+  color: 'white',
+  backgroundColor: 'rgba(255,255,255,.14)',
+  boxShadow: '0 4px 12px rgba(0,0,0,.18)',
+  transition: 'transform .2s ease, background-color .2s ease',
+  '&:hover': {
+    transform: 'translateY(-3px)',
+    backgroundColor: 'rgba(255,255,255,.24)',
+  },
+  '&.Mui-disabled': {
+    color: 'rgba(255,255,255,.5)',
+    backgroundColor: 'rgba(0,0,0,.12)',
+  },
 });
 
-const positions = ["-180px", "180px", "-180px", "180px"];
-const tops = [4, 4, "180px", "180px"];
-
-const renderButton = (pokeball, amount, action, pokemon, index) => {
-  if (action) {
-    return (
-      <StyledFab key={index} color="inherit" aria-label="next" style={{ display: "block", left: positions[index], top: tops[index], width: 128, height: 128 }} onClick={() => amount && action(pokemon, pokeball)}>
-        <img style={{ filter: amount ? "" : "grayscale(100%)", width: "100%", height: "100%", display: "block" }} src={`img/${pokeball.type}.svg`} />
-        <span style={{ position: "absolute", bottom: -36, left: 0, width: "100%", textAlign: "center", textTransform: "none", fontSize: "1.2rem", color: "white", fontWeight: "bold" }}>
-          {amount ? `x ${amount}` : ""}
-        </span>
-      </StyledFab>
-    );
-  }
-
-  return null;
-};
+const renderButton = (pokeball, amount, rate, action, classes) => (
+  <StyledFab
+    key={pokeball.type}
+    color="inherit"
+    aria-label={`${pokeball.name}, ${amount || 0} disponible(s)`}
+    disabled={!amount}
+    onClick={() => action(pokeball)}
+  >
+    <img
+      src={`img/${pokeball.type}.svg`}
+      alt=""
+      aria-hidden="true"
+      style={{ width: 52, height: 52, flex: '0 0 auto', filter: amount ? '' : 'grayscale(100%)' }}
+    />
+    <span className={classes.ballInfo}>
+      <span className={classes.ballName}>{pokeball.name}</span>
+      <span className={classes.ballAmount}>{amount ? `x ${amount} · ${rate}%` : 'Indisponible'}</span>
+    </span>
+  </StyledFab>
+);
 
 const useStyles = makeStyles(() => ({
   wrapper: {
     position: "fixed",
-    top: "0px",
-    height: "100%",
-    width: "100%",
+    top: 64,
+    bottom: 0,
+    left: 0,
+    right: 0,
+    display: 'flex',
+    flexDirection: 'column',
+    overflowY: 'auto',
+    color: 'white',
+    zIndex: 1,
   },
-  center: {
-    position: "absolute",
-    top: "50%",
-    left: "50%",
-    transform: "translate(-50%,-50%)",
+  battlefield: {
+    position: 'relative',
+    flex: '1 0 44%',
+    minHeight: 250,
+    boxSizing: 'border-box',
+    paddingTop: 84,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    overflow: 'hidden',
+    '&::before': {
+      content: '""',
+      position: 'absolute',
+      width: 'min(70vw, 440px)',
+      height: 'min(70vw, 440px)',
+      borderRadius: '50%',
+      background: 'rgba(255,255,255,.2)',
+      filter: 'blur(3px)',
+    },
+  },
+  title: {
+    position: 'absolute',
+    top: 20,
+    left: 16,
+    right: 16,
+    textAlign: 'center',
+    color: '#FFFFFF',
+    textShadow: '0 2px 8px rgba(0,0,0,.45)',
   },
   pokemon: {
-    position: "absolute",
-    top: "216px",
-    left: "60%",
-    height: "250px",
-    width: "250px",
-    animation: "$combat 3s linear infinite"
+    position: 'relative',
+    zIndex: 1,
+    width: 'min(42vw, 270px)',
+    height: 'min(42vw, 270px)',
+    objectFit: 'contain',
+    filter: 'drop-shadow(0 16px 14px rgba(0,0,0,.28))',
+    animation: '$float 3s ease-in-out infinite',
   },
-  "@keyframes combat": {
-    "0%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-    "25%": { transform: "translate(-40%,-60%)" },
-    "50%": { transform: "translate(-50%,-60%)" },
-    "75%": { transform: "translate(-60%,-60%)" },
-    "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-  },
-  grid: {
+  controls: {
+    flex: '0 0 48%',
+    minHeight: 300,
+    boxSizing: 'border-box',
+    padding: '18px 24px max(16px, env(safe-area-inset-bottom))',
     display: 'flex',
-    flexDirection: "row",
-    padding: "0!important",
-    textAlign: "center",
-    position: "absolute",
-    bottom: 0,
+    flexDirection: 'column',
+    alignItems: 'center',
+    gap: 12,
+    background: 'linear-gradient(160deg, #d71920, #a90008)',
+    borderRadius: '24px 24px 0 0',
+    boxShadow: '0 -8px 24px rgba(0,0,0,.2)',
   },
-  button: {
+  ballGrid: {
+    width: '100%',
+    maxWidth: 520,
+    display: 'grid',
+    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+    gap: 12,
   },
-  card: {
-    width: '50px',
+  ballInfo: {
+    minWidth: 0,
     display: 'flex',
-    flexDirection: 'row',
-    // width: "40%",
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+    gap: 4,
+    textTransform: 'none',
   },
-  cardMedia: {
-    backgroundSize: "cover",
-    backgroundPosition: "center",
+  ballName: {
+    fontSize: '1rem',
+    fontWeight: 700,
+    lineHeight: 1.2,
   },
-  cardContent: {
-    flexGrow: 1,
-    padding: "16px 0px 0px 0px",
+  ballAmount: {
+    fontSize: '.875rem',
+    opacity: 0.85,
   },
-  cardHeader: {
-    display: "inline",
-    position: "absolute",
-    top: "0px",
-    left: "0px",
+  fleeButton: {
+    width: '100%',
+    maxWidth: 520,
+    minHeight: 44,
+    borderColor: 'rgba(255,255,255,.65)!important',
+    color: 'white!important',
+    '&:hover': {
+      borderColor: 'white!important',
+      backgroundColor: 'rgba(255,255,255,.1)!important',
+    },
+  },
+  '@keyframes float': {
+    '0%, 100%': { transform: 'translateY(0)' },
+    '50%': { transform: 'translateY(-12px)' },
+  },
+  '@media (max-width: 600px)': {
+    controls: { padding: '16px 16px max(14px, env(safe-area-inset-bottom))', gap: 10 },
+    ballGrid: { gap: 8 },
+    ballName: { fontSize: '.9rem' },
+    ballAmount: { fontSize: '.8rem' },
+  },
+  '@media (prefers-reduced-motion: reduce)': {
+    pokemon: { animation: 'none' },
   },
 }));
 
-const Caught = ({ pokemon, pokeballs, settings, action }) => {
+const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
 
   return (
-    <div className={classes.wrapper} style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}>
-      <img className={classes.pokemon} src={pokemon.img} />
-      <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000", height: "50%" }}>
-        <Toolbar>
-          {Object.entries(pokeballs).map(([pokeball, config], index) => (
-            renderButton({"type": pokeball, ...config}, settings[pokeball], action, pokemon, index)
+    <div className={classes.wrapper}>
+      <section
+        className={classes.battlefield}
+        style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}
+        aria-label={`Rencontre avec ${pokemon.name}`}
+      >
+        <div className={classes.title}>
+          <Typography variant="overline" component="p">Un Pokémon sauvage apparaît !</Typography>
+          <Typography variant="h5" component="h1" fontWeight={700}>
+            {pokemon.name}{pokemon.level ? ` · Niv. ${pokemon.level}` : ''}
+          </Typography>
+        </div>
+        <img className={classes.pokemon} src={pokemon.img} alt={pokemon.name} />
+      </section>
+      <section className={classes.controls} aria-label="Actions de capture">
+        <Typography variant="subtitle1" fontWeight={700}>Choisis une Poké Ball</Typography>
+        <div className={classes.ballGrid}>
+          {Object.entries(pokeballs).map(([type, config]) => (
+            renderButton({ type, ...config }, settings[type], rates[type], ball => action(pokemon, ball), classes)
           ))}
-        </Toolbar>
-      </AppBar>
+        </div>
+        <Button className={classes.fleeButton} variant="outlined" onClick={() => onFlee(pokemon)}>
+          Fuir
+        </Button>
+      </section>
     </div>
   );
 }

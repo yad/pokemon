@@ -217,6 +217,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
   const color2 = getColor(pokemon.type2);
   const adventureBg = `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`;
   const pokedexBg = pokemon.status === "unk" ? "grey" : adventureBg;
+  const textColor = "#FFFFFF";
 
   const renderSubLabel = (subLabel, modifier) => {
     if (subLabel) {
@@ -318,7 +319,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     return (<CardHeader
       className={classes[cardHeaderClassName]}
       avatar={
-        <Avatar aria-label="recipe" src={src} className={classes[avatarClassName]}></Avatar>
+        <Avatar aria-label={pokeballs[useForm]?.name || useForm} title={pokeballs[useForm]?.name || useForm} src={src} className={classes[avatarClassName]}></Avatar>
       }
     />);
   };
@@ -343,20 +344,20 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       </Button>
     );
 
-    const pokedexCaught = () => pokemon.icon && !pokemon.img ? backpackItem() : (
+    const pokedexCaught = () => (pokemon.icon && !pokemon.img ? backpackItem() : (
       <Button className={classes.button} color="inherit" onClick={() => action()}>
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
         </Card>
       </Button>
-    );
+    ));
 
     const pokedexView = () => (
       <Button className={classes.button} color="inherit">
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -367,10 +368,12 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
     const pokedexUnk = () => (
       <Button className={classes.button} color="inherit">
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
           {/* {renderImage(pokemon, "cardMediaPokedex")} */}
           <CardContent className={classes.cardContentMultiline}>
+            <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700, pl: 2 }}>???</Typography>
           </CardContent>
+          <Typography variant="h5" component="span" sx={{ pr: 2, fontWeight: 800 }}>{pokemon.id}</Typography>
         </Card>
       </Button>
     );
@@ -415,7 +418,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
       return (
         <Button className={classes.button} color="inherit" onClick={() => action()}>
-          <Card className={classes.cardAdventure} sx={{ background: adventureBg, color: "#FFFFFF" }}>
+          <Card className={classes.cardAdventure} sx={{ background: adventureBg, color: textColor }}>
             {renderImage(pokemon, cardMediaAdventure)}
             {pokemonForms.map((index) => renderProgress(index))}
             <CardContent className={classes.cardContent}>
@@ -434,7 +437,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
     const pokeradarView = () => (
       <Button className={classes.button} color="inherit">
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
@@ -445,7 +448,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
 
     const rarityView = () => (
       <Button className={classes.button} color="inherit">
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: "#FFFFFF" }}>
+        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
           {renderImage(pokemon, "cardMediaPokedex")}
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
