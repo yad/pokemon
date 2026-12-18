@@ -8,14 +8,8 @@ import Typography from '@mui/material/Typography';
 const ProfilesList = ({trainers, action}) => (
     <>
       <header className="profile-list-header">
-        <Typography variant="overline" color="primary" sx={{ fontWeight: 800, letterSpacing: '0.14em' }}>
-          PokéApp
-        </Typography>
         <Typography component="h1" variant="h4">
           Choisir un profil
-        </Typography>
-        <Typography color="text.secondary">
-          Reprends ton aventure et retrouve ta progression.
         </Typography>
       </header>
       <Grid container spacing={{ xs: 2, sm: 2.5 }} sx={{ justifyContent: 'center', pb: 4 }}>

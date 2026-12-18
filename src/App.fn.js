@@ -1,5 +1,3 @@
-import packageJson from "../package.json";
-
 import {
     getConfig, generateEncounters, getXpFormPokemonLevel, getLevelFromXp,
     getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
@@ -121,7 +119,6 @@ export const home = (setters, routes, config) => {
 export const getMenu = (routes, setters, states) => {
     const { setRoute, resetListPagination } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
-    const { version } = packageJson;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels];
     return [
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
@@ -179,15 +176,6 @@ export const getMenu = (routes, setters, states) => {
         { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
         { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
         { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
-        { label: `Ver. ${version}`, img: "assets", action: () => setRoute(routes.assets) },
-        {
-            "label": "[Dbg] Rareté",
-            "img": "rarity",
-            "action": () => {
-                resetListPagination();
-                setRoute(routes.rarity);
-            }
-        },
     ]
 };
 
@@ -516,18 +504,6 @@ export const getRoutes = (setters, states, openFileSelector) => {
             {
                 "label": "Oui !",
                 "action": () => openFileSelector()
-            }
-        ]
-    };
-
-    routes.assets = {
-        "page": "character", "message": "Veux-tu vraiment supprimer le cache ? Ta sauvegarde ne sera pas supprimée.", "options": [
-            { "label": "Non !", "action": () => home(setters, routes, homeConfig) },
-            {
-                "label": "Oui !",
-                "action": () => caches.keys().
-                    then((keyList) => Promise.all(keyList.map((key) => caches.delete(key))).
-                        then(() => document.location.reload()))
             }
         ]
     };

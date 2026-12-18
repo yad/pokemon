@@ -4,8 +4,11 @@ import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
 import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
+import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
+import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
+import Tooltip from '@mui/material/Tooltip';
 import Dialog from '@mui/material/Dialog';
 import DialogTitle from '@mui/material/DialogTitle';
 import DialogContent from '@mui/material/DialogContent';
@@ -30,22 +33,47 @@ const bounce = keyframes`
   100% { transform: translateY(0); }
 `;
 
+const normalizeTeamName = (name) => {
+  const trimmedName = name.trim().replace(/\s+/g, " ");
+  return trimmedName.toLowerCase();
+};
+
+const hasTeamName = (teamCollections, name, excludedIndex = -1) => {
+  const normalizedName = normalizeTeamName(name);
+  return Boolean(normalizedName) && teamCollections.some((team, index) => (
+    index !== excludedIndex && normalizeTeamName(team.name || "") === normalizedName
+  ));
+};
+
 const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   const [picking, setPicking] = useState(false);
   const [filter, setFilter] = useState("");
   const [copied, setCopied] = useState(false);
   const [teamIndex, setTeamIndex] = useState(0);
+  const [teamNameDraft, setTeamNameDraft] = useState(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
 
   const storedTeams = teams[region] || [];
   let teamCollections = [];
   if (Array.isArray(storedTeams[0])) {
+    teamCollections = storedTeams.map((members, index) => ({ name: `Équipe ${index + 1}`, members }));
+  } else if (storedTeams[0] && Array.isArray(storedTeams[0].members)) {
     teamCollections = storedTeams;
   } else if (storedTeams.length) {
-    teamCollections = [storedTeams];
+    teamCollections = [{ name: "Équipe 1", members: storedTeams }];
   }
   const activeTeamIndex = Math.min(teamIndex, Math.max(0, teamCollections.length - 1));
-  const team = teamCollections[activeTeamIndex] || [];
+  const team = teamCollections[activeTeamIndex]?.members || [];
+  const activeTeam = teamCollections[activeTeamIndex];
+  const teamName = teamNameDraft?.teamIndex === activeTeamIndex ? teamNameDraft.value : activeTeam?.name || "";
+  const normalizedTeamName = normalizeTeamName(teamName);
+  const duplicateTeamName = hasTeamName(teamCollections, teamName, activeTeamIndex);
+  let teamNameError = "";
+  if (!normalizedTeamName) {
+    teamNameError = "Le nom de l'équipe est obligatoire.";
+  } else if (duplicateTeamName) {
+    teamNameError = "Ce nom est déjà utilisé par une autre équipe.";
+  }
   const teamPokemon = team.map(getPokemonByKey);
   const regionalPokemon = teamPokemon.filter((pokemon) => pokemon?.region === region);
   const members = Array.from(new Map(regionalPokemon.map((pokemon) => [pokemon.baseKey, pokemon])).values());
@@ -56,13 +84,27 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
 
   const updateTeam = (nextTeam) => {
     if (teamCollections.length === 0) {
-      onChange([nextTeam]);
+      onChange([{ name: "Équipe 1", members: nextTeam }]);
       setTeamIndex(0);
       return;
     }
     onChange(teamCollections.map((savedTeam, index) => (
-      index === activeTeamIndex ? nextTeam : savedTeam
+      index === activeTeamIndex ? { ...savedTeam, members: nextTeam } : savedTeam
     )));
+  };
+
+  const updateTeamName = (name) => {
+    onChange(teamCollections.map((savedTeam, index) => (
+      index === activeTeamIndex ? { ...savedTeam, name } : savedTeam
+    )));
+  };
+
+  const changeTeamName = (name) => {
+    setTeamNameDraft({ teamIndex: activeTeamIndex, value: name });
+    const normalizedName = normalizeTeamName(name);
+    if (normalizedName && !hasTeamName(teamCollections, name, activeTeamIndex)) {
+      updateTeamName(name);
+    }
   };
 
   const pick = ({ key }) => {
@@ -72,19 +114,29 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   };
 
   const createTeam = () => {
-    onChange([...teamCollections, []]);
+    let nameIndex = teamCollections.length + 1;
+    while (hasTeamName(teamCollections, `Équipe ${nameIndex}`)) {
+      nameIndex += 1;
+    }
+    onChange([...teamCollections, { name: `Équipe ${nameIndex}`, members: [] }]);
+    setTeamNameDraft(null);
     setTeamIndex(teamCollections.length);
   };
 
   const deleteTeam = () => {
     const remainingTeams = teamCollections.filter((_, index) => index !== activeTeamIndex);
     onChange(remainingTeams);
+    setTeamNameDraft(null);
     setTeamIndex(Math.max(0, activeTeamIndex - 1));
     setConfirmDelete(false);
   };
 
   const share = () => {
-    const url = `${window.location.origin}/battle?c=${encodeURIComponent(encodeTeam(trainer, members.map(({ key }) => key)))}`;
+    const params = new URLSearchParams({
+      c: encodeTeam(trainer, members.map(({ key }) => key)),
+      n: teamName.trim()
+    });
+    const url = `${window.location.origin}/battle?${params}`;
     if (navigator.share && (/Mobi|Android/i).test(navigator.userAgent)) {
       navigator.share({ title: "Défi Pokémon", url }).catch(() => null);
     } else {
@@ -95,35 +147,52 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   return (
     <>
       <Typography variant="h5" sx={{ my: 2 }}>Équipes — {region}</Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-        Choisis une équipe ou crée-en une autre pour cette région.
-      </Typography>
       {teamCollections.length > 0 && (
         <Tabs
           value={activeTeamIndex}
-          onChange={(_, index) => setTeamIndex(index)}
+          onChange={(_, index) => {
+            setTeamNameDraft(null);
+            setTeamIndex(index);
+          }}
           variant="scrollable"
           scrollButtons="auto"
           allowScrollButtonsMobile
           aria-label={`Équipes de ${region}`}
           sx={{ mb: 1, "& .MuiTab-root": { minWidth: 96, minHeight: 48 } }}
         >
-          {teamCollections.map((_, index) => <Tab key={index} label={`Équipe ${index + 1}`} />)}
+          {teamCollections.map((savedTeam, index) => <Tab key={index} label={savedTeam.name || `Équipe ${index + 1}`} />)}
         </Tabs>
       )}
       {teamCollections.length > 0 ? (
         <>
           <Typography variant="h6" sx={{ mb: 1 }}>{members.length}/{TEAM_SIZE} Pokémon</Typography>
+          <TextField
+            fullWidth
+            size="small"
+            label="Nom de l'équipe"
+            value={teamName}
+            error={Boolean(teamNameError)}
+            helperText={teamNameError}
+            onChange={(event) => changeTeamName(event.target.value)}
+            onBlur={() => {
+              if (!teamNameError) {
+                updateTeamName(teamName.trim());
+              }
+              setTeamNameDraft(null);
+            }}
+            sx={{ mb: 1 }}
+          />
           <Grid container spacing={1}>
             {Array.from({ length: TEAM_SIZE }, (_, index) => {
               const pokemon = members[index];
               const color1 = pokemon && getColor(pokemon.type1);
               const color2 = pokemon && getColor(pokemon.type2 || pokemon.type1);
               return (
-                <Grid key={index} size={{ xs: 6, sm: 4 }}>
+                <Grid key={index} size={{ xs: 12, md: 6 }}>
                   {pokemon ? (
                     <Card sx={{
-                      height: "100%",
+                      display: "flex",
+                      minHeight: 140,
                       color: "#FFFFFF",
                       background: `linear-gradient(0deg, ${color2} 50%, ${color1} 50%)`
                     }}>
@@ -131,21 +200,20 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                         component="img"
                         image={`/${pokemon.img}`}
                         alt={pokemon.name}
-                        sx={{ height: { xs: 104, sm: 128 }, objectFit: "contain", p: 1, animation: `${bounce} 2s infinite linear` }}
+                        sx={{ width: { xs: 112, sm: 140 }, height: 140, flexShrink: 0, objectFit: "contain", p: 1, animation: `${bounce} 2s infinite linear` }}
                       />
-                      <CardContent sx={{ p: 1, textAlign: "center", "&:last-child": { pb: 1 } }}>
-                        <Typography variant="body2" noWrap sx={{ fontWeight: 700, minHeight: 24 }}>
+                      <CardContent sx={{ display: "flex", flex: 1, minWidth: 0, alignItems: "center", justifyContent: "space-between", p: 1, "&:last-child": { pb: 1 } }}>
+                        <Typography variant="body1" noWrap sx={{ fontWeight: 700 }}>
                           {pokemon.name}
                         </Typography>
-                        <Button
-                          fullWidth
+                        <IconButton
                           color="inherit"
                           onClick={() => updateTeam(members.filter(({ baseKey }) => baseKey !== pokemon.baseKey).map(({ key }) => key))}
                           aria-label={`Retirer ${pokemon.name} de l'équipe`}
-                          sx={{ minHeight: 48 }}
+                          sx={{ minWidth: 48, minHeight: 48, ml: 1 }}
                         >
-                          Retirer
-                        </Button>
+                          <Box component="img" src="/img/delete.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+                        </IconButton>
                       </CardContent>
                     </Card>
                   ) : (
@@ -154,7 +222,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                       variant="outlined"
                       onClick={() => setPicking(true)}
                       aria-label="Ajouter un Pokémon à l'équipe"
-                      sx={{ minHeight: { xs: 168, sm: 192 }, height: "100%" }}
+                      sx={{ minHeight: 140, height: "100%" }}
                     >
                       + Ajouter
                     </Button>
@@ -163,21 +231,31 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
               );
             })}
           </Grid>
-          <Grid container spacing={1} sx={{ mt: 1 }}>
-            <Grid size={{ xs: 12, sm: 6 }}>
-              <Button fullWidth variant="outlined" onClick={createTeam} sx={{ minHeight: 48 }}>
-                Nouvelle équipe
-              </Button>
-            </Grid>
-            <Grid size={{ xs: 12, sm: 6 }}>
-              <Button fullWidth color="error" onClick={() => setConfirmDelete(true)} sx={{ minHeight: 48 }}>
-                Supprimer cette équipe
-              </Button>
-            </Grid>
-          </Grid>
-          <Button fullWidth variant="contained" sx={{ mt: 1, minHeight: 48 }} disabled={members.length !== TEAM_SIZE} onClick={share}>
-            Envoyer un lien d'affrontement
-          </Button>
+          <Box sx={{ display: "flex", justifyContent: "flex-end", gap: 1, mt: 1 }}>
+            <Tooltip title="Envoyer un lien d'affrontement">
+              <span>
+                <IconButton
+                  color="primary"
+                  aria-label="Envoyer un lien d'affrontement"
+                  disabled={members.length !== TEAM_SIZE || Boolean(teamNameError)}
+                  onClick={share}
+                  sx={{ "&.Mui-disabled img": { filter: "grayscale(1)", opacity: 0.4 } }}
+                >
+                  <Box component="img" src="/img/adventure.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+                </IconButton>
+              </span>
+            </Tooltip>
+            <Tooltip title="Supprimer cette équipe">
+              <IconButton color="error" aria-label="Supprimer cette équipe" onClick={() => setConfirmDelete(true)}>
+                <Box component="img" src="/img/delete.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+              </IconButton>
+            </Tooltip>
+            <Tooltip title="Nouvelle équipe">
+              <IconButton color="primary" aria-label="Nouvelle équipe" onClick={createTeam}>
+                <Box component="img" src="/img/pokeball.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+              </IconButton>
+            </Tooltip>
+          </Box>
         </>
       ) : (
         <Button fullWidth variant="outlined" onClick={createTeam} sx={{ minHeight: 64 }}>

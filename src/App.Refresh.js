@@ -5,9 +5,13 @@ import { getEncounters } from "./App.fn";
 
 export const useRefresh = (setters, states, routes) => {
     const { setLastUUID, setRoute, setDisplayedPokemons, setSettings } = setters;
-    const { lastUUID, route, trainerAllCaught, trainerStatsPokedex, trainerVariants, settings } = states;
+    const { trainer, lastUUID, route, trainerAllCaught, trainerStatsPokedex, trainerVariants, settings } = states;
     const { pokeballs } = getConfig();
     useEffect(() => {
+        if (!trainer) {
+            return;
+        }
+
         const interval = setInterval(() => {
             const newSettings = {...settings};
             let settingsChanged = false;

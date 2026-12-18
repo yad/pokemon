@@ -8,7 +8,6 @@
 const fs = require("fs");
 const path = require("path");
 const readline = require("readline");
-const { execFileSync } = require("child_process");
 
 let sharp;
 try {
@@ -275,11 +274,6 @@ async function main() {
 
     if (fixed) {
         console.log(`\n${fixed} image(s) corrigée(s). Originaux dans .img-backup/`);
-        const answer = await prompt.ask("Mettre à jour src/assets.json ? [o]ui, [n]on : ", ["o", "n"], "n");
-        if (answer === "o" || process.argv.includes("--auto")) {
-            execFileSync(process.execPath, [path.join(ROOT, "tools", "Assets.js")], { cwd: ROOT, stdio: "inherit" });
-            console.log("src/assets.json mis à jour.");
-        }
     }
 
     prompt.close();

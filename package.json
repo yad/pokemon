@@ -26,7 +26,6 @@
   "scripts": {
     "check-images": "node ./tools/_check-images.js",
     "all": "node ./tools/_all.js",
-    "assets": "node ./tools/_assets.js",
     "resources": "node ./tools/_resources.js",
     "fakemon": "node ./tools/_fakemon.js",
     "megas": "node ./tools/_megas.js",

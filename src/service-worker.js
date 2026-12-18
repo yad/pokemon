@@ -10,7 +10,6 @@
 import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
-import assets from "./assets.json";
 import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants } from "./core";
 
 clientsClaim();
@@ -45,114 +44,6 @@ registerRoute(
   },
   createHandlerBoundToURL(import.meta.env.BASE_URL + 'index.html')
 );
-
-const ASSETS_CACHE_NAME = 'assets';
-
-const getResponseFromCache = (
-  cacheName,
-  request
-) => {
-  return caches.open(cacheName)
-    .then(cache => {
-      return cache.match(request);
-    });
-};
-
-const setResponseCache = (
-  cacheName,
-  request,
-  response
-) => {
-  return caches.open(cacheName)
-    .then(cache => {
-      return cache.put(
-        request,
-        response
-      );
-    });
-};
-
-const getResponseFromCacheFirst = (
-  cacheName,
-  request
-) => {
-  const response = getResponseFromCache(
-    cacheName,
-    request
-  )
-    .then((response) => {
-      if (response) {
-        return response;
-      } else {
-        return fetch(request)
-          .then(response => {
-            setResponseCache(
-              cacheName,
-              request,
-              response.clone()
-            );
-
-            return response;
-          });
-      }
-    });
-
-  return response;
-};
-
-self.addEventListener("fetch", event => {
-  const requestUrl = new URL(
-    event.request.url
-  );
-
-  if (
-    requestUrl.pathname.startsWith("/img")
-  ) {
-    event.respondWith(
-      getResponseFromCacheFirst(
-        ASSETS_CACHE_NAME,
-        event.request
-      )
-    );
-  }
-});
-
-const cacheAsset = (url) => {
-  return caches.open(ASSETS_CACHE_NAME)
-    .then(cache => {
-      const request = new Request(url);
-      return cache.match(request)
-        .then(response => {
-          if (!response) {
-            return fetch(request)
-              .then(
-                response => {
-                  return cache.put(
-                    request,
-                    response.clone()
-                  )
-                }
-              )
-          }
-        })
-    })
-}
-
-self.addEventListener("install", event => {
-  event.waitUntil(
-    Promise.all(
-      assets.map(({ url }) => cacheAsset(url))
-    )
-  )
-});
-
-self.addEventListener("activate", event => {
-  event.waitUntil(
-    Promise.all(
-      assets.map(({ url }) => cacheAsset(url))
-    )
-  )
-});
 
 // This allows the web app to trigger skipWaiting via
 // registration.waiting.postMessage({type: 'SKIP_WAITING'})

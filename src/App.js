@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { useNavigate, useParams, Routes, Route } from 'react-router-dom';
+import { useNavigate, useParams, useLocation, Routes, Route } from 'react-router-dom';
 import Container from '@mui/material/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
@@ -18,7 +18,6 @@ import Footer from "./components/Footer";
 import {
   getConfig,
   getProfiles,
-  getLastSaveProfile,
   getPokedex,
   getTrainerPokedex,
   getTrainerVariants,
@@ -50,6 +49,8 @@ import { useRefresh } from "./App.Refresh";
 
 const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'profiles', 'default']);
 
+const getGameUrl = (trainer, region, page) => `/${encodeURIComponent(trainer)}/${encodeURIComponent(region)}/${page}`;
+
 const getRegionalTeams = (trainer, settings) => {
   const regionalTeams = { ...(settings.teams || {}) };
   const legacyTeam = Array.isArray(settings.team) ? decodeTeam(encodeTeam(trainer, settings.team)) : null;
@@ -62,11 +63,13 @@ const getRegionalTeams = (trainer, settings) => {
 const App = () => {
   const { radarMaxDisplay } = getConfig();
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const { trainer: trainerParam, region: regionParam, page: pageParam } = useParams();
 
   const trainers = getProfiles();
 
   const trainerRef = useRef('');
+  const returningToProfiles = useRef(false);
   const [trainer, setTrainerState] = useState('');
   const setTrainer = (name) => {
     trainerRef.current = name;
@@ -88,6 +91,16 @@ const App = () => {
   };
   const [listPagination, setListPagination] = useState(paginationDefaults);
   const resetListPagination = () => setListPagination(paginationDefaults);
+  const returnToProfiles = () => {
+    returningToProfiles.current = true;
+    setTrainer('');
+    setTrainerAllCaught({});
+    setTrainerStatsPokedex({});
+    setTrainerVariants([]);
+    setSettings({ region: '' });
+    setTransientRoute(null);
+    navigate('/');
+  };
 
   const pokedex = settings.region ? getPokedex(settings.region) : [];
   const regions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
@@ -100,14 +113,18 @@ const App = () => {
 
   const setRoute = (routeObj, routeRegion = settings.region) => {
     const page = routeObj?.page || routeObj || '';
+    if (page === 'profiles') {
+      returnToProfiles();
+      return;
+    }
     if (STABLE_PAGES.has(page)) {
       setTransientRoute(null);
       const t = trainerRef.current;
-      if (page === 'profiles' || page === 'default' || !t) {
+      if (page === 'default' || !t) {
         navigate('/');
       } else {
         const targetRegion = routeRegion || getTrainerRegions(trainerStatsPokedex, trainerVariants)[0];
-        navigate(`/jeu/${encodeURIComponent(t)}/${encodeURIComponent(targetRegion)}/${page}`);
+        navigate(getGameUrl(t, targetRegion, page));
       }
     } else {
       setTransientRoute(routeObj);
@@ -116,7 +133,7 @@ const App = () => {
 
   const setRegionUrl = (region) => {
     if (trainerRef.current) {
-      navigate(`/jeu/${encodeURIComponent(trainerRef.current)}/${encodeURIComponent(region)}/${pageParam || 'encounters'}`, { replace: true });
+      navigate(getGameUrl(trainerRef.current, region, pageParam || 'encounters'), { replace: true });
     }
   };
 
@@ -169,22 +186,47 @@ const App = () => {
   const routes = getRoutes(setters, states, openFilePicker);
 
   useEffect(() => {
+    if (returningToProfiles.current) {
+      if (pathname === '/' || pathname === '/profiles') {
+        returningToProfiles.current = false;
+      }
+      return;
+    }
+
+    if (pathname === '/' || pathname === '/profiles') {
+      return;
+    }
+
     if (trainerParam && trainerParam !== trainer) {
       const loadedRegion = loadTrainer(trainerParam, setters, routes, regionParam);
       if (pageParam && STABLE_PAGES.has(pageParam)) {
-        navigate(`/jeu/${encodeURIComponent(trainerParam)}/${encodeURIComponent(regionParam || loadedRegion)}/${pageParam}`, { replace: true });
+        if (pathname.startsWith('/jeu/')) {
+          navigate(getGameUrl(trainerParam, loadedRegion, pageParam), { replace: true });
+        }
       }
     } else if (trainerParam && trainerParam === trainer && !regionParam) {
-      navigate(`/jeu/${encodeURIComponent(trainer)}/${encodeURIComponent(settings.region)}/${pageParam || 'encounters'}`, { replace: true });
+      navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
     } else if (trainerParam === trainer && regionParam && regionParam !== settings.region) {
       const unlockedRegions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
       if (unlockedRegions.includes(regionParam)) {
         changeRegion(trainer, setSettings, settings, regionParam);
       } else {
-        navigate(`/jeu/${encodeURIComponent(trainer)}/${encodeURIComponent(settings.region)}/${pageParam || 'encounters'}`, { replace: true });
+        navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
       }
     }
-  }, [trainerParam, trainer, regionParam, pageParam, settings.region, navigate]);
+  }, [trainerParam, trainer, regionParam, pageParam, settings.region, pathname, navigate]);
+
+  useEffect(() => {
+    if (returningToProfiles.current || !pathname.startsWith('/jeu/') || !trainerParam || trainerParam !== trainer || !regionParam) {
+      return;
+    }
+
+    const unlockedRegions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
+    const targetRegion = unlockedRegions.includes(regionParam) ? regionParam : settings.region;
+    if (targetRegion) {
+      navigate(getGameUrl(trainer, targetRegion, pageParam || 'encounters'), { replace: true });
+    }
+  }, [pathname, trainerParam, trainer, regionParam, pageParam, settings.region, trainerStatsPokedex, trainerVariants, navigate]);
 
   useRefresh(setters, states, routes);
 
@@ -197,7 +239,16 @@ const App = () => {
   const renderMenu = () => {
     if (trainer) {
       const menu = getMenu(routes, setters, states);
-      return (<Menu trainer={trainer} region={settings.region} {...states} menu={menu} />);
+      return (
+        <Menu
+          trainer={trainer}
+          region={settings.region}
+          {...states}
+          menu={menu}
+          onTrainerClick={returnToProfiles}
+          onRegionClick={() => setRoute(routes.maps)}
+        />
+      );
     }
   };
 
@@ -315,13 +366,6 @@ const App = () => {
       }
       default: {
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);
-        const lastSaveTrainer = getLastSaveProfile();
-
-        if (lastSaveTrainer && !trainer) {
-          loadProfile(lastSaveTrainer);
-          return null;
-        }
-
         return withContainer(<ProfilesList trainers={trainers} action={loadProfile}></ProfilesList>);
       }
     }
@@ -353,6 +397,7 @@ const AppRouter = () => (
     <Route path="/profiles" element={<App />} />
     <Route path="/battle" element={<Battle />} />
     <Route path="/jeu/:trainer/:region/:page" element={<App />} />
+    <Route path="/:trainer/:region/:page" element={<App />} />
     <Route path="/:trainer" element={<App />} />
     <Route path="/:trainer/:page" element={<App />} />
   </Routes>

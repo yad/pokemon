@@ -98,18 +98,23 @@ const Battle = () => {
 
     const settings = getSave(trainer).settings || {};
     const storedTeams = settings.teams?.[settings.region] || [];
-    let teamKeys = [];
+    let teamEntries = [];
     if (Array.isArray(storedTeams[0])) {
-      teamKeys = storedTeams;
+      teamEntries = storedTeams.map((members, index) => ({ name: `Équipe ${index + 1}`, members }));
+    } else if (storedTeams[0] && Array.isArray(storedTeams[0].members)) {
+      teamEntries = storedTeams;
     } else if (storedTeams.length) {
-      teamKeys = [storedTeams];
+      teamEntries = [{ name: "Équipe 1", members: storedTeams }];
     }
-    const decodedTeams = teamKeys.map((keys) => decodeTeam(encodeTeam(trainer, keys)));
+    const decodedTeams = teamEntries.map(({ name, members }, index) => {
+      const team = decodeTeam(encodeTeam(trainer, members));
+      return team ? { ...team, name: name || `Équipe ${index + 1}` } : null;
+    });
     const teams = decodedTeams.filter((team) => team?.region === settings.region);
     if (Array.isArray(settings.team) && teams.length === 0) {
       const legacyTeam = decodeTeam(encodeTeam(trainer, settings.team));
       if (legacyTeam?.region === settings.region) {
-        teams.push(legacyTeam);
+        teams.push({ ...legacyTeam, name: "Équipe 1" });
       }
     }
     return teams.length ? { trainer, teams, region: settings.region } : null;
@@ -158,7 +163,7 @@ const Battle = () => {
     if (!result) {
       return (
         <>
-          <Typography variant="h5" gutterBottom>{challenger.trainer} te défie !</Typography>
+          <Typography variant="h5" gutterBottom>{challenger.trainer} souhaite te défier avec {params.get("n") || "son équipe"} !</Typography>
           {localProfile ? (
             <>
               {localProfile.teams.length > 1 && (
@@ -171,11 +176,11 @@ const Battle = () => {
                   aria-label={`Équipes de ${localProfile.region}`}
                   sx={{ mb: 1, "& .MuiTab-root": { minWidth: 96, minHeight: 48 } }}
                 >
-                  {localProfile.teams.map((_, index) => <Tab key={index} label={`Équipe ${index + 1}`} />)}
+                  {localProfile.teams.map((team, index) => <Tab key={index} label={team.name} />)}
                 </Tabs>
               )}
               <Button variant="contained" size="large" onClick={fight}>
-                Combattre avec l'équipe {localProfile.region} de {localProfile.trainer}
+                Combattre avec {localTeam.name} de {localProfile.trainer}
               </Button>
             </>
           ) : (

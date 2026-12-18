@@ -16,7 +16,6 @@ const steps = [
     ["pokedex-texts", "_pokedex-texts.js", []],
     ["pokedex", "_pokedex.js", []],
     ["resources", "_resources.js", []],
-    ["assets", "_assets.js", []],
     ["check-images", "_check-images.js", ["--auto"]],
 ];
 

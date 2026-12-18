@@ -4,6 +4,13 @@ import { makeStyles, useTheme } from '@mui/styles';
 import Drawer from '@mui/material/Drawer';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
+import ButtonBase from '@mui/material/ButtonBase';
+import Button from '@mui/material/Button';
+import Dialog from '@mui/material/Dialog';
+import DialogTitle from '@mui/material/DialogTitle';
+import DialogContent from '@mui/material/DialogContent';
+import DialogContentText from '@mui/material/DialogContentText';
+import DialogActions from '@mui/material/DialogActions';
 import List from '@mui/material/List';
 import Typography from '@mui/material/Typography';
 import Divider from '@mui/material/Divider';
@@ -125,10 +132,12 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, di
   );
 }
 
-const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, trainerRegionXp, level, levelXp, previousXp, menu }) => {
+const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variantsNumber, maxVariants, variantsPercent, trainerRegionXp, level, levelXp, previousXp, menu, onTrainerClick, onRegionClick }) => {
   const classes = useStyles();
   const theme = useTheme();
   const [open, setOpen] = useState(false);
+  const [confirmAction, setConfirmAction] = useState(null);
+  const confirmingProfiles = confirmAction === "profiles";
 
   const { regionUltimateEvolutionsUnlockerLevel, maxGameLevel } = getConfig();
   const xpProgress = level >= maxGameLevel ? 0 : Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
@@ -162,7 +171,25 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             <MenuIcon />
           </IconButton>
           <Typography style={{ textTransform: 'capitalize', marginRight: "10px" }} variant="h6" noWrap>
-            {open ? "" : `${trainer} ${region} Niv. ${level}`}
+            {!open && (
+              <>
+                <ButtonBase
+                  onClick={() => setConfirmAction("profiles")}
+                  aria-label="Revenir à l'écran des personnages"
+                  sx={{ color: "inherit", font: "inherit", textTransform: "inherit", verticalAlign: "baseline", mr: 1 }}
+                >
+                  {trainer}
+                </ButtonBase>
+                <ButtonBase
+                  onClick={() => setConfirmAction("map")}
+                  aria-label="Ouvrir la carte des régions"
+                  sx={{ color: "inherit", font: "inherit", textTransform: "inherit", verticalAlign: "baseline", mr: 1 }}
+                >
+                  {region}
+                </ButtonBase>
+                Niv. {level}
+              </>
+            )}
           </Typography>
 
           {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, displayVariants)}
@@ -204,6 +231,29 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
           ))}
         </List>
       </Drawer>
+      <Dialog open={confirmAction !== null} onClose={() => setConfirmAction(null)}>
+        <DialogTitle>{confirmingProfiles ? "Revenir aux personnages ?" : "Ouvrir la carte des régions ?"}</DialogTitle>
+        <DialogContent>
+          <DialogContentText>
+            {confirmingProfiles
+              ? "Voulez-vous quitter cette partie et revenir à l'écran des personnages ?"
+              : "Voulez-vous ouvrir la carte des régions ?"}
+          </DialogContentText>
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setConfirmAction(null)}>Annuler</Button>
+          <Button onClick={() => {
+            setConfirmAction(null);
+            if (confirmingProfiles) {
+              onTrainerClick();
+            } else {
+              onRegionClick();
+            }
+          }}>
+            {confirmingProfiles ? "Revenir" : "Ouvrir"}
+          </Button>
+        </DialogActions>
+      </Dialog>
     </div>
   );
 }
