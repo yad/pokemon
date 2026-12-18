@@ -2587,6 +2587,12 @@
                 "img": "img/fakemon/478-mega-y.png",
                 "type1": "ice",
                 "type2": "ghost"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/478-mega-z.png",
+                "type1": "ice",
+                "type2": "ghost"
             }
         ],
         "displayTexts": [
@@ -2837,6 +2843,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/623-mega-y.png",
+                "type1": "ground",
+                "type2": "ghost"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/623-mega-z.png",
                 "type1": "ground",
                 "type2": "ghost"
             }
@@ -5405,6 +5417,12 @@
                 "img": "img/fakemon/530-mega-y.png",
                 "type1": "ground",
                 "type2": "steel"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/530-mega-z.png",
+                "type1": "ground",
+                "type2": "steel"
             }
         ],
         "displayTexts": [
@@ -6361,6 +6379,12 @@
                 "type2": "electric"
             },
             {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/26-mega-z.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
                 "modifier": "Gigamax",
                 "img": "img/fakemon/26-gmax.png",
                 "type1": "electric",
@@ -6924,6 +6948,12 @@
                 "img": "img/fakemon/678-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/678-mega-z.png",
+                "type1": "psychic",
+                "type2": "psychic"
             }
         ],
         "displayTexts": [
@@ -7440,6 +7470,12 @@
                 "img": "img/fakemon/560-mega-y.png",
                 "type1": "dark",
                 "type2": "fighting"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/560-mega-z.png",
+                "type1": "dark",
+                "type2": "fighting"
             }
         ],
         "displayTexts": [
@@ -7724,6 +7760,12 @@
                 "img": "img/fakemon/768-mega-y.png",
                 "type1": "bug",
                 "type2": "water"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/768-mega-z.png",
+                "type1": "bug",
+                "type2": "steel"
             }
         ],
         "displayTexts": [
@@ -7787,6 +7829,12 @@
                 "img": "img/fakemon/689-mega-y.png",
                 "type1": "rock",
                 "type2": "water"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/689-mega-z.png",
+                "type1": "rock",
+                "type2": "fighting"
             }
         ],
         "displayTexts": [
@@ -8454,6 +8502,12 @@
                 "img": "img/fakemon/36-mega-y.png",
                 "type1": "fairy",
                 "type2": "fairy"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/36-mega-z.png",
+                "type1": "fairy",
+                "type2": "flying"
             },
             {
                 "modifier": "Gigamax",
@@ -9587,6 +9641,12 @@
                 "img": "img/fakemon/609-mega-y.png",
                 "type1": "ghost",
                 "type2": "fire"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/609-mega-z.png",
+                "type1": "ghost",
+                "type2": "fire"
             }
         ],
         "displayTexts": [
@@ -9648,6 +9708,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/687-mega-y.png",
+                "type1": "dark",
+                "type2": "psychic"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/687-mega-z.png",
                 "type1": "dark",
                 "type2": "psychic"
             }
@@ -10698,6 +10764,12 @@
                 "img": "img/fakemon/701-mega-y.png",
                 "type1": "fighting",
                 "type2": "flying"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/701-mega-z.png",
+                "type1": "fighting",
+                "type2": "flying"
             }
         ],
         "displayTexts": [
@@ -11588,6 +11660,12 @@
                 "img": "img/fakemon/870-mega-y.png",
                 "type1": "fighting",
                 "type2": "fighting"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/870-mega-z.png",
+                "type1": "fighting",
+                "type2": "fighting"
             }
         ],
         "displayTexts": [
@@ -11624,6 +11702,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/780-mega-y.png",
+                "type1": "normal",
+                "type2": "dragon"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/780-mega-z.png",
                 "type1": "normal",
                 "type2": "dragon"
             }

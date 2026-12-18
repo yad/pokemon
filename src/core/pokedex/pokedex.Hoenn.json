@@ -4023,6 +4023,12 @@
                 "type2": "flying"
             },
             {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/227-mega-z.png",
+                "type1": "steel",
+                "type2": "flying"
+            },
+            {
                 "modifier": "Gigamax",
                 "img": "img/fakemon/227-gmax.png",
                 "type1": "steel",
@@ -5092,6 +5098,12 @@
                 "type2": "psychic"
             },
             {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/121-mega-z.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
                 "modifier": "Gigamax",
                 "img": "img/fakemon/121-gmax.png",
                 "type1": "water",
@@ -5357,6 +5369,12 @@
                 "img": "img/fakemon/358-mega-y.png",
                 "type1": "psychic",
                 "type2": "psychic"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/358-mega-z.png",
+                "type1": "psychic",
+                "type2": "steel"
             }
         ],
         "displayTexts": [
@@ -5641,6 +5659,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/26-mega-y.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/26-mega-z.png",
                 "type1": "electric",
                 "type2": "electric"
             },

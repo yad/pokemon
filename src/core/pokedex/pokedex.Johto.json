@@ -79,7 +79,7 @@
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/154-mega-y.png",
                 "type1": "grass",
-                "type2": "grass"
+                "type2": "fairy"
             },
             {
                 "modifier": "Méga-Z",
@@ -846,6 +846,12 @@
                 "type2": "electric"
             },
             {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/26-mega-z.png",
+                "type1": "electric",
+                "type2": "electric"
+            },
+            {
                 "modifier": "Gigamax",
                 "img": "img/fakemon/26-gmax.png",
                 "type1": "electric",
@@ -1468,6 +1474,12 @@
                 "img": "img/fakemon/36-mega-y.png",
                 "type1": "fairy",
                 "type2": "fairy"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/36-mega-z.png",
+                "type1": "fairy",
+                "type2": "flying"
             },
             {
                 "modifier": "Gigamax",
@@ -2427,6 +2439,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/71-mega-y.png",
+                "type1": "grass",
+                "type2": "poison"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/71-mega-z.png",
                 "type1": "grass",
                 "type2": "poison"
             },
@@ -6108,6 +6126,12 @@
                 "type2": "psychic"
             },
             {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/121-mega-z.png",
+                "type1": "water",
+                "type2": "psychic"
+            },
+            {
                 "modifier": "Gigamax",
                 "img": "img/fakemon/121-gmax.png",
                 "type1": "water",
@@ -7200,6 +7224,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/227-mega-y.png",
+                "type1": "steel",
+                "type2": "flying"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/227-mega-z.png",
                 "type1": "steel",
                 "type2": "flying"
             },
@@ -8377,6 +8407,12 @@
             {
                 "modifier": "Méga-Y",
                 "img": "img/fakemon/149-mega-y.png",
+                "type1": "dragon",
+                "type2": "flying"
+            },
+            {
+                "modifier": "Méga-Z",
+                "img": "img/fakemon/149-mega-z.png",
                 "type1": "dragon",
                 "type2": "flying"
             },
