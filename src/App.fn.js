@@ -175,6 +175,7 @@ export const getMenu = (routes, setters, states) => {
             }
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
+        { label: "Équipe", img: "pokeball", action: () => setRoute(routes.team) },
         { label: "Sauvegarder", img: "backup", action: () => setRoute(routes.backup) },
         { label: "Restaurer", img: "restore", action: () => setRoute(routes.restore) },
         { label: "Réinitialiser", img: "delete", action: () => setRoute(routes.delete) },
@@ -469,6 +470,7 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "pokeradar": { "page": "pokeradar" },
         "rarity": { "page": "rarity" },
         "pokamera": { "page": "pokamera" },
+        "team": { "page": "team" },
         "noMorePokemons": { "id": "noMorePokemons", "page": "character", "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !" },
         "default": { "page": "default" }
     };

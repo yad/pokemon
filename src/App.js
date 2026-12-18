@@ -11,6 +11,8 @@ import PokemonDetails from './components/PokemonDetails';
 import Map from './components/Map';
 import ProfilesList from './components/ProfilesList';
 import Pokamera from "./components/Pokamera";
+import Team from "./components/Team";
+import Battle from "./components/Battle";
 import Footer from "./components/Footer";
 
 import {
@@ -23,7 +25,9 @@ import {
   getTrainerRegions,
   getLevelFromXp,
   getNextUncaughtEncounters,
-  getBadgesForRegion
+  getBadgesForRegion,
+  getCaughtPokemon,
+  saveTrainerSettings
 } from "./core";
 
 import {
@@ -42,7 +46,7 @@ import { getFooter } from "./App.Footer";
 import { useSaveHandler } from './App.SaveHandler';
 import { useRefresh } from "./App.Refresh";
 
-const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'rarity', 'profiles', 'default']);
+const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'profiles', 'default']);
 
 const App = () => {
   const { radarMaxDisplay } = getConfig();
@@ -257,6 +261,15 @@ const App = () => {
         const scanner = (scanId, region, props) => onScan(setters, states, scanId, region, props, routes);
         return withContainer(<Pokamera onScan={scanner}></Pokamera>);
       }
+      case "team": {
+        const onChange = (team) => {
+          const newSettings = { ...settings, team };
+          setSettings(newSettings);
+          saveTrainerSettings(trainer, newSettings);
+        };
+        const pokemons = getCaughtPokemon(trainerStatsPokedex, trainerVariants, regions);
+        return withContainer(<Team trainer={trainer} pokemons={pokemons} team={settings.team || []} onChange={onChange}></Team>);
+      }
       case "rarity": {
         const { pagination } = listPagination;
         const config = { key: "id", displayMode: "rarity" };
@@ -304,6 +317,7 @@ const AppRouter = () => (
   <Routes>
     <Route path="/" element={<App />} />
     <Route path="/profiles" element={<App />} />
+    <Route path="/battle" element={<Battle />} />
     <Route path="/:trainer" element={<App />} />
     <Route path="/:trainer/:page" element={<App />} />
   </Routes>

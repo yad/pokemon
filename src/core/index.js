@@ -7,6 +7,7 @@ import {getRegions, isRegionRadarUnlocked, isRegionCompleted, isRegionUnlocked, 
 import {getSafariDailyUuid, SAFARI_REGION} from './Safari';
 import {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
 import {getColor, getTypeLabel} from './Types';
+import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle} from './Battle';
 
 export {
     getBadgeForTypeRegion,
@@ -43,5 +44,11 @@ export {
     getLastSaveProfile,
     resetSave,
     getColor,
-    getTypeLabel
+    getTypeLabel,
+    TEAM_SIZE,
+    getPokemonByKey,
+    getCaughtPokemon,
+    encodeTeam,
+    decodeTeam,
+    simulateBattle
 };
