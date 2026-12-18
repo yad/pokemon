@@ -10,6 +10,8 @@ import Typography from '@mui/material/Typography';
 import LinearProgress from '@mui/material/LinearProgress';
 import Chip from '@mui/material/Chip';
 import Snackbar from '@mui/material/Snackbar';
+import Tabs from '@mui/material/Tabs';
+import Tab from '@mui/material/Tab';
 import { getColor, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -82,17 +84,38 @@ const Battle = () => {
   const [turn, setTurn] = useState(0);
   const [hitPhase, setHitPhase] = useState(false);
   const [finished, setFinished] = useState(false);
+  const [localTeamIndex, setLocalTeamIndex] = useState(0);
 
   const challenger = useMemo(() => decodeTeam(params.get("c")), [params]);
   const opponentParam = params.get("o");
   const opponent = useMemo(() => decodeTeam(opponentParam), [opponentParam]);
 
   const localProfile = useMemo(() => {
-    const profile = getLastSaveProfile();
-    const keys = profile ? getSave(profile).settings.team : null;
-    return keys ? decodeTeam(encodeTeam(profile, keys)) : null;
+    const trainer = getLastSaveProfile();
+    if (!trainer) {
+      return null;
+    }
+
+    const settings = getSave(trainer).settings || {};
+    const storedTeams = settings.teams?.[settings.region] || [];
+    let teamKeys = [];
+    if (Array.isArray(storedTeams[0])) {
+      teamKeys = storedTeams;
+    } else if (storedTeams.length) {
+      teamKeys = [storedTeams];
+    }
+    const decodedTeams = teamKeys.map((keys) => decodeTeam(encodeTeam(trainer, keys)));
+    const teams = decodedTeams.filter((team) => team?.region === settings.region);
+    if (Array.isArray(settings.team) && teams.length === 0) {
+      const legacyTeam = decodeTeam(encodeTeam(trainer, settings.team));
+      if (legacyTeam?.region === settings.region) {
+        teams.push(legacyTeam);
+      }
+    }
+    return teams.length ? { trainer, teams, region: settings.region } : null;
   }, []);
 
+  const localTeam = localProfile?.teams[Math.min(localTeamIndex, localProfile.teams.length - 1)];
   const result = useMemo(
     () => challenger && opponent && simulateBattle(challenger.team, opponent.team, `${params.get("c")}${opponentParam}`),
     [challenger, opponent, params, opponentParam]
@@ -124,7 +147,7 @@ const Battle = () => {
     return () => clearTimeout(timeout);
   }, [result, finished, match, matchIndex, turn, hitPhase]);
 
-  const fight = () => setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localProfile.team.map(({ key }) => key)) }, { replace: true });
+  const fight = () => setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localTeam.team.map(({ key }) => key)) }, { replace: true });
   const copyReplay = () => navigator.clipboard.writeText(window.location.href).then(() => setCopied(true));
 
   const renderBody = () => {
@@ -137,9 +160,26 @@ const Battle = () => {
         <>
           <Typography variant="h5" gutterBottom>{challenger.trainer} te défie !</Typography>
           {localProfile ? (
-            <Button variant="contained" size="large" onClick={fight}>Combattre avec l'équipe de {localProfile.trainer}</Button>
+            <>
+              {localProfile.teams.length > 1 && (
+                <Tabs
+                  value={Math.min(localTeamIndex, localProfile.teams.length - 1)}
+                  onChange={(_, index) => setLocalTeamIndex(index)}
+                  variant="scrollable"
+                  scrollButtons="auto"
+                  allowScrollButtonsMobile
+                  aria-label={`Équipes de ${localProfile.region}`}
+                  sx={{ mb: 1, "& .MuiTab-root": { minWidth: 96, minHeight: 48 } }}
+                >
+                  {localProfile.teams.map((_, index) => <Tab key={index} label={`Équipe ${index + 1}`} />)}
+                </Tabs>
+              )}
+              <Button variant="contained" size="large" onClick={fight}>
+                Combattre avec l'équipe {localProfile.region} de {localProfile.trainer}
+              </Button>
+            </>
           ) : (
-            <Typography>Tu n'as pas encore d'équipe de 6 Pokémon : crée-la depuis le menu « Équipe » de ton profil, puis rouvre ce lien.</Typography>
+            <Typography>Tu n'as pas encore d'équipe régionale valide de 6 formes finales : crée-la depuis le menu « Équipe » de ton profil, puis rouvre ce lien.</Typography>
           )}
         </>
       );

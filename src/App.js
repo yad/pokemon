@@ -27,6 +27,8 @@ import {
   getNextUncaughtEncounters,
   getBadgesForRegion,
   getCaughtPokemon,
+  encodeTeam,
+  decodeTeam,
   saveTrainerSettings
 } from "./core";
 
@@ -48,10 +50,19 @@ import { useRefresh } from "./App.Refresh";
 
 const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'profiles', 'default']);
 
+const getRegionalTeams = (trainer, settings) => {
+  const regionalTeams = { ...(settings.teams || {}) };
+  const legacyTeam = Array.isArray(settings.team) ? decodeTeam(encodeTeam(trainer, settings.team)) : null;
+  if (!regionalTeams[settings.region] && legacyTeam?.region === settings.region) {
+    regionalTeams[settings.region] = [legacyTeam.team.map(({ key }) => key)];
+  }
+  return regionalTeams;
+};
+
 const App = () => {
   const { radarMaxDisplay } = getConfig();
   const navigate = useNavigate();
-  const { trainer: trainerParam, page: pageParam } = useParams();
+  const { trainer: trainerParam, region: regionParam, page: pageParam } = useParams();
 
   const trainers = getProfiles();
 
@@ -87,20 +98,25 @@ const App = () => {
 
   const { variantsNumber, maxVariants, variantsPercent } = getTrainerVariants(trainerPokedex, trainerVariants, regions, level);
 
-  const setRoute = (routeObj) => {
+  const setRoute = (routeObj, routeRegion = settings.region) => {
     const page = routeObj?.page || routeObj || '';
     if (STABLE_PAGES.has(page)) {
       setTransientRoute(null);
       const t = trainerRef.current;
       if (page === 'profiles' || page === 'default' || !t) {
         navigate('/');
-      } else if (page === 'encounters') {
-        navigate(`/${t}`);
       } else {
-        navigate(`/${t}/${page}`);
+        const targetRegion = routeRegion || getTrainerRegions(trainerStatsPokedex, trainerVariants)[0];
+        navigate(`/jeu/${encodeURIComponent(t)}/${encodeURIComponent(targetRegion)}/${page}`);
       }
     } else {
       setTransientRoute(routeObj);
+    }
+  };
+
+  const setRegionUrl = (region) => {
+    if (trainerRef.current) {
+      navigate(`/jeu/${encodeURIComponent(trainerRef.current)}/${encodeURIComponent(region)}/${pageParam || 'encounters'}`, { replace: true });
     }
   };
 
@@ -113,6 +129,7 @@ const App = () => {
     setTrainerVariants,
     setSettings,
     setRoute,
+    setRegionUrl,
     setDisplayedPokemons,
     setLastUUID,
     setListPagination,
@@ -153,12 +170,21 @@ const App = () => {
 
   useEffect(() => {
     if (trainerParam && trainerParam !== trainer) {
-      loadTrainer(trainerParam, setters, routes);
+      const loadedRegion = loadTrainer(trainerParam, setters, routes, regionParam);
       if (pageParam && STABLE_PAGES.has(pageParam)) {
-        navigate(`/${trainerParam}/${pageParam}`, { replace: true });
+        navigate(`/jeu/${encodeURIComponent(trainerParam)}/${encodeURIComponent(regionParam || loadedRegion)}/${pageParam}`, { replace: true });
+      }
+    } else if (trainerParam && trainerParam === trainer && !regionParam) {
+      navigate(`/jeu/${encodeURIComponent(trainer)}/${encodeURIComponent(settings.region)}/${pageParam || 'encounters'}`, { replace: true });
+    } else if (trainerParam === trainer && regionParam && regionParam !== settings.region) {
+      const unlockedRegions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
+      if (unlockedRegions.includes(regionParam)) {
+        changeRegion(trainer, setSettings, settings, regionParam);
+      } else {
+        navigate(`/jeu/${encodeURIComponent(trainer)}/${encodeURIComponent(settings.region)}/${pageParam || 'encounters'}`, { replace: true });
       }
     }
-  }, [trainerParam, trainer, pageParam, navigate]);
+  }, [trainerParam, trainer, regionParam, pageParam, settings.region, navigate]);
 
   useRefresh(setters, states, routes);
 
@@ -263,12 +289,20 @@ const App = () => {
       }
       case "team": {
         const onChange = (team) => {
-          const newSettings = { ...settings, team };
+          const newSettings = { ...settings, teams: { ...settings.teams, [settings.region]: team } };
           setSettings(newSettings);
           saveTrainerSettings(trainer, newSettings);
         };
         const pokemons = getCaughtPokemon(trainerStatsPokedex, trainerVariants, regions);
-        return withContainer(<Team trainer={trainer} pokemons={pokemons} team={settings.team || []} onChange={onChange}></Team>);
+        const regionalTeams = getRegionalTeams(trainer, settings);
+        return withContainer(<Team
+          key={settings.region}
+          trainer={trainer}
+          pokemons={pokemons}
+          teams={regionalTeams}
+          region={settings.region}
+          onChange={onChange}
+        />);
       }
       case "rarity": {
         const { pagination } = listPagination;
@@ -318,6 +352,7 @@ const AppRouter = () => (
     <Route path="/" element={<App />} />
     <Route path="/profiles" element={<App />} />
     <Route path="/battle" element={<Battle />} />
+    <Route path="/jeu/:trainer/:region/:page" element={<App />} />
     <Route path="/:trainer" element={<App />} />
     <Route path="/:trainer/:page" element={<App />} />
   </Routes>

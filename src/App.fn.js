@@ -111,10 +111,10 @@ export const home = (setters, routes, config) => {
     const { setRoute, setDisplayedPokemons } = setters;
     const newDisplayedPokemons = getEncounters(allCaught, stats, variants, region, variantsPercent, trainerLevel, trainerLevels);
     if (newDisplayedPokemons.length === 0) {
-        setRoute(routes.noMorePokemons);
+        setRoute(routes.noMorePokemons, region);
     } else {
         setDisplayedPokemons(newDisplayedPokemons);
-        setRoute(routes.encounters);
+        setRoute(routes.encounters, region);
     }
 };
 
@@ -405,7 +405,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
 export const onScan = (setters, states, scanId, region, props, routes) => {
     const config = getConfig();
     const goldenBall = {type: "golden-ball", ...config["golden-ball"]};
-    const { setSettings } = setters;
+    const { setSettings, setRegionUrl } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
     if (!scanPokemon) {
@@ -414,6 +414,7 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
 
     const modifier = scanPokemon.variants.find(({ img }) => img === props.img) || {};
     changeRegion(trainer, setSettings, settings, region);
+    setRegionUrl(region);
     launchPokeball({
         ...scanPokemon,
         ...modifier,
@@ -421,7 +422,7 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     }, goldenBall, setters, states, routes);
 };
 
-export const loadTrainer = (newTrainer, setters, routes) => {
+export const loadTrainer = (newTrainer, setters, routes, requestedRegion) => {
     const { setTrainer, setSettings, setTrainerAllCaught, setTrainerStatsPokedex, setTrainerVariants } = setters;
     setTrainer(newTrainer);
 
@@ -434,22 +435,28 @@ export const loadTrainer = (newTrainer, setters, routes) => {
     setTrainerAllCaught(loadTrainerCaught);
     setTrainerStatsPokedex(loadTrainerPokedex);
     setTrainerVariants(loadTrainerVariants);
-    setSettings(loadTrainerSettings);
 
-    const region = loadTrainerSettings.region || getTrainerRegions(loadTrainerPokedex, loadTrainerVariants)[0];
-    setSettings({
+    const unlockedRegions = getTrainerRegions(loadTrainerPokedex, loadTrainerVariants);
+    const savedRegion = unlockedRegions.includes(loadTrainerSettings.region) ? loadTrainerSettings.region : unlockedRegions[0];
+    const region = unlockedRegions.includes(requestedRegion) ? requestedRegion : savedRegion;
+    const settings = {
         ...loadTrainerSettings,
         region
-    });
+    };
+    setSettings(settings);
+    if (region !== loadTrainerSettings.region) {
+        saveTrainerSettings(newTrainer, settings);
+    }
 
     const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
     const {level} = getLevelFromXp(trainerRegionXp);
 
-    const pokedex = loadTrainerSettings.region ? getPokedex(loadTrainerSettings.region) : [];
-    const regions = getTrainerRegions(loadTrainerPokedex, loadTrainerVariants);
+    const pokedex = getPokedex(region);
+    const regions = unlockedRegions;
     const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
     const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, regions, level);
     home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, variantsPercent, level, loadTrainerSettings.levels]);
+    return region;
 };
 
 export const getRoutes = (setters, states, openFileSelector) => {

@@ -30,19 +30,27 @@ let catalog;
 const getCatalog = () => {
     if (!catalog) {
         catalog = new Map();
-        pokedexIndex.regions.forEach((region) => getPokedex(region).forEach((pokemon) => {
-            const { name, img, type1, type2, id } = pokemon;
-            catalog.set(img, { key: toKey(img), id, name, img, type1, type2, region, base: true });
-            (pokemon.variants || []).forEach((variant) => catalog.set(variant.img, {
-                key: toKey(variant.img),
-                id,
-                name: `${name} (${variant.modifier})`,
-                img: variant.img,
-                type1: variant.type1,
-                type2: variant.type2,
-                region,
-            }));
-        }));
+        pokedexIndex.regions.forEach((region) => {
+            const pokedex = getPokedex(region);
+            const lastForms = new Map();
+            pokedex.forEach(({ chain, form }) => lastForms.set(chain, Math.max(lastForms.get(chain) || 0, form)));
+
+            pokedex.filter(({ chain, form }) => form === lastForms.get(chain)).forEach((pokemon) => {
+                const { name, img, type1, type2, id } = pokemon;
+                const baseKey = toKey(img);
+                catalog.set(img, { key: baseKey, baseKey, id, name, img, type1, type2, region, base: true });
+                (pokemon.variants || []).forEach((variant) => catalog.set(variant.img, {
+                    key: toKey(variant.img),
+                    baseKey,
+                    id,
+                    name: `${name} (${variant.modifier})`,
+                    img: variant.img,
+                    type1,
+                    type2,
+                    region,
+                }));
+            });
+        });
     }
     return catalog;
 };
@@ -60,7 +68,15 @@ const encodeTeam = (trainer, team) => `${encodeURIComponent(trainer)}~${team.joi
 const decodeTeam = (value) => {
     const [trainer = "", keys = ""] = (value || "").split("~");
     const team = keys.split(",").map(getPokemonByKey);
-    return team.length === TEAM_SIZE && team.every(Boolean) ? { trainer: decodeURIComponent(trainer), team } : null;
+    if (team.length !== TEAM_SIZE || team.some((pokemon) => !pokemon)) {
+        return null;
+    }
+
+    const regions = new Set(team.map(({ region }) => region));
+    const species = new Set(team.map(({ baseKey }) => baseKey));
+    return regions.size === 1 && species.size === TEAM_SIZE
+        ? { trainer: decodeURIComponent(trainer), team, region: team[0].region }
+        : null;
 };
 
 const getMultiplier = (attackType, ...defTypes) => defTypes.reduce(
