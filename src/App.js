@@ -270,8 +270,8 @@ const App = () => {
         let useSettings = settings;
 
         if (route.pokemon.mod === "ultimates") {
-          usePokeballs = {"golden-ball": config["golden-ball"]};
-          useSettings = {"golden-ball": "∞"}
+          usePokeballs = { "golden-ball": config["golden-ball"] };
+          useSettings = { "golden-ball": "∞" }
         }
         const flee = (pokemon) => {
           const savePokemon = { escaped: pokemon.id, img: pokemon.img, variants: pokemon.variants };
@@ -308,7 +308,7 @@ const App = () => {
         const { pokeballs } = getConfig();
 
         const items = Object.entries(pokeballs).
-          map(([type, {name}]) => ({ type, name, "quantity": settings[type] || 0 }));
+          map(([type, { name }]) => ({ type, name, "quantity": settings[type] || 0 }));
         return withContainer(<Backpack items={items} />);
       }
       case "maps": {
@@ -403,7 +403,13 @@ const App = () => {
     <>
       <div className="app-shell">
         {renderMenu()}
-        <main style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}>
+        <main
+          className={route.page === "encounters" ? "encounters-main" : ""}
+          style={{
+            paddingTop: trainer ? "64px" : "24px",
+            paddingBottom: mainPaddingBottom
+          }}
+        >
           {render()}
         </main>
       </div>

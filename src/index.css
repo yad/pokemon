@@ -28,6 +28,21 @@ html, body
     url('/img/placeholder.webp') center / cover fixed;
 }
 
+.app-shell:has(.encounters-main) {
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.encounters-main {
+  height: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
 .profile-list-header {
   padding: 28px 0 24px;
   text-align: center;
