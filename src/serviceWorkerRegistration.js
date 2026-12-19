@@ -55,51 +55,67 @@ export function register(config) {
 
 function registerValidSW(swUrl, config) {
   config?.onProgress?.('checking');
+
   navigator.serviceWorker
     .register(swUrl)
     .then((registration) => {
-      registration.onupdatefound = () => {
-        const installingWorker = registration.installing;
-        if (installingWorker == null) {
-          return;
-        }
-        installingWorker.onstatechange = () => {
+      const handleInstallingWorker = (installingWorker) => {
+        if (!installingWorker) return;
+
+        const handleStateChange = () => {
           if (installingWorker.state === 'installing') {
             config?.onProgress?.('installing');
           }
+
           if (installingWorker.state === 'installed') {
             if (navigator.serviceWorker.controller) {
-              // At this point, the updated precached content has been fetched,
-              // but the previous service worker will still serve the older
-              // content until all client tabs are closed.
-              console.log(
-                'New content is available and will be used when all ' +
-                  'tabs for this page are closed. See https://cra.link/PWA.'
-              );
-
-              // Execute callback
-              if (config && config.onUpdate) {
-                config.onUpdate(registration);
-              }
+              config?.onUpdate?.(registration);
             } else {
-              // At this point, everything has been precached.
-              // It's the perfect time to display a
-              // "Content is cached for offline use." message.
-              console.log('Content is cached for offline use.');
-
-              // Execute callback
-              if (config && config.onSuccess) {
-                config.onSuccess(registration);
-              }
+              config?.onSuccess?.(registration);
             }
-          } else if (installingWorker.state === 'redundant') {
-            config?.onError?.(registration.active ? 'updateError' : 'error');
+          }
+
+          if (installingWorker.state === 'redundant') {
+            config?.onError?.(
+              registration.active ? 'updateError' : 'error'
+            );
           }
         };
+
+        installingWorker.addEventListener(
+          'statechange',
+          handleStateChange
+        );
+
+        handleStateChange();
       };
+
+      registration.addEventListener('updatefound', () => {
+        handleInstallingWorker(registration.installing);
+      });
+
+      // Un service worker est déjà en attente d'activation.
+      if (registration.waiting) {
+        config?.onUpdate?.(registration);
+        return;
+      }
+
+      // Une installation est déjà en cours.
+      if (registration.installing) {
+        handleInstallingWorker(registration.installing);
+        return;
+      }
+
+      // Le service worker est déjà actif : aucune préparation nécessaire.
+      if (registration.active) {
+        config?.onSuccess?.(registration);
+      }
     })
     .catch((error) => {
-      console.error('Error during service worker registration:', error);
+      console.error(
+        'Error during service worker registration:',
+        error
+      );
       config?.onError?.();
     });
 }
