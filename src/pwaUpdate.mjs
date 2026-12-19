@@ -1,35 +1,87 @@
+const INSTALL_TIMEOUT = 60000;
+
+function waitForInstallation(registration, worker) {
+  return new Promise((resolve, reject) => {
+    if (!worker) {
+      resolve(null);
+      return;
+    }
+
+    let timeout;
+
+    const cleanup = () => {
+      worker.removeEventListener('statechange', onStateChange);
+      clearTimeout(timeout);
+    };
+
+    const onStateChange = () => {
+      if (worker.state === 'installed' ||
+          worker.state === 'activated') {
+        cleanup();
+        resolve(worker);
+      } else if (worker.state === 'redundant') {
+        cleanup();
+        reject(new Error(
+          'Le nouveau service worker est devenu redundant. Vérifiez le précache Workbox.'
+        ));
+      }
+    };
+
+    timeout = setTimeout(() => {
+      cleanup();
+      reject(new Error(
+        'Délai dépassé pendant l’installation du service worker.'
+      ));
+    }, INSTALL_TIMEOUT);
+
+    worker.addEventListener('statechange', onStateChange);
+    onStateChange();
+  });
+}
+
 export async function updatePwa(serviceWorker) {
   if (!serviceWorker) {
-    throw new Error("Ce navigateur ne prend pas en charge les mises a jour PWA.");
+    throw new Error('Ce navigateur ne prend pas en charge les mises à jour PWA.');
   }
+
   const registration = await serviceWorker.getRegistration();
+
   if (!registration) {
-    throw new Error("Aucune PWA enregistree. La mise a jour est disponible dans la version de production.");
+    throw new Error('Aucune PWA enregistrée.');
   }
 
-  if (!registration.waiting) {
+  let worker = registration.waiting;
+
+  if (!worker) {
     await registration.update();
-    const worker = registration.installing;
+
+    worker = registration.installing;
+
     if (worker) {
-      await new Promise((resolve, reject) => {
-        const onStateChange = () => {
-          if (worker.state === 'installed' || worker.state === 'activated') {
-            worker.removeEventListener('statechange', onStateChange);
-            resolve();
-          } else if (worker.state === 'redundant') {
-            worker.removeEventListener('statechange', onStateChange);
-            reject(new Error("L'installation de la mise a jour a echoue."));
-          }
-        };
-        worker.addEventListener('statechange', onStateChange);
-        onStateChange();
-      });
+      await waitForInstallation(registration, worker);
     }
+
+    worker = registration.waiting || (
+      worker?.state === 'installed' ? worker : null
+    );
   }
 
-  if (!registration.waiting) {
+  if (!worker) {
     return false;
   }
-  registration.waiting.postMessage({ type: 'SKIP_WAITING' });
-  return true;
+
+  if (worker.state === 'redundant') {
+    throw new Error('Le nouveau service worker a échoué.');
+  }
+
+  if (worker.state === 'installed') {
+    worker.postMessage({ type: 'SKIP_WAITING' });
+    return true;
+  }
+
+  if (worker.state === 'activated') {
+    return false;
+  }
+
+  return false;
 }

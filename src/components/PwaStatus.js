@@ -9,27 +9,30 @@ import { updatePwa } from '../pwaUpdate.mjs';
 const PwaStatus = () => {
   const [status, setStatus] = useState('idle');
   const [online, setOnline] = useState(navigator.onLine);
+
   const reloadAfterUpdate = useRef(false);
+  const externalStatusReceived = useRef(false);
 
   const requestUpdate = useCallback(() => {
-    if (reloadAfterUpdate.current) {
-      return;
-    }
+    if (reloadAfterUpdate.current) return;
+
     if (!navigator.onLine) {
       setOnline(false);
       return;
     }
+
     reloadAfterUpdate.current = true;
     setStatus('updating');
-    updatePwa(navigator.serviceWorker).
-      then((activated) => {
+
+    updatePwa(navigator.serviceWorker)
+      .then((activated) => {
         if (!activated) {
           reloadAfterUpdate.current = false;
           setStatus('latest');
         }
-      }).
-      catch((error) => {
-        console.error('Unable to update the PWA:', error);
+      })
+      .catch((error) => {
+        console.error('[PWA] Update failed:', error);
         reloadAfterUpdate.current = false;
         setStatus('updateError');
       });
@@ -39,9 +42,15 @@ const PwaStatus = () => {
     let mounted = true;
     let installingWorker;
     let onStateChange;
-    const onStatus = (event) => setStatus(event.detail.status);
+
+    const onStatus = (event) => {
+      externalStatusReceived.current = true;
+      setStatus(event.detail.status);
+    };
+
     const onOnline = () => setOnline(true);
     const onOffline = () => setOnline(false);
+
     const onControllerChange = () => {
       if (reloadAfterUpdate.current) {
         reloadAfterUpdate.current = false;
@@ -53,53 +62,94 @@ const PwaStatus = () => {
     window.addEventListener('online', onOnline);
     window.addEventListener('offline', onOffline);
     window.addEventListener('pwa-update-request', requestUpdate);
-    navigator.serviceWorker?.addEventListener('controllerchange', onControllerChange);
+
+    navigator.serviceWorker?.addEventListener(
+      'controllerchange',
+      onControllerChange
+    );
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistration().
-        then((registration) => {
-          if (!mounted) {
-            return;
-          }
+      navigator.serviceWorker.getRegistration()
+        .then((registration) => {
+          if (!mounted || externalStatusReceived.current) return;
+
           if (registration?.waiting) {
             setStatus('update');
           } else if (registration?.installing) {
             installingWorker = registration.installing;
+
             onStateChange = () => {
+              if (!mounted || externalStatusReceived.current) return;
+
               if (installingWorker.state === 'installing') {
                 setStatus('installing');
               } else if (installingWorker.state === 'installed') {
-                setStatus(navigator.serviceWorker.controller ? 'update' : 'ready');
+                setStatus(
+                  navigator.serviceWorker.controller ? 'update' : 'ready'
+                );
               } else if (installingWorker.state === 'redundant') {
-                setStatus(registration.active ? 'updateError' : 'error');
+                setStatus(
+                  registration.active ? 'updateError' : 'error'
+                );
               }
             };
-            installingWorker.addEventListener('statechange', onStateChange);
+
+            installingWorker.addEventListener(
+              'statechange',
+              onStateChange
+            );
+
             onStateChange();
           } else if (registration?.active) {
             setStatus('ready');
           }
-        }).
-        catch((error) => {
-          console.error('Unable to inspect service worker registration:', error);
-          setStatus('error');
+        })
+        .catch((error) => {
+          console.error('[PWA] Registration inspection failed:', error);
+
+          if (mounted && !externalStatusReceived.current) {
+            setStatus('error');
+          }
         });
     }
 
     return () => {
       mounted = false;
-      installingWorker?.removeEventListener('statechange', onStateChange);
+
+      installingWorker?.removeEventListener(
+        'statechange',
+        onStateChange
+      );
+
       window.removeEventListener('pwa-status', onStatus);
       window.removeEventListener('online', onOnline);
       window.removeEventListener('offline', onOffline);
       window.removeEventListener('pwa-update-request', requestUpdate);
-      navigator.serviceWorker?.removeEventListener('controllerchange', onControllerChange);
+
+      navigator.serviceWorker?.removeEventListener(
+        'controllerchange',
+        onControllerChange
+      );
     };
   }, [requestUpdate]);
 
   const offline = !online;
-  const visible = offline || ['checking', 'installing', 'updating', 'update', 'latest', 'error', 'updateError'].includes(status);
-  const isPreparing = !offline && ['checking', 'installing', 'updating'].includes(status);
+
+  const visible = offline || [
+    'checking',
+    'installing',
+    'updating',
+    'update',
+    'latest',
+    'error',
+    'updateError',
+  ].includes(status);
+
+  const isPreparing = !offline && [
+    'checking',
+    'installing',
+    'updating',
+  ].includes(status);
 
   if (!visible || !('serviceWorker' in navigator)) {
     return null;
@@ -114,6 +164,7 @@ const PwaStatus = () => {
     error: 'Mode hors ligne indisponible',
     updateError: 'Mise à jour impossible',
   };
+
   const messageByStatus = {
     checking: 'Vérification de la préparation pour une utilisation hors ligne…',
     installing: 'Téléchargement des ressources pour une utilisation hors ligne…',
@@ -123,28 +174,37 @@ const PwaStatus = () => {
     error: 'La mise en cache a échoué. L’application reste utilisable avec une connexion.',
     updateError: 'Impossible de rechercher ou d’activer la mise à jour. La version actuelle reste active.',
   };
-  const offlineIssueByStatus = {
-    error: ' La mise en cache a également échoué.',
-    updateError: ' La dernière mise à jour a échoué.',
-  };
+
   const title = offline ? 'Vous êtes hors ligne' : titleByStatus[status];
+
   const offlineMessage = navigator.serviceWorker.controller
     ? 'L’application utilise sa version enregistrée sur cet appareil. Les images Pokémon récemment consultées sont disponibles hors ligne.'
     : 'Le mode hors ligne n’a pas encore été préparé sur cet appareil.';
-  const message = offline
-    ? `${offlineMessage}${offlineIssueByStatus[status] || ''}`
-    : messageByStatus[status];
-  const severityByStatus = { error: 'error', updateError: 'error', checking: 'info', installing: 'info', updating: 'info', update: 'info', latest: 'success' };
+
+  const message = offline ? offlineMessage : messageByStatus[status];
+
+  const severityByStatus = {
+    error: 'error',
+    updateError: 'error',
+    checking: 'info',
+    installing: 'info',
+    updating: 'info',
+    update: 'info',
+    latest: 'success',
+  };
+
   const severity = offline ? 'warning' : severityByStatus[status];
-  const updateAction = status === 'update' && online ? (
-    <Button
-      color="inherit"
-      size="small"
-      onClick={requestUpdate}
-    >
-      Redémarrer
-    </Button>
-  ) : null;
+
+  const updateAction =
+    status === 'update' && online ? (
+      <Button
+        color="inherit"
+        size="small"
+        onClick={requestUpdate}
+      >
+        Redémarrer
+      </Button>
+    ) : null;
 
   return (
     <Snackbar
@@ -152,9 +212,7 @@ const PwaStatus = () => {
       anchorOrigin={{ vertical: 'top', horizontal: 'center' }}
       autoHideDuration={status === 'latest' ? 6000 : null}
       onClose={() => {
-        if (status === 'latest') {
-          setStatus('ready');
-        }
+        if (status === 'latest') setStatus('ready');
       }}
       sx={{ top: { xs: 72, sm: 72 } }}
     >
@@ -166,6 +224,7 @@ const PwaStatus = () => {
       >
         <AlertTitle>{title}</AlertTitle>
         {message}
+
         {isPreparing && (
           <LinearProgress
             aria-label="Préparation du mode hors ligne"
@@ -173,7 +232,9 @@ const PwaStatus = () => {
               mt: 1.5,
               height: 5,
               borderRadius: 3,
-              '& .MuiLinearProgress-bar': { backgroundColor: '#c62828 !important' },
+              '& .MuiLinearProgress-bar': {
+                backgroundColor: '#c62828 !important',
+              },
             }}
           />
         )}

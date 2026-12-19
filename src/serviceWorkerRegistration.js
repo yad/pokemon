@@ -1,73 +1,59 @@
 /* eslint-disable */
 
-// This optional code is used to register a service worker.
-// register() is not called by default.
-
-// This lets the app load faster on subsequent visits in production, and gives
-// it offline capabilities. However, it also means that developers (and users)
-// will only see deployed updates on subsequent visits to a page, after all the
-// existing tabs open on the page have been closed, since previously cached
-// resources are updated in the background.
-
-// To learn more about the benefits of this model and instructions on how to
-// opt-in, read https://cra.link/PWA
-
 const isLocalhost = Boolean(
   window.location.hostname === 'localhost' ||
-    // [::1] is the IPv6 localhost address.
-    window.location.hostname === '[::1]' ||
-    // 127.0.0.0/8 are considered localhost for IPv4.
-    window.location.hostname.match(/^127(?:\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)){3}$/)
+  window.location.hostname === '[::1]' ||
+  window.location.hostname.match(
+    /^127(?:\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)){3}$/
+  )
 );
 
 export function register(config) {
-  if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-    const publicUrl = new URL(import.meta.env.BASE_URL, window.location.href);
-    if (publicUrl.origin !== window.location.origin) {
-      // Our service worker won't work if PUBLIC_URL is on a different origin
-      // from what our page is served on. This might happen if a CDN is used to
-      // serve assets; see https://github.com/facebook/create-react-app/issues/2374
-      return;
-    }
-
-    window.addEventListener('load', () => {
-      const swUrl = `${import.meta.env.BASE_URL}service-worker.js`;
-
-      if (isLocalhost) {
-        // This is running on localhost. Let's check if a service worker still exists or not.
-        checkValidServiceWorker(swUrl, config);
-
-        // Add some additional logging to localhost, pointing developers to the
-        // service worker/PWA documentation.
-        navigator.serviceWorker.ready.then(() => {
-          console.log(
-            'This web app is being served cache-first by a service ' +
-              'worker. To learn more, visit https://cra.link/PWA'
-          );
-        });
-      } else {
-        // Is not localhost. Just register service worker
-        registerValidSW(swUrl, config);
-      }
-    });
+  if (!import.meta.env.PROD || !('serviceWorker' in navigator)) {
+    return;
   }
+
+  const publicUrl = new URL(import.meta.env.BASE_URL, window.location.href);
+
+  if (publicUrl.origin !== window.location.origin) return;
+
+  window.addEventListener('load', () => {
+    const swUrl = `${import.meta.env.BASE_URL}service-worker.js`;
+
+    if (isLocalhost) {
+      checkValidServiceWorker(swUrl, config);
+
+      navigator.serviceWorker.ready.then(() => {
+        console.log(
+          'This web app is being served cache-first by a service worker.'
+        );
+      });
+    } else {
+      registerValidSW(swUrl, config);
+    }
+  });
 }
 
 function registerValidSW(swUrl, config) {
   config?.onProgress?.('checking');
 
-  navigator.serviceWorker
-    .register(swUrl)
+  navigator.serviceWorker.register(swUrl)
     .then((registration) => {
-      const handleInstallingWorker = (installingWorker) => {
-        if (!installingWorker) return;
+      const observedWorkers = new WeakSet();
+
+      const observeWorker = (worker) => {
+        if (!worker || observedWorkers.has(worker)) return;
+
+        observedWorkers.add(worker);
 
         const handleStateChange = () => {
-          if (installingWorker.state === 'installing') {
+          console.log('[PWA] Service worker state:', worker.state);
+
+          if (worker.state === 'installing') {
             config?.onProgress?.('installing');
           }
 
-          if (installingWorker.state === 'installed') {
+          if (worker.state === 'installed') {
             if (navigator.serviceWorker.controller) {
               config?.onUpdate?.(registration);
             } else {
@@ -75,76 +61,67 @@ function registerValidSW(swUrl, config) {
             }
           }
 
-          if (installingWorker.state === 'redundant') {
-            config?.onError?.(
-              registration.active ? 'updateError' : 'error'
+          if (worker.state === 'redundant') {
+            console.error(
+              '[PWA] Service worker installation failed or was replaced.'
             );
+
+            if (registration.waiting) {
+              config?.onUpdate?.(registration);
+            } else {
+              config?.onError?.(
+                registration.active ? 'updateError' : 'error'
+              );
+            }
           }
         };
 
-        installingWorker.addEventListener(
-          'statechange',
-          handleStateChange
-        );
-
+        worker.addEventListener('statechange', handleStateChange);
         handleStateChange();
       };
 
       registration.addEventListener('updatefound', () => {
-        handleInstallingWorker(registration.installing);
+        observeWorker(registration.installing);
       });
 
-      // Un service worker est déjà en attente d'activation.
       if (registration.waiting) {
         config?.onUpdate?.(registration);
-        return;
-      }
-
-      // Une installation est déjà en cours.
-      if (registration.installing) {
-        handleInstallingWorker(registration.installing);
-        return;
-      }
-
-      // Le service worker est déjà actif : aucune préparation nécessaire.
-      if (registration.active) {
+      } else if (registration.installing) {
+        observeWorker(registration.installing);
+      } else if (registration.active) {
         config?.onSuccess?.(registration);
       }
     })
     .catch((error) => {
-      console.error(
-        'Error during service worker registration:',
-        error
-      );
+      console.error('[PWA] Registration failed:', error);
       config?.onError?.();
     });
 }
 
 function checkValidServiceWorker(swUrl, config) {
-  // Check if the service worker can be found. If it can't reload the page.
   fetch(swUrl, {
     headers: { 'Service-Worker': 'script' },
   })
     .then((response) => {
-      // Ensure service worker exists, and that we really are getting a JS file.
       const contentType = response.headers.get('content-type');
+
       if (
         response.status === 404 ||
-        (contentType != null && contentType.indexOf('javascript') === -1)
+        (contentType && !contentType.includes('javascript'))
       ) {
-        // No service worker found. Probably a different app. Reload the page.
         navigator.serviceWorker.ready.then((registration) => {
           registration.unregister().then(() => {
             window.location.reload();
           });
         });
-      } else {
-        // Service worker found. Proceed as normal.
+      } else if (response.ok) {
         registerValidSW(swUrl, config);
+      } else {
+        config?.onError?.();
       }
     })
-    .catch(() => {
-      console.log('No internet connection found. App is running in offline mode.');
+    .catch((error) => {
+      console.error('[PWA] Service worker check failed:', error);
       config?.onError?.();
     });
 }
@@ -152,11 +129,7 @@ function checkValidServiceWorker(swUrl, config) {
 export function unregister() {
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.ready
-      .then((registration) => {
-        registration.unregister();
-      })
-      .catch((error) => {
-        console.error(error.message);
-      });
+      .then((registration) => registration.unregister())
+      .catch((error) => console.error(error.message));
   }
 }
