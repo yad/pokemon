@@ -270,8 +270,8 @@ const App = () => {
         let useSettings = settings;
 
         if (route.pokemon.mod === "ultimates") {
-          usePokeballs = {"golden-ball": config["golden-ball"]};
-          useSettings = {"golden-ball": "∞"}
+          usePokeballs = { "golden-ball": config["golden-ball"] };
+          useSettings = { "golden-ball": "∞" }
         }
         const flee = (pokemon) => {
           const savePokemon = { escaped: pokemon.id, img: pokemon.img, variants: pokemon.variants };
@@ -308,7 +308,7 @@ const App = () => {
         const { pokeballs } = getConfig();
 
         const items = Object.entries(pokeballs).
-          map(([type, {name}]) => ({ type, name, "quantity": settings[type] || 0 }));
+          map(([type, { name }]) => ({ type, name, "quantity": settings[type] || 0 }));
         return withContainer(<Backpack items={items} />);
       }
       case "maps": {
@@ -329,7 +329,19 @@ const App = () => {
         const config = { key: "uuid", displayMode: "adventure" };
         const action = (pokemon, pokeball) => launchPokeball(pokemon, pokeball, setters, states, routes);
         const enterCombat = (pokemon) => setRoute({ "page": "caught", pokemon, action });
-        return withContainer(<PokemonList displayedPokemons={displayedPokemons} trainerVariants={trainerVariants} action={(pokemon) => enterCombat(pokemon, action)} config={config}></PokemonList>);
+
+        return (
+          <div className="encounters-scroll">
+            {withContainer(
+              <PokemonList
+                displayedPokemons={displayedPokemons}
+                trainerVariants={trainerVariants}
+                action={(pokemon) => enterCombat(pokemon, action)}
+                config={config}
+              />
+            )}
+          </div>
+        );
       }
       case "pokeradar": {
         const uncaught = getNextUncaughtEncounters(states.pokedex, trainerStatsPokedex, radarMaxDisplay, trainerVariants, states.regions, settings.region, states.variantsPercent, level);
@@ -401,9 +413,12 @@ const App = () => {
 
   return (
     <>
-      <div className="app-shell">
+      <div className={`app-shell ${route.page === "encounters" ? "encounters-shell" : ""}`}>
         {renderMenu()}
-        <main style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}>
+        <main
+          className={route.page === "encounters" ? "encounters-main" : ""}
+          style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
+        >
           {render()}
         </main>
       </div>

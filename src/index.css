@@ -1,3 +1,24 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  touch-action: pan-x pan-y;
+}
+
+.app-shell {
+  height: 100%;
+  overflow: hidden;
+}
+
 body {
   margin: 0;
   -webkit-font-smoothing: antialiased;
@@ -28,6 +49,33 @@ html, body
     url('/img/placeholder.webp') center / cover fixed;
 }
 
+/* Écran des rencontres : menu et footer fixes, liste défilante */
+.app-shell.encounters-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.encounters-main {
+  flex: 1;
+  min-height: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.encounters-scroll {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}
+
 .profile-list-header {
   padding: 28px 0 24px;
   text-align: center;
@@ -45,4 +93,13 @@ html, body
 :focus-visible {
   outline: 3px solid #1565c0;
   outline-offset: 2px;
+}
+
+.encounters-scroll,
+.MuiDrawer-paper,
+.MuiDialog-paper {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
 }
