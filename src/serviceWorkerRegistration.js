@@ -54,6 +54,7 @@ export function register(config) {
 }
 
 function registerValidSW(swUrl, config) {
+  config?.onProgress?.('checking');
   navigator.serviceWorker
     .register(swUrl)
     .then((registration) => {
@@ -63,6 +64,9 @@ function registerValidSW(swUrl, config) {
           return;
         }
         installingWorker.onstatechange = () => {
+          if (installingWorker.state === 'installing') {
+            config?.onProgress?.('installing');
+          }
           if (installingWorker.state === 'installed') {
             if (navigator.serviceWorker.controller) {
               // At this point, the updated precached content has been fetched,
@@ -88,12 +92,15 @@ function registerValidSW(swUrl, config) {
                 config.onSuccess(registration);
               }
             }
+          } else if (installingWorker.state === 'redundant') {
+            config?.onError?.(registration.active ? 'updateError' : 'error');
           }
         };
       };
     })
     .catch((error) => {
       console.error('Error during service worker registration:', error);
+      config?.onError?.();
     });
 }
 
@@ -122,6 +129,7 @@ function checkValidServiceWorker(swUrl, config) {
     })
     .catch(() => {
       console.log('No internet connection found. App is running in offline mode.');
+      config?.onError?.();
     });
 }
 

@@ -10,7 +10,7 @@ import Typography from '@mui/material/Typography';
 
 import { makeStyles } from '@mui/styles';
 
-import { getColor, getConfig } from "../../core";
+import { getColor, getConfig, getImageUrl } from "../../core";
 
 const pokemonForms = [0, 1, 2, 3];
 
@@ -293,7 +293,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     if (src) {
       return (<CardMedia
         className={classes[useClass]}
-        image={src}
+        image={getImageUrl(src)}
         style={{ backgroundSize: 'contain' }}
         title=""
         alt=""
@@ -319,7 +319,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     return (<CardHeader
       className={classes[cardHeaderClassName]}
       avatar={
-        <Avatar aria-label={pokeballs[useForm]?.name || useForm} title={pokeballs[useForm]?.name || useForm} src={src} className={classes[avatarClassName]}></Avatar>
+        <Avatar aria-label={pokeballs[useForm]?.name || useForm} title={pokeballs[useForm]?.name || useForm} src={getImageUrl(src)} className={classes[avatarClassName]}></Avatar>
       }
     />);
   };

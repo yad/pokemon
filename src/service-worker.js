@@ -8,9 +8,9 @@
 // service worker, and the Workbox build step will be skipped.
 
 import { clientsClaim } from 'workbox-core';
-import { precacheAndRoute, createHandlerBoundToURL } from 'workbox-precaching';
+import { precacheAndRoute, createHandlerBoundToURL, matchPrecache } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
-import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants } from "./core";
+import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
 
 clientsClaim();
 
@@ -19,6 +19,53 @@ clientsClaim();
 // This variable must be present somewhere in your service worker file,
 // even if you decide not to use precaching. See https://cra.link/PWA
 precacheAndRoute(self.__WB_MANIFEST);
+
+const IMAGE_CACHE = 'pokemon-images-v1';
+const MAX_CACHED_IMAGES = 100;
+const MAX_IMAGE_BYTES = 1024 * 1024;
+const placeholderUrl = import.meta.env.BASE_URL + 'img/placeholder.webp';
+
+registerRoute(
+  ({ request, url }) => request.destination === 'image' && url.origin === self.location.origin && url.pathname !== new URL(placeholderUrl, self.location.origin).pathname,
+  async ({ request }) => {
+    let cache;
+    try {
+      cache = await caches.open(IMAGE_CACHE);
+      const cachedResponse = await cache.match(request);
+      if (cachedResponse) {
+        return cachedResponse;
+      }
+    } catch (error) {
+      console.warn('Unable to read cached image:', error);
+    }
+
+    let response;
+    try {
+      response = await fetch(request);
+    } catch (error) {
+      const placeholder = await matchPrecache(placeholderUrl);
+      if (placeholder) {
+        return placeholder;
+      }
+      throw error;
+    }
+
+    const contentLength = response.headers.get('content-length');
+    if (response.ok && contentLength !== null && Number(contentLength) <= MAX_IMAGE_BYTES) {
+      try {
+        cache = cache || await caches.open(IMAGE_CACHE);
+        await cache.put(request, response.clone());
+        const cachedRequests = await cache.keys();
+        const expiredRequests = cachedRequests.slice(0, Math.max(0, cachedRequests.length - MAX_CACHED_IMAGES));
+        await Promise.all(expiredRequests.map((cachedRequest) => cache.delete(cachedRequest)));
+      } catch (error) {
+        console.warn('Unable to cache image for offline use:', error);
+      }
+    }
+
+    return response;
+  }
+);
 
 // Set up App Shell-style routing, so that all navigation requests
 // are fulfilled with your index.html shell. Learn more at
@@ -45,13 +92,11 @@ registerRoute(
   createHandlerBoundToURL(import.meta.env.BASE_URL + 'index.html')
 );
 
-// This allows the web app to trigger skipWaiting via
-// registration.waiting.postMessage({type: 'SKIP_WAITING'})
-// self.addEventListener('message', (event) => {
-//   if (event.data && event.data.type === 'SKIP_WAITING') {
-//     self.skipWaiting();
-//   }
-// });
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
 
 // Any other custom service worker logic can go here.
 
@@ -79,7 +124,7 @@ const handleNotifications = () => {
     const allSaves = JSON.parse(storage);
 
     const trainer = getLastSaveProfile(allSaves);
-    const save = allSaves[trainer] || {};
+    const save = migrateImageIdentifiers(allSaves[trainer] || {});
     const loadTrainerCaught = save.caught || {};
     const loadTrainerPokedex = save.pokedex || {};
     const loadTrainerVariants = save.variants || [];
@@ -130,7 +175,7 @@ const handleNotifications = () => {
         self.registration.showNotification(
           label, {
           "body": `${trainer.toUpperCase()} ${region}`,
-          "icon": `${baseUrl}/${img}`,
+          "icon": `${baseUrl}/${getImageUrl(img)}`,
           "requireInteraction": true,
           "silent": false,
           "tag": key,

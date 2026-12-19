@@ -51,7 +51,7 @@ const Map = ({regions, action}) => {
                 <Card className={classes.card}>
                     <CardMedia
                         component="img"
-                        image={`img/maps/${region === SAFARI_REGION ? "kanto" : region.toLowerCase()}.png`}
+                        image={`img/maps/${region === SAFARI_REGION ? "kanto" : region.toLowerCase()}.webp`}
                         alt={region}
                         sx={{ objectFit: "cover", height: "200px", width: "100%" }}
                     />

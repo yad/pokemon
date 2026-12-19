@@ -1,9 +1,12 @@
 import pokedexIndex from "./pokedex/index.json";
+import {migrateImageIdentifiers} from "./Images.mjs";
 const { regions } = pokedexIndex;
-const pokedexByRegion = import.meta.glob("./pokedex/pokedex.*.json", {
+const pokedexFiles = import.meta.glob("./pokedex/pokedex.*.json", {
     eager: true,
     import: "default"
 });
+const pokedexByRegion = Object.fromEntries(Object.entries(pokedexFiles).
+    map(([file, pokedex]) => [file, migrateImageIdentifiers(pokedex)]));
 
 const getSumRatesPokemons = arr => arr.reduce((acc, curr) => {
     acc.pokemons.unshift({"id": curr.id, "min": acc.sum, "max": acc.sum + curr.rate});

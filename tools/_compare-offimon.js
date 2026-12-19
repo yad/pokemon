@@ -315,7 +315,7 @@ offFiles.forEach(offFile => {
         }
     });
 
-    // fakemon qui occupe le même nom une fois copié dans public/img/fakemon (id-variant-mega-lettre)
+    // fakemon qui occupe le même nom une fois copié dans assets/img/fakemon (id-variant-mega-lettre)
     const sameSlot = fakeFiles.find(file => {
         const fake = parseMega(file);
         return fake && info && slotOf(fake) === slotOf(info);

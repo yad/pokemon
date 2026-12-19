@@ -1,0 +1,73 @@
+#!/usr/bin/env node
+const fs = require("node:fs");
+const path = require("node:path");
+const sharp = require("sharp");
+const { prepareAssets } = require("./_images");
+
+async function compressImages(root = path.join(__dirname, "..")) {
+    const assets = prepareAssets(root);
+    let before = 0, after = 0, count = 0;
+    const errors = [];
+
+    async function walk(relative) {
+        const entries = fs.readdirSync(path.join(assets, relative), { withFileTypes: true });
+        const names = entries.filter(entry => !entry.isDirectory())
+            .map(entry => entry.name.replace(/\.(?:png|jpe?g)$/i, ".webp"));
+        if (new Set(names).size !== names.length) {
+            throw new Error(`Collision WebP dans ${relative} : plusieurs sources ont le meme nom sans extension.`);
+        }
+
+        for (const entry of entries) {
+            const file = path.join(relative, entry.name);
+            if (entry.isDirectory()) {
+                await walk(file);
+                continue;
+            }
+
+            const source = fs.readFileSync(path.join(assets, file));
+            let output = source;
+            const outputFile = file.replace(/\.(?:png|jpe?g)$/i, ".webp");
+            try {
+                if (outputFile !== file) {
+                    output = await sharp(source, { animated: true })
+                        .rotate().webp({ quality: 85, effort: 6 }).toBuffer();
+                }
+            } catch (error) {
+                errors.push(new Error(`${file}: ${error.message}`, { cause: error }));
+                continue;
+            }
+
+            const target = path.join(root, "public", outputFile);
+            fs.mkdirSync(path.dirname(target), { recursive: true });
+            const temporary = `${target}.${process.pid}.tmp`;
+            try {
+                fs.writeFileSync(temporary, output, { flag: "wx" });
+                fs.renameSync(temporary, target);
+            } finally {
+                fs.rmSync(temporary, { force: true });
+            }
+            if (outputFile !== file) {
+                fs.rmSync(path.join(root, "public", file), { force: true });
+            }
+            before += source.length;
+            after += output.length;
+            count++;
+        }
+    }
+
+    await walk("img");
+    console.log(`${count} fichiers : ${(before / 1024 / 1024).toFixed(1)} Mo -> ${(after / 1024 / 1024).toFixed(1)} Mo`);
+    if (errors.length) {
+        throw new AggregateError(errors, errors.map(error => error.message).join("\n"));
+    }
+    return { before, after, count };
+}
+
+if (require.main === module) {
+    compressImages().catch(error => {
+        console.error(error);
+        process.exitCode = 1;
+    });
+}
+
+module.exports = { compressImages };

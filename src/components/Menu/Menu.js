@@ -19,6 +19,7 @@ import IconButton from '@mui/material/IconButton';
 import MenuIcon from '@mui/icons-material/Menu';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import SystemUpdateAltIcon from '@mui/icons-material/SystemUpdateAlt';
 import ListItemButton from '@mui/material/ListItemButton';
 import ListItemIcon from '@mui/material/ListItemIcon';
 import ListItemText from '@mui/material/ListItemText';
@@ -245,6 +246,15 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             </div>
             );
           })}
+          {'serviceWorker' in navigator && (
+            <ListItemButton onClick={() => {
+              handleDrawerClose();
+              window.dispatchEvent(new Event('pwa-update-request'));
+            }}>
+              <ListItemIcon><SystemUpdateAltIcon /></ListItemIcon>
+              <ListItemText primary="Mettre à jour l'application" secondary="Redémarre si une mise à jour est disponible" />
+            </ListItemButton>
+          )}
         </List>
       </Drawer>
       <Dialog open={submenu !== null} onClose={() => setSubmenu(null)} fullWidth maxWidth="xs">

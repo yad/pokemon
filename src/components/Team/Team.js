@@ -23,7 +23,7 @@ import Avatar from '@mui/material/Avatar';
 import Snackbar from '@mui/material/Snackbar';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
-import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam } from '../../core';
+import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam, getImageUrl } from '../../core';
 
 const bounce = keyframes`
   0% { transform: translateY(0); }
@@ -198,7 +198,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                     }}>
                       <CardMedia
                         component="img"
-                        image={`/${pokemon.img}`}
+                        image={getImageUrl(`/${pokemon.img}`)}
                         alt={pokemon.name}
                         sx={{ width: { xs: 112, sm: 140 }, height: 140, flexShrink: 0, objectFit: "contain", p: 1, animation: `${bounce} 2s infinite linear` }}
                       />
@@ -270,7 +270,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
           <List>
             {available.map((pokemon) => (
               <ListItemButton key={pokemon.img} onClick={() => pick(pokemon)} sx={{ minHeight: 64 }}>
-                <ListItemAvatar><Avatar variant="square" src={`/${pokemon.img}`} /></ListItemAvatar>
+                <ListItemAvatar><Avatar variant="square" src={getImageUrl(`/${pokemon.img}`)} /></ListItemAvatar>
                 <ListItemText primary={pokemon.name} secondary={`#${pokemon.id}`} />
               </ListItemButton>
             ))}

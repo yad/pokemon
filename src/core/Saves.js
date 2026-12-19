@@ -1,25 +1,18 @@
 import pokedexIndex from "./pokedex/index.json";
+import {migrateImageIdentifiers} from "./Images.mjs";
+import {SAVE_NAME, loadSaves} from "./SaveMigration.mjs";
 const { totalPokemon, totalSkins } = pokedexIndex;
 
-const SAVE_NAME = "pkmn-save";
+const loadFromStorage = () => loadSaves(localStorage);
 
-const loadFromStorage = () => {
-    const data = localStorage.getItem(SAVE_NAME);
-    if (!data) {
-        return {}
-    }
-
-    return JSON.parse(data);
-}
-
-const getSave = (profile, allSaves = loadFromStorage()) => allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []};
+const getSave = (profile, allSaves = loadFromStorage()) => migrateImageIdentifiers(allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []});
 
 const saveTrainerData = (profile, key, value, allSaves = loadFromStorage()) => {
     allSaves[profile] = {
         ...allSaves[profile],
         [key]: value
     };
-    const data = JSON.stringify(allSaves);
+    const data = JSON.stringify(migrateImageIdentifiers(allSaves));
     localStorage.setItem(SAVE_NAME, data);
 };
 

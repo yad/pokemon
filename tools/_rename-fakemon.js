@@ -13,7 +13,7 @@
  *   node tools/_rename-fakemon.js --apply    pose les questions, puis renomme / supprime dans tools/fakemon
  *   node tools/_rename-fakemon.js --apply --yes   idem sans la confirmation finale
  *
- * Après --apply, lancer `npm run fakemon` pour régénérer tools/Mega.json et public/img/fakemon.
+ * Après --apply, lancer `npm run fakemon` puis `npm run compress-images` pour publier les images.
  */
 const fs = require("fs");
 const path = require("path");

@@ -4,7 +4,7 @@ import Fab from '@mui/material/Fab';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
 
-import { getColor } from "../../core";
+import { getColor, getImageUrl } from "../../core";
 
 const StyledFab = styled(Fab)({
   width: '100%',
@@ -181,7 +181,7 @@ const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee }) => {
             {pokemon.name}{pokemon.level ? ` · Niv. ${pokemon.level}` : ''}
           </Typography>
         </div>
-        <img className={classes.pokemon} src={pokemon.img} alt={pokemon.name} />
+        <img className={classes.pokemon} src={getImageUrl(pokemon.img)} alt={pokemon.name} />
       </section>
       <section className={classes.controls} aria-label="Actions de capture">
         <Typography variant="subtitle1" fontWeight={700}>Choisis une Poké Ball</Typography>

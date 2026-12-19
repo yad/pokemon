@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import {getColor} from "../../core";
+import {getColor, getImageUrl} from "../../core";
 
 const useStyles = makeStyles(() => ({
   wrapper: ({color2, color1}) => ({
@@ -70,8 +70,8 @@ const Evolve = ({pokemon, evolvePokemon, updateCaught}) => {
 
   return (
     <div className={classes.wrapper}>
-      <img className={classes.pokemon} src={pokemon.img}/>
-      <img className={classes.evolvePokemon} src={evolvePokemon.img}/>
+      <img className={classes.pokemon} src={getImageUrl(pokemon.img)}/>
+      <img className={classes.evolvePokemon} src={getImageUrl(evolvePokemon.img)}/>
     </div>
   );
 }

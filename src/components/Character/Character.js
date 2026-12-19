@@ -106,7 +106,7 @@ const Character = ({character, region, message, options, action}) => {
                 <Card className={classes.card} sx={{ background: cardBg, height: cardHeight }}>
                     <CardMedia
                         className={classes.cardMedia}
-                        image={`img/characters/${useCharacter.characterCode}.png`}
+                        image={`img/characters/${useCharacter.characterCode}.webp`}
                         title=""
                         alt=""
                         style={{ backgroundSize: "contain" }}

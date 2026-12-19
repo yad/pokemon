@@ -1,6 +1,9 @@
 /* eslint-disable */
 
 const fs = require("fs");
+const path = require("path");
+const { prepareAssets } = require("./_images");
+const assets = prepareAssets();
 const pokedexData = require("../api-data/data/api/v2/pokedex/");
 const pokedexFullData = require("../api-data/data/api/v2/pokedex/1");
 const regionsData = require("../api-data/data/api/v2/region/");
@@ -8,7 +11,7 @@ const typesData = require("../api-data/data/api/v2/type/");
 const badges = require("./Badges.json");
 const { todo } = require("./_log");
 
-const images = fs.readdirSync("./public/img/pokemon/").map(f => "img/pokemon/" + f);
+const images = fs.readdirSync(path.join(assets, "img/pokemon")).map(f => "img/pokemon/" + f);
 
 const galar = require("./Galar");
 const mega = require("./Mega");
@@ -243,18 +246,18 @@ const getVarietyForRegion = (url, region, name) => {
             }
 
             if (variety.img) {
-                fs.access("./public/" + variety.img, fs.F_OK, (err) => {
+                fs.access(path.join(assets, variety.img), fs.F_OK, (err) => {
                     if (err) {
-                        todo(`image absente : public/${variety.img}`);
+                        todo(`image absente : assets/${variety.img}`);
                     }
                 })
             }
 
             if (variety.variants) {
                 variety.variants.forEach(({ img }) => {
-                    fs.access("./public/" + img, fs.F_OK, (err) => {
+                    fs.access(path.join(assets, img), fs.F_OK, (err) => {
                         if (err) {
-                            todo(`image absente : public/${img}`);
+                            todo(`image absente : assets/${img}`);
                         }
                     })
                 })
@@ -575,7 +578,7 @@ images.forEach(file => {
 
     if (!found) {
         if (!["-gmax", "-mega", "-cap"].some(pattern => file.includes(pattern))) {
-            todo(`image non utilisée par un Pokédex : public/${file}`);
+            todo(`image non utilisée par un Pokédex : assets/${file}`);
         }
     }
 });

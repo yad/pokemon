@@ -9,8 +9,8 @@ const getBadgesForRegion = (pokedex, trainerStatsPokedex, region) => badges.
     filter(({characterRegion}) => characterRegion === region).
     map(({characterCode, characterName, characterType, badgeLabel, badgeCode}) => ({
         "id": characterName,
-        "img": `/img/characters/${characterCode}.png`,
-        "icon": `/img/badges/${badgeCode}.png`,
+        "img": `/img/characters/${characterCode}.webp`,
+        "icon": `/img/badges/${badgeCode}.webp`,
         "name": badgeLabel,
         type1: characterType,
         type2: characterType,

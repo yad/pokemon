@@ -24,6 +24,10 @@
     "workbox-routing": "^7.4.1"
   },
   "scripts": {
+    "migration-asset": "node ./tools/_migration-asset.js",
+    "compress-images": "node ./tools/_compress-images.js",
+    "test:images": "node --test ./tools/_images.test.js",
+    "test:pwa": "node --test ./tools/_pwa-update.test.js",
     "check-images": "node ./tools/_check-images.js",
     "all": "node ./tools/_all.js",
     "resources": "node ./tools/_resources.js",

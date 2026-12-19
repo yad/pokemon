@@ -1,7 +1,7 @@
 import { useFilePicker } from 'use-file-picker';
 
 import {
-    saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants
+    saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, migrateImageIdentifiers
 } from "./core";
 
 import { addRegionCaught } from "./App.fn";
@@ -14,7 +14,7 @@ export const useSaveHandler = (states) => {
 
     if (filesContent.length === 1 && !loading) {
         try {
-            const data = JSON.parse(filesContent[0].content);
+            const data = migrateImageIdentifiers(JSON.parse(filesContent[0].content));
 
             let newTrainerAllCaught = trainerAllCaught;
             let newTrainerStatsPokedex = data.pokedex ? {} : trainerStatsPokedex;

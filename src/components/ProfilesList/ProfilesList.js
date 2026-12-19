@@ -38,7 +38,7 @@ const ProfilesList = ({trainers, action}) => {
               >
                 <CardMedia
                   component="img"
-                  image={`/img/characters/${trainer.name}.png`}
+                  image={`/img/characters/${trainer.name}.webp`}
                   alt={`Personnage du profil ${trainer.name}`}
                   sx={{ height: 210, objectFit: 'contain', p: 2, bgcolor: '#f8f9fc' }}
                 />

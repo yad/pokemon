@@ -6,6 +6,7 @@ import { ThemeProvider as LegacyThemeProvider } from '@mui/styles';
 import CssBaseline from '@mui/material/CssBaseline';
 import './index.css';
 import App from './App';
+import PwaStatus from './components/PwaStatus';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 import reportWebVitals from './reportWebVitals';
 
@@ -34,12 +35,21 @@ const theme = createTheme({
 });
 
 const root = createRoot(document.getElementById('root'));
-root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
+root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><PwaStatus /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
 
 // If you want your app to work offline and load faster, you can change
 // unregister() to register() below. Note this comes with some pitfalls.
 // Learn more about service workers: https://cra.link/PWA
-serviceWorkerRegistration.register();
+const notifyPwaStatus = (status) => {
+  window.dispatchEvent(new CustomEvent('pwa-status', { detail: { status } }));
+};
+
+serviceWorkerRegistration.register({
+  onProgress: notifyPwaStatus,
+  onSuccess: () => notifyPwaStatus('ready'),
+  onUpdate: () => notifyPwaStatus('update'),
+  onError: (status = 'error') => notifyPwaStatus(status),
+});
 
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))

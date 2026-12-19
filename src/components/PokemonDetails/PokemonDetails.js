@@ -7,7 +7,7 @@ import Accordion from '@mui/material/Accordion';
 import AccordionSummary from '@mui/material/AccordionSummary';
 import AccordionDetails from '@mui/material/AccordionDetails';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
-import { getColor, getTypeLabel } from "../../core";
+import { getColor, getTypeLabel, getImageUrl } from "../../core";
 import QrCode from "../QrCode"
 
 const useStyles = makeStyles(() => ({
@@ -66,6 +66,9 @@ const useStyles = makeStyles(() => ({
         background: "rgba(255,255,255,.92)",
         color: "#222",
         textAlign: "center",
+        "&.Mui-expanded": {
+            margin: "0 16px 16px",
+        },
     },
     qrcode: {
         width: "min(70vw, 260px)",
@@ -116,7 +119,7 @@ const PokemonDetails = ({ pokemon, region, action }) => {
             <div className={classes.hero}>
                 <img
                     className={`${classes.image} ${pokemon.mod === "ultimates" ? classes.imageUltimates : ""}`}
-                    src={pokemon.img}
+                    src={getImageUrl(pokemon.img)}
                     alt={pokemon.name}
                 />
             </div>

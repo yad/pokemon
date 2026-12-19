@@ -4,6 +4,7 @@ import {
     getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
+    migrateImageIdentifiers,
 } from "./core";
 
 import { saveAs } from 'file-saver';
@@ -431,7 +432,8 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
         throw new Error(`Pokémon ${scanId} introuvable dans la région ${region}`);
     }
 
-    const modifier = scanPokemon.variants.find(({ img }) => img === props.img) || {};
+    const scanProps = migrateImageIdentifiers(props);
+    const modifier = scanPokemon.variants.find(({ img }) => img === scanProps.img) || {};
     changeRegion(trainer, setSettings, settings, region);
     setRegionUrl(region);
     launchPokeball({

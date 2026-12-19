@@ -34,7 +34,7 @@ export default defineConfig({
       filename: "service-worker.js",
       injectRegister: false,
       injectManifest: {
-        globPatterns: ["**/*.{html,js,css,ico,json,webmanifest,png,jpg,jpeg,webp,svg}"],
+        globPatterns: ["**/*.{html,js,css,ico,json,webmanifest}", "img/*.svg", "img/placeholder.webp"],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
     }),

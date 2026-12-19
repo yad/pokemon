@@ -23,8 +23,8 @@ const TYPE_CHART = {
 };
 
 // Identifiant court d'un Pokémon pour les liens : "pokemon/6", "fakemon/6-mega-x"
-const toKey = (img) => img.replace((/^img\//), "").replace(/\.png$/, "");
-const toImg = (key) => `img/${key}.png`;
+const toKey = (img) => img.replace((/^img\//), "").replace(/\.(?:png|webp)$/, "");
+const toImg = (key) => `img/${key}.webp`;
 
 let catalog;
 const getCatalog = () => {

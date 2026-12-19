@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* eslint-disable */
-// Alimente public/img/pokemon avec les artworks officiels (PokeAPI/sprites), redimensionnés en 640x640.
+// Alimente assets/img/pokemon avec les artworks officiels (PokeAPI/sprites), redimensionnés en 640x640.
 // Usage : npm run pokemon-images [-- --force] [id|id-forme ...]
 //   sans argument : télécharge tous les fichiers manquants (espèces, formes alola/galar/hisui/paldea et VARIANTS)
 //   --force       : écrase les fichiers existants
@@ -10,9 +10,10 @@ const fs = require("fs");
 const path = require("path");
 const sharp = require("sharp");
 const { todo } = require("./_log");
+const { prepareAssets } = require("./_images");
 
 const apiDir = path.join(__dirname, "../api-data/data/api/v2/pokemon");
-const outDir = path.join(__dirname, "../public/img/pokemon");
+const outDir = path.join(prepareAssets(), "img/pokemon");
 const SIZE = 640;
 const FORMS = ["alola", "galar", "hisui", "paldea"];
 // variantes hors formes régionales (noms PokéAPI) : retirer une ligne ne supprime pas l'image déjà téléchargée
@@ -72,7 +73,7 @@ const files = wanted.length ? wanted.map(w => `${w}.png`) : [...targets.keys()];
 
         const url = targets.get(file);
         if (!url) {
-            todo(`image ${file} : introuvable sur PokéAPI, à fournir dans public/img/pokemon/`);
+            todo(`image ${file} : introuvable sur PokéAPI, à fournir dans assets/img/pokemon/`);
             failed++;
             continue;
         }

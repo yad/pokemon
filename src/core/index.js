@@ -8,8 +8,11 @@ import {getSafariDailyUuid, SAFARI_REGION} from './Safari';
 import {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
 import {getColor, getTypeLabel} from './Types';
 import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle} from './Battle';
+import {getImageUrl, migrateImageIdentifiers} from './Images.mjs';
 
 export {
+    getImageUrl,
+    migrateImageIdentifiers,
     getBadgeForTypeRegion,
     getBadgesForRegion,
     getLevelFromXp,

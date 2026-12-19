@@ -13,7 +13,7 @@ import Tab from '@mui/material/Tab';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Footer from '../Footer';
-import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle } from '../../core';
+import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
 const slideInRight = keyframes`from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -105,7 +105,7 @@ const TeamBar = ({ trainer, side, matches, matchIndex }) => {
             <Box
               key={member.key}
               component="img"
-              src={`/${member.img}`}
+              src={getImageUrl(`/${member.img}`)}
               alt=""
               sx={{ width: 22, height: 22, objectFit: "contain", borderRadius: "50%", bgcolor: "rgba(255, 255, 255, 0.25)", border: status === "current" ? "2px solid #fff" : "2px solid transparent", opacity: status === "lost" ? 0.35 : 1, filter: status === "lost" ? "grayscale(1)" : "none", boxSizing: "border-box" }}
             />
@@ -123,7 +123,7 @@ const Fighter = ({ pokemon, hp, side, charging, hit, damage, bar }) => (
     <Box sx={{ position: "relative", "&::after": { content: '""', position: "absolute", left: "50%", bottom: 0, width: "120%", height: 22, transform: "translateX(-50%)", borderRadius: "50%", bgcolor: "rgba(0, 0, 0, 0.3)", border: "3px solid #fff", zIndex: 0 } }}>
       <Box
         component="img"
-        src={`/${pokemon.img}`}
+        src={getImageUrl(`/${pokemon.img}`)}
         alt={pokemon.name}
         sx={{ "--type-color": getColor(pokemon.type1), position: "relative", zIndex: 1, display: "block", width: { xs: 96, sm: 150 }, height: { xs: 96, sm: 150 }, objectFit: "contain", animation: getAnimation(charging, hit) }}
       />
@@ -272,7 +272,7 @@ const Battle = () => {
               {[[pokemon1, 1], [pokemon2, 2]].map(([pokemon, side]) => (
                 <Box key={side} sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 0.5, py: 1, color: "#fff", textAlign: "center", background: getTypeBackground(pokemon), opacity: matchWinner === side ? 1 : 0.5, filter: matchWinner === side ? "none" : "grayscale(0.6)" }}>
                   <Box sx={{ position: "relative", "&::after": { content: '""', position: "absolute", left: "50%", bottom: 0, width: "120%", height: 14, transform: "translateX(-50%)", borderRadius: "50%", bgcolor: "rgba(0, 0, 0, 0.3)", border: "2px solid #fff", zIndex: 0 } }}>
-                    <Box component="img" src={`/${pokemon.img}`} alt={pokemon.name} sx={{ position: "relative", zIndex: 1, display: "block", width: 64, height: 64, objectFit: "contain", animation: matchWinner === side ? `${winnerBounce} 0.6s ease-in-out infinite alternate` : "none" }} />
+                    <Box component="img" src={getImageUrl(`/${pokemon.img}`)} alt={pokemon.name} sx={{ position: "relative", zIndex: 1, display: "block", width: 64, height: 64, objectFit: "contain", animation: matchWinner === side ? `${winnerBounce} 0.6s ease-in-out infinite alternate` : "none" }} />
                   </Box>
                   <Typography variant="body2" fontWeight={700} noWrap sx={{ maxWidth: "100%", px: 0.5, textShadow: "0 1px 3px rgba(0, 0, 0, 0.6)" }}>{pokemon.name}</Typography>
                   <TypeChips pokemon={pokemon} />

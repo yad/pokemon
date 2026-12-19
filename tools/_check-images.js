@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* eslint-disable */
-// Vérifie et corrige la taille des images de public/img.
+// Vérifie et corrige la taille des sources dans assets/img.
 //   node tools/check-images.js           mode interactif
 //   node tools/check-images.js --check   liste seulement (code de sortie 1 s'il y a des écarts)
 //   node tools/check-images.js --auto    corrige automatiquement les écarts (code de sortie 1 s'il y a des écarts)
@@ -8,6 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const readline = require("readline");
+const { prepareAssets } = require("./_images");
 
 let sharp;
 try {
@@ -36,7 +37,7 @@ function findRoot(dir) {
 }
 
 const ROOT = findRoot(__dirname);
-const IMG = path.join(ROOT, "public", "img");
+const IMG = path.join(prepareAssets(ROOT), "img");
 const BACKUP = path.join(ROOT, ".img-backup");
 
 // Tailles relevées sur les images existantes.

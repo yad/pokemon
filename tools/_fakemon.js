@@ -1,6 +1,8 @@
 const fs = require("fs");
 let skipped = 0;
 const path = require("path");
+const { prepareAssets } = require("./_images");
+const assets = prepareAssets();
 
 const { types, regions } = require("../src/core/pokedex/index.json");
 
@@ -26,7 +28,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (parts.length === 7 && parts[2] === "mega") {
         const [id, variant, mod, alt, type1, type2] = parts;
@@ -39,7 +41,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (parts.length === 6 && parts[1] === "mega") {
         const [id, mod, alt, type1, type2] = parts;
@@ -52,7 +54,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Méga-${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (!parts.includes("gmax")) {
         skipped++;
@@ -78,7 +80,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (parts.length === 4 && parts[1] === "gmax" && ["x", "y", "z"].includes(parts[2])) {
         const [id, mod, alt] = parts;
@@ -91,7 +93,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Gigamax ${alt.toUpperCase()}`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (parts.length === 4 && parts[2] === "gmax") {
         const [id, variant, mod] = parts;
@@ -104,7 +106,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (parts.length === 5 && parts[3] === "gmax") {
         const [id, variant1, variant2, mod] = parts;
@@ -117,7 +119,7 @@ fs.readdirSync(fakemonDir).forEach(file => {
             "modifier": `Gigamax`
         });
         const src = path.join(fakemonDir, file);
-        const dst = path.join("public", img);
+        const dst = path.join(assets, img);
         fs.copyFile(src, dst, (err) => err && console.error(err));
     } else if (!parts.includes("mega")) {
         skipped++;
@@ -204,6 +206,6 @@ fs.writeFile("./tools/Mega.json", JSON.stringify(result, null, 4), (err) => {
 const offimonDir = "./tools/offimon";
 fs.readdirSync(offimonDir).forEach(file => {
     const src = path.join(offimonDir, file);
-    const dst = path.join("public", "img", "fakemon", file);
+    const dst = path.join(assets, "img", "fakemon", file);
     fs.copyFile(src, dst, (err) => err && console.error(err));
 });

@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import {getColor, getConfig, getXpFormPokemonLevel} from "../../core";
+import {getColor, getConfig, getXpFormPokemonLevel, getImageUrl} from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -270,7 +270,7 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
       onClick={() => action(savePokemon, save)}
     >
       <div className={`${classes.ground} ${classes[`ground-${chance}-${successStatus}`]}`} />
-      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={pokemon.img} alt=""/>
+      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={getImageUrl(pokemon.img)} alt=""/>
       <div className={classes.center}>
           <div className={classes.ring} style={{ animationDelay: endDelay, borderColor: successStatus === "win" ? "gold" : "white" }} />
           {successStatus === "win" && [0, 1, 2, 3, 4, 5, 6, 7].map(i => (
