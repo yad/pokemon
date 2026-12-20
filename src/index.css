@@ -49,7 +49,6 @@ html, body
     url('/img/placeholder.webp') center / cover fixed;
 }
 
-/* Écran des rencontres : menu et footer fixes, liste défilante */
 .app-shell.encounters-shell {
   display: flex;
   flex-direction: column;
@@ -57,6 +56,25 @@ html, body
   height: 100dvh;
   min-height: 0;
   overflow: hidden;
+}
+
+.app-shell.pokamera-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.pokamera-main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
 }
 
 .encounters-main {

@@ -414,10 +414,16 @@ const App = () => {
 
   return (
     <>
-      <div className={`app-shell ${route.page === "encounters" ? "encounters-shell" : ""}`}>
+      <div className={`app-shell ${
+        route.page === "encounters" ? "encounters-shell" :
+        route.page === "pokamera" ? "pokamera-shell" : ""
+      }`}>
         {renderMenu()}
         <main
-          className={route.page === "encounters" ? "encounters-main" : ""}
+          className={
+            route.page === "encounters" ? "encounters-main" :
+            route.page === "pokamera" ? "pokamera-main" : ""
+          }
           style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
         >
           {render()}
