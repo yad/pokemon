@@ -2,10 +2,10 @@ const getConfig = () => {
     const devConfig = {
         maxCaughtTries: 3,
         escapeRate: 0,
-        maxDisplayPokemon: 10,
+        maxDisplayPokemon: 100,
         fastCaught: true,
         infiniteBalls: true,
-        xpBoost: 10
+        xpBoost: 10000
     };
 
     const config = {

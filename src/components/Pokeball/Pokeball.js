@@ -261,7 +261,7 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
   });
 
   const endDelay = `${2.5 + (chance * 1.25)}s`;
-  const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" ? getXpFormPokemonLevel(pokemon.level) : 0;
+  const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" ? getXpFormPokemonLevel(pokemon.level, pokemon.form) : 0;
 
   return (
     <div

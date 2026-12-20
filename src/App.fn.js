@@ -273,7 +273,7 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     const { pokedex, regions, variantsPercent } = states;
 
     if (pokemon.level && pokemon.mod !== "ultimates") {
-        const xp = getXpFormPokemonLevel(pokemon.level);
+        const xp = getXpFormPokemonLevel(pokemon.level, pokemon.form);
         if (!newSettings.levels) {
             newSettings.levels = {};
         }
