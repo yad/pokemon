@@ -1,3 +1,9 @@
+
+/* --------------------------------------------------
+   Base : l'application ne scrolle pas elle-même.
+   Le défilement est géré par les zones de contenu.
+-------------------------------------------------- */
+
 html,
 body,
 #root {
@@ -5,81 +11,92 @@ body,
   height: 100%;
   margin: 0;
   overflow: hidden;
+}
+
+html {
   overscroll-behavior: none;
 }
 
 body {
-  position: fixed;
-  inset: 0;
-  touch-action: pan-x pan-y;
+  background: #f6f7fb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
+#root {
+  min-height: 0;
+}
+
+/* --------------------------------------------------
+   Structure générale de l'application
+-------------------------------------------------- */
 
 .app-shell {
   display: flex;
   flex-direction: column;
+
+  width: 100%;
   height: 100vh;
   height: 100dvh;
+
   min-height: 0;
   box-sizing: border-box;
   overflow: hidden;
+
   background:
     linear-gradient(rgba(246, 247, 251, 0.9), rgba(246, 247, 251, 0.96)),
     url('/img/placeholder.webp') center / cover fixed;
 }
+
+/* Zone de contenu standard : scroll vertical unique */
 
 .app-shell > main {
   flex: 1 1 0;
   min-height: 0;
+  width: 100%;
   box-sizing: border-box;
-  overflow-y: auto;
+
   overflow-x: hidden;
+  overflow-y: auto;
+
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-y: contain;
-  touch-action: pan-y;
 }
 
-body {
-  margin: 0;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background: #f6f7fb;
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
-
-html, body
-{
-    height: 100%;
-}
-
-#root {
-  min-height: 100%;
-}
-
-.app-shell {
-  min-height: 100vh;
-  min-height: 100dvh;
-  box-sizing: border-box;
-  background:
-    linear-gradient(rgba(246, 247, 251, 0.9), rgba(246, 247, 251, 0.96)),
-    url('/img/placeholder.webp') center / cover fixed;
-}
+/* --------------------------------------------------
+   Rencontres : scroll dans la liste uniquement
+-------------------------------------------------- */
 
 .app-shell.encounters-shell {
-  display: flex;
-  flex-direction: column;
   height: 100vh;
   height: 100dvh;
   min-height: 0;
   overflow: hidden;
 }
 
+.encounters-main {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.encounters-scroll {
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+/* --------------------------------------------------
+   Pokamera : contenu contenu dans le viewport
+-------------------------------------------------- */
+
 .app-shell.pokamera-shell {
-  display: flex;
-  flex-direction: column;
   height: 100vh;
   height: 100dvh;
   min-height: 0;
@@ -112,9 +129,11 @@ html, body
   box-sizing: border-box;
 }
 
+/* --------------------------------------------------
+   Fiche Pokémon : scroll vertical standard
+-------------------------------------------------- */
+
 .app-shell.pokemon-details-shell {
-  display: flex;
-  flex-direction: column;
   height: 100vh;
   height: 100dvh;
   min-height: 0;
@@ -122,32 +141,31 @@ html, body
 }
 
 .pokemon-details-main {
-  flex: 1;
+  flex: 1 1 0;
   min-height: 0;
   box-sizing: border-box;
-  overflow-y: auto;
+
   overflow-x: hidden;
+  overflow-y: auto;
+
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-y: contain;
-  touch-action: pan-y;
 }
 
-.encounters-main {
-  flex: 1;
-  min-height: 0;
-  box-sizing: border-box;
-  overflow: hidden;
-}
+/* --------------------------------------------------
+   Composants avec leur propre zone de défilement
+-------------------------------------------------- */
 
-.encounters-scroll {
-  height: 100%;
-  min-height: 0;
+.MuiDrawer-paper,
+.MuiDialog-paper {
   overflow-y: auto;
-  overflow-x: hidden;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-y: contain;
-  touch-action: pan-y;
 }
+
+/* --------------------------------------------------
+   Styles généraux
+-------------------------------------------------- */
 
 .profile-list-header {
   padding: 28px 0 24px;
@@ -161,18 +179,15 @@ html, body
 }
 
 .MuiLinearProgress-bar {
-  background-color: #FFFFFF!important;
+  background-color: #FFFFFF !important;
 }
+
 :focus-visible {
   outline: 3px solid #1565c0;
   outline-offset: 2px;
 }
 
-.encounters-scroll,
-.MuiDrawer-paper,
-.MuiDialog-paper {
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior-y: contain;
-  touch-action: pan-y;
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
 }
