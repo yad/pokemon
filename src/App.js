@@ -414,17 +414,16 @@ const App = () => {
 
   return (
     <>
-      <div className={`app-shell ${
-        route.page === "encounters" ? "encounters-shell" :
-        route.page === "pokamera" ? "pokamera-shell" :
-        route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
-      }`}>
+      <div className={`app-shell ${route.page === "encounters" ? "encounters-shell" :
+          route.page === "pokamera" ? "pokamera-shell" :
+            route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
+        }`}>
         {renderMenu()}
         <main
           className={
             route.page === "encounters" ? "encounters-main" :
-            route.page === "pokamera" ? "pokamera-main" :
-            route.page === "pokemonDetails" ? "pokemon-details-main" : ""
+              route.page === "pokamera" ? "pokamera-main" :
+                route.page === "pokemonDetails" ? "pokemon-details-main" : ""
           }
           style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
         >
@@ -433,9 +432,40 @@ const App = () => {
       </div>
       {renderFooter()}
       {showBottomNav && (
-        <Paper elevation={8} sx={{ position: "fixed", bottom: 0, left: 0, right: 0, zIndex: 1100 }}>
-          <BottomNavigation showLabels value={route.page} onChange={(event, page) => bottomNavItems.find(([key]) => key === page)[2]()}>
-            {bottomNavItems.map(([key, label]) => <BottomNavigationAction key={key} value={key} label={label} />)}
+        <Paper
+          elevation={8}
+          sx={{
+            position: "fixed",
+            bottom: 0,
+            left: 0,
+            right: 0,
+            zIndex: 1100,
+            backgroundColor: "#CC0000",
+            borderRadius: 0,
+          }}
+        >
+          <BottomNavigation
+            showLabels
+            value={route.page}
+            onChange={(event, page) =>
+              bottomNavItems.find(([key]) => key === page)[2]()
+            }
+            sx={{
+              backgroundColor: "#CC0000",
+              "& .MuiBottomNavigationAction-root": {
+                color: "rgba(255,255,255,.7)",
+              },
+              "& .MuiBottomNavigationAction-root.Mui-selected": {
+                color: "#FFFFFF",
+              },
+              "& .MuiBottomNavigationAction-label": {
+                color: "#FFFFFF",
+              },
+            }}
+          >
+            {bottomNavItems.map(([key, label]) => (
+              <BottomNavigationAction key={key} value={key} label={label} />
+            ))}
           </BottomNavigation>
         </Paper>
       )}
