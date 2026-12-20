@@ -416,13 +416,15 @@ const App = () => {
     <>
       <div className={`app-shell ${
         route.page === "encounters" ? "encounters-shell" :
-        route.page === "pokamera" ? "pokamera-shell" : ""
+        route.page === "pokamera" ? "pokamera-shell" :
+        route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
       }`}>
         {renderMenu()}
         <main
           className={
             route.page === "encounters" ? "encounters-main" :
-            route.page === "pokamera" ? "pokamera-main" : ""
+            route.page === "pokamera" ? "pokamera-main" :
+            route.page === "pokemonDetails" ? "pokemon-details-main" : ""
           }
           style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
         >
