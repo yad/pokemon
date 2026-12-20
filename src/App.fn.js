@@ -132,6 +132,7 @@ export const getMenu = (routes, setters, states) => {
                 setRoute(routes.pokedex);
             }
         },
+        { label: "Équipes", img: "pokeball", action: () => setRoute(routes.team) },
         {
             "label": "Pokédex+",
             "img": "pokedex+",
@@ -173,7 +174,6 @@ export const getMenu = (routes, setters, states) => {
             }
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
-        { label: "Équipe", img: "pokeball", action: () => setRoute(routes.team) },
         {
             label: "Données",
             img: "backup",

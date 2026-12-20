@@ -249,7 +249,7 @@ const Battle = () => {
               </Button>
             </>
           ) : (
-            <Typography>Tu n'as pas encore d'équipe régionale valide de 6 formes finales : crée-la depuis le menu « Équipe » de ton profil, puis rouvre ce lien.</Typography>
+            <Typography>Tu n'as pas encore d'équipe régionale valide de 6 formes finales : crée-la depuis le menu « Équipes » de ton profil, puis rouvre ce lien.</Typography>
           )}
         </>
       );
