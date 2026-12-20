@@ -68,15 +68,29 @@ html, body
 }
 
 .pokamera-main {
+  display: flex;
   flex: 1 1 0;
   height: 0;
   min-height: 0;
   box-sizing: border-box;
-  overflow-y: scroll;
-  overflow-x: hidden;
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior-y: contain;
-  touch-action: pan-y;
+  overflow: hidden;
+}
+
+.pokamera-main > .MuiGrid-container {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  margin-top: 0;
+}
+
+.pokamera-main > .MuiGrid-container > .MuiGrid-item {
+  display: flex;
+  min-height: 0;
+}
+
+.pokamera-main .MuiCard-root {
+  min-height: 0;
+  box-sizing: border-box;
 }
 
 .app-shell.pokemon-details-shell {

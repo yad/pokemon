@@ -11,6 +11,11 @@ const StyledFab = styled(Fab)({
     left: 0,
     right: 0,
     margin: '0 auto',
+    backgroundColor: '#FFFFFF',
+    color: '#CC0000',
+    '&:hover': {
+        backgroundColor: '#F5F5F5',
+    },
 });
 
 const positions = {
@@ -45,7 +50,7 @@ const heights = {
     ">>": 30,
 };
 
-const renderButton = ({action, text}) => {
+const renderButton = ({ action, text }) => {
     if (action) {
         return (
             <StyledFab color="inherit" aria-label="next" style={{ display: "flex", alignItems: "center", justifyContent: "center", left: positions[text], top: tops[text], width: sizes[text], height: sizes[text] }} onClick={() => action()}>
@@ -58,12 +63,22 @@ const renderButton = ({action, text}) => {
 };
 
 const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text = "" }) => (
-    <AppBar position="fixed" color="inherit" style={{ top: 'auto', bottom: 0, backgroundColor: "#CC0000", height: 64 }}>
+    <AppBar
+        position="fixed"
+        color="inherit"
+        style={{
+            top: 'auto',
+            bottom: 0,
+            backgroundColor: "#CC0000",
+            color: "#FFFFFF",
+            height: 64
+        }}
+    >
         <Toolbar>
             {renderButton(first)}
             {renderButton(prev)}
             {renderButton(center)}
-            <Typography style={{textTransform: 'capitalize', margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
+            <Typography style={{ textTransform: 'capitalize', margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
                 {text}
             </Typography>
             {renderButton(next)}

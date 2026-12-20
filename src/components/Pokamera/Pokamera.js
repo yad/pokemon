@@ -1,7 +1,7 @@
+
 import { useState } from 'react';
 import { makeStyles } from '@mui/styles';
 import Grid from '@mui/material/Grid';
-import Button from '@mui/material/Button';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
@@ -11,25 +11,35 @@ const useStyles = makeStyles(() => ({
     grid: {
         paddingTop: "0!important",
         paddingBottom: "0!important",
-    },
-    button: {
-        width: '100%',
+        height: "100%",
+        minHeight: 0,
     },
     card: {
         display: 'flex',
         flexDirection: 'column',
         width: "100%",
+        height: "100%",
+        minHeight: 0,
+        boxSizing: "border-box",
         color: "#FFFFFF",
-        height: "90vh",
-        background: "#CC0000",
-        alignItems: "center"
+        backgroundColor: "#CC0000",
+        alignItems: "center",
+        overflow: "hidden",
     },
     cardContent: {
-        flexGrow: 1,
-        padding: "16px 0px 0px 0px",
+        flexShrink: 0,
+        padding: "12px 0!important",
+        textAlign: "center",
+    },
+    scanner: {
+        flex: "1 1 auto",
+        minHeight: 0,
+        width: "80%",
+        maxWidth: "450px",
+        overflow: "hidden",
     },
     typographyBody: {
-        margin: "35px"
+        margin: "12px 24px",
     }
 }));
 
@@ -56,35 +66,47 @@ const Pokamera = ({onScan}) => {
   };
 
   return (
-    <Grid className={classes.grid} container spacing={1} sx={{ mt: "16px", justifyContent: "center" }}>
-        <Grid className={classes.grid} size={{ xs: 12, sm: 12, md: 12 }}>
-            <Button className={classes.button}>
-                <Card className={classes.card}>
-                  <CardContent>
-                    <Typography variant="h4" component="h2">
-                      Pokamera
-                    </Typography>
-                  </CardContent>
-                  <Scanner
-                    onResult={handleScan}
-                    onError={handleError}
-                    constraints={{ facingMode: "environment" }}
-                    containerStyle={{ width: "80%", maxWidth: "450px" }}
-                  />
-                  <CardContent>
-                    {error ? (
-                      <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                        {error}
-                      </Typography>
-                    ) : (
-                      <Typography variant="body1" component="h3" className={classes.typographyBody}>
-                        Utilise ta caméra pour obtenir des Pokémon !
-                      </Typography>
-                    )}
-                  </CardContent>
-                </Card>
-            </Button>
-        </Grid>
+    <Grid
+      className={classes.grid}
+      container
+      spacing={0}
+      sx={{ justifyContent: "center", alignContent: "stretch" }}
+    >
+      <Grid
+        className={classes.grid}
+        size={{ xs: 12, sm: 12, md: 12 }}
+      >
+        <Card className={classes.card} elevation={0}>
+          <CardContent className={classes.cardContent}>
+            <Typography variant="h4" component="h2">
+              Pokamera
+            </Typography>
+          </CardContent>
+
+          <div className={classes.scanner}>
+            <Scanner
+              onResult={handleScan}
+              onError={handleError}
+              constraints={{ facingMode: "environment" }}
+              containerStyle={{
+                width: "100%",
+                height: "100%",
+                maxWidth: "450px",
+              }}
+            />
+          </div>
+
+          <CardContent className={classes.cardContent}>
+            <Typography
+              variant="body1"
+              component="h3"
+              className={classes.typographyBody}
+            >
+              {error || "Utilise ta caméra pour obtenir des Pokémon !"}
+            </Typography>
+          </CardContent>
+        </Card>
+      </Grid>
     </Grid>
   );
 };

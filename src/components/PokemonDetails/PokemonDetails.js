@@ -62,12 +62,16 @@ const useStyles = makeStyles(() => ({
     qr: {
         margin: "0 16px 16px",
         padding: 16,
-        borderRadius: 16,
+        borderRadius: "16px!important",
+        overflow: "hidden",
         background: "rgba(255,255,255,.92)",
         color: "#222",
         textAlign: "center",
         "&.Mui-expanded": {
             margin: "0 16px 16px",
+        },
+        "&:before": {
+            display: "none",
         },
     },
     qrcode: {
@@ -77,7 +81,8 @@ const useStyles = makeStyles(() => ({
     action: {
         display: "block",
         width: "calc(100% - 32px)",
-        margin: "0 16px 16px",
+        margin: "0 auto 16px !important",
+        boxSizing: "border-box",
         color: "#FFFFFF!important",
         borderColor: "rgba(255,255,255,.7)!important",
     },
