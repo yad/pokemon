@@ -286,6 +286,7 @@ const App = () => {
       case "evolve": {
         const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
         return (<Evolve
+          key={`${route.pokemon.uuid}-${route.evolvePokemon.uuid}`}
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
           updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}

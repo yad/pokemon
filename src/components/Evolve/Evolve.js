@@ -58,15 +58,12 @@ const Evolve = ({pokemon, evolvePokemon, updateCaught}) => {
   const classes = useStyles({color1, color2});
 
   useEffect(() => {
-    const timeout = setTimeout(() => {
-      updateCaught(evolvePokemon);
-    }, 2200);
+      const timeout = setTimeout(() => {
+          updateCaught(evolvePokemon);
+      }, 2200);
 
-    // returned function will be called on component unmount
-    return () => {
-      clearTimeout(timeout);
-    }
-  });
+      return () => clearTimeout(timeout);
+  }, []);
 
   return (
     <div className={classes.wrapper}>
