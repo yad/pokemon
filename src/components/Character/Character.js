@@ -17,8 +17,8 @@ const useStyles = makeStyles(() => ({
         width: '100%',
     },
     card: {
-        display: 'flex',
-        flexDirection: 'column',
+        display: "flex",
+        flexDirection: "column",
         width: "100%",
         height: "100%",
         minHeight: 0,
@@ -28,11 +28,15 @@ const useStyles = makeStyles(() => ({
     cardMedia: {
         backgroundSize: "contain",
         backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
         margin: "8px 16px",
-        flex: "1 1 auto",
-        minHeight: 0,
-        height: "auto",
+        flex: "1 1 0",
+        minHeight: "120px",
         animation: `$bounce 2s infinite linear`,
+    },
+    cardContent: {
+        flex: "0 0 auto",
+        padding: "8px 0px 12px 0px",
     },
     "@keyframes bounce": {
         "0%": { transform: "translateY(0)" },
@@ -40,10 +44,6 @@ const useStyles = makeStyles(() => ({
         "50%": { transform: "translateY(-0px)" },
         "75%": { transform: "translateY(5px)" },
         "100%": { transform: "translateY(0)" },
-    },
-    cardContent: {
-        flexGrow: 1,
-        padding: "16px 0px 0px 0px",
     },
     cardHeader: {
         display: "inline",
@@ -85,7 +85,7 @@ const Character = ({ character, region, message, options, action }) => {
     const color1 = getColor(useCharacter.characterType);
     const color2 = getColor(useCharacter.characterType);
     const cardBg = `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`;
-    const cardHeight = "100%";
+    const cardHeight = "calc(100dvh - 208px)";
 
     const renderOptions = () => {
         if (options) {
