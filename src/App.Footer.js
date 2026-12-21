@@ -5,11 +5,14 @@ export const getFooter = (setters, states, routes) => {
     const { setSettings, setListPagination } = setters;
     const { settings, listPagination, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions, trainerPokedex } = states;
 
-    if (route.page === routes.encounters.page) {
+    if (
+        route.page === routes.encounters.page ||
+        route.id === routes.noMorePokemons.id
+    ) {
         const action = (region) => {
             changeRegion(trainer, setSettings, settings, region);
             const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
-            const {level} = getLevelFromXp(trainerRegionXp);
+            const { level } = getLevelFromXp(trainerRegionXp);
             home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level, settings.levels]);
         };
         const [firstRegion] = regions;

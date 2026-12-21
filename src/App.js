@@ -407,7 +407,7 @@ const App = () => {
 
   let mainPaddingBottom = "8px";
   if (hasFooter) {
-    mainPaddingBottom = "64px";
+    mainPaddingBottom = "0px";
   } else if (showBottomNav) {
     mainPaddingBottom = "72px";
   }
@@ -421,9 +421,10 @@ const App = () => {
         {renderMenu()}
         <main
           className={
+            route.page === "character" ? "character-main" :
             route.page === "encounters" ? "encounters-main" :
-              route.page === "pokamera" ? "pokamera-main" :
-                route.page === "pokemonDetails" ? "pokemon-details-main" : ""
+            route.page === "pokamera" ? "pokamera-main" :
+            route.page === "pokemonDetails" ? "pokemon-details-main" : ""
           }
           style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
         >

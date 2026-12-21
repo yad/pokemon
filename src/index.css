@@ -153,6 +153,19 @@ body {
 }
 
 /* --------------------------------------------------
+   Fiche personnage : gestion footer
+-------------------------------------------------- */
+
+.character-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 64px;
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------------
    Composants avec leur propre zone de défilement
 -------------------------------------------------- */
 

@@ -138,7 +138,7 @@ export const getMenu = (routes, setters, states) => {
             "action": () => {
                 const { ultimateEvolutions, regionUltimateEvolutionsUnlockerLevel } = getConfig();
                 const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
-                const {level: trainerLevel} = getLevelFromXp(trainerRegionXp);
+                const { level: trainerLevel } = getLevelFromXp(trainerRegionXp);
                 const pokedexPlusUnlocked = Object.keys(ultimateEvolutions).some((region) => ((trainerLevel >= regionUltimateEvolutionsUnlockerLevel) && states.regions.some(trainerRegion => trainerRegion === region)));
                 if (pokedexPlusUnlocked) {
                     resetListPagination();
@@ -236,7 +236,7 @@ const getEvents = (pokedex, settings, regions, setRoute, variantsPercent) => [
     {
         "condition": (pokemon, { newSettings, newTrainerStatsPokedex, newTrainerVariants }) => {
             const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
-            const {level} = getLevelFromXp(trainerRegionXp);
+            const { level } = getLevelFromXp(trainerRegionXp);
             return shouldEvolve(newTrainerStatsPokedex, newTrainerVariants, pokemon, regions, newSettings.region, variantsPercent, level)
         },
         "action": (action, result) => eventEvolution(action, result, setRoute)
@@ -290,7 +290,7 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     setTrainerVariants(newTrainerVariants);
 
     const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
-    const {level} = getLevelFromXp(trainerRegionXp);
+    const { level } = getLevelFromXp(trainerRegionXp);
     const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, states.variantsPercent, level, newSettings.levels];
 
     home(setters, routes, homeConfig);
@@ -424,7 +424,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
 
 export const onScan = (setters, states, scanId, region, props, routes) => {
     const config = getConfig();
-    const goldenBall = {type: "golden-ball", ...config["golden-ball"]};
+    const goldenBall = { type: "golden-ball", ...config["golden-ball"] };
     const { setSettings, setRegionUrl } = setters;
     const { trainer, settings } = states;
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
@@ -470,7 +470,7 @@ export const loadTrainer = (newTrainer, setters, routes, requestedRegion) => {
     }
 
     const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
-    const {level} = getLevelFromXp(trainerRegionXp);
+    const { level } = getLevelFromXp(trainerRegionXp);
 
     const pokedex = getPokedex(region);
     const regions = unlockedRegions;
@@ -502,8 +502,7 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "noMorePokemons": {
             "id": "noMorePokemons",
             "page": "character",
-            "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !",
-            "options": [{ "label": "Actualiser", "action": () => home(setters, routes, homeConfig) }]
+            "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"
         },
         "default": { "page": "default" }
     };
