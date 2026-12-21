@@ -57,3 +57,14 @@ Tout est intégré ; `npm run all` régénère et liste les corrections manuelle
 - Cette action nécessite une PWA enregistrée (build de production servi en HTTPS
   ou sur localhost). Elle ne supprime ni les sauvegardes ni les caches.
 - `npm run test:pwa` vérifie la recherche et l'activation des mises à jour.
+- Résilience : une vérification de mise à jour est lancée au retour au premier
+  plan, au retour du réseau et toutes les 30 min. Les étapes réseau ont un
+  délai maximal, et l'activation recharge la page même si `controllerchange`
+  n'arrive jamais.
+- « Réparer l'application » (menu, ou bouton « Réparer » dans les bandeaux
+  d'erreur) désenregistre le service worker, vide les caches et recharge. Les
+  sauvegardes (localStorage) ne sont jamais touchées. Cette réparation se
+  déclenche aussi seule si un chunk est introuvable ou si l'app ne démarre pas
+  en 15 s sous service worker (une fois par minute au maximum).
+- Hébergement conseillé : `Cache-Control: no-cache` sur `service-worker.js`,
+  `index.html` et `site.webmanifest`, `immutable` sur `/assets/*`.

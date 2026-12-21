@@ -33,9 +33,12 @@ export default defineConfig({
       srcDir: "src",
       filename: "service-worker.js",
       injectRegister: false,
+      // Le manifeste réel est public/site.webmanifest (lié dans index.html) ;
+      // on évite de générer un second manifest.webmanifest parasite.
+      manifest: false,
       injectManifest: {
         globPatterns: ["**/*.{html,js,css,ico,json,webmanifest}", "img/*.svg", "img/placeholder.webp"],
-        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
   ],

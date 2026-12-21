@@ -4,7 +4,11 @@ import AlertTitle from '@mui/material/AlertTitle';
 import Button from '@mui/material/Button';
 import LinearProgress from '@mui/material/LinearProgress';
 import Snackbar from '@mui/material/Snackbar';
-import { updatePwa } from '../pwaUpdate.mjs';
+import { repairAndReload, updatePwa } from '../pwaUpdate.mjs';
+
+// Si « controllerchange » n'arrive jamais après SKIP_WAITING, on ne reste pas
+// bloqué indéfiniment sur « Mise à jour… » : on recharge quand même.
+const ACTIVATION_FALLBACK_DELAY = 5000;
 
 const PwaStatus = () => {
   const [status, setStatus] = useState('idle');
@@ -12,6 +16,14 @@ const PwaStatus = () => {
 
   const reloadAfterUpdate = useRef(false);
   const externalStatusReceived = useRef(false);
+  const activationTimer = useRef(null);
+
+  const requestRepair = useCallback(() => {
+    clearTimeout(activationTimer.current);
+    reloadAfterUpdate.current = true;
+    setStatus('repairing');
+    repairAndReload();
+  }, []);
 
   const requestUpdate = useCallback(() => {
     if (reloadAfterUpdate.current) return;
@@ -29,7 +41,16 @@ const PwaStatus = () => {
         if (!activated) {
           reloadAfterUpdate.current = false;
           setStatus('latest');
+          return;
         }
+
+        activationTimer.current = setTimeout(() => {
+          if (reloadAfterUpdate.current) {
+            console.warn('[PWA] controllerchange not received, reloading anyway.');
+            reloadAfterUpdate.current = false;
+            window.location.reload();
+          }
+        }, ACTIVATION_FALLBACK_DELAY);
       })
       .catch((error) => {
         console.error('[PWA] Update failed:', error);
@@ -53,6 +74,7 @@ const PwaStatus = () => {
 
     const onControllerChange = () => {
       if (reloadAfterUpdate.current) {
+        clearTimeout(activationTimer.current);
         reloadAfterUpdate.current = false;
         window.location.reload();
       }
@@ -62,6 +84,7 @@ const PwaStatus = () => {
     window.addEventListener('online', onOnline);
     window.addEventListener('offline', onOffline);
     window.addEventListener('pwa-update-request', requestUpdate);
+    window.addEventListener('pwa-repair-request', requestRepair);
 
     navigator.serviceWorker?.addEventListener(
       'controllerchange',
@@ -125,13 +148,15 @@ const PwaStatus = () => {
       window.removeEventListener('online', onOnline);
       window.removeEventListener('offline', onOffline);
       window.removeEventListener('pwa-update-request', requestUpdate);
+      window.removeEventListener('pwa-repair-request', requestRepair);
+      clearTimeout(activationTimer.current);
 
       navigator.serviceWorker?.removeEventListener(
         'controllerchange',
         onControllerChange
       );
     };
-  }, [requestUpdate]);
+  }, [requestUpdate, requestRepair]);
 
   const offline = !online;
 
@@ -143,12 +168,14 @@ const PwaStatus = () => {
     'latest',
     'error',
     'updateError',
+    'repairing',
   ].includes(status);
 
   const isPreparing = !offline && [
     'checking',
     'installing',
     'updating',
+    'repairing',
   ].includes(status);
 
   if (!visible || !('serviceWorker' in navigator)) {
@@ -163,6 +190,7 @@ const PwaStatus = () => {
     latest: 'Application à jour',
     error: 'Mode hors ligne indisponible',
     updateError: 'Mise à jour impossible',
+    repairing: 'Réparation de l’application',
   };
 
   const messageByStatus = {
@@ -173,6 +201,7 @@ const PwaStatus = () => {
     latest: 'Aucune nouvelle version disponible.',
     error: 'La mise en cache a échoué. L’application reste utilisable avec une connexion.',
     updateError: 'Impossible de rechercher ou d’activer la mise à jour. La version actuelle reste active.',
+    repairing: 'Suppression du cache hors ligne puis rechargement. Vos sauvegardes sont conservées.',
   };
 
   const title = offline ? 'Vous êtes hors ligne' : titleByStatus[status];
@@ -189,6 +218,7 @@ const PwaStatus = () => {
     checking: 'info',
     installing: 'info',
     updating: 'info',
+    repairing: 'info',
     update: 'info',
     latest: 'success',
   };
@@ -206,6 +236,16 @@ const PwaStatus = () => {
       </Button>
     ) : null;
 
+  const repairAction = !offline && (status === 'error' || status === 'updateError') ? (
+    <Button
+      color="inherit"
+      size="small"
+      onClick={requestRepair}
+    >
+      Réparer
+    </Button>
+  ) : null;
+
   return (
     <Snackbar
       open
@@ -219,7 +259,7 @@ const PwaStatus = () => {
       <Alert
         severity={severity}
         role="status"
-        action={updateAction}
+        action={updateAction || repairAction}
         sx={{ width: '100%', maxWidth: 680, boxSizing: 'border-box' }}
       >
         <AlertTitle>{title}</AlertTitle>

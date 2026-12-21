@@ -1,5 +1,7 @@
 /* eslint-disable */
 
+import { claimAutoRepair, repairAndReload } from './pwaUpdate.mjs';
+
 const isLocalhost = Boolean(
   window.location.hostname === 'localhost' ||
   window.location.hostname === '[::1]' ||
@@ -7,6 +9,53 @@ const isLocalhost = Boolean(
     /^127(?:\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)){3}$/
   )
 );
+
+const UPDATE_CHECK_INTERVAL = 30 * 60 * 1000;
+const UPDATE_CHECK_MIN_GAP = 60 * 1000;
+
+let currentRegistration = null;
+let lastUpdateCheck = 0;
+let updateChecksInstalled = false;
+
+// Une PWA installée reste souvent ouverte en arrière-plan sans jamais
+// « naviguer » : Chrome ne revérifie alors pas le service worker. On force
+// donc une vérification au retour au premier plan, au retour du réseau et
+// périodiquement.
+export function checkForUpdate({ force = false } = {}) {
+  const now = Date.now();
+
+  if (!currentRegistration || !navigator.onLine) return;
+  if (!force && now - lastUpdateCheck < UPDATE_CHECK_MIN_GAP) return;
+
+  lastUpdateCheck = now;
+  currentRegistration.update().catch((error) => {
+    console.warn('[PWA] Update check failed:', error);
+  });
+}
+
+function installUpdateChecks() {
+  if (updateChecksInstalled) return;
+  updateChecksInstalled = true;
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') checkForUpdate();
+  });
+  window.addEventListener('online', () => checkForUpdate());
+  setInterval(() => checkForUpdate(), UPDATE_CHECK_INTERVAL);
+}
+
+// Chunk introuvable (ancien déploiement purgé, cache corrompu…) : on répare
+// automatiquement, une seule fois par minute pour éviter toute boucle.
+function installSelfHeal() {
+  window.addEventListener('vite:preloadError', (event) => {
+    event.preventDefault?.();
+
+    if (claimAutoRepair()) {
+      console.warn('[PWA] Chunk loading failed, repairing…', event.payload);
+      repairAndReload();
+    }
+  });
+}
 
 export function register(config) {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) {
@@ -17,28 +66,35 @@ export function register(config) {
 
   if (publicUrl.origin !== window.location.origin) return;
 
-  window.addEventListener('load', () => {
+  installSelfHeal();
+
+  const start = () => {
     const swUrl = `${import.meta.env.BASE_URL}service-worker.js`;
+
+    installUpdateChecks();
 
     if (isLocalhost) {
       checkValidServiceWorker(swUrl, config);
-
-      navigator.serviceWorker.ready.then(() => {
-        console.log(
-          'This web app is being served cache-first by a service worker.'
-        );
-      });
     } else {
       registerValidSW(swUrl, config);
     }
-  });
+  };
+
+  // Si « load » est déjà passé (script chargé tardivement), l'écouteur ne
+  // se déclencherait jamais et le SW ne serait jamais enregistré.
+  if (document.readyState === 'complete') {
+    start();
+  } else {
+    window.addEventListener('load', start, { once: true });
+  }
 }
 
 function registerValidSW(swUrl, config) {
   config?.onProgress?.('checking');
 
-  navigator.serviceWorker.register(swUrl)
+  navigator.serviceWorker.register(swUrl, { updateViaCache: 'none' })
     .then((registration) => {
+      currentRegistration = registration;
       const observedWorkers = new WeakSet();
 
       const observeWorker = (worker) => {

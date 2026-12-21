@@ -12,6 +12,28 @@
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
     <title>PokéApp</title>
+    <script>
+      // Garde-fou : si l'application contrôlée par un service worker n'a pas
+      // démarré au bout de 15 s (cache corrompu, ancien bundle introuvable…),
+      // on désenregistre le SW, on vide les caches (les sauvegardes sont dans
+      // le localStorage, intactes) et on recharge — une seule fois par minute.
+      (function () {
+        if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return;
+        setTimeout(function () {
+          if (window.pokeAppBooted) return;
+          try {
+            var last = Number(sessionStorage.getItem('pwa-auto-repair')) || 0;
+            if (Date.now() - last < 60000) return;
+            sessionStorage.setItem('pwa-auto-repair', String(Date.now()));
+          } catch (e) { return; }
+          var done = function () { location.reload(); };
+          navigator.serviceWorker.getRegistrations()
+            .then(function (regs) { return Promise.all(regs.map(function (r) { return r.unregister(); })); })
+            .then(function () { return window.caches ? caches.keys().then(function (keys) { return Promise.all(keys.map(function (k) { return caches.delete(k); })); }) : null; })
+            .then(done, done);
+        }, 15000);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

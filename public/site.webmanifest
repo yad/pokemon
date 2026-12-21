@@ -1,6 +1,11 @@
 {
+    "id": "/",
     "name": "PokéApp",
     "short_name": "PokéApp",
+    "description": "Gérez vos profils et suivez votre progression dans le Pokédex.",
+    "lang": "fr",
+    "start_url": "/",
+    "scope": "/",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",

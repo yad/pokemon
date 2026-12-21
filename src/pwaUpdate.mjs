@@ -1,6 +1,21 @@
 const INSTALL_TIMEOUT = 60000;
+const UPDATE_TIMEOUT = 20000;
+const REGISTRATION_TIMEOUT = 10000;
+const REPAIR_GUARD_KEY = 'pwa-auto-repair';
+const REPAIR_GUARD_DELAY = 60000;
 
-function waitForInstallation(registration, worker) {
+function withTimeout(promise, ms, message) {
+  let timeout;
+
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => {
+      timeout = setTimeout(() => reject(new Error(message)), ms);
+    }),
+  ]).finally(() => clearTimeout(timeout));
+}
+
+function waitForInstallation(registration, worker, timeoutMs) {
   return new Promise((resolve, reject) => {
     if (!worker) {
       resolve(null);
@@ -32,19 +47,27 @@ function waitForInstallation(registration, worker) {
       reject(new Error(
         'Délai dépassé pendant l’installation du service worker.'
       ));
-    }, INSTALL_TIMEOUT);
+    }, timeoutMs);
 
     worker.addEventListener('statechange', onStateChange);
     onStateChange();
   });
 }
 
-export async function updatePwa(serviceWorker) {
+export async function updatePwa(serviceWorker, {
+  installTimeout = INSTALL_TIMEOUT,
+  updateTimeout = UPDATE_TIMEOUT,
+  registrationTimeout = REGISTRATION_TIMEOUT,
+} = {}) {
   if (!serviceWorker) {
     throw new Error('Ce navigateur ne prend pas en charge les mises à jour PWA.');
   }
 
-  const registration = await serviceWorker.getRegistration();
+  const registration = await withTimeout(
+    serviceWorker.getRegistration(),
+    registrationTimeout,
+    'Délai dépassé pendant la lecture de l’enregistrement PWA.'
+  );
 
   if (!registration) {
     throw new Error('Aucune PWA enregistrée.');
@@ -53,12 +76,17 @@ export async function updatePwa(serviceWorker) {
   let worker = registration.waiting;
 
   if (!worker) {
-    await registration.update();
+    // update() peut rester suspendu (réseau capricieux) : on borne l'attente.
+    await withTimeout(
+      registration.update(),
+      updateTimeout,
+      'Délai dépassé pendant la recherche de mise à jour.'
+    );
 
     worker = registration.installing;
 
     if (worker) {
-      await waitForInstallation(registration, worker);
+      await waitForInstallation(registration, worker, installTimeout);
     }
 
     worker = registration.waiting || (
@@ -79,9 +107,87 @@ export async function updatePwa(serviceWorker) {
     return true;
   }
 
-  if (worker.state === 'activated') {
-    return false;
+  return false;
+}
+
+/**
+ * Récupération « tout remettre à zéro » : désenregistre tous les service
+ * workers et vide tous les caches de l'origine. Ne touche PAS au
+ * localStorage (les sauvegardes y vivent).
+ */
+export async function resetPwa({
+  serviceWorker = globalThis.navigator?.serviceWorker,
+  cacheStorage = globalThis.caches,
+} = {}) {
+  const result = { unregistered: 0, deletedCaches: 0, errors: [] };
+
+  if (serviceWorker?.getRegistrations) {
+    try {
+      const registrations = await serviceWorker.getRegistrations();
+      const outcomes = await Promise.allSettled(
+        registrations.map((registration) => registration.unregister())
+      );
+
+      outcomes.forEach((outcome) => {
+        if (outcome.status === 'fulfilled') {
+          result.unregistered += outcome.value ? 1 : 0;
+        } else {
+          result.errors.push(outcome.reason);
+        }
+      });
+    } catch (error) {
+      result.errors.push(error);
+    }
   }
 
-  return false;
+  if (cacheStorage?.keys) {
+    try {
+      const keys = await cacheStorage.keys();
+      const outcomes = await Promise.allSettled(
+        keys.map((key) => cacheStorage.delete(key))
+      );
+
+      outcomes.forEach((outcome) => {
+        if (outcome.status === 'fulfilled') {
+          result.deletedCaches += outcome.value ? 1 : 0;
+        } else {
+          result.errors.push(outcome.reason);
+        }
+      });
+    } catch (error) {
+      result.errors.push(error);
+    }
+  }
+
+  return result;
+}
+
+/**
+ * Garde-fou anti-boucle pour les réparations automatiques : une seule
+ * tentative par minute et par onglet (sessionStorage).
+ */
+export function claimAutoRepair(storage = globalThis.sessionStorage, now = Date.now()) {
+  try {
+    const last = Number(storage.getItem(REPAIR_GUARD_KEY)) || 0;
+
+    if (now - last < REPAIR_GUARD_DELAY) {
+      return false;
+    }
+
+    storage.setItem(REPAIR_GUARD_KEY, String(now));
+    return true;
+  } catch {
+    // Sans stockage on ne peut pas garantir l'absence de boucle : on s'abstient.
+    return false;
+  }
+}
+
+export async function repairAndReload(options = {}) {
+  const { reload = () => globalThis.location.reload(), ...resetOptions } = options;
+
+  try {
+    await resetPwa(resetOptions);
+  } finally {
+    reload();
+  }
 }

@@ -8,7 +8,7 @@
 // service worker, and the Workbox build step will be skipped.
 
 import { clientsClaim } from 'workbox-core';
-import { precacheAndRoute, createHandlerBoundToURL, matchPrecache } from 'workbox-precaching';
+import { precacheAndRoute, cleanupOutdatedCaches, matchPrecache } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
 import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
 
@@ -19,6 +19,10 @@ clientsClaim();
 // This variable must be present somewhere in your service worker file,
 // even if you decide not to use precaching. See https://cra.link/PWA
 precacheAndRoute(self.__WB_MANIFEST);
+
+// Supprime les précaches des anciennes versions de Workbox (sinon ils
+// s'accumulent et finissent par saturer le quota de stockage).
+cleanupOutdatedCaches();
 
 const IMAGE_CACHE = 'pokemon-images-v1';
 const MAX_CACHED_IMAGES = 100;
@@ -67,6 +71,35 @@ registerRoute(
   }
 );
 
+const indexUrl = import.meta.env.BASE_URL + 'index.html';
+
+// Navigation résiliente : si le précache a été purgé par le navigateur
+// (pression de stockage), createHandlerBoundToURL lèverait une exception et
+// l'application ne s'ouvrirait plus du tout. On retombe donc sur le réseau,
+// puis sur une page de secours.
+const navigationHandler = async ({ request }) => {
+  try {
+    const shell = await matchPrecache(indexUrl);
+    if (shell) {
+      return shell;
+    }
+  } catch (error) {
+    console.warn('Unable to read cached app shell:', error);
+  }
+
+  try {
+    return await fetch(request);
+  } catch (error) {
+    return new Response(
+      '<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PokéApp</title>' +
+      '<body style="font-family:sans-serif;padding:2rem"><h1>Hors ligne</h1>' +
+      '<p>L\u2019application n\u2019a pas pu être chargée. Vérifiez la connexion puis réessayez.</p>' +
+      '<button onclick="location.reload()">Réessayer</button></body></html>',
+      { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
+    );
+  }
+};
+
 // Set up App Shell-style routing, so that all navigation requests
 // are fulfilled with your index.html shell. Learn more at
 // https://developers.google.com/web/fundamentals/architecture/app-shell
@@ -89,7 +122,7 @@ registerRoute(
 
     return true;
   },
-  createHandlerBoundToURL(import.meta.env.BASE_URL + 'index.html')
+  navigationHandler
 );
 
 self.addEventListener('message', (event) => {
@@ -117,11 +150,36 @@ self.addEventListener('message', (event) => {
 
 let interval = setInterval(() => { }, 10000000000000);
 
+// Les rencontres dépendent de la sauvegarde et de la minute courante
+// (graine horaire) : inutile de tout recalculer chaque seconde.
+let lastSignature = null;
+
 const handleNotifications = () => {
   clearInterval(interval);
   interval = setInterval(() => {
+    // Une exception non rattrapée ici se répéterait chaque seconde.
+    try {
+      checkEncounters();
+    } catch (error) {
+      console.warn('Unable to refresh encounter notifications:', error);
+    }
+  }, 1000);
+};
+
+const checkEncounters = () => {
     const { baseUrl, storage } = context;
-    const allSaves = JSON.parse(storage);
+
+    if (!storage || (self.Notification && self.Notification.permission !== 'granted')) {
+      return;
+    }
+
+    const signature = `${storage}|${Math.floor(Date.now() / 60000)}`;
+    if (signature === lastSignature) {
+      return;
+    }
+    lastSignature = signature;
+
+    const allSaves = JSON.parse(storage) || {};
 
     const trainer = getLastSaveProfile(allSaves);
     const save = migrateImageIdentifiers(allSaves[trainer] || {});
@@ -183,7 +241,6 @@ const handleNotifications = () => {
         displayedNotifications.push(key);
       }
     })
-  }, 1000);
 };
 
 handleNotifications();

@@ -37,6 +37,9 @@ const theme = createTheme({
 const root = createRoot(document.getElementById('root'));
 root.render(<React.StrictMode><BrowserRouter><ThemeProvider theme={theme}><LegacyThemeProvider theme={theme}><CssBaseline /><PwaStatus /><App /></LegacyThemeProvider></ThemeProvider></BrowserRouter></React.StrictMode>);
 
+// Signale au garde-fou d'index.html que l'application a bien démarré.
+window.pokeAppBooted = true;
+
 // If you want your app to work offline and load faster, you can change
 // unregister() to register() below. Note this comes with some pitfalls.
 // Learn more about service workers: https://cra.link/PWA
@@ -60,12 +63,25 @@ const registerNotifications = () => {
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.ready.
       then((registration) => {
-        setInterval(() => registration.active.postMessage({
-          "type": 'STORAGE_SAVE',
-          "storage": localStorage.getItem("pkmn-save"),
-          "baseUrl": window.location.origin,
-          "timestamp": Date.now()
-        }), 1000);
+        setInterval(() => {
+          // `active` peut être null pendant une mise à jour ou après une
+          // réparation : on ne doit pas lever d'exception chaque seconde.
+          const worker = navigator.serviceWorker.controller || registration.active;
+          if (!worker) {
+            return;
+          }
+
+          try {
+            worker.postMessage({
+              "type": 'STORAGE_SAVE',
+              "storage": localStorage.getItem("pkmn-save"),
+              "baseUrl": window.location.origin,
+              "timestamp": Date.now()
+            });
+          } catch (error) {
+            console.warn('Unable to sync save with service worker:', error);
+          }
+        }, 1000);
       }).
       catch((error) => {
         console.error(error.message);
