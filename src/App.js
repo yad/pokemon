@@ -407,7 +407,7 @@ const App = () => {
 
   let mainPaddingBottom = "8px";
   if (hasFooter) {
-    mainPaddingBottom = "0px";
+    mainPaddingBottom = route.page === "character" ? "64px" : "0px";
   } else if (showBottomNav) {
     mainPaddingBottom = "72px";
   }
@@ -415,16 +415,16 @@ const App = () => {
   return (
     <>
       <div className={`app-shell ${route.page === "encounters" ? "encounters-shell" :
-          route.page === "pokamera" ? "pokamera-shell" :
-            route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
+        route.page === "pokamera" ? "pokamera-shell" :
+          route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
         }`}>
         {renderMenu()}
         <main
           className={
             route.page === "character" ? "character-main" :
-            route.page === "encounters" ? "encounters-main" :
-            route.page === "pokamera" ? "pokamera-main" :
-            route.page === "pokemonDetails" ? "pokemon-details-main" : ""
+              route.page === "encounters" ? "encounters-main" :
+                route.page === "pokamera" ? "pokamera-main" :
+                  route.page === "pokemonDetails" ? "pokemon-details-main" : ""
           }
           style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
         >

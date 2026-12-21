@@ -31,7 +31,7 @@ const useStyles = makeStyles(() => ({
         backgroundRepeat: "no-repeat",
         margin: "8px 16px",
         flex: "1 1 0",
-        minHeight: "120px",
+        minHeight: 0,
         animation: `$bounce 2s infinite linear`,
     },
     cardContent: {
@@ -85,7 +85,7 @@ const Character = ({ character, region, message, options, action }) => {
     const color1 = getColor(useCharacter.characterType);
     const color2 = getColor(useCharacter.characterType);
     const cardBg = `linear-gradient(135deg, ${color2} 50%, ${color1} 50%)`;
-    const cardHeight = "calc(100dvh - 208px)";
+    const cardHeight = "100%";
 
     const renderOptions = () => {
         if (options) {
