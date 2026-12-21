@@ -426,7 +426,10 @@ const App = () => {
                 route.page === "pokamera" ? "pokamera-main" :
                   route.page === "pokemonDetails" ? "pokemon-details-main" : ""
           }
-          style={{ paddingTop: trainer ? "64px" : "24px", paddingBottom: mainPaddingBottom }}
+          style={{
+            paddingTop: route.page === "character" ? "72px" : trainer ? "64px" : "24px",
+            paddingBottom: mainPaddingBottom
+          }}
         >
           {render()}
         </main>
