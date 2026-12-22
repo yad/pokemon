@@ -241,7 +241,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                   onClick={share}
                   sx={{ "&.Mui-disabled img": { filter: "grayscale(1)", opacity: 0.4 } }}
                 >
-                  <Box component="img" src="/img/adventure.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+                  <Box component="img" src="/img/share.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
                 </IconButton>
               </span>
             </Tooltip>
@@ -252,7 +252,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
             </Tooltip>
             <Tooltip title="Nouvelle équipe">
               <IconButton color="primary" aria-label="Nouvelle équipe" onClick={createTeam}>
-                <Box component="img" src="/img/pokeball.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
+                <Box component="img" src="/img/new.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
               </IconButton>
             </Tooltip>
           </Box>

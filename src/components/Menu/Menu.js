@@ -247,7 +247,7 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             );
           })}
           {'serviceWorker' in navigator && (
-            <div>
+            <>
               <ListItemButton onClick={() => {
                 handleDrawerClose();
                 window.dispatchEvent(new Event('pwa-update-request'));
@@ -256,10 +256,10 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
                 <ListItemText primary="Mettre à jour l'application" />
               </ListItemButton>
               <Divider />
-            </div>
+            </>
           )}
           {'serviceWorker' in navigator && (
-            <div>
+            <>
               <ListItemButton onClick={() => {
                 handleDrawerClose();
                 window.dispatchEvent(new Event('pwa-repair-request'));
@@ -268,7 +268,7 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
                 <ListItemText primary="Réparer l'application" />
               </ListItemButton>
               <Divider />
-            </div>
+            </>
           )}
         </List>
       </Drawer>
