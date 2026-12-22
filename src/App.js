@@ -406,8 +406,12 @@ const App = () => {
   ];
 
   let mainPaddingBottom = "8px";
+
   if (hasFooter) {
-    mainPaddingBottom = route.page === "character" ? "64px" : "0px";
+    mainPaddingBottom =
+      ["character", "encounters"].includes(route.page)
+        ? "64px"
+        : "0px";
   } else if (showBottomNav) {
     mainPaddingBottom = "72px";
   }
