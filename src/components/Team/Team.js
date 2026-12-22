@@ -52,6 +52,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   const [teamIndex, setTeamIndex] = useState(0);
   const [teamNameDraft, setTeamNameDraft] = useState(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [pokemonToRemove, setPokemonToRemove] = useState(null);
 
   const storedTeams = teams[region] || [];
   let teamCollections = [];
@@ -105,6 +106,23 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
     if (normalizedName && !hasTeamName(teamCollections, name, activeTeamIndex)) {
       updateTeamName(name);
     }
+  };
+
+  const movePokemon = (index, direction) => {
+    const targetIndex = index + direction;
+
+    if (targetIndex < 0 || targetIndex >= members.length) {
+      return;
+    }
+
+    const reorderedMembers = [...members];
+
+    [reorderedMembers[index], reorderedMembers[targetIndex]] = [
+      reorderedMembers[targetIndex],
+      reorderedMembers[index]
+    ];
+
+    updateTeam(reorderedMembers.map(({ key }) => key));
   };
 
   const pick = ({ key }) => {
@@ -225,14 +243,57 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                         >
                           {pokemon.name}
                         </Typography>
-                        <IconButton
-                          color="inherit"
-                          onClick={() => updateTeam(members.filter(({ baseKey }) => baseKey !== pokemon.baseKey).map(({ key }) => key))}
-                          aria-label={`Retirer ${pokemon.name} de l'équipe`}
-                          sx={{ minWidth: 48, minHeight: 48, ml: 1 }}
-                        >
-                          <Box component="img" src="/img/delete.svg" alt="" aria-hidden="true" sx={{ width: 24, height: 24 }} />
-                        </IconButton>
+                        <Box sx={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          ml: 1,
+                          flexShrink: 0
+                        }}>
+                          <IconButton
+                            color="inherit"
+                            onClick={() => movePokemon(index, -1)}
+                            disabled={index === 0}
+                            aria-label={`Déplacer ${pokemon.name} vers le haut`}
+                            sx={{ width: 40, height: 40 }}
+                          >
+                            <Box
+                              component="img"
+                              src="/img/up.svg"
+                              alt=""
+                              sx={{ width: 24, height: 24 }}
+                            />
+                          </IconButton>
+
+                          <IconButton
+                            color="inherit"
+                            onClick={() => movePokemon(index, 1)}
+                            disabled={index === members.length - 1}
+                            aria-label={`Déplacer ${pokemon.name} vers le bas`}
+                            sx={{ width: 40, height: 40 }}
+                          >
+                            <Box
+                              component="img"
+                              src="/img/down.svg"
+                              alt=""
+                              sx={{ width: 24, height: 24 }}
+                            />
+                          </IconButton>
+
+                          <IconButton
+                            color="inherit"
+                            onClick={() => setPokemonToRemove(pokemon)}
+                            aria-label={`Retirer ${pokemon.name} de l'équipe`}
+                            sx={{ width: 40, height: 40 }}
+                          >
+                            <Box
+                              component="img"
+                              src="/img/delete.svg"
+                              alt=""
+                              sx={{ width: 24, height: 24 }}
+                            />
+                          </IconButton>
+                        </Box>
                       </CardContent>
                     </Card>
                   ) : (
@@ -306,6 +367,38 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
         <DialogActions sx={{ flexWrap: "wrap", p: 2 }}>
           <Button onClick={() => setConfirmDelete(false)} sx={{ minHeight: 48 }}>Annuler</Button>
           <Button color="error" onClick={deleteTeam} sx={{ minHeight: 48 }}>Supprimer</Button>
+        </DialogActions>
+      </Dialog>
+
+      <Dialog
+        open={pokemonToRemove !== null}
+        onClose={() => setPokemonToRemove(null)}
+      >
+        <DialogTitle>Retirer ce Pokémon ?</DialogTitle>
+
+        <DialogContent>
+          Voulez-vous vraiment retirer{" "}
+          <strong>{pokemonToRemove?.name}</strong> de votre équipe ?
+        </DialogContent>
+
+        <DialogActions>
+          <Button onClick={() => setPokemonToRemove(null)}>
+            Annuler
+          </Button>
+
+          <Button
+            color="error"
+            onClick={() => {
+              updateTeam(
+                members
+                  .filter((member) => member.key !== pokemonToRemove.key)
+                  .map((member) => member.key)
+              );
+              setPokemonToRemove(null);
+            }}
+          >
+            Confirmer
+          </Button>
         </DialogActions>
       </Dialog>
 
