@@ -27,7 +27,7 @@ import ListItemText from '@mui/material/ListItemText';
 import CircularProgress from '@mui/material/CircularProgress';
 import LinearProgress from '@mui/material/LinearProgress';
 import { Icon } from '@mui/material';
-import {getConfig} from "../../core";
+import { getConfig } from "../../core";
 
 const drawerWidth = 240;
 
@@ -125,9 +125,9 @@ const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, di
   return (
     <>
       <Typography variant="caption" style={{ position: "absolute", right, width: "56px", textAlign: "center", padding: 2, color: "gold" }}>
-        <div style={{color: "gold"}}>{variantsNumber}</div>
+        <div style={{ color: "gold" }}>{variantsNumber}</div>
         <hr style={{ margin: "2px 4px 2px 4px", border: "2px solid", width, color: "gold" }} />
-        <div style={{color: "gold"}}>{maxVariants}</div>
+        <div style={{ color: "gold" }}>{maxVariants}</div>
       </Typography>
       <CircularProgress size={56} style={{ position: "absolute", right, padding: "1px", transform: "rotate(180deg)", color: "gold" }} variant="determinate" color="inherit" value={variantsPercent} />
       <div style={{ border: "6px solid", borderRadius: "50%", width: "12px", position: "absolute", "right": right + dotOffset, color: "gold" }}></div>
@@ -200,7 +200,7 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
 
           {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, displayVariants)}
           {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent, displayVariants)}
-          <LinearProgress style={{position:"absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />
+          <LinearProgress style={{ position: "absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />
         </Toolbar>
       </AppBar>
       <Drawer
@@ -223,47 +223,52 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             const { label, img, action, danger, group } = item;
             const startsGroup = index > 0 && group !== menu[index - 1].group;
             return (
-            <div key={label}>
-              {startsGroup && <Divider sx={{ borderBottomWidth: 2 }} />}
-              <ListItemButton sx={danger ? { color: "error.main" } : {}} onClick={() => {
-                handleDrawerClose();
-                if (item.submenu) {
-                  setSubmenu(item);
-                } else if (item.confirmName) {
-                  setTypedName("");
-                  setDangerItem(item);
-                } else {
-                  action();
-                }
-              }}>
-                <ListItemIcon>
-                  <Icon style={{ overflow: "visible" }}>
-                    <img src={`img/${img}.svg`} height={24} width={24} alt="" />
-                  </Icon>
-                </ListItemIcon>
-                <ListItemText primary={label} />
-              </ListItemButton>
-              <Divider />
-            </div>
+              <div key={label}>
+                <ListItemButton sx={danger ? { color: "error.main" } : {}} onClick={() => {
+                  handleDrawerClose();
+                  if (item.submenu) {
+                    setSubmenu(item);
+                  } else if (item.confirmName) {
+                    setTypedName("");
+                    setDangerItem(item);
+                  } else {
+                    action();
+                  }
+                }}>
+                  <ListItemIcon>
+                    <Icon style={{ overflow: "visible" }}>
+                      <img src={`img/${img}.svg`} height={24} width={24} alt="" />
+                    </Icon>
+                  </ListItemIcon>
+                  <ListItemText primary={label} />
+                </ListItemButton>
+                <Divider />
+              </div>
             );
           })}
           {'serviceWorker' in navigator && (
-            <ListItemButton onClick={() => {
-              handleDrawerClose();
-              window.dispatchEvent(new Event('pwa-update-request'));
-            }}>
-              <ListItemIcon><SystemUpdateAltIcon /></ListItemIcon>
-              <ListItemText primary="Mettre à jour l'application" secondary="Redémarre si une mise à jour est disponible" />
-            </ListItemButton>
+            <div>
+              <ListItemButton onClick={() => {
+                handleDrawerClose();
+                window.dispatchEvent(new Event('pwa-update-request'));
+              }}>
+                <ListItemIcon><SystemUpdateAltIcon /></ListItemIcon>
+                <ListItemText primary="Mettre à jour l'application" />
+              </ListItemButton>
+              <Divider />
+            </div>
           )}
           {'serviceWorker' in navigator && (
-            <ListItemButton onClick={() => {
-              handleDrawerClose();
-              window.dispatchEvent(new Event('pwa-repair-request'));
-            }}>
-              <ListItemIcon><BuildCircleIcon /></ListItemIcon>
-              <ListItemText primary="Réparer l'application" secondary="Vide le cache hors ligne et recharge ; les sauvegardes sont conservées" />
-            </ListItemButton>
+            <div>
+              <ListItemButton onClick={() => {
+                handleDrawerClose();
+                window.dispatchEvent(new Event('pwa-repair-request'));
+              }}>
+                <ListItemIcon><BuildCircleIcon /></ListItemIcon>
+                <ListItemText primary="Réparer l'application" />
+              </ListItemButton>
+              <Divider />
+            </div>
           )}
         </List>
       </Drawer>

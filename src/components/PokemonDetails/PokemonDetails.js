@@ -1,14 +1,17 @@
+
+import { useState } from "react";
 import { makeStyles } from '@mui/styles';
 import Button from '@mui/material/Button';
+import IconButton from '@mui/material/IconButton';
+import Dialog from '@mui/material/Dialog';
+import DialogTitle from '@mui/material/DialogTitle';
+import DialogContent from '@mui/material/DialogContent';
+import DialogActions from '@mui/material/DialogActions';
 import Typography from '@mui/material/Typography';
 import Chip from '@mui/material/Chip';
 import Stack from '@mui/material/Stack';
-import Accordion from '@mui/material/Accordion';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import { getColor, getTypeLabel, getImageUrl } from "../../core";
-import QrCode from "../QrCode"
+import QrCode from "../QrCode";
 
 const useStyles = makeStyles(() => ({
     sheet: {
@@ -20,6 +23,26 @@ const useStyles = makeStyles(() => ({
         color: "#FFFFFF",
         boxShadow: "0 10px 30px rgba(0,0,0,.25)",
         animation: "$enter .5s ease-out both",
+    },
+    qrButton: {
+        position: "absolute",
+        top: 12,
+        right: 12,
+        zIndex: 2,
+        width: 44,
+        height: 44,
+        padding: 8,
+        background: "rgba(255,255,255,.95)",
+        boxShadow: "0 2px 8px rgba(0,0,0,.2)",
+        "&:hover": {
+            background: "#FFFFFF",
+            transform: "scale(1.05)",
+        },
+    },
+    qrIcon: {
+        width: 28,
+        height: 28,
+        objectFit: "contain",
     },
     hero: {
         position: "relative",
@@ -59,24 +82,17 @@ const useStyles = makeStyles(() => ({
         background: "rgba(0,0,0,.18)",
         textAlign: "left",
     },
-    qr: {
-        margin: "0 16px 16px",
-        padding: 16,
-        borderRadius: "16px!important",
-        overflow: "hidden",
-        background: "rgba(255,255,255,.92)",
-        color: "#222",
+    qrContent: {
         textAlign: "center",
-        "&.Mui-expanded": {
-            margin: "0 16px 16px",
-        },
-        "&:before": {
-            display: "none",
-        },
+        padding: "8px 16px 16px",
     },
     qrcode: {
         width: "min(70vw, 260px)",
         margin: "8px auto",
+        "& canvas": {
+            width: "100% !important",
+            height: "auto !important",
+        },
     },
     action: {
         display: "block",
@@ -106,6 +122,8 @@ const useStyles = makeStyles(() => ({
 
 const PokemonDetails = ({ pokemon, region, action }) => {
     const classes = useStyles();
+    const [qrOpen, setQrOpen] = useState(false);
+
     const color1 = getColor(pokemon.type1);
     const color2 = getColor(pokemon.type2);
     const textColor = "#FFFFFF";
@@ -120,44 +138,140 @@ const PokemonDetails = ({ pokemon, region, action }) => {
     const texts = [displayText, ...displayTexts].filter(Boolean);
 
     return (
-        <article className={classes.sheet} style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`, color: textColor }}>
-            <div className={classes.hero}>
-                <img
-                    className={`${classes.image} ${pokemon.mod === "ultimates" ? classes.imageUltimates : ""}`}
-                    src={getImageUrl(pokemon.img)}
-                    alt={pokemon.name}
-                />
-            </div>
-            <div className={classes.body}>
-                <Typography variant="h4" component="h2">{pokemon.name}</Typography>
-                {pokemon.modifier && <Typography variant="h6" component="h3">{pokemon.modifier}</Typography>}
-                <Stack direction="row" spacing={1} sx={{ justifyContent: "center", mt: 1 }}>
-                    {[...new Set([pokemon.type1, pokemon.type2].filter(Boolean))].map((type) => (
-                        <Chip key={type} size="small" label={getTypeLabel(type)} sx={{ bgcolor: "rgba(0,0,0,.3)", color: "#FFFFFF", fontWeight: 700 }} />
-                    ))}
-                    {region && <Chip size="small" variant="outlined" label={region} sx={{ color: "inherit", borderColor: "currentColor", textTransform: "capitalize" }} />}
-                </Stack>
-                {texts.length > 0 && (
-                    <div className={classes.text}>
-                        {texts.map((text, index) => (
-                            <Typography key={index} variant="body1" sx={{ mt: index ? 1.5 : 0 }}>{text}</Typography>
-                        ))}
-                    </div>
-                )}
-            </div>
-            <Accordion className={classes.qr} disableGutters elevation={0}>
-                <AccordionSummary expandIcon={<ExpandMoreIcon />}>
-                    <Typography variant="subtitle1" component="h3" fontWeight={700}>Code Pokamera</Typography>
-                </AccordionSummary>
-                <AccordionDetails>
-                    <div className={classes.qrcode}><QrCode text={value}></QrCode></div>
-                    <Typography variant="body2">Partage ce Pokémon à un(e) ami(e), il lui suffit de passer ce code au Pokamera !</Typography>
-                </AccordionDetails>
-            </Accordion>
-            <Button className={classes.action} variant="outlined" onClick={action} sx={{ color: `${textColor} !important`, borderColor: `${textColor} !important` }}>Continuer</Button>
-        </article>
-    );
-}
+        <>
+            <article
+                className={classes.sheet}
+                style={{
+                    background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)`,
+                    color: textColor
+                }}
+            >
+                <IconButton
+                    className={classes.qrButton}
+                    aria-label="Afficher le code QR"
+                    onClick={() => setQrOpen(true)}
+                    size="large"
+                >
+                    <img
+                        className={classes.qrIcon}
+                        src="/img/pokamera.svg"
+                        alt=""
+                    />
+                </IconButton>
 
+                <div className={classes.hero}>
+                    <img
+                        className={`${classes.image} ${pokemon.mod === "ultimates" ? classes.imageUltimates : ""}`}
+                        src={getImageUrl(pokemon.img)}
+                        alt={pokemon.name}
+                    />
+                </div>
+
+                <div className={classes.body}>
+                    <Typography variant="h4" component="h2">
+                        {pokemon.name}
+                    </Typography>
+
+                    {pokemon.modifier && (
+                        <Typography variant="h6" component="h3">
+                            {pokemon.modifier}
+                        </Typography>
+                    )}
+
+                    <Stack
+                        direction="row"
+                        spacing={1}
+                        sx={{ justifyContent: "center", mt: 1 }}
+                    >
+                        {[...new Set([pokemon.type1, pokemon.type2].filter(Boolean))].map((type) => (
+                            <Chip
+                                key={type}
+                                size="small"
+                                label={getTypeLabel(type)}
+                                sx={{
+                                    bgcolor: "rgba(0,0,0,.3)",
+                                    color: "#FFFFFF",
+                                    fontWeight: 700
+                                }}
+                            />
+                        ))}
+
+                        {region && (
+                            <Chip
+                                size="small"
+                                variant="outlined"
+                                label={region}
+                                sx={{
+                                    color: "inherit",
+                                    borderColor: "currentColor",
+                                    textTransform: "capitalize"
+                                }}
+                            />
+                        )}
+                    </Stack>
+
+                    {texts.length > 0 && (
+                        <div className={classes.text}>
+                            {texts.map((text, index) => (
+                                <Typography
+                                    key={index}
+                                    variant="body1"
+                                    sx={{ mt: index ? 1.5 : 0 }}
+                                >
+                                    {text}
+                                </Typography>
+                            ))}
+                        </div>
+                    )}
+                </div>
+
+                <Button
+                    className={classes.action}
+                    variant="outlined"
+                    onClick={action}
+                    sx={{
+                        color: `${textColor} !important`,
+                        borderColor: `${textColor} !important`
+                    }}
+                >
+                    Continuer
+                </Button>
+            </article>
+
+            <Dialog
+                open={qrOpen}
+                onClose={() => setQrOpen(false)}
+                maxWidth="xs"
+                fullWidth
+            >
+                <DialogTitle sx={{ textAlign: "center", fontWeight: 700 }}>
+                    Code Pokamera
+                </DialogTitle>
+
+                <DialogContent>
+                    <div className={classes.qrContent}>
+                        <div className={classes.qrcode}>
+                            <QrCode text={value} />
+                        </div>
+
+                        <Typography variant="body2" color="text.secondary">
+                            Partage ce Pokémon à un(e) ami(e), il lui suffit
+                            de passer ce code au Pokamera !
+                        </Typography>
+                    </div>
+                </DialogContent>
+
+                <DialogActions sx={{ justifyContent: "center", pb: 2 }}>
+                    <Button
+                        onClick={() => setQrOpen(false)}
+                        variant="contained"
+                    >
+                        Fermer
+                    </Button>
+                </DialogActions>
+            </Dialog>
+        </>
+    );
+};
 
 export default PokemonDetails;
