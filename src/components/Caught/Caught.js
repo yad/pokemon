@@ -110,7 +110,7 @@ const useStyles = makeStyles(() => ({
     alignItems: 'center',
     gap: 12,
     background: 'linear-gradient(160deg, #d71920, #a90008)',
-    borderRadius: '24px 24px 0 0',
+    borderRadius: 0,
     boxShadow: '0 -8px 24px rgba(0,0,0,.2)',
   },
   ballGrid: {
