@@ -153,7 +153,13 @@ const useStyles = makeStyles(() => ({
     '50%': { transform: 'translateY(-12px)' },
   },
   '@media (max-width: 600px)': {
-    controls: { padding: '16px 16px max(14px, env(safe-area-inset-bottom))', gap: 10 },
+    wrapper: {
+      top: 56,
+    },
+    controls: {
+      padding: '16px 16px max(14px, env(safe-area-inset-bottom))',
+      gap: 10,
+    },
     ballGrid: { gap: 8 },
     ballName: { fontSize: '.9rem' },
     ballAmount: { fontSize: '.8rem' },
