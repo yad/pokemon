@@ -202,8 +202,27 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                         alt={pokemon.name}
                         sx={{ width: { xs: 112, sm: 140 }, height: 140, flexShrink: 0, objectFit: "contain", p: 1, animation: `${bounce} 2s infinite linear` }}
                       />
-                      <CardContent sx={{ display: "flex", flex: 1, minWidth: 0, alignItems: "center", justifyContent: "space-between", p: 1, "&:last-child": { pb: 1 } }}>
-                        <Typography variant="body1" noWrap sx={{ fontWeight: 700 }}>
+                      <CardContent sx={{
+                        display: "flex",
+                        flex: 1,
+                        minWidth: 0,
+                        alignItems: "flex-start",
+                        justifyContent: "space-between",
+                        p: 1,
+                        "&:last-child": { pb: 1 }
+                      }}>
+                        <Typography
+                          variant="h5"
+                          component="h2"
+                          sx={{
+                            fontWeight: 400,
+                            lineHeight: 1.3,
+                            textAlign: "left",
+                            flex: 1,
+                            minWidth: 0,
+                            overflowWrap: "anywhere"
+                          }}
+                        >
                           {pokemon.name}
                         </Typography>
                         <IconButton
