@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import {getColor, getConfig, getXpFormPokemonLevel, getImageUrl} from "../../core";
+import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl } from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -23,7 +23,7 @@ const messages = {
 };
 
 const getTimeoutDuration = (chance, successStatus) => {
-  const {fastCaught} = getConfig();
+  const { fastCaught } = getConfig();
   if (fastCaught) {
     return 100;
   }
@@ -39,7 +39,7 @@ const useStyles = makeStyles(() => {
     height: "200px",
     overflow: "hidden",
     animation: animationPokeball(chance, successStatus),
-   });
+  });
 
   const buildPokemonClasses = (chance, successStatus) => ({
     position: "absolute",
@@ -86,10 +86,10 @@ const useStyles = makeStyles(() => {
       overflow: "hidden",
     },
     center: {
-        position: "absolute",
-        top: "50%",
-        left: "50%",
-        transform: "translate(-50%,-50%)",
+      position: "absolute",
+      top: "50%",
+      left: "50%",
+      transform: "translate(-50%,-50%)",
     },
     ...pokeballClasses,
     ...pokemonClasses,
@@ -191,10 +191,10 @@ const useStyles = makeStyles(() => {
       "100%": { top: 0, transform: "scale(1)", filter: "drop-shadow(0 0 20px gold)" },
     },
     "@keyframes combat": {
-      "0%":   { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-      "25%":  { transform: "translate(-40%,-60%)" },
-      "50%":  { transform: "translate(-50%,-60%)" },
-      "75%":  { transform: "translate(-60%,-60%)" },
+      "0%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "25%": { transform: "translate(-40%,-60%)" },
+      "50%": { transform: "translate(-50%,-60%)" },
+      "75%": { transform: "translate(-60%,-60%)" },
       "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes enter-pokeball": {
@@ -226,10 +226,10 @@ const useStyles = makeStyles(() => {
     },
     "@keyframes pokemon-loose": {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
-      "10%":   { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-      "25%":  { transform: "translate(-40%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-      "50%":  { transform: "translate(-50%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
-      "75%":  { transform: "translate(-60%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "10%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "25%": { transform: "translate(-40%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "50%": { transform: "translate(-50%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
+      "75%": { transform: "translate(-60%,-60%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
       "100%": { transform: "translate(-50%,-50%)", "top": "216px", "left": "60%", "height": "250px", "width": "250px" },
     },
     "@keyframes pokemon-escaped": {
@@ -241,10 +241,16 @@ const useStyles = makeStyles(() => {
       "0%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
       "100%": { transform: "translate(-50%,-50%)", "top": "50%", "left": "50%", "height": "125px", "width": "125px" },
     },
+    '@media (max-width: 600px)': {
+      wrapper: {
+        top: "56px",
+        height: "calc(100% - 56px)",
+      },
+    }
   }
 });
 
-const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, action}) => {
+const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save, action }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
@@ -270,16 +276,16 @@ const Pokeball = ({chance, successStatus, pokeball, pokemon, savePokemon, save, 
       onClick={() => action(savePokemon, save)}
     >
       <div className={`${classes.ground} ${classes[`ground-${chance}-${successStatus}`]}`} />
-      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={getImageUrl(pokemon.img)} alt=""/>
+      <img className={classes[`pokemon-${chance}-${successStatus}`]} src={getImageUrl(pokemon.img)} alt="" />
       <div className={classes.center}>
-          <div className={classes.ring} style={{ animationDelay: endDelay, borderColor: successStatus === "win" ? "gold" : "white" }} />
-          {successStatus === "win" && [0, 1, 2, 3, 4, 5, 6, 7].map(i => (
-            <span key={i} className={classes.sparkle} style={{ "--angle": `${i * 45}deg`, animationDelay: endDelay }} />
-          ))}
-          <div className={classes[`pokeball-${chance}-${successStatus}`]}>
-              <img src={`img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
-              <div className={classes.button}></div>
-          </div>
+        <div className={classes.ring} style={{ animationDelay: endDelay, borderColor: successStatus === "win" ? "gold" : "white" }} />
+        {successStatus === "win" && [0, 1, 2, 3, 4, 5, 6, 7].map(i => (
+          <span key={i} className={classes.sparkle} style={{ "--angle": `${i * 45}deg`, animationDelay: endDelay }} />
+        ))}
+        <div className={classes[`pokeball-${chance}-${successStatus}`]}>
+          <img src={`img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
+          <div className={classes.button}></div>
+        </div>
       </div>
       <div className={classes.message} style={{ animationDelay: endDelay }} role="status">
         {messages[successStatus](pokemon.name)}
