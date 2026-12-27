@@ -2,7 +2,7 @@ import { changeRegion, home } from "./App.fn";
 import { getPokedexRarity, getConfig, getLevelFromXp } from "./core";
 
 export const getFooter = (setters, states, routes) => {
-    const { setSettings, setListPagination } = setters;
+    const { setSettings, setListPagination, setRegionUrl } = setters;
     const { settings, listPagination, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions, trainerPokedex } = states;
 
     if (
@@ -11,6 +11,7 @@ export const getFooter = (setters, states, routes) => {
     ) {
         const action = (region) => {
             changeRegion(trainer, setSettings, settings, region);
+            setRegionUrl(region);
             const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
             const { level } = getLevelFromXp(trainerRegionXp);
             home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level, settings.levels]);

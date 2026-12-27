@@ -315,6 +315,7 @@ const App = () => {
       case "maps": {
         const action = (region) => {
           changeRegion(trainer, setSettings, settings, region);
+          setRegionUrl(region);
           const regionXp = (settings.levels && settings.levels[region]) || 0;
           const { level: regionLevel } = getLevelFromXp(regionXp);
           home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, regionLevel, settings.levels]);
