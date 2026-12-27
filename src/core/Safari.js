@@ -10,24 +10,30 @@ export const getSafariDailyUuid = (date = new Date()) => {
 };
 
 export const getSafariProgress = (pokedexes, trainerVariants, unlockerRate) => {
-    const specialForms = new Set();
-    pokedexes.forEach(pokedex => pokedex.forEach(({variants = []}) => {
-        variants.forEach(({img}) => {
-            if (img.includes("-")) {
-                specialForms.add(img);
-            }
-        });
-    }));
-
     const caughtVariants = new Set(trainerVariants);
-    const caughtForms = Array.from(specialForms).filter(img => caughtVariants.has(img)).length;
-    const caughtPercent = specialForms.size ? Math.floor(caughtForms / specialForms.size * 100) : 0;
+    const regionProgress = pokedexes.map((pokedex) => {
+        const forms = pokedex.flatMap(({variants = []}) => variants.map(({img}) => img));
+        const caughtForms = forms.filter((img) => caughtVariants.has(img)).length;
+        const maxForms = forms.length;
+        const caughtPercent = maxForms ? Math.floor(caughtForms / maxForms * 100) : 0;
+
+        return {
+            caughtForms,
+            maxForms,
+            caughtPercent,
+            unlocked: maxForms > 0 && caughtPercent >= unlockerRate
+        };
+    });
+    const caughtForms = regionProgress.reduce((total, region) => total + region.caughtForms, 0);
+    const maxForms = regionProgress.reduce((total, region) => total + region.maxForms, 0);
+    const caughtPercent = maxForms ? Math.floor(caughtForms / maxForms * 100) : 0;
 
     return {
         caughtForms,
-        maxForms: specialForms.size,
+        maxForms,
         caughtPercent,
-        unlocked: specialForms.size > 0 && caughtPercent >= unlockerRate
+        regionProgress,
+        unlocked: regionProgress.length > 0 && regionProgress.every(({unlocked}) => unlocked)
     };
 };
 
