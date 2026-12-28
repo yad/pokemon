@@ -10,7 +10,7 @@ import Typography from '@mui/material/Typography';
 
 import { makeStyles } from '@mui/styles';
 
-import { getColor, getConfig, getImageUrl } from "../../core";
+import { getColor, getConfig, getImageUrl, SAFARI_REGION } from "../../core";
 
 const pokemonForms = [0, 1, 2, 3];
 
@@ -440,9 +440,11 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             <CardContent style={{position:"absolute", left: "150px", top: "35px"}}>
               {pokemon.modifier}
             </CardContent>
-            <CardContent style={{position:"absolute", right: "0px", top: "35px"}}>
-              Niv. {`${pokemon.isOverTrainerLevel ? "??" : pokemon.level}`}
-            </CardContent>
+            {pokemon.region !== SAFARI_REGION && (
+              <CardContent style={{position:"absolute", right: "0px", top: "35px"}}>
+                Niv. {`${pokemon.isOverTrainerLevel ? "??" : pokemon.level}`}
+              </CardContent>
+            )}
           </Card>
         </Button>
       );

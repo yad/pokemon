@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl } from "../../core";
+import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION } from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -267,7 +267,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
   });
 
   const endDelay = `${2.5 + (chance * 1.25)}s`;
-  const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" ? getXpFormPokemonLevel(pokemon.level, pokemon.form) : 0;
+  const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" && pokemon.region !== SAFARI_REGION ? getXpFormPokemonLevel(pokemon.level, pokemon.form) : 0;
 
   return (
     <div

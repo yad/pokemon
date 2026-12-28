@@ -121,7 +121,7 @@ export const getMenu = (routes, setters, states) => {
     const { setRoute, resetListPagination } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels];
-    return [
+    const menu = [
         { label: "Aventure", img: "adventure", action: () => home(setters, routes, homeConfig) },
         { label: "Équipes", img: "pokeball", action: () => setRoute(routes.team) },
         {
@@ -193,7 +193,15 @@ export const getMenu = (routes, setters, states) => {
                 },
             ]
         },
-    ]
+    ];
+
+    if (settings.region !== SAFARI_REGION) {
+        return menu;
+    }
+
+    // Ces écrans sont liés à une zone (badges, niveau, équipes régionales).
+    const regionalMenus = ["Équipes", "Pokédex+", "Badges", "Pokéradar"];
+    return menu.filter(({ label }) => !regionalMenus.includes(label));
 };
 
 export const changeRegion = (trainer, setSettings, settings, region) => {
@@ -272,7 +280,7 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     const { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants } = newStates;
     const { pokedex, regions, variantsPercent } = states;
 
-    if (pokemon.level && pokemon.mod !== "ultimates") {
+    if (pokemon.level && pokemon.mod !== "ultimates" && newSettings.region !== SAFARI_REGION) {
         const xp = getXpFormPokemonLevel(pokemon.level, pokemon.form);
         if (!newSettings.levels) {
             newSettings.levels = {};

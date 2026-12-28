@@ -27,7 +27,7 @@ import ListItemText from '@mui/material/ListItemText';
 import CircularProgress from '@mui/material/CircularProgress';
 import LinearProgress from '@mui/material/LinearProgress';
 import { Icon } from '@mui/material';
-import { getConfig } from "../../core";
+import { getConfig, SAFARI_REGION } from "../../core";
 
 const drawerWidth = 240;
 
@@ -90,8 +90,8 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVariants) => {
-  if (caughtPercent === 0) {
+const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVariants, alwaysDisplay) => {
+  if (caughtPercent === 0 && !alwaysDisplay) {
     return null;
   }
 
@@ -113,8 +113,8 @@ const renderCaughtProgress = (caughtNumber, maxCaught, caughtPercent, displayVar
   )
 };
 
-const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, displayVariants) => {
-  if (variantsPercent === 0 || !displayVariants) {
+const renderVariantsProgress = (variantsNumber, maxVariants, variantsPercent, displayVariants, alwaysDisplay) => {
+  if ((variantsPercent === 0 && !alwaysDisplay) || !displayVariants) {
     return null;
   }
 
@@ -147,7 +147,8 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
 
   const { regionUltimateEvolutionsUnlockerLevel, maxGameLevel } = getConfig();
   const xpProgress = level >= maxGameLevel ? 0 : Math.floor((trainerRegionXp - previousXp) / levelXp * 100);
-  const displayVariants = level >= regionUltimateEvolutionsUnlockerLevel;
+  const isSafari = region === SAFARI_REGION;
+  const displayVariants = isSafari || level >= regionUltimateEvolutionsUnlockerLevel;
 
   const handleDrawerOpen = () => {
     setOpen(true);
@@ -193,14 +194,14 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
                 >
                   {region}
                 </ButtonBase>
-                Niv. {level}
+                {!isSafari && `Niv. ${level}`}
               </>
             )}
           </Typography>
 
-          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, displayVariants)}
-          {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent, displayVariants)}
-          <LinearProgress style={{ position: "absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />
+          {renderCaughtProgress(caughtNumber, maxCaught, caughtPercent, displayVariants, isSafari)}
+          {renderVariantsProgress(variantsNumber, maxVariants, variantsPercent, displayVariants, isSafari)}
+          {!isSafari && <LinearProgress style={{ position: "absolute", left: 0, bottom: -4, width: "100%", backgroundColor: "#CC0000", borderBottom: "2px solid #CC0000" }} variant="determinate" value={xpProgress} />}
         </Toolbar>
       </AppBar>
       <Drawer

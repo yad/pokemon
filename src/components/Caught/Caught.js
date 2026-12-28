@@ -4,7 +4,7 @@ import Fab from '@mui/material/Fab';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
 
-import { getColor, getImageUrl } from "../../core";
+import { getColor, getImageUrl, SAFARI_REGION } from "../../core";
 
 const StyledFab = styled(Fab)({
   width: '100%',
@@ -184,7 +184,7 @@ const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee }) => {
         <div className={classes.title}>
           <Typography variant="overline" component="p">Un Pokémon sauvage apparaît !</Typography>
           <Typography variant="h5" component="h1" fontWeight={700}>
-            {pokemon.name}{pokemon.level ? ` · Niv. ${pokemon.level}` : ''}
+            {pokemon.name}{pokemon.level && pokemon.region !== SAFARI_REGION ? ` · Niv. ${pokemon.level}` : ''}
           </Typography>
         </div>
         <img className={classes.pokemon} src={getImageUrl(pokemon.img)} alt={pokemon.name} />

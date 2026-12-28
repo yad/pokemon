@@ -23,6 +23,9 @@ import {
   getConfig,
   getProfiles,
   getPokedex,
+  getAllPokedex,
+  getRegions,
+  SAFARI_REGION,
   getTrainerPokedex,
   getTrainerVariants,
   getTrainerRegions,
@@ -64,6 +67,18 @@ const getRegionalTeams = (trainer, settings) => {
   }
   return regionalTeams;
 };
+
+const getDisplayedPokedex = (region) => {
+  if (region === SAFARI_REGION) {
+    return getAllPokedex();
+  }
+  return region ? getPokedex(region) : [];
+};
+
+// Parc Safari : pas de niveau, tous les variants comptent.
+const getVariantsCount = (region, trainerPokedex, trainerVariants, unlockedRegions, level) => (region === SAFARI_REGION
+  ? getTrainerVariants(trainerPokedex, trainerVariants, getRegions(), getConfig().maxGameLevel)
+  : getTrainerVariants(trainerPokedex, trainerVariants, unlockedRegions, level));
 
 const App = () => {
   const { radarMaxDisplay } = getConfig();
@@ -107,14 +122,15 @@ const App = () => {
     navigate('/');
   };
 
-  const pokedex = settings.region ? getPokedex(settings.region) : [];
+  // Le Parc Safari couvre toutes les zones : Pokédex et compteurs sont globaux.
+  const pokedex = getDisplayedPokedex(settings.region);
   const regions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
   const { trainerPokedex, caughtNumber, maxCaught, caughtPercent } = getTrainerPokedex(pokedex, trainerStatsPokedex);
 
   const trainerRegionXp = (settings.levels && settings.levels[settings.region]) || 0;
   const { level, levelXp, previousXp } = getLevelFromXp(trainerRegionXp);
 
-  const { variantsNumber, maxVariants, variantsPercent } = getTrainerVariants(trainerPokedex, trainerVariants, regions, level);
+  const { variantsNumber, maxVariants, variantsPercent } = getVariantsCount(settings.region, trainerPokedex, trainerVariants, regions, level);
 
   const setRoute = (routeObj, routeRegion = settings.region) => {
     const page = routeObj?.page || routeObj || '';
@@ -259,7 +275,7 @@ const App = () => {
     switch (route.page) {
       case "pokemonDetails": {
         const variants = route.pokemon.variants.filter(({ img }) => trainerVariants.includes(img));
-        return withContainer(<PokemonDetails pokemon={route.pokemon} region={settings.region} variants={variants} action={route.action}></PokemonDetails>);
+        return withContainer(<PokemonDetails pokemon={route.pokemon} region={route.pokemon.region} variants={variants} action={route.action}></PokemonDetails>);
       }
       case "character": {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
