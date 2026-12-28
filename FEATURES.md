@@ -16,7 +16,6 @@
 |---|---|---|
 | **P0** | **Sauvegarde récupérable** | Détecter les échecs d’écriture dans `localStorage`, proposer une récupération en cas de données corrompues et ne pas démarrer silencieusement sur un profil vide. Voir [src/core/Saves.js](src/core/Saves.js#L15-L33). |
 | **P0** | **Import de sauvegarde explicite** | Avant restauration, afficher le profil source et proposer **Fusionner** ou **Remplacer**, avec une copie de sécurité de l’état actuel. Préserver l’historique des captures, la progression de Ligue et les clés de recharge lors d’un import ancien. |
-| **P1** | **Sac à dos et fin d’aventure** | Afficher le compte à rebours des recharges directement dans le sac, signaler les stocks faibles, mettre à jour les quantités pendant la consultation et indiquer l’heure de la prochaine rencontre lorsqu’il n’y a plus de Pokémon. |
 | **P1** | **Performance** | Utiliser le lazy loading pour les écrans Battle et Stats, optimiser les images et réduire le bundle principal, actuellement très volumineux. |
 | **P2** | **Notifications robustes** | Persister la planification entre les redémarrages du service worker, permettre une fréquence par profil et étudier Background Sync ou Push pour les notifications différées. |
 | **P2** | **Mode entraînement de Ligue** | Permettre de rejouer les adversaires sans bloquer la progression, avec un historique des victoires, défaites et égalités. |
@@ -38,7 +37,7 @@
 
 1. **Protection des sauvegardes et feedback** : éviter toute perte ou corruption silencieuse des données.
 2. **Navigation, accessibilité et responsive** : rendre les interactions principales utilisables et compréhensibles sur mobile et au clavier.
-3. **Sac à dos, recharges et performance** : améliorer le suivi quotidien et alléger l’application.
+3. **Performance** : alléger l’application.
 4. **Notifications robustes** : fiabiliser la planification et les choix de fréquence.
 5. **Nouvelles fonctionnalités** : mode entraînement, Stellaire, comparaison, objectifs et onboarding.
 

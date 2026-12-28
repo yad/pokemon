@@ -444,7 +444,7 @@ const App = () => {
 
         const items = Object.entries(pokeballs).
           map(([type, { name }]) => ({ type, name, "quantity": settings[type] || 0 }));
-        return withContainer(<Backpack items={items} />);
+        return withContainer(<Backpack items={items} settings={settings} pokeballs={pokeballs} />);
       }
       case "maps": {
         const action = (region) => {

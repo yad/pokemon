@@ -30,6 +30,9 @@ export const useRefresh = (setters, states, routes) => {
             let settingsChanged = false;
 
             if (route.page === current.routes.encounters.page || route.id === current.routes.noMorePokemons.id) {
+                if (route.id === current.routes.noMorePokemons.id && route.message !== current.routes.noMorePokemons.message) {
+                    setRoute(current.routes.noMorePokemons);
+                }
                 const uuid = getLastUuid();
                 if (uuid !== current.states.lastUUID) {
                     setLastUUID(uuid);
@@ -55,7 +58,7 @@ export const useRefresh = (setters, states, routes) => {
                 }
             }
 
-            if (![current.routes.caught.page, current.routes.pokeball.page, current.routes.backpack.page].includes(route.page)) {
+            if (![current.routes.caught.page, current.routes.pokeball.page].includes(route.page)) {
                 Object.entries(pokeballs).forEach(([pokeball, { timer, defaultAmount }]) => {
                     let mustSave = false;
                     const now = new Date();

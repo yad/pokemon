@@ -8,6 +8,7 @@ import {
 } from "./core";
 
 import { saveAs } from 'file-saver';
+import { getNextEncounterMessage } from './core/EncounterSchedule.mjs';
 
 export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon) => {
     const nextAllCaught = { ...newTrainerAllCaught };
@@ -634,7 +635,7 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "noMorePokemons": {
             "id": "noMorePokemons",
             "page": "character",
-            "message": "Hey ! Il n'y a plus de Pokémon, reviens un peu plus tard !"
+            "message": `Hey ! Il n'y a plus de Pokémon. ${getNextEncounterMessage(settings.region)}`
         },
         "default": { "page": "default" }
     };
