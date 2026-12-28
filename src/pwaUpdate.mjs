@@ -5,14 +5,19 @@ const REPAIR_GUARD_KEY = 'pwa-auto-repair';
 const REPAIR_GUARD_DELAY = 60000;
 
 function withTimeout(promise, ms, message) {
-  let timeout;
-
-  return Promise.race([
-    promise,
-    new Promise((_, reject) => {
-      timeout = setTimeout(() => reject(new Error(message)), ms);
-    }),
-  ]).finally(() => clearTimeout(timeout));
+  return new Promise((resolve, reject) => {
+    const timeout = setTimeout(() => reject(new Error(message)), ms);
+    promise.then(
+      value => {
+        clearTimeout(timeout);
+        resolve(value);
+      },
+      error => {
+        clearTimeout(timeout);
+        reject(error);
+      },
+    );
+  });
 }
 
 function waitForInstallation(registration, worker, timeoutMs) {
@@ -22,12 +27,8 @@ function waitForInstallation(registration, worker, timeoutMs) {
       return;
     }
 
-    let timeout;
-
-    const cleanup = () => {
-      worker.removeEventListener('statechange', onStateChange);
-      clearTimeout(timeout);
-    };
+    const timer = { id: null };
+    let cleanup = () => null;
 
     const onStateChange = () => {
       if (worker.state === 'installed' ||
@@ -36,17 +37,18 @@ function waitForInstallation(registration, worker, timeoutMs) {
         resolve(worker);
       } else if (worker.state === 'redundant') {
         cleanup();
-        reject(new Error(
-          'Le nouveau service worker est devenu redundant. Vérifiez le précache Workbox.'
-        ));
+        reject(new Error('Le nouveau service worker est devenu redundant. Vérifiez le précache Workbox.'));
       }
     };
 
-    timeout = setTimeout(() => {
+    cleanup = () => {
+      worker.removeEventListener('statechange', onStateChange);
+      clearTimeout(timer.id);
+    };
+
+    timer.id = setTimeout(() => {
       cleanup();
-      reject(new Error(
-        'Délai dépassé pendant l’installation du service worker.'
-      ));
+      reject(new Error('Délai dépassé pendant l’installation du service worker.'));
     }, timeoutMs);
 
     worker.addEventListener('statechange', onStateChange);
@@ -124,9 +126,7 @@ export async function resetPwa({
   if (serviceWorker?.getRegistrations) {
     try {
       const registrations = await serviceWorker.getRegistrations();
-      const outcomes = await Promise.allSettled(
-        registrations.map((registration) => registration.unregister())
-      );
+      const outcomes = await Promise.allSettled(registrations.map((registration) => registration.unregister()));
 
       outcomes.forEach((outcome) => {
         if (outcome.status === 'fulfilled') {
@@ -143,9 +143,7 @@ export async function resetPwa({
   if (cacheStorage?.keys) {
     try {
       const keys = await cacheStorage.keys();
-      const outcomes = await Promise.allSettled(
-        keys.map((key) => cacheStorage.delete(key))
-      );
+      const outcomes = await Promise.allSettled(keys.map((key) => cacheStorage.delete(key)));
 
       outcomes.forEach((outcome) => {
         if (outcome.status === 'fulfilled') {

@@ -1004,6 +1004,7 @@
         "type1": "dark",
         "type2": "normal",
         "variants": [],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Son pelage est à la fois solide et flexible. Les blaireaux conçus à partir des poils de sa mue sont des produits de très grand luxe.",
             "Il se sert de sa force de propulsion et de ses griffes aiguisées pour achever ses proies. Il a du mal à courir sur les routes sinueuses."
@@ -1042,6 +1043,7 @@
                 "type2": "normal"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Il possède une puissance vocale remarquable. On appelle Blocage sa technique qui consiste à intimider l’ennemi avec son cri guttural.",
             "Il a évolué après avoir enchaîné de nombreux combats. Le cri qu’il pousse lorsqu’il fait un « X » avec ses bras ébranle n’importe quel ennemi."
@@ -5922,6 +5924,7 @@
                 "type2": "steel"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "La fourrure sur sa tête s’est endurcie et a pris la forme d’un casque en fer. Il est de nature très bagarreuse.",
             "Il s’est tant adonné au combat qu’il a évolué : il est désormais doté de griffes redoutables qui prennent la forme de dagues en s’allongeant."
@@ -7277,6 +7280,7 @@
                 "type2": "fighting"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Seuls les Canarticho ayant survécu à de nombreux combats atteignent ce stade d’évolution. Si son poireau se flétrit, il se retire du champ de bataille.",
             "Il pare les attaques avec le tranchant de son solide poireau, et contre-attaque avec la pointe de la tige. Son arme est également comestible."
@@ -7900,6 +7904,7 @@
                 "type2": "ghost"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Son énergie spectrale accrue s’est répandue hors de sa coquille. Il protège l’âme de son noyau avec son corps spirituel.",
             "Ceux qui ont le malheur de toucher le corps spirituel qui protège son noyau se retrouveront immobilisés, comme changés en pierre."
@@ -11011,6 +11016,7 @@
                 "type2": "ghost"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Les motifs antiques qui ont été gravés en y incorporant une puissante malédiction ont aspiré l’âme de Tutafeh avant de prendre vie.",
             "Quiconque touchera son corps semblable à une ombre devra endurer la vision des souvenirs effroyables gravés dans ses motifs."
@@ -11204,6 +11210,7 @@
                 "type2": "fairy"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Ce Pokémon traverse les plaines à plus de 240 km/h, sa crinière flamboyante flottant au vent.",
             "Au sein d’un troupeau, c’est le plus rapide qui devient le chef. Il choisit les lieux où se rendre et détermine la vitesse de galop."
@@ -11261,6 +11268,7 @@
                 "type2": "psychic"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Il a évolué après qu’un Kokiyas lui a mordu la queue. Celle-ci sécrète une substance sucrée qui enchante particulièrement les Kokiyas.",
             "La morsure du Kokiyas l’a tellement surpris qu’il est devenu bipède. Il paraît qu’il redevient un Ramoloss si le Kokiyas lâche prise."
@@ -12393,6 +12401,7 @@
                 "type2": "psychic"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Véritable virtuose des claquettes, il se donne en spectacle en dansant d’un pas léger tout en jonglant avec sa canne de glace.",
             "Ses gestes hilarants le rendent très populaire. Il peut libérer ses pouvoirs psychiques depuis le motif sur son ventre."
@@ -12461,6 +12470,7 @@
                 "type2": "ice"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Véritable tête brûlée, il possède assez de force dans ses gros bras pour réduire en poussière un camion-benne à coups de poing.",
             "Sa puissance augmente à mesure que la flamme de son corps s’intensifie. La température de celle-ci peut parfois dépasser les 1 400 °C."
@@ -13785,6 +13795,7 @@
                 "type2": "psychic"
             }
         ],
+        "evolutionRequiredRegion": "galar",
         "displayTexts": [
             "Les toxines du Kokiyas ont imprégné le cerveau du Ramoloss, réveillant en lui une intelligence insoupçonnée, comme par miracle.",
             "Il est capable de résoudre tous les problèmes qu’on lui présente, mais personne ne parvient à comprendre ce qu’il dit."

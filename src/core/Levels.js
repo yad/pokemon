@@ -23,9 +23,7 @@ const getXpFormPokemonLevel = (pokemonLevel, pokemonForm) => {
         3: 1.8
     };
 
-    const baseXp = Math.ceil(
-        table.find(({level}) => pokemonLevel === level).xp / 10
-    ) * getConfig().xpBoost;
+    const baseXp = Math.ceil(table.find(({level}) => pokemonLevel === level).xp / 10) * getConfig().xpBoost;
 
     return Math.round(baseXp * (xpMultipliers[pokemonForm] || 1));
 };

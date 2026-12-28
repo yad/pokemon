@@ -1,6 +1,6 @@
 import {
     getConfig, generateEncounters, getXpFormPokemonLevel, getLevelFromXp,
-    getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, resetSave,
+    getSave, saveTrainerProfile, saveTrainerSettings, resetSave,
     getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
@@ -10,14 +10,15 @@ import {
 import { saveAs } from 'file-saver';
 
 export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon) => {
-    if (!newTrainerAllCaught[region]) {
-        newTrainerAllCaught[region] = {};
-    }
+    const nextAllCaught = { ...newTrainerAllCaught };
+    const regionCaught = { ...(nextAllCaught[region] || {}) };
+    const nextStats = { ...newTrainerStatsPokedex };
+    nextAllCaught[region] = regionCaught;
 
-    Object.keys(newTrainerAllCaught[region]).forEach((key) => {
+    Object.keys(regionCaught).forEach((key) => {
         if (region === SAFARI_REGION) {
             if (key !== getSafariDailyUuid()) {
-                delete newTrainerAllCaught[region][key];
+                delete regionCaught[key];
             }
             return;
         }
@@ -36,38 +37,46 @@ export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, reg
 
             const now = new Date();
             now.setSeconds(now.getSeconds() - 3600);
-            now.getTime();
 
             if (date < now.getTime()) {
-                delete newTrainerAllCaught[region][key];
+                delete regionCaught[key];
             }
         } else {
-            delete newTrainerAllCaught[region][key];
+            delete regionCaught[key];
         }
     });
 
-    if (newTrainerAllCaught[region][uuid] && newTrainerAllCaught[region][uuid].id) {
-        console.error("ALREADY CAUGHT:", region, uuid, pokemon)
+    if (regionCaught[uuid] && regionCaught[uuid].id) {
+        console.error("ALREADY CAUGHT:", region, uuid, pokemon);
     } else {
-        newTrainerAllCaught[region][uuid] = {
+        regionCaught[uuid] = {
             id: pokemon.id,
             escaped: pokemon.escaped,
             retry: pokemon.retry,
         };
 
         const id = pokemon.id || pokemon.escaped || pokemon.retry;
-        if (newTrainerStatsPokedex[id]) {
-            newTrainerStatsPokedex[id].count += (pokemon.escaped || pokemon.retry) ? 0 : 1;
-            newTrainerStatsPokedex[id].status = newTrainerStatsPokedex[id].count === 0 ? "view" : "caught";
+        const increment = (pokemon.escaped || pokemon.retry) ? 0 : 1;
+        const current = nextStats[id];
+        if (current) {
+            const count = (current.count || 0) + increment;
+            nextStats[id] = {
+                ...current,
+                count,
+                status: count === 0 ? "view" : "caught",
+            };
         } else {
-            newTrainerStatsPokedex[id] = {
-                "count": (pokemon.escaped || pokemon.retry) ? 0 : 1,
-                "status": (pokemon.escaped || pokemon.retry) ? "view" : "caught"
-            }
+            nextStats[id] = {
+                count: increment,
+                status: increment === 0 ? "view" : "caught",
+            };
         }
     }
 
-    return { newTrainerAllCaught, newTrainerStatsPokedex };
+    return {
+        newTrainerAllCaught: nextAllCaught,
+        newTrainerStatsPokedex: nextStats,
+    };
 };
 
 export const saveRegionCaught = (uuid, pokemon, states) => {
@@ -78,15 +87,18 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
     };
 
     const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(trainerAllCaught, trainerStatsPokedex, settings.region, uuid, pokemon);
-    saveTrainerSettings(trainer, newSettings);
-    saveTrainerCaught(trainer, newTrainerAllCaught);
-    saveTrainerPokedex(trainer, newTrainerStatsPokedex);
+    const profileValues = {
+        settings: newSettings,
+        caught: newTrainerAllCaught,
+        pokedex: newTrainerStatsPokedex,
+    };
 
     let newTrainerVariants = trainerVariants;
     if (pokemon.img.includes("-")) {
-        newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]))
-        saveTrainerVariants(trainer, newTrainerVariants);
+        newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]));
+        profileValues.variants = newTrainerVariants;
     }
+    saveTrainerProfile(trainer, profileValues);
 
     return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants };
 };
@@ -201,14 +213,17 @@ export const getMenu = (routes, setters, states) => {
     return menu.filter(({ label }) => !regionalMenus.includes(label));
 };
 
-export const changeRegion = (trainer, setSettings, settings, region) => {
+export const changeRegion = (trainer, setSettings, settings, region, persist = true) => {
     const newSettings = {
         ...settings,
         region,
         "lastSave": Date.now()
     };
     setSettings(newSettings);
-    saveTrainerSettings(trainer, newSettings);
+    if (persist) {
+        saveTrainerSettings(trainer, newSettings);
+    }
+    return newSettings;
 };
 
 const eventAddBadge = (action, { type }, settings, setRoute) => {
@@ -377,11 +392,15 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const canSkip = canSkipPokeball(pokemon, states.trainerStatsPokedex);
     let successStatus = "loose";
     let chance = 3;
+    let currentStates = states;
 
-    if (states.settings[pokeball.type]) {
-        states.settings[pokeball.type] -= (infiniteBalls ? 0 : 1);
-        setters.setSettings(states.settings);
-        saveTrainerSettings(states.trainer, states.settings);
+    if (states.settings[pokeball.type] && !infiniteBalls && states.settings[pokeball.type] !== "∞") {
+        const nextSettings = {
+            ...states.settings,
+            [pokeball.type]: Math.max(0, states.settings[pokeball.type] - 1),
+        };
+        currentStates = { ...states, settings: nextSettings };
+        setters.setSettings(nextSettings);
     }
 
     if (pokemon.mod === "ultimates") {
@@ -407,7 +426,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     }
 
     let savePokemon = pokemon;
-    let action = (pokemonAction, save) => updateCaught(pokemonAction, setters, save, states, routes);
+    let action = (pokemonAction, save) => updateCaught(pokemonAction, setters, save, currentStates, routes);
     if (successStatus === "escaped") {
         // Set escaped, revoke uuid
         savePokemon = {
@@ -421,10 +440,10 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
             "img": pokemon.img,
             "variants": pokemon.variants
         };
-        const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, states, routes);
+        const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, currentStates, routes);
         action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
-    const newSave = saveRegionCaught(pokemon.uuid, savePokemon, states);
+    const newSave = saveRegionCaught(pokemon.uuid, savePokemon, currentStates);
     setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, pokeball, chance, action, canSkip });
 };
 
@@ -440,13 +459,14 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
 
     const scanProps = migrateImageIdentifiers(props);
     const modifier = scanPokemon.variants.find(({ img }) => img === scanProps.img) || {};
-    changeRegion(trainer, setSettings, settings, region);
+    const nextSettings = changeRegion(trainer, setSettings, settings, region, false);
+    const nextStates = { ...states, settings: nextSettings };
     setRegionUrl(region);
     launchPokeball({
         ...scanPokemon,
         ...modifier,
         "uuid": scanId
-    }, goldenBall, setters, states, routes);
+    }, goldenBall, setters, nextStates, routes);
 };
 
 export const loadTrainer = (newTrainer, setters, routes, requestedRegion) => {

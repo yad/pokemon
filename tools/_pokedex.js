@@ -174,6 +174,32 @@ const getTypes = types => {
     }
 }
 
+const getEvolutionRequiredRegion = (url, region) => {
+    const species = require(`../api-data/data${url}`);
+    if (!species.evolution_chain) {
+        return null;
+    }
+
+    const { chain } = require(`../api-data/data${species.evolution_chain.url}`);
+    let requiredRegion = null;
+
+    const findSpecies = (node) => {
+        if (node.species.name === species.name) {
+            const hasRequiredRegion = (node.evolution_details || []).some(
+                ({ required_pokemon_form }) => required_pokemon_form &&
+                    required_pokemon_form.name && required_pokemon_form.name.endsWith(`-${region}`)
+            );
+            requiredRegion = hasRequiredRegion ? region : null;
+            return true;
+        }
+
+        return (node.evolves_to || []).some(findSpecies);
+    };
+
+    findSpecies(chain);
+    return requiredRegion;
+};
+
 const getVarietyForRegion = (url, region, name) => {
     const species = require(`../api-data/data${url}`);
     const { id, varieties } = species;
@@ -196,6 +222,11 @@ const getVarietyForRegion = (url, region, name) => {
 
     const variety = getTypes(useTypes);
     variety.variants = [];
+
+    const evolutionRequiredRegion = getEvolutionRequiredRegion(url, region);
+    if (evolutionRequiredRegion) {
+        variety.evolutionRequiredRegion = evolutionRequiredRegion;
+    }
 
     varieties
         .filter(({ is_default }) => !is_default)

@@ -516,6 +516,7 @@
                 "type2": "normal"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "C’est un très bon nageur. Les doigts de ses pattes arrière sont palmés, ce qui lui permet de traverser les rivières et parfois même les mers.",
             "Beaucoup plus agressif qu’il n’en a l’air, mieux vaut éviter de lui tendre la main si l’on veut la récupérer entière.",
@@ -1852,6 +1853,7 @@
                 "type2": "dark"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "Un Pokémon très agressif, qui peut sauter à la gorge si on le regarde dans les yeux. Ses griffes acérées infligent de graves blessures.",
             "Un Pokémon naturellement fier, mais pas aussi orgueilleux que les Persian d’Alola. Il est très difficile à apprivoiser.",
@@ -2013,6 +2015,7 @@
                 "type2": "dark"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "La puanteur qu’il dégage est presque insoutenable. Mais certains aficionados trouvent que c’est ce qui fait son charme.",
             "La qualité de l’environnement s’étant améliorée récemment, ce Pokémon est devenu plus rare. On dit qu’il est en voie d’extinction.",
@@ -2985,6 +2988,7 @@
                 "type2": "steel"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "Des triplés Taupiqueur qui s’entraident en tout. En se coordonnant, ils peuvent creuser en équipe jusqu’à 100 km de profondeur.",
             "Bien que beaucoup d’agriculteurs élèvent ce Pokémon, personne n’a jamais vu la partie enfouie de son corps.",
@@ -10549,6 +10553,7 @@
         "type1": "rock",
         "type2": "electric",
         "variants": [],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "Ses aliments préférés sont les cailloux couverts de mousse. Il peut en engloutir une tonne par jour en les broyant bruyamment.",
             "Ses jambes sont faibles, aussi se déplace-t-il en se roulant en boule. Il peut ainsi rouler jusqu’à 100 km/h.",
@@ -10589,6 +10594,7 @@
                 "type2": "electric"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "Son corps est si solide qu’il peut résister à l’explosion d’un bâton de dynamite, mais il craint l’humidité et la pluie.",
             "Ce Pokémon mue une fois par an. Sa carapace se transforme en humus très prisé par les agriculteurs.",
@@ -11622,6 +11628,7 @@
                 "type2": "steel"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "Ses griffes et épines sont tranchantes, mais elles se brisent facilement. Cela dit, il n’en a que faire, puisqu’elles repoussent le lendemain.",
             "Il escalade les arbres avec ses griffes. Quand une proie passe à proximité, il se laisse tomber dessus toutes épines dressées.",
@@ -11689,6 +11696,7 @@
                 "type2": "fairy"
             }
         ],
+        "evolutionRequiredRegion": "alola",
         "displayTexts": [
             "L’aura mystique de ce Pokémon est telle qu’une légende raconte que neuf grands sages ont un jour fusionné pour devenir un Feunard.",
             "On raconte que ce Pokémon vit 1 000 ans. Ses pouvoirs lui permettent de contrôler les flammes à volonté pour griller ses proies.",

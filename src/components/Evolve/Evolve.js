@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { makeStyles } from '@mui/styles';
 
 import {getColor, getImageUrl} from "../../core";
@@ -57,18 +57,24 @@ const Evolve = ({pokemon, evolvePokemon, updateCaught}) => {
   const color2 = getColor(pokemon.type2);
   const classes = useStyles({color1, color2});
 
-  useEffect(() => {
-      const timeout = setTimeout(() => {
-          updateCaught(evolvePokemon);
-      }, 2200);
+  const latestUpdateCaught = useRef(updateCaught);
 
-      return () => clearTimeout(timeout);
-  }, []);
+  useEffect(() => {
+    latestUpdateCaught.current = updateCaught;
+  });
+
+  useEffect(() => {
+    const timeout = setTimeout(() => {
+      latestUpdateCaught.current(evolvePokemon);
+    }, 2200);
+
+    return () => clearTimeout(timeout);
+  }, [evolvePokemon]);
 
   return (
     <div className={classes.wrapper}>
-      <img className={classes.pokemon} src={getImageUrl(pokemon.img)}/>
-      <img className={classes.evolvePokemon} src={getImageUrl(evolvePokemon.img)}/>
+      <img className={classes.pokemon} src={getImageUrl(pokemon.img)} alt={pokemon.name}/>
+      <img className={classes.evolvePokemon} src={getImageUrl(evolvePokemon.img)} alt={evolvePokemon.name}/>
     </div>
   );
 }

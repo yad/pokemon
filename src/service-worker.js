@@ -133,7 +133,8 @@ self.addEventListener('message', (event) => {
 
 // Any other custom service worker logic can go here.
 
-const displayedNotifications = [];
+const displayedNotifications = new Set();
+const getNotificationKey = (trainer, region, uuid) => `${trainer}|${region}_${uuid}`;
 
 const context = {
   "baseUrl": "",
@@ -148,7 +149,7 @@ self.addEventListener('message', (event) => {
   }
 });
 
-let interval = setInterval(() => { }, 10000000000000);
+let interval;
 
 // Les rencontres dépendent de la sauvegarde et de la minute courante
 // (graine horaire) : inutile de tout recalculer chaque seconde.
@@ -169,7 +170,7 @@ const handleNotifications = () => {
 const checkEncounters = () => {
     const { baseUrl, storage } = context;
 
-    if (!storage || (self.Notification && self.Notification.permission !== 'granted')) {
+    if (typeof storage !== 'string' || !storage || !self.Notification || self.Notification.permission !== 'granted') {
       return;
     }
 
@@ -179,7 +180,16 @@ const checkEncounters = () => {
     }
     lastSignature = signature;
 
-    const allSaves = JSON.parse(storage) || {};
+    let allSaves;
+    try {
+      allSaves = JSON.parse(storage) || {};
+    } catch (error) {
+      console.warn('Unable to parse save for notifications:', error);
+      return;
+    }
+    if (!allSaves || typeof allSaves !== 'object' || Array.isArray(allSaves)) {
+      return;
+    }
 
     const trainer = getLastSaveProfile(allSaves);
     const save = migrateImageIdentifiers(allSaves[trainer] || {});
@@ -219,26 +229,40 @@ const checkEncounters = () => {
       (img.includes("-") && !loadTrainerVariants.includes(img))
     );
 
+    const currentTags = uncaughtPokemon.map(({ region, uuid }) => getNotificationKey(trainer, region, uuid));
+    const currentTagSet = new Set(currentTags);
+    displayedNotifications.forEach(key => {
+      if (!currentTagSet.has(key)) {
+        displayedNotifications.delete(key);
+      }
+    });
+
     self.registration.getNotifications().then(notifications => {
-      const currentTags = uncaughtPokemon.map(({region, uuid}) => `${region}_${uuid}`);
       notifications.
-        filter((notification) => !currentTags.includes(notification.tag)).
-        forEach(notification => notification.close())
+        filter((notification) => !currentTagSet.has(notification.tag)).
+        forEach(notification => notification.close());
+    }).catch(error => {
+      console.warn('Unable to list notifications:', error);
     });
 
     uncaughtPokemon.forEach(({ name, modifier, img, uuid, region }) => {
-      const key = `${region}_${uuid}`;
-      if (!displayedNotifications.includes(key)) {
+      const key = getNotificationKey(trainer, region, uuid);
+      if (!displayedNotifications.has(key)) {
         const label = [name, modifier].filter(Boolean).join(" ").toUpperCase();
-        self.registration.showNotification(
-          label, {
-          "body": `${trainer.toUpperCase()} ${region}`,
-          "icon": `${baseUrl}/${getImageUrl(img)}`,
-          "requireInteraction": true,
-          "silent": false,
-          "tag": key,
-        });
-        displayedNotifications.push(key);
+        displayedNotifications.add(key);
+        Promise.resolve()
+          .then(() => self.registration.showNotification(
+            label, {
+            "body": `${trainer.toUpperCase()} ${region}`,
+            "icon": `${baseUrl}/${getImageUrl(img)}`,
+            "requireInteraction": true,
+            "silent": false,
+            "tag": key,
+          }))
+          .catch(error => {
+            displayedNotifications.delete(key);
+            console.warn('Unable to show notification:', error);
+          });
       }
     })
 };

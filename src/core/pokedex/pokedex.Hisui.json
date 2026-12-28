@@ -2545,6 +2545,7 @@
         "type1": "dark",
         "type2": "poison",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Ses épines semblables à des lances et sa nature violente lui valent le sobriquet « d’ogre des océans ». Il se repaît du poison qu’il aspire."
         ],
@@ -3535,6 +3536,7 @@
         "type1": "steel",
         "type2": "dragon",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Ce Pokémon Dragon peu farouche aime faire la fête à son Dresseur adoré, le couvrant au passage de sa bave collante.",
             "Il attaque grâce à ses cornes extensibles. Ses coups sont aussi puissants que ceux de 100 boxeurs professionnels réunis.",
@@ -4645,6 +4647,7 @@
         "type1": "fire",
         "type2": "rock",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Un POKéMON très recherché pour sa grâce légendaire. Son pas élégant semble glisser sur le vent.",
             "Un POKéMON légendaire en Chine. Il est admiré pour la grâce et la beauté de sa course.",
@@ -5897,6 +5900,7 @@
         "type1": "electric",
         "type2": "grass",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Il emmagasine des quantités énormes de courant électrique sous pression pouvant exploser.",
             "Il stocke de l'énergie électrique dans son corps, ce qui le rend instable et explosif.",
@@ -6266,6 +6270,7 @@
         "type1": "fighting",
         "type2": "poison",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Ce Pokémon n’a guère d’ennemis sur les hauteurs froidies, car ses aptitudes physiques sont sans égales et son poison est mortel. Il préfère la solitude à la vie en groupe."
         ],
@@ -6795,6 +6800,7 @@
         "type1": "normal",
         "type2": "ghost",
         "variants": [],
+        "evolutionRequiredRegion": "hisui",
         "displayTexts": [
             "Ces Pokémon protègent les leurs en prenant l'apparence de leurs ennemis. Ils forment des groupes très soudés.",
             "Il peut mystifier instantanément des foules d'humains. Il protège son habitat en créant des illusions de paysages.",

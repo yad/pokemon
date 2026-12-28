@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { useFilePicker } from 'use-file-picker';
 
 import {
@@ -11,56 +12,79 @@ export const useSaveHandler = (states) => {
     const { openFilePicker, filesContent, loading } = useFilePicker({
         accept: '.json',
     });
+    const processedFile = useRef(null);
 
-    if (filesContent.length === 1 && !loading) {
+    useEffect(() => {
+        if (loading || filesContent.length !== 1) {
+            return;
+        }
+
+        const [{ content }] = filesContent;
+        const fileKey = `${trainer}:${content}`;
+        if (!content || processedFile.current === fileKey) {
+            return;
+        }
+        processedFile.current = fileKey;
+
         try {
-            const data = migrateImageIdentifiers(JSON.parse(filesContent[0].content));
-
-            let newTrainerAllCaught = trainerAllCaught;
-            let newTrainerStatsPokedex = data.pokedex ? {} : trainerStatsPokedex;
-            if (data.caught) {
-                Object.entries(data.caught).forEach(([region, caught]) => Object.entries(caught).forEach(([uuid, pokemon]) => {
-                    const result = addRegionCaught(newTrainerAllCaught, newTrainerStatsPokedex, region, uuid, pokemon);
-                    ({ newTrainerAllCaught, newTrainerStatsPokedex } = result);
-                }));
-                saveTrainerCaught(trainer, newTrainerAllCaught);
+            const data = migrateImageIdentifiers(JSON.parse(content));
+            if (!data || typeof data !== 'object' || Array.isArray(data)) {
+                throw new Error('Le fichier de sauvegarde est invalide.');
             }
 
-            if (data.pokedex) {
-                newTrainerStatsPokedex = Object.entries(data.pokedex).reduce((pokedex, [id, pokemon]) => {
-                    const current = trainerStatsPokedex[id] || {};
+            let nextAllCaught = trainerAllCaught;
+            let nextStats = { ...trainerStatsPokedex };
+
+            if (data.caught && typeof data.caught === 'object') {
+                Object.entries(data.caught).forEach(([region, caught]) => {
+                    if (!caught || typeof caught !== 'object') {
+                        return;
+                    }
+                    Object.entries(caught).forEach(([uuid, pokemon]) => {
+                        const result = addRegionCaught(nextAllCaught, nextStats, region, uuid, pokemon);
+                        nextAllCaught = result.newTrainerAllCaught;
+                        nextStats = result.newTrainerStatsPokedex;
+                    });
+                });
+                saveTrainerCaught(trainer, nextAllCaught);
+            }
+
+            if (data.pokedex && typeof data.pokedex === 'object') {
+                nextStats = Object.entries(data.pokedex).reduce((pokedex, [id, pokemon]) => {
+                    const current = pokedex[id] || {};
                     const count = Math.max(current.count || 0, pokemon.count || 0);
                     pokedex[id] = {
                         ...current,
                         ...pokemon,
                         count,
-                        status: count ? "caught" : pokemon.status || current.status
+                        status: count ? "caught" : pokemon.status || current.status,
                     };
                     return pokedex;
-                }, {...trainerStatsPokedex});
+                }, nextStats);
             }
 
             if (data.caught || data.pokedex) {
-                saveTrainerPokedex(trainer, newTrainerStatsPokedex);
+                saveTrainerPokedex(trainer, nextStats);
             }
 
-            if (data.settings) {
+            if (data.settings && typeof data.settings === 'object') {
                 saveTrainerSettings(trainer, {
                     ...data.settings,
                     "lastSave": Date.now()
                 });
             }
 
-            if (data.variants) {
-                const newTrainerVariants = Array.from(new Set([...trainerVariants, ...data.variants]));
-                saveTrainerVariants(trainer, newTrainerVariants);
+            if (Array.isArray(data.variants)) {
+                const nextVariants = Array.from(new Set([...trainerVariants, ...data.variants]));
+                saveTrainerVariants(trainer, nextVariants);
             }
 
             document.location.reload();
         } catch (error) {
-            console.log(error)
+            processedFile.current = null;
+            console.error('Unable to restore save:', error);
         }
-    }
+    }, [filesContent, loading, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants]);
 
     return { openFilePicker };
 };

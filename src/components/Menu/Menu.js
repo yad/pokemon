@@ -220,9 +220,8 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
         </div>
         <Divider />
         <List>
-          {menu.map((item, index) => {
-            const { label, img, action, danger, group } = item;
-            const startsGroup = index > 0 && group !== menu[index - 1].group;
+          {menu.map((item) => {
+            const { label, img, action, danger } = item;
             return (
               <div key={label}>
                 <ListItemButton sx={danger ? { color: "error.main" } : {}} onClick={() => {

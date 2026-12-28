@@ -1,5 +1,6 @@
 import { getConfig, getSumRatesPokemons, getChainEvolution } from ".";
 import { getPokedex } from "./Pokedex";
+import { selectEvolutionCandidates } from "./Evolution.mjs";
 import pokedexIndex from "./pokedex/index.json";
 import { getSafariDailyUuid, SAFARI_REGION, selectSafariPokemon } from "./Safari.js";
 import seedrandom from 'seedrandom';
@@ -243,7 +244,7 @@ const shouldEvolve = (trainerStatsPokedex, trainerVariants, pokemon, regions, cu
     const nextFormId = pokemon.form + 1;
     const regionChainEvolution = chainEvolution.filter(({ region }) => region === currentRegion);
 
-    const possiblesPokemon = regionChainEvolution.filter(({ form, minLevel }) => form === nextFormId && pokemon.level >= minLevel);
+    const possiblesPokemon = selectEvolutionCandidates(pokemon, regionChainEvolution.filter(({ form, minLevel }) => form === nextFormId && pokemon.level >= minLevel));
 
     const ultimates = Object.values(ultimateEvolutions).flatMap((ultimate) => ultimate);
 

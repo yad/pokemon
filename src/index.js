@@ -59,11 +59,16 @@ serviceWorkerRegistration.register({
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
 
+let notificationSyncInterval = null;
+
 const registerNotifications = () => {
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator && notificationSyncInterval === null) {
     navigator.serviceWorker.ready.
       then((registration) => {
-        setInterval(() => {
+        if (notificationSyncInterval !== null) {
+          return;
+        }
+        notificationSyncInterval = setInterval(() => {
           // `active` peut être null pendant une mise à jour ou après une
           // réparation : on ne doit pas lever d'exception chaque seconde.
           const worker = navigator.serviceWorker.controller || registration.active;

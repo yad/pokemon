@@ -26,7 +26,9 @@ const PwaStatus = () => {
   }, []);
 
   const requestUpdate = useCallback(() => {
-    if (reloadAfterUpdate.current) return;
+    if (reloadAfterUpdate.current) {
+ return;
+}
 
     if (!navigator.onLine) {
       setOnline(false);
@@ -36,8 +38,8 @@ const PwaStatus = () => {
     reloadAfterUpdate.current = true;
     setStatus('updating');
 
-    updatePwa(navigator.serviceWorker)
-      .then((activated) => {
+    updatePwa(navigator.serviceWorker).
+      then((activated) => {
         if (!activated) {
           reloadAfterUpdate.current = false;
           setStatus('latest');
@@ -51,8 +53,8 @@ const PwaStatus = () => {
             window.location.reload();
           }
         }, ACTIVATION_FALLBACK_DELAY);
-      })
-      .catch((error) => {
+      }).
+      catch((error) => {
         console.error('[PWA] Update failed:', error);
         reloadAfterUpdate.current = false;
         setStatus('updateError');
@@ -92,9 +94,11 @@ const PwaStatus = () => {
     );
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistration()
-        .then((registration) => {
-          if (!mounted || externalStatusReceived.current) return;
+      navigator.serviceWorker.getRegistration().
+        then((registration) => {
+          if (!mounted || externalStatusReceived.current) {
+ return;
+}
 
           if (registration?.waiting) {
             setStatus('update');
@@ -102,18 +106,16 @@ const PwaStatus = () => {
             installingWorker = registration.installing;
 
             onStateChange = () => {
-              if (!mounted || externalStatusReceived.current) return;
+              if (!mounted || externalStatusReceived.current) {
+ return;
+}
 
               if (installingWorker.state === 'installing') {
                 setStatus('installing');
               } else if (installingWorker.state === 'installed') {
-                setStatus(
-                  navigator.serviceWorker.controller ? 'update' : 'ready'
-                );
+                setStatus(navigator.serviceWorker.controller ? 'update' : 'ready');
               } else if (installingWorker.state === 'redundant') {
-                setStatus(
-                  registration.active ? 'updateError' : 'error'
-                );
+                setStatus(registration.active ? 'updateError' : 'error');
               }
             };
 
@@ -126,8 +128,8 @@ const PwaStatus = () => {
           } else if (registration?.active) {
             setStatus('ready');
           }
-        })
-        .catch((error) => {
+        }).
+        catch((error) => {
           console.error('[PWA] Registration inspection failed:', error);
 
           if (mounted && !externalStatusReceived.current) {
@@ -252,7 +254,9 @@ const PwaStatus = () => {
       anchorOrigin={{ vertical: 'top', horizontal: 'center' }}
       autoHideDuration={status === 'latest' ? 6000 : null}
       onClose={() => {
-        if (status === 'latest') setStatus('ready');
+        if (status === 'latest') {
+ setStatus('ready');
+}
       }}
       sx={{ top: { xs: 72, sm: 72 } }}
     >

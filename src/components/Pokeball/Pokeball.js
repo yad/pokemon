@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { makeStyles } from '@mui/styles';
 
 import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION, canSkipPokeball } from "../../core";
@@ -274,17 +274,25 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
   const skippable = canSkip ?? canSkipPokeball(pokemon);
+  const latestAction = useRef(action);
+  const latestSavePokemon = useRef(savePokemon);
+  const latestSave = useRef(save);
+
+  useEffect(() => {
+    latestAction.current = action;
+    latestSavePokemon.current = savePokemon;
+    latestSave.current = save;
+  });
 
   useEffect(() => {
     const timeout = setTimeout(() => {
-      action(savePokemon, save);
+      latestAction.current(latestSavePokemon.current, latestSave.current);
     }, getTimeoutDuration(chance, successStatus, skippable));
 
-    // returned function will be called on component unmount
     return () => {
       clearTimeout(timeout);
-    }
-  });
+    };
+  }, [chance, successStatus, skippable, pokemon.uuid, save, savePokemon]);
 
   const endDelay = `${2.5 + (chance * 1.25)}s`;
   const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" && pokemon.region !== SAFARI_REGION ? getXpFormPokemonLevel(pokemon.level, pokemon.form) : 0;

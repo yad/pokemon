@@ -4,17 +4,37 @@ import {SAVE_NAME, loadSaves} from "./SaveMigration.mjs";
 const { totalPokemon, totalSkins } = pokedexIndex;
 
 const loadFromStorage = () => loadSaves(localStorage);
+const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
+const emptySave = () => ({ caught: {}, settings: {}, pokedex: {}, variants: [] });
 
-const getSave = (profile, allSaves = loadFromStorage()) => migrateImageIdentifiers(allSaves[profile] || {"caught": {}, "settings": {}, "pokedex": {}, "variants": []});
-
-const saveTrainerData = (profile, key, value, allSaves = loadFromStorage()) => {
-    allSaves[profile] = {
-        ...allSaves[profile],
-        [key]: value
-    };
-    const data = JSON.stringify(migrateImageIdentifiers(allSaves));
-    localStorage.setItem(SAVE_NAME, data);
+const getSave = (profile, allSaves = loadFromStorage()) => {
+    const saves = isObject(allSaves) ? allSaves : {};
+    return migrateImageIdentifiers(isObject(saves[profile]) ? saves[profile] : emptySave());
 };
+
+const writeSaves = allSaves => {
+    try {
+        const data = JSON.stringify(migrateImageIdentifiers(allSaves));
+        localStorage.setItem(SAVE_NAME, data);
+        return true;
+    } catch (error) {
+        console.warn('Unable to write save:', error);
+        return false;
+    }
+};
+
+const saveTrainerProfile = (profile, values, allSaves = loadFromStorage()) => {
+    const saves = isObject(allSaves) ? allSaves : {};
+    const current = isObject(saves[profile]) ? saves[profile] : {};
+    return writeSaves({
+        ...saves,
+        [profile]: { ...current, ...values },
+    });
+};
+
+const saveTrainerData = (profile, key, value, allSaves = loadFromStorage()) => (
+    saveTrainerProfile(profile, { [key]: value }, allSaves)
+);
 
 const saveTrainerCaught = (profile, trainerCaught) => saveTrainerData(profile, "caught", trainerCaught);
 const saveTrainerPokedex = (profile, trainerPokedex) => saveTrainerData(profile, "pokedex", trainerPokedex);
@@ -59,14 +79,17 @@ const allProfiles = [
 ]
 
 const getProfiles = (allSaves = loadFromStorage()) => {
-    const savedProfiles = Object.entries(allSaves).map(([name, {pokedex = {}, variants = []}]) => {
-        const caughtCount = Object.values(pokedex).filter(({status}) => status === "caught");
+    const saves = isObject(allSaves) ? allSaves : {};
+    const savedProfiles = Object.entries(saves).map(([name, profile]) => {
+        const pokedex = isObject(profile?.pokedex) ? profile.pokedex : {};
+        const variants = Array.isArray(profile?.variants) ? profile.variants : [];
+        const caughtCount = Object.values(pokedex).filter(entry => entry?.status === "caught");
 
         return {
             name,
             progress: `${((caughtCount.length + variants.length) / (totalPokemon + totalSkins) * 100).toFixed(2)}%`,
             count: caughtCount.length + variants.length
-        }
+        };
     });
 
     const othersProfiles = allProfiles.filter(profile => !savedProfiles.map(({name}) => name).includes(profile)).map((name) => ({
@@ -82,18 +105,19 @@ const getProfiles = (allSaves = loadFromStorage()) => {
 };
 
 const resetSave = (profile, allSaves = loadFromStorage()) => {
-    delete allSaves[profile];
-    const data = JSON.stringify(allSaves);
-    localStorage.setItem(SAVE_NAME, data);
+    const saves = { ...(isObject(allSaves) ? allSaves : {}) };
+    delete saves[profile];
+    return writeSaves(saves);
 };
 
 const getLastSaveProfile = (allSaves = loadFromStorage()) => {
-    const trainers = Object.entries(allSaves).
-      map(([name, { settings = {} }]) => ({ name, "lastSave": settings.lastSave })).
+    const saves = isObject(allSaves) ? allSaves : {};
+    const trainers = Object.entries(saves).
+      map(([name, profile]) => ({ name, "lastSave": profile?.settings?.lastSave })).
       filter(({ lastSave }) => lastSave).
       sort((a, b) => b.lastSave - a.lastSave);
 
     return (trainers[0] && trainers[0].name) || "";
 }
 
-export {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave};
+export {getProfiles, getSave, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave};

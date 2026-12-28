@@ -130,7 +130,21 @@ const simulateOneVsOne = (pokemon1, pokemon2, seed, matchIndex) => {
         turns.push({ attacker, attackType, damage, multiplier, hp1: hp[1], hp2: hp[2] });
     }
 
-    return { hp1: hp[1], hp2: hp[2], winner: hp[1] > 0 ? 1 : 2, turns };
+    const draw = (hp[1] === 0 && hp[2] === 0) ||
+        (hp[1] > 0 && hp[2] > 0 && turns.length >= 100);
+
+    let winner = null;
+    if (!draw) {
+        winner = hp[1] > 0 ? 1 : 2;
+    }
+
+    return {
+        hp1: hp[1],
+        hp2: hp[2],
+        winner,
+        draw,
+        turns: draw ? [] : turns,
+    };
 };
 
 const simulateBattle = (team1, team2, seedText) => {
@@ -144,6 +158,7 @@ const simulateBattle = (team1, team2, seedText) => {
         matches,
         wins1: matches.filter(({ winner }) => winner === 1).length,
         wins2: matches.filter(({ winner }) => winner === 2).length,
+        draws: matches.filter(({ draw }) => draw).length,
     };
 };
 

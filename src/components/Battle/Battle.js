@@ -88,6 +88,9 @@ const getBarStatus = (index, matchIndex, winner, side) => {
   if (index > matchIndex) {
     return "waiting";
   }
+  if (winner === null) {
+    return "draw";
+  }
   return winner === side ? "won" : "lost";
 };
 

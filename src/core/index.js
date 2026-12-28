@@ -5,7 +5,7 @@ import {getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, 
 import {getSumRatesPokemons, getPokedex, getAllPokedex, getChainEvolution} from './Pokedex';
 import {getRegions, isRegionRadarUnlocked, isRegionCompleted, isRegionUnlocked, isNextRegionUnlocked, getTrainerRegions} from './Regions';
 import {getSafariDailyUuid, SAFARI_REGION} from './Safari';
-import {getProfiles, getSave, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
+import {getProfiles, getSave, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
 import {getColor, getTypeLabel} from './Types';
 import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle} from './Battle';
 import {LEAGUE_TEAM_SIZE, getLeagueChallenge, isLeagueChallengeValid} from './League';
@@ -47,6 +47,7 @@ export {
     SAFARI_REGION,
     getProfiles,
     getSave,
+    saveTrainerProfile,
     saveTrainerCaught,
     saveTrainerPokedex,
     saveTrainerSettings,

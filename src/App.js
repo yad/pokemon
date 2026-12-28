@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { useNavigate, useParams, useLocation, Routes, Route } from 'react-router-dom';
+import { useNavigate, useParams, useLocation, Routes, Route, Navigate } from 'react-router-dom';
 import Container from '@mui/material/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
@@ -57,6 +57,26 @@ import { useRefresh } from "./App.Refresh";
 const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'profiles', 'default']);
 
 const getGameUrl = (trainer, region, page) => `/${encodeURIComponent(trainer)}/${encodeURIComponent(region)}/${page}`;
+
+const SHELL_CLASSES = {
+  encounters: 'encounters-shell',
+  pokamera: 'pokamera-shell',
+  pokemonDetails: 'pokemon-details-shell',
+};
+const MAIN_CLASSES = {
+  character: 'character-main',
+  encounters: 'encounters-main',
+  pokamera: 'pokamera-main',
+  pokemonDetails: 'pokemon-details-main',
+};
+const getShellClass = page => `app-shell ${SHELL_CLASSES[page] || ''}`;
+const getMainClass = page => MAIN_CLASSES[page] || '';
+const getMainPaddingTop = (page, trainer) => {
+  if (page === 'character') {
+    return '72px';
+  }
+  return trainer ? '64px' : '24px';
+};
 
 const getRegionalTeams = (trainer, settings) => {
   const regionalTeams = { ...(settings.teams || {}) };
@@ -323,12 +343,14 @@ const App = () => {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} canSkip={route.canSkip} />);
       }
       case "evolve": {
-        const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
         return (<Evolve
           key={`${route.pokemon.uuid}-${route.evolvePokemon.uuid}`}
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
-          updateCaught={pokemon => updateCaught(pokemon, setters, save, states, routes)}
+          updateCaught={pokemon => {
+            const save = saveRegionCaught(pokemon.uuid, pokemon, states);
+            updateCaught(pokemon, setters, save, states, routes);
+          }}
           onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels])}
         />);
       }
@@ -372,14 +394,12 @@ const App = () => {
 
         return (
           <div className="encounters-scroll">
-            {withContainer(
-              <PokemonList
+            {withContainer(<PokemonList
                 displayedPokemons={displayedPokemons}
                 trainerVariants={trainerVariants}
                 action={(pokemon) => enterCombat(pokemon, action)}
                 config={config}
-              />
-            )}
+              />)}
           </div>
         );
       }
@@ -432,20 +452,12 @@ const App = () => {
 
   return (
     <>
-      <div className={`app-shell ${route.page === "encounters" ? "encounters-shell" :
-        route.page === "pokamera" ? "pokamera-shell" :
-          route.page === "pokemonDetails" ? "pokemon-details-shell" : ""
-        }`}>
+      <div className={getShellClass(route.page)}>
         {renderMenu()}
         <main
-          className={
-            route.page === "character" ? "character-main" :
-              route.page === "encounters" ? "encounters-main" :
-                route.page === "pokamera" ? "pokamera-main" :
-                  route.page === "pokemonDetails" ? "pokemon-details-main" : ""
-          }
+          className={getMainClass(route.page)}
           style={{
-            paddingTop: route.page === "character" ? "72px" : trainer ? "64px" : "24px",
+            paddingTop: getMainPaddingTop(route.page, trainer),
             paddingBottom: mainPaddingBottom
           }}
         >
@@ -467,6 +479,7 @@ const AppRouter = () => (
     <Route path="/:trainer/:region/:page" element={<App />} />
     <Route path="/:trainer" element={<App />} />
     <Route path="/:trainer/:page" element={<App />} />
+    <Route path="*" element={<Navigate to="/" replace />} />
   </Routes>
 );
 

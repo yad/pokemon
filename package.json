@@ -26,7 +26,11 @@
   "scripts": {
     "migration-asset": "node ./tools/_migration-asset.js",
     "compress-images": "node ./tools/_compress-images.js",
+    "test": "npm run test:pwa && npm run test:images && npm run test:pokedex && npm run test:save && npm run test:evolution",
+    "test:evolution": "node --test ./tools/_evolution.test.js",
     "test:images": "node --test ./tools/_images.test.js",
+    "test:pokedex": "node --test ./tools/_pokedex.test.js",
+    "test:save": "node --test ./tools/_save-migration.test.js",
     "test:pwa": "node --test ./tools/_pwa-update.test.js",
     "check-images": "node ./tools/_check-images.js",
     "all": "node ./tools/_all.js",

@@ -47,16 +47,22 @@ const Pokamera = ({onScan}) => {
   const classes = useStyles();
   const [error, setError] = useState(null);
 
-  const handleScan = (result) => {
-    if (result) {
-      try {
-        const {id, region, ...props} = JSON.parse(result);
-        if (id && region) {
-          onScan(id, region, props);
-        }
-      } catch (e) {
-        console.error(e);
+  const handleScan = (detectedCodes) => {
+    const rawValue = detectedCodes?.[0]?.rawValue;
+    if (!rawValue) {
+      return;
+    }
+
+    try {
+      const { id, region, ...props } = JSON.parse(rawValue);
+      if (!id || !region) {
+        throw new Error('Code QR incomplet');
       }
+      setError(null);
+      onScan(id, region, props);
+    } catch (scanError) {
+      setError('Code QR invalide ou Pokémon introuvable.');
+      console.error(scanError);
     }
   };
 
@@ -85,13 +91,15 @@ const Pokamera = ({onScan}) => {
 
           <div className={classes.scanner}>
             <Scanner
-              onResult={handleScan}
+              onScan={handleScan}
               onError={handleError}
               constraints={{ facingMode: "environment" }}
-              containerStyle={{
-                width: "100%",
-                height: "100%",
-                maxWidth: "450px",
+              styles={{
+                container: {
+                  width: "100%",
+                  height: "100%",
+                  maxWidth: "450px",
+                },
               }}
             />
           </div>
