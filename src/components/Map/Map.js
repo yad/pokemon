@@ -1,72 +1,91 @@
-import { makeStyles } from '@mui/styles';
 import Grid from '@mui/material/Grid';
 import Button from '@mui/material/Button';
 import Card from '@mui/material/Card';
 import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
-import { SAFARI_REGION } from "../../core";
+import Chip from '@mui/material/Chip';
+import LinearProgress from '@mui/material/LinearProgress';
+import Stack from '@mui/material/Stack';
+import Box from '@mui/material/Box';
+import { SAFARI_REGION } from '../../core/Safari';
 
-const useStyles = makeStyles(() => ({
-    grid: {
-        paddingTop: "0!important",
-        paddingBottom: "0!important",
-        textAlign: "center"
-    },
-    button: {
-        width: '100%',
-    },
-    card: {
-        height: '100%',
-        display: 'flex',
-        flexDirection: 'column',
-        width: '100%',
-    },
-    cardMedia: {
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        width: "327px",
-        height: "200px",
-    },
-    cardContent: {
-        flexGrow: 1,
-        padding: "16px 0px 0px 0px",
-    },
-    cardHeader: {
-        display: "inline",
-        position: "absolute",
-        top: "0px",
-        left: "0px",
-    },
-}));
-
-const Map = ({regions, action}) => {
-  const classes = useStyles();
+const Map = ({ regions = [], entries, action }) => {
+  const regionEntries = entries || regions.map(region => ({
+    region,
+    unlocked: true,
+    caughtNumber: 0,
+    maxCaught: 0,
+    caughtPercent: 0,
+  }));
 
   return (
-    <Grid className={classes.grid} container spacing={1} sx={{ mt: "16px", justifyContent: "center" }}>
-      {regions.map((region) => (
-        <Grid key={region} className={classes.grid} size={{ xs: 12, sm: 6 }}>
-            <Button className={classes.button} onClick={() => action(region)}>
-                <Card className={classes.card}>
-                    <CardMedia
-                        component="img"
-                        image={`img/maps/${region === SAFARI_REGION ? "kanto" : region.toLowerCase()}.webp`}
-                        alt={region}
-                        sx={{ objectFit: "cover", height: "200px", width: "100%" }}
+    <Grid container spacing={2} sx={{ mt: '8px', justifyContent: 'center', px: { xs: 1, sm: 2 }, pb: 2 }}>
+      {regionEntries.map(entry => {
+        const imageRegion = entry.region === SAFARI_REGION ? 'kanto' : entry.region.toLowerCase();
+        return (
+          <Grid key={entry.region} size={{ xs: 12, sm: 6 }}>
+            <Button
+              fullWidth
+              aria-disabled={!entry.unlocked}
+              onClick={() => entry.unlocked && action(entry.region)}
+              aria-label={entry.unlocked
+                ? `Ouvrir la région ${entry.region}`
+                : `${entry.region}, région verrouillée. ${entry.lockReason || ''}`}
+              sx={{ textAlign: 'left', p: 0, display: 'block' }}
+            >
+              <Card sx={{
+                height: '100%',
+                opacity: entry.unlocked ? 1 : 0.72,
+                filter: entry.unlocked ? 'none' : 'grayscale(0.65)',
+              }}>
+                <CardMedia
+                  component="img"
+                  image={`img/maps/${imageRegion}.webp`}
+                  alt={entry.region}
+                  sx={{ objectFit: 'cover', height: 180, width: '100%' }}
+                />
+                <CardContent>
+                  <Stack direction="row" spacing={1} sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
+                    <Typography variant="h5" component="h2" sx={{ textTransform: 'capitalize' }}>{entry.region}</Typography>
+                    <Chip size="small" color={entry.unlocked ? 'success' : 'default'} label={entry.unlocked ? 'Débloquée' : 'Verrouillée'} />
+                  </Stack>
+                  <Box sx={{ mt: 1.5 }}>
+                    <Stack direction="row" spacing={1} sx={{ justifyContent: 'space-between' }}>
+                      <Typography variant="body2">Progression</Typography>
+                      <Typography variant="body2" color="text.secondary">
+                        {entry.caughtNumber || 0}/{entry.maxCaught || 0} · {entry.caughtPercent || 0} %
+                      </Typography>
+                    </Stack>
+                    <LinearProgress
+                      variant="determinate"
+                      value={entry.caughtPercent || 0}
+                      aria-label={`Progression de ${entry.region}`}
+                      sx={{ mt: 0.5, height: 6, borderRadius: 3 }}
                     />
-                    <CardContent className={classes.cardContent}>
-                        <Typography gutterBottom variant="h5" component="h2">
-                            {region}
+                  </Box>
+                  {!entry.unlocked && entry.lockReason && (
+                    <Typography variant="body2" color="text.secondary" sx={{ mt: 1.5 }}>
+                      {entry.lockReason}
+                    </Typography>
+                  )}
+                  {entry.safariRegionProgress && (
+                    <Stack spacing={0.5} sx={{ mt: 1.5 }}>
+                      {entry.safariRegionProgress.map(region => (
+                        <Typography key={region.region} variant="caption" color="text.secondary">
+                          {region.region} : {region.caughtForms}/{region.maxForms} variantes ({region.caughtPercent} %)
                         </Typography>
-                    </CardContent>
-                </Card>
+                      ))}
+                    </Stack>
+                  )}
+                </CardContent>
+              </Card>
             </Button>
-        </Grid>
-      ))}
+          </Grid>
+        );
+      })}
     </Grid>
   );
-}
-
+};
 
 export default Map;

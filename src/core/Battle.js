@@ -1,26 +1,8 @@
 import pokedexIndex from "./pokedex/index.json";
 import { getPokedex } from "./Pokedex";
+import { TYPE_CHART, getMultiplier, getAttack, getMatchupPreview } from "./TypeChart.mjs";
 
 const TEAM_SIZE = 6;
-const DAMAGE = 25;
-
-const TYPE_CHART = {
-    normal: { rock: 0.5, ghost: 0 },
-    fire: { fire: 0.5, water: 0.5, grass: 2, ice: 2, bug: 2, rock: 0.5, dragon: 0.5 },
-    water: { fire: 2, water: 0.5, grass: 0.5, ground: 2, rock: 2, dragon: 0.5 },
-    electric: { water: 2, electric: 0.5, grass: 0.5, ground: 0, flying: 2, dragon: 0.5 },
-    grass: { fire: 0.5, water: 2, grass: 0.5, poison: 0.5, ground: 2, flying: 0.5, bug: 0.5, rock: 2, dragon: 0.5 },
-    ice: { fire: 0.5, water: 0.5, grass: 2, ground: 2, flying: 2, dragon: 2 },
-    fighting: { normal: 2, ice: 2, rock: 2, poison: 0.5, flying: 0.5, psychic: 0.5, bug: 0.5, ghost: 0 },
-    poison: { grass: 2, poison: 0.5, ground: 0.5, rock: 0.5, ghost: 0.5 },
-    ground: { fire: 2, electric: 2, grass: 0.5, poison: 2, flying: 0, bug: 0.5, rock: 2 },
-    flying: { electric: 0.5, grass: 2, fighting: 2, bug: 2, rock: 0.5 },
-    psychic: { fighting: 2, poison: 2, psychic: 0.5 },
-    bug: { fire: 0.5, grass: 2, fighting: 0.5, poison: 2, flying: 0.5, psychic: 2 },
-    rock: { fire: 2, ice: 2, fighting: 0.5, ground: 0.5, flying: 2, bug: 2 },
-    ghost: { normal: 0, psychic: 0 },
-    dragon: { dragon: 2 },
-};
 
 // Identifiant court d'un Pokémon pour les liens : "pokemon/6", "fakemon/6-mega-x"
 const toKey = (img) => img.replace((/^img\//), "").replace(/\.(?:png|webp)$/, "");
@@ -96,29 +78,12 @@ const decodeTeam = (value) => {
     }
 };
 
-const getMultiplier = (attackType, ...defTypes) => defTypes.reduce(
-    (multiplier, type) => {
-        const value = type ? (TYPE_CHART[attackType]?.[type] ?? 1) : 1;
-        return multiplier * (value === 2 ? 1.5 : value);
-    },
-    1
-);
-
 const seededRandom = (seed, index) => {
     const x = Math.sin(seed + index) * 10000;
     return x - Math.floor(x);
 };
 
 const hashSeed = (text) => [...text].reduce((hash, char) => ((hash * 31) + char.charCodeAt(0)) % 100000, 7);
-
-const getAttack = (attacker, defender, turnIndex) => {
-    const types = [attacker.type1, attacker.type2].filter(Boolean);
-    const scored = types.map((type) => ({ type, multiplier: getMultiplier(type, defender.type1, defender.type2) }));
-    const best = Math.max(...scored.map(({ multiplier }) => multiplier));
-    const bests = scored.filter(({ multiplier }) => multiplier === best);
-    const { type, multiplier } = bests[Math.floor(turnIndex / 2) % 2] || bests[0];
-    return { attackType: type, multiplier, damage: DAMAGE * multiplier };
-};
 
 const simulateOneVsOne = (pokemon1, pokemon2, seed, matchIndex) => {
     const order = seededRandom(seed, matchIndex) < 0.5 ? [1, 2] : [2, 1];
@@ -167,4 +132,4 @@ const simulateBattle = (team1, team2, seedText) => {
     };
 };
 
-export { TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle };
+export { TEAM_SIZE, TYPE_CHART, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, getMultiplier, getAttack, getMatchupPreview, simulateBattle };

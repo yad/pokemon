@@ -10,7 +10,8 @@
 import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, cleanupOutdatedCaches, matchPrecache } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
-import { getTrainerRegions, getPokedex, generateEncounters, getLastSaveProfile, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
+import { getTrainerRegions, getPokedex, generateEncounters, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
+import { getSelectedNotificationProfiles, getNotificationInterval, normalizeNotificationSettings } from "./core/Notifications.mjs";
 
 clientsClaim();
 
@@ -139,132 +140,184 @@ const getNotificationKey = (trainer, region, uuid) => `${trainer}|${region}_${uu
 const context = {
   "baseUrl": "",
   "storage": "{}",
-}
-
-self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'STORAGE_SAVE') {
-    const { baseUrl, storage } = event.data;
-    context.baseUrl = baseUrl;
-    context.storage = storage;
-  }
-});
-
-let interval;
-
-// Les rencontres dépendent de la sauvegarde et de la minute courante
-// (graine horaire) : inutile de tout recalculer chaque seconde.
-let lastSignature = null;
-
-const handleNotifications = () => {
-  clearInterval(interval);
-  interval = setInterval(() => {
-    // Une exception non rattrapée ici se répéterait chaque seconde.
-    try {
-      checkEncounters();
-    } catch (error) {
-      console.warn('Unable to refresh encounter notifications:', error);
-    }
-  }, 1000);
+  "notificationSettings": normalizeNotificationSettings(),
 };
 
-const checkEncounters = () => {
-    const { baseUrl, storage } = context;
+let interval;
+let lastCheck = 0;
 
-    if (typeof storage !== 'string' || !storage || !self.Notification || self.Notification.permission !== 'granted') {
-      return;
-    }
-
-    const signature = `${storage}|${Math.floor(Date.now() / 60000)}`;
-    if (signature === lastSignature) {
-      return;
-    }
-    lastSignature = signature;
-
-    let allSaves;
-    try {
-      allSaves = JSON.parse(storage) || {};
-    } catch (error) {
-      console.warn('Unable to parse save for notifications:', error);
-      return;
-    }
-    if (!allSaves || typeof allSaves !== 'object' || Array.isArray(allSaves)) {
-      return;
-    }
-
-    const trainer = getLastSaveProfile(allSaves);
+const getUncaughtPokemon = (allSaves, trainer) => {
     const save = migrateImageIdentifiers(allSaves[trainer] || {});
     const loadTrainerCaught = save.caught || {};
     const loadTrainerPokedex = save.pokedex || {};
     const loadTrainerVariants = save.variants || [];
     const loadTrainerSettings = save.settings || {};
     const trainerRegions = getTrainerRegions(loadTrainerPokedex, loadTrainerVariants);
-
     const encounters = [];
-    trainerRegions.forEach(region => {
-      const regionRadarUnlocked = isRegionRadarUnlocked(loadTrainerPokedex, region);
-      if (regionRadarUnlocked.result) {
-        const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
-        const {level} = getLevelFromXp(trainerRegionXp);
 
+    trainerRegions.forEach(region => {
+        const regionRadarUnlocked = isRegionRadarUnlocked(loadTrainerPokedex, region);
+        if (!regionRadarUnlocked.result) {
+            return;
+        }
+        const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
+        const { level } = getLevelFromXp(trainerRegionXp);
         const pokedex = getPokedex(region);
         const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
         const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, trainerRegions, level);
-
         encounters.push(...generateEncounters(
-          pokedex,
-          loadTrainerCaught,
-          loadTrainerPokedex,
-          loadTrainerVariants,
-          trainerRegions,
-          region,
-          variantsPercent,
-          level
+            pokedex,
+            loadTrainerCaught,
+            loadTrainerPokedex,
+            loadTrainerVariants,
+            trainerRegions,
+            region,
+            variantsPercent,
+            level,
         ));
-      }
     });
 
-    const uncaughtPokemon = encounters.filter(({ status, evolveInfo, img }) =>
-      status !== "caught" ||
-      evolveInfo.regionChainEvolution.some(({status}) => status !== "caught") ||
-      (img.includes("-") && !loadTrainerVariants.includes(img))
+    return encounters.filter(({ status, evolveInfo, img }) =>
+        status !== "caught" ||
+        evolveInfo?.regionChainEvolution?.some(({ status }) => status !== "caught") ||
+        (img?.includes("-") && !loadTrainerVariants.includes(img))
     );
+};
 
-    const currentTags = uncaughtPokemon.map(({ region, uuid }) => getNotificationKey(trainer, region, uuid));
-    const currentTagSet = new Set(currentTags);
+const checkEncounters = (force = false) => {
+    const { baseUrl, storage } = context;
+    const settings = normalizeNotificationSettings(context.notificationSettings);
+
+    if (
+        !settings.enabled ||
+        typeof storage !== 'string' ||
+        !storage ||
+        !self.Notification ||
+        self.Notification.permission !== 'granted'
+    ) {
+        return;
+    }
+
+    const now = Date.now();
+    if (!force && now - lastCheck < getNotificationInterval(settings.frequency)) {
+        return;
+    }
+    let allSaves;
+    try {
+        allSaves = JSON.parse(storage) || {};
+    } catch (error) {
+        console.warn('Unable to parse save for notifications:', error);
+        return;
+    }
+    if (!allSaves || typeof allSaves !== 'object' || Array.isArray(allSaves)) {
+        return;
+    }
+
+    const profiles = getSelectedNotificationProfiles(settings, allSaves);
+    if (profiles.length === 0) {
+        displayedNotifications.clear();
+        self.registration.getNotifications().then(notifications => {
+            notifications.forEach(notification => notification.close());
+        }).catch(() => null);
+        return;
+    }
+    lastCheck = now;
+    const profileEncounters = profiles.map(trainer => ({
+        trainer,
+        pokemon: getUncaughtPokemon(allSaves, trainer),
+    }));
+    const currentTagSet = new Set(profileEncounters.flatMap(({ trainer, pokemon }) => (
+        pokemon.map(({ region, uuid }) => getNotificationKey(trainer, region, uuid))
+    )));
+
     displayedNotifications.forEach(key => {
-      if (!currentTagSet.has(key)) {
-        displayedNotifications.delete(key);
-      }
+        if (!currentTagSet.has(key)) {
+            displayedNotifications.delete(key);
+        }
     });
 
     self.registration.getNotifications().then(notifications => {
-      notifications.
-        filter((notification) => !currentTagSet.has(notification.tag)).
-        forEach(notification => notification.close());
+        notifications.
+            filter((notification) => !currentTagSet.has(notification.tag)).
+            forEach(notification => notification.close());
     }).catch(error => {
-      console.warn('Unable to list notifications:', error);
+        console.warn('Unable to list notifications:', error);
     });
 
-    uncaughtPokemon.forEach(({ name, modifier, img, uuid, region }) => {
-      const key = getNotificationKey(trainer, region, uuid);
-      if (!displayedNotifications.has(key)) {
-        const label = [name, modifier].filter(Boolean).join(" ").toUpperCase();
-        displayedNotifications.add(key);
-        Promise.resolve()
-          .then(() => self.registration.showNotification(
-            label, {
-            "body": `${trainer.toUpperCase()} ${region}`,
-            "icon": `${baseUrl}/${getImageUrl(img)}`,
-            "requireInteraction": true,
-            "silent": false,
-            "tag": key,
-          }))
-          .catch(error => {
-            displayedNotifications.delete(key);
-            console.warn('Unable to show notification:', error);
-          });
-      }
-    })
+    profileEncounters.forEach(({ trainer, pokemon }) => {
+        pokemon.forEach(({ name, modifier, img, uuid, region }) => {
+            const key = getNotificationKey(trainer, region, uuid);
+            if (displayedNotifications.has(key)) {
+                return;
+            }
+            const label = [name, modifier].filter(Boolean).join(" ").toUpperCase();
+            displayedNotifications.add(key);
+            Promise.resolve()
+                .then(() => self.registration.showNotification(
+                    label,
+                    {
+                        "body": `${trainer.toUpperCase()} ${region}`,
+                        "icon": `${baseUrl}/${getImageUrl(img)}`,
+                        "requireInteraction": false,
+                        "silent": false,
+                        "tag": key,
+                    },
+                ))
+                .catch(error => {
+                    displayedNotifications.delete(key);
+                    console.warn('Unable to show notification:', error);
+                });
+        });
+    });
 };
+
+const handleNotifications = () => {
+    clearInterval(interval);
+    const settings = normalizeNotificationSettings(context.notificationSettings);
+    if (!settings.enabled) {
+        lastCheck = 0;
+        displayedNotifications.clear();
+        self.registration.getNotifications().then(notifications => {
+            notifications.forEach(notification => notification.close());
+        }).catch(() => null);
+        return;
+    }
+
+    checkEncounters(true);
+    interval = setInterval(() => {
+        try {
+            checkEncounters();
+        } catch (error) {
+            console.warn('Unable to refresh encounter notifications:', error);
+        }
+    }, getNotificationInterval(settings.frequency));
+};
+
+self.addEventListener('message', (event) => {
+    if (event.data?.type === 'STORAGE_SAVE') {
+        const { baseUrl, storage, notificationSettings } = event.data;
+        context.baseUrl = baseUrl;
+        context.storage = storage;
+        if (notificationSettings) {
+            const nextSettings = normalizeNotificationSettings(notificationSettings);
+            const changed = JSON.stringify(nextSettings) !== JSON.stringify(context.notificationSettings);
+            context.notificationSettings = nextSettings;
+            if (changed) {
+                handleNotifications();
+                return;
+            }
+        }
+        checkEncounters();
+    }
+
+    if (event.data?.type === 'NOTIFICATION_SETTINGS') {
+        const nextSettings = normalizeNotificationSettings(event.data.settings);
+        const changed = JSON.stringify(nextSettings) !== JSON.stringify(context.notificationSettings);
+        context.notificationSettings = nextSettings;
+        if (changed) {
+            handleNotifications();
+        }
+    }
+});
 
 handleNotifications();

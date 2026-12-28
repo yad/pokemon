@@ -10,7 +10,13 @@ import DialogActions from '@mui/material/DialogActions';
 import Typography from '@mui/material/Typography';
 import Chip from '@mui/material/Chip';
 import Stack from '@mui/material/Stack';
+import Box from '@mui/material/Box';
+import Divider from '@mui/material/Divider';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemText from '@mui/material/ListItemText';
 import { getColor, getTypeLabel, getImageUrl } from "../../core";
+import { getPokemonDetails } from "../../core/PokemonDetails";
 import QrCode from "../QrCode";
 
 const useStyles = makeStyles(() => ({
@@ -120,9 +126,30 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const PokemonDetails = ({ pokemon, region, action }) => {
+const statusLabels = {
+    caught: 'Capturé',
+    view: 'Vu',
+    unk: 'Inconnu',
+};
+
+const getLevelLabel = details => {
+    if (details.level) {
+        return `Niveau de rencontre : ${details.level}`;
+    }
+    if (details.minLevel && details.maxLevel) {
+        return `Niveaux : ${details.minLevel}–${details.maxLevel}`;
+    }
+    return 'Niveau non disponible';
+};
+
+const PokemonDetails = ({ pokemon, region, variants = [], action, trainerStatsPokedex = {}, trainerVariants }) => {
     const classes = useStyles();
     const [qrOpen, setQrOpen] = useState(false);
+    const details = getPokemonDetails({
+        pokemon,
+        trainerStatsPokedex,
+        trainerVariants: trainerVariants || variants.map(({ img }) => img),
+    });
 
     const color1 = getColor(pokemon.type1);
     const color2 = getColor(pokemon.type2);
@@ -134,7 +161,7 @@ const PokemonDetails = ({ pokemon, region, action }) => {
         region
     });
 
-    const [displayText, ...displayTexts] = pokemon.displayTexts;
+    const [displayText, ...displayTexts] = pokemon.displayTexts || [];
     const texts = [displayText, ...displayTexts].filter(Boolean);
 
     return (
@@ -209,6 +236,57 @@ const PokemonDetails = ({ pokemon, region, action }) => {
                             />
                         )}
                     </Stack>
+
+                    <Box sx={{ mt: 2, p: 2, borderRadius: 3, background: 'rgba(0,0,0,.18)', textAlign: 'left' }}>
+                        <Stack direction="row" spacing={1} useFlexGap sx={{ justifyContent: 'center', flexWrap: 'wrap' }}>
+                            <Chip size="small" label={`Captures : ${details.captureCount}`} sx={{ color: '#FFFFFF', bgcolor: 'rgba(0,0,0,.3)' }} />
+                            <Chip
+                                size="small"
+                                label={getLevelLabel(details)}
+                                sx={{ color: '#FFFFFF', bgcolor: 'rgba(0,0,0,.3)' }}
+                            />
+                            <Chip
+                                size="small"
+                                label={`Variantes : ${details.caughtVariantsCount}/${details.totalVariantsCount}`}
+                                sx={{ color: '#FFFFFF', bgcolor: 'rgba(0,0,0,.3)' }}
+                            />
+                        </Stack>
+
+                        {details.evolutionChain.length > 0 && (
+                            <Box sx={{ mt: 2 }}>
+                                <Typography variant="subtitle2" fontWeight={700}>Chaîne d’évolution</Typography>
+                                <Stack direction="row" spacing={0.5} useFlexGap sx={{ mt: 1, flexWrap: 'wrap' }}>
+                                    {details.evolutionChain.map(entry => (
+                                        <Chip
+                                            key={`${entry.region || region}-${entry.id}-${entry.img}`}
+                                            size="small"
+                                            variant={entry.isCurrent ? 'filled' : 'outlined'}
+                                            label={`${entry.name}${entry.region && entry.region !== region ? ` (${entry.region})` : ''} · ${statusLabels[entry.status] || 'Inconnu'}`}
+                                            sx={{ color: '#FFFFFF', borderColor: 'rgba(255,255,255,.7)' }}
+                                        />
+                                    ))}
+                                </Stack>
+                            </Box>
+                        )}
+
+                        {details.variants.length > 0 && (
+                            <Box sx={{ mt: 2 }}>
+                                <Divider sx={{ borderColor: 'rgba(255,255,255,.25)', mb: 1 }} />
+                                <Typography variant="subtitle2" fontWeight={700}>Variantes</Typography>
+                                <List disablePadding dense>
+                                    {details.variants.map(variant => (
+                                        <ListItem key={variant.img} disableGutters sx={{ py: 0.25 }}>
+                                            <ListItemText
+                                                primary={variant.modifier || 'Variante'}
+                                                secondary={variant.caught ? 'Capturée' : 'À capturer'}
+                                                sx={{ color: '#FFFFFF', '& .MuiListItemText-secondary': { color: 'rgba(255,255,255,.75)' } }}
+                                            />
+                                        </ListItem>
+                                    ))}
+                                </List>
+                            </Box>
+                        )}
+                    </Box>
 
                     {texts.length > 0 && (
                         <div className={classes.text}>

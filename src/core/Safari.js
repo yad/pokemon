@@ -11,13 +11,15 @@ export const getSafariDailyUuid = (date = new Date()) => {
 
 export const getSafariProgress = (pokedexes, trainerVariants, unlockerRate) => {
     const caughtVariants = new Set(trainerVariants);
-    const regionProgress = pokedexes.map((pokedex) => {
+    const regionProgress = pokedexes.map((pokedex, index) => {
+        const region = pokedex[0]?.region || `Région ${index + 1}`;
         const forms = pokedex.flatMap(({variants = []}) => variants.map(({img}) => img));
         const caughtForms = forms.filter((img) => caughtVariants.has(img)).length;
         const maxForms = forms.length;
         const caughtPercent = maxForms ? Math.floor(caughtForms / maxForms * 100) : 0;
 
         return {
+            region,
             caughtForms,
             maxForms,
             caughtPercent,

@@ -110,6 +110,14 @@ const resetSave = (profile, allSaves = loadFromStorage()) => {
     return writeSaves(saves);
 };
 
+const getSavedProfiles = (allSaves = loadFromStorage()) => (
+    Object.keys(isObject(allSaves) ? allSaves : {})
+);
+
+const hasSaveProfile = (profile, allSaves = loadFromStorage()) => (
+    Boolean(profile) && isObject(allSaves) && isObject(allSaves[profile])
+);
+
 const getLastSaveProfile = (allSaves = loadFromStorage()) => {
     const saves = isObject(allSaves) ? allSaves : {};
     const trainers = Object.entries(saves).
@@ -120,4 +128,4 @@ const getLastSaveProfile = (allSaves = loadFromStorage()) => {
     return (trainers[0] && trainers[0].name) || "";
 }
 
-export {getProfiles, getSave, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave};
+export {getProfiles, getSave, getSavedProfiles, hasSaveProfile, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave};

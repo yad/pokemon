@@ -5,14 +5,20 @@ import {getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, 
 import {getSumRatesPokemons, getPokedex, getAllPokedex, getChainEvolution} from './Pokedex';
 import {getRegions, isRegionRadarUnlocked, isRegionCompleted, isRegionUnlocked, isNextRegionUnlocked, getTrainerRegions} from './Regions';
 import {getSafariDailyUuid, SAFARI_REGION} from './Safari';
-import {getProfiles, getSave, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
+import {getProfiles, getSave, getSavedProfiles, hasSaveProfile, saveTrainerProfile, saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, getLastSaveProfile, resetSave} from './Saves';
 import {getColor, getTypeLabel} from './Types';
-import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle} from './Battle';
+import {TEAM_SIZE, TYPE_CHART, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, getMultiplier, getAttack, getMatchupPreview, simulateBattle} from './Battle';
 import {LEAGUE_TEAM_SIZE, getLeagueChallenge, isLeagueChallengeValid} from './League';
 import {getImageUrl, migrateImageIdentifiers} from './Images.mjs';
 import {capitalizeFirstLetter, getBattleSides} from './BattleDisplay.mjs';
 import {canSkipPokeball} from './Pokeball';
 import {copyText} from './Clipboard.mjs';
+import {filterAndSortPokemons, getPokedexFilterOptions, getCaptureCount, isVariantPokemon} from './PokedexFilters';
+import {getPokemonDetails} from './PokemonDetails';
+import {getStatsDashboard, appendCaptureHistory, getRecentCaptures, getNextRecharge} from './Stats';
+import {getRegionMapEntries, getRegionProgress as getRegionProgressDetails} from './RegionProgress.mjs';
+import {getLeagueProgress, isLeagueOpponentUnlocked, recordLeagueResult} from './LeagueProgress.mjs';
+import {loadNotificationSettings, saveNotificationSettings, normalizeNotificationSettings, getNotificationInterval, getSelectedNotificationProfiles, NOTIFICATION_STORAGE_KEY, DEFAULT_NOTIFICATION_SETTINGS} from './Notifications.mjs';
 
 export {
     getImageUrl,
@@ -49,6 +55,8 @@ export {
     SAFARI_REGION,
     getProfiles,
     getSave,
+    getSavedProfiles,
+    hasSaveProfile,
     saveTrainerProfile,
     saveTrainerCaught,
     saveTrainerPokedex,
@@ -59,12 +67,37 @@ export {
     getColor,
     getTypeLabel,
     TEAM_SIZE,
+    TYPE_CHART,
     getPokemonByKey,
     getCaughtPokemon,
     encodeTeam,
     decodeTeam,
+    getMultiplier,
+    getAttack,
+    getMatchupPreview,
     simulateBattle,
     LEAGUE_TEAM_SIZE,
     getLeagueChallenge,
-    isLeagueChallengeValid
+    isLeagueChallengeValid,
+    filterAndSortPokemons,
+    getPokedexFilterOptions,
+    getCaptureCount,
+    isVariantPokemon,
+    getPokemonDetails,
+    getStatsDashboard,
+    appendCaptureHistory,
+    getRecentCaptures,
+    getNextRecharge,
+    getRegionMapEntries,
+    getRegionProgressDetails,
+    getLeagueProgress,
+    isLeagueOpponentUnlocked,
+    recordLeagueResult,
+    loadNotificationSettings,
+    saveNotificationSettings,
+    normalizeNotificationSettings,
+    getNotificationInterval,
+    getSelectedNotificationProfiles,
+    NOTIFICATION_STORAGE_KEY,
+    DEFAULT_NOTIFICATION_SETTINGS
 };

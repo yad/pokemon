@@ -9,6 +9,7 @@ import App from './App';
 import PwaStatus from './components/PwaStatus';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 import reportWebVitals from './reportWebVitals';
+import { loadNotificationSettings } from './core/Notifications.mjs';
 
 const theme = createTheme({
   palette: {
@@ -59,49 +60,103 @@ serviceWorkerRegistration.register({
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
 
+let notificationSettings = loadNotificationSettings();
 let notificationSyncInterval = null;
+let notificationRegistration = null;
 
-const registerNotifications = () => {
-  if ('serviceWorker' in navigator && notificationSyncInterval === null) {
-    navigator.serviceWorker.ready.
-      then((registration) => {
-        if (notificationSyncInterval !== null) {
-          return;
-        }
-        notificationSyncInterval = setInterval(() => {
-          // `active` peut être null pendant une mise à jour ou après une
-          // réparation : on ne doit pas lever d'exception chaque seconde.
-          const worker = navigator.serviceWorker.controller || registration.active;
-          if (!worker) {
-            return;
-          }
+const getNotificationWorker = () => {
+  if (!('serviceWorker' in navigator)) {
+    return null;
+  }
+  return navigator.serviceWorker.controller || notificationRegistration?.active || null;
+};
 
-          try {
-            worker.postMessage({
-              "type": 'STORAGE_SAVE',
-              "storage": localStorage.getItem("pkmn-save"),
-              "baseUrl": window.location.origin,
-              "timestamp": Date.now()
-            });
-          } catch (error) {
-            console.warn('Unable to sync save with service worker:', error);
-          }
-        }, 1000);
-      }).
-      catch((error) => {
-        console.error(error.message);
-      });
+const postToNotificationWorker = message => {
+  const worker = getNotificationWorker();
+  if (!worker) {
+    return false;
+  }
+  try {
+    worker.postMessage(message);
+    return true;
+  } catch (error) {
+    console.warn('Unable to sync notifications with service worker:', error);
+    return false;
   }
 };
 
-if (!('Notification' in window)) {
-  console.error('Ce navigateur ne prend pas en charge la notification de bureau');
-} else if (Notification.permission === 'granted') {
-  registerNotifications();
-} else if (Notification.permission !== 'denied') {
-  Notification.requestPermission().then((permission) => {
-    if (permission === 'granted') {
+const postNotificationSettings = settings => postToNotificationWorker({
+  type: 'NOTIFICATION_SETTINGS',
+  settings,
+});
+
+const syncSave = () => postToNotificationWorker({
+  type: 'STORAGE_SAVE',
+  storage: localStorage.getItem('pkmn-save'),
+  baseUrl: window.location.origin,
+  timestamp: Date.now(),
+  notificationSettings,
+});
+
+const stopNotifications = () => {
+  if (notificationSyncInterval !== null) {
+    clearInterval(notificationSyncInterval);
+    notificationSyncInterval = null;
+  }
+};
+
+const registerNotifications = () => {
+  if (
+    !('serviceWorker' in navigator) ||
+    notificationSyncInterval !== null ||
+    !notificationSettings.enabled ||
+    !('Notification' in window) ||
+    Notification.permission !== 'granted'
+  ) {
+    return;
+  }
+
+  navigator.serviceWorker.ready.
+    then((registration) => {
+      notificationRegistration = registration;
+      if (
+        notificationSyncInterval !== null ||
+        !notificationSettings.enabled ||
+        Notification.permission !== 'granted'
+      ) {
+        return;
+      }
+      postNotificationSettings(notificationSettings);
+      syncSave();
+      notificationSyncInterval = setInterval(syncSave, 30000);
+    }).
+    catch((error) => {
+      console.error('Unable to register notification synchronization:', error);
+    });
+};
+
+const syncNotificationSettings = settings => {
+  notificationSettings = settings;
+  postNotificationSettings(settings);
+  if (settings.enabled) {
+    registerNotifications();
+  } else {
+    stopNotifications();
+  }
+};
+
+window.addEventListener('notification-settings-changed', event => {
+  syncNotificationSettings(event.detail);
+});
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.ready.then(registration => {
+    notificationRegistration = registration;
+    postNotificationSettings(notificationSettings);
+    if (notificationSettings.enabled) {
       registerNotifications();
     }
-  })
+  }).catch(error => {
+    console.error('Unable to prepare notification settings:', error);
+  });
 }

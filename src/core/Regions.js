@@ -45,11 +45,11 @@ const isRegionRadarUnlocked = (trainerStatsPokedex, region) => {
 const isRegionUnlocked = (trainerStatsPokedex, region) => {
     const {regionUnlockerRate} = getConfig();
     const previousRegion = getPreviousRegion(region);
-    if (previousRegion) {
-        return isRegionProgressExceeded(trainerStatsPokedex, previousRegion, regionUnlockerRate);
+    if (!previousRegion) {
+        return region === regions[0];
     }
-
-    return true;
+    return isRegionUnlocked(trainerStatsPokedex, previousRegion) &&
+        isRegionProgressExceeded(trainerStatsPokedex, previousRegion, regionUnlockerRate).result;
 }
 const isNextRegionUnlocked = (trainerStatsPokedex, region) => {
     const {regionUnlockerRate} = getConfig();
@@ -57,18 +57,8 @@ const isNextRegionUnlocked = (trainerStatsPokedex, region) => {
 };
 
 const getTrainerRegions = (trainerStatsPokedex, trainerVariants = []) => {
-    const {regionUnlockerRate, safariUnlockerRate} = getConfig();
-    const trainerRegions = new Set();
-    trainerRegions.add(regions[0]);
-
-    regions.forEach((region) => {
-        const {result, nextRegion} = isNextRegionUnlocked(trainerStatsPokedex, region, regionUnlockerRate);
-        if (result) {
-            if (nextRegion) {
-                trainerRegions.add(nextRegion);
-            }
-        }
-    });
+    const {safariUnlockerRate} = getConfig();
+    const trainerRegions = new Set(regions.filter(region => isRegionUnlocked(trainerStatsPokedex, region)));
 
     const safariProgress = getSafariProgress(regionalPokedexes, trainerVariants, safariUnlockerRate);
     if (safariProgress.unlocked) {

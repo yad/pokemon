@@ -17,10 +17,44 @@ import {
   getLeagueChallenge,
   isLeagueChallengeValid,
   capitalizeFirstLetter,
+  getSave,
+  getLastSaveProfile,
+  hasSaveProfile,
+  getLeagueProgress,
 } from '../../core';
 
-const OpponentCard = ({ opponent, index, valid, onStart }) => (
-  <Card sx={{ display: 'flex', mb: 1.5, minHeight: 116 }}>
+const getResultColor = result => {
+  if (result === 'win') {
+    return 'success';
+  }
+  if (result === 'draw') {
+    return 'warning';
+  }
+  return 'error';
+};
+
+const getResultLabel = result => {
+  if (result === 'win') {
+    return 'Victoire';
+  }
+  if (result === 'draw') {
+    return 'Égalité';
+  }
+  return 'Défaite';
+};
+
+const getStartLabel = (isComplete, unlockedIndex) => {
+  if (isComplete) {
+    return 'Rejouer la Ligue';
+  }
+  if (unlockedIndex > 0) {
+    return 'Continuer le défi de la Ligue';
+  }
+  return 'Commencer le défi de la Ligue';
+};
+
+const OpponentCard = ({ opponent, index, valid, unlocked, result, onStart }) => (
+  <Card sx={{ display: 'flex', mb: 1.5, minHeight: 116, opacity: unlocked ? 1 : 0.65 }}>
     <CardMedia
       component="img"
       image={getImageUrl(`/img/characters/${opponent.character}.webp`)}
@@ -31,13 +65,21 @@ const OpponentCard = ({ opponent, index, valid, onStart }) => (
       <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', mb: 0.5 }}>
         <Typography variant="h6" component="h2">{capitalizeFirstLetter(opponent.name)}</Typography>
         <Chip size="small" label={opponent.role} />
+        {result && (
+          <Chip
+            size="small"
+            color={getResultColor(result)}
+            label={getResultLabel(result)}
+          />
+        )}
+        {!unlocked && <Chip size="small" label="Verrouillé" />}
       </Box>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
         {opponent.team.map(({ name }) => name).join(' · ')}
         {opponent.missing.length > 0 && ` · Manquant : ${opponent.missing.join(', ')}`}
       </Typography>
-      <Button size="small" variant="outlined" disabled={!valid} onClick={() => onStart(index)}>
-        Affronter {capitalizeFirstLetter(opponent.name)}
+      <Button size="small" variant="outlined" disabled={!valid || !unlocked} onClick={() => onStart(index)}>
+        {unlocked ? `Affronter ${capitalizeFirstLetter(opponent.name)}` : 'Adversaire verrouillé'}
       </Button>
     </CardContent>
   </Card>
@@ -52,8 +94,25 @@ const League = () => {
   const challenge = useMemo(() => getLeagueChallenge(region), [region]);
   const valid = isLeagueChallengeValid(challenge);
   const teamName = params.get('n') || 'Équipe du dresseur';
+  const localTrainer = useMemo(() => getLastSaveProfile(), []);
+  const progressTrainer = challenger?.trainer && hasSaveProfile(challenger.trainer) ? challenger.trainer : localTrainer;
+  const localSave = useMemo(() => (
+    hasSaveProfile(progressTrainer) ? getSave(progressTrainer) : null
+  ), [progressTrainer]);
+  const progress = useMemo(() => getLeagueProgress(
+    localSave?.settings || {},
+    region,
+    challengerParam || 'default',
+  ), [localSave, region, challengerParam]);
+  const unlockedIndex = challenge?.length
+    ? Math.min(progress.unlockedIndex, challenge.length - 1)
+    : 0;
+  const isComplete = Boolean(challenge?.length && progress.unlockedIndex >= challenge.length);
 
-  const start = (index = 0) => {
+  const start = (index = unlockedIndex) => {
+    if (!valid || index > unlockedIndex || index < 0 || index >= challenge.length) {
+      return;
+    }
     const battleParams = new URLSearchParams({
       c: challengerParam,
       n: teamName,
@@ -88,18 +147,21 @@ const League = () => {
             Certaines équipes contiennent des Pokémon absents du Pokédex régional et ne peuvent pas être utilisées dans le pokebattle.
           </Typography>
         )}
+        <Typography color="text.secondary" sx={{ mb: 2 }}>
+          Règle de progression : chaque adversaire doit être vaincu pour débloquer le suivant. En cas de défaite ou d’égalité, rejoue le même adversaire.
+        </Typography>
         <Button
           fullWidth
           variant="contained"
           size="large"
           disabled={!valid}
-          onClick={() => start(0)}
+          onClick={() => start(isComplete ? 0 : unlockedIndex)}
           sx={{ mb: 2, minHeight: 52 }}
         >
-          Commencer le défi de la Ligue
+          {getStartLabel(isComplete, unlockedIndex)}
         </Button>
         <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
-          Les adversaires sont affrontés dans l'ordre. Après chaque combat, tu pourras continuer vers le suivant. Les visuels Mega sont utilisés lorsqu'ils existent ; les Pokémon sans variant Mega conservent leur image régionale.
+          Les adversaires sont affrontés dans l’ordre. Les résultats sont conservés sur ce profil et cet appareil.
         </Typography>
         {challenge.map((opponent, index) => (
           <OpponentCard
@@ -107,6 +169,8 @@ const League = () => {
             opponent={opponent}
             index={index}
             valid={valid}
+            unlocked={index <= unlockedIndex || isComplete}
+            result={progress.results[index]}
             onStart={start}
           />
         ))}

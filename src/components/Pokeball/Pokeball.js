@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { makeStyles } from '@mui/styles';
+import Button from '@mui/material/Button';
 
 import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION, canSkipPokeball } from "../../core";
 
@@ -148,6 +149,22 @@ const useStyles = makeStyles(() => {
       transform: "translateX(-50%) scale(.3)",
     },
     ...groundClasses,
+    skipButton: {
+      position: "absolute",
+      bottom: "max(24px, env(safe-area-inset-bottom))",
+      left: "50%",
+      transform: "translateX(-50%)",
+      zIndex: 20,
+      minWidth: 120,
+      minHeight: 44,
+      color: "#FFFFFF",
+      borderColor: "rgba(255,255,255,.8)",
+      backgroundColor: "rgba(0,0,0,.45)",
+      "&:hover": {
+        backgroundColor: "rgba(0,0,0,.65)",
+        borderColor: "#FFFFFF",
+      },
+    },
     button: {
       position: "absolute",
       top: "calc(50% - 30px)",
@@ -273,10 +290,12 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
-  const skippable = canSkip ?? canSkipPokeball(pokemon);
+  const fastSkip = canSkip ?? canSkipPokeball(pokemon);
   const latestAction = useRef(action);
   const latestSavePokemon = useRef(savePokemon);
   const latestSave = useRef(save);
+  const completed = useRef(false);
+  const finishRef = useRef(null);
 
   useEffect(() => {
     latestAction.current = action;
@@ -285,14 +304,31 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
   });
 
   useEffect(() => {
+    completed.current = false;
+  }, [pokemon.uuid, save, successStatus]);
+
+  finishRef.current = () => {
+    if (completed.current) {
+      return;
+    }
+    completed.current = true;
+    latestAction.current(latestSavePokemon.current, latestSave.current);
+  };
+
+  const finish = event => {
+    event?.stopPropagation();
+    finishRef.current();
+  };
+
+  useEffect(() => {
     const timeout = setTimeout(() => {
-      latestAction.current(latestSavePokemon.current, latestSave.current);
-    }, getTimeoutDuration(chance, successStatus, skippable));
+      finishRef.current();
+    }, getTimeoutDuration(chance, successStatus, fastSkip));
 
     return () => {
       clearTimeout(timeout);
     };
-  }, [chance, successStatus, skippable, pokemon.uuid, save, savePokemon]);
+  }, [chance, successStatus, fastSkip, pokemon.uuid, save, savePokemon]);
 
   const endDelay = `${2.5 + (chance * 1.25)}s`;
   const gainedXp = successStatus === "win" && pokemon.level && pokemon.mod !== "ultimates" && pokemon.region !== SAFARI_REGION ? getXpFormPokemonLevel(pokemon.level, pokemon.form) : 0;
@@ -301,7 +337,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
     <div
       className={classes.wrapper}
       style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}
-      onClick={skippable ? () => action(savePokemon, save) : null}
+      onClick={finish}
     >
       <div className={`${classes.ground} ${classes[`ground-${chance}-${successStatus}`]}`} />
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={getImageUrl(pokemon.img)} alt="" />
@@ -319,6 +355,15 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
         {messages[successStatus](pokemon.name)}
         {gainedXp > 0 && <div style={{ fontSize: "0.85em", color: "gold" }}>+{gainedXp} XP</div>}
       </div>
+      <Button
+        type="button"
+        variant="outlined"
+        className={classes.skipButton}
+        onClick={finish}
+        aria-label="Passer l’animation de capture"
+      >
+        Passer
+      </Button>
     </div>
   );
 }

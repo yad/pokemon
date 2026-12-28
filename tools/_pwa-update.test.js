@@ -89,7 +89,7 @@ test('signale l’absence de PWA enregistrée ou de support', async () => {
   await assert.rejects(updatePwa(fakeServiceWorker(undefined), fast), /Aucune PWA/);
 });
 
-test('resetPwa désenregistre tout, vide les caches et ignore les erreurs partielles', async () => {
+test('resetPwa désenregistre tout, vide seulement les caches PokéApp et ignore les erreurs partielles', async () => {
   const unregistered = [];
   const deleted = [];
   const serviceWorker = {
@@ -99,7 +99,7 @@ test('resetPwa désenregistre tout, vide les caches et ignore les erreurs partie
     ],
   };
   const cacheStorage = {
-    keys: async () => ['workbox-precache-v2', 'pokemon-images-v1'],
+    keys: async () => ['workbox-precache-v2', 'pokemon-images-v1', 'other-application-v1'],
     delete: async (key) => { deleted.push(key); return true; },
   };
 
@@ -107,6 +107,7 @@ test('resetPwa désenregistre tout, vide les caches et ignore les erreurs partie
 
   assert.deepEqual(unregistered, ['a']);
   assert.deepEqual(deleted, ['workbox-precache-v2', 'pokemon-images-v1']);
+  assert.equal(deleted.includes('other-application-v1'), false);
   assert.equal(result.unregistered, 1);
   assert.equal(result.deletedCaches, 2);
   assert.equal(result.errors.length, 1);

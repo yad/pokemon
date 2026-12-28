@@ -1,8 +1,23 @@
 import { changeRegion, getHomeConfig, home, showSaveError } from "./App.fn";
 
+const getCurrentPage = (pageParam, routePage) => {
+    const fallback = pageParam || routePage;
+    if (typeof window === "undefined") {
+        return fallback;
+    }
+    const segments = window.location.pathname.split("/").filter(Boolean);
+    if (segments[0] === "jeu") {
+        return segments[3] || fallback;
+    }
+    if (segments.length >= 3) {
+        return segments[2] || fallback;
+    }
+    return fallback;
+};
+
 export const getFooter = (setters, states, routes, showRegionFooter = false) => {
     const { setSettings, setRegionUrl } = setters;
-    const { settings, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions } = states;
+    const { settings, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions, pageParam } = states;
 
     if (
         !showRegionFooter &&
@@ -18,8 +33,10 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
             showSaveError(setters, states, routes);
             return;
         }
-        setRegionUrl(region);
-        if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
+        // L'URL peut changer avant le prochain rendu React : lire la page au clic évite de repartir vers Aventure.
+        const currentPage = getCurrentPage(pageParam, route.page);
+        setRegionUrl(region, currentPage);
+        if (currentPage === routes.encounters.page || route.id === routes.noMorePokemons.id) {
             home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
         }
     };

@@ -378,18 +378,40 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       </Button>
     );
 
-    const pokedexUnk = () => (
-      <Button className={classes.button} color="inherit">
-        <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
-          {/* {renderImage(pokemon, "cardMediaPokedex")} */}
-          <CardContent className={classes.cardContentMultiline}>
-            <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700, pl: 2 }}>???</Typography>
-          </CardContent>
-          <Typography variant="h5" component="span" sx={{ pr: 2, fontWeight: 800 }}>{pokemon.id}</Typography>
-          {renderBadge(true)}
-        </Card>
-      </Button>
-    );
+    const pokedexUnk = () => {
+      if (pokemon.isBadge) {
+        return (
+          <div
+            className={classes.button}
+            aria-label={`${pokemon.name}, badge non obtenu, ${pokemon.typeLabel}, ${pokemon.caughtNumber || 0} sur ${pokemon.maxCaught || 0}`}
+          >
+            <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
+              <CardContent className={classes.cardContentMultiline}>
+                <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700 }}>
+                  {pokemon.name}
+                </Typography>
+                <Typography variant="body2" component="h3" color="inherit" sx={{ opacity: 0.85 }}>
+                  {pokemon.typeLabel} · {pokemon.caughtNumber || 0}/{pokemon.maxCaught || 0} · {pokemon.caughtPercent || 0} %
+                </Typography>
+              </CardContent>
+              {renderBadge(true)}
+            </Card>
+          </div>
+        );
+      }
+
+      return (
+        <Button className={classes.button} color="inherit">
+          <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
+            <CardContent className={classes.cardContentMultiline}>
+              <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700, pl: 2 }}>???</Typography>
+            </CardContent>
+            <Typography variant="h5" component="span" sx={{ pr: 2, fontWeight: 800 }}>{pokemon.id}</Typography>
+            {renderBadge(true)}
+          </Card>
+        </Button>
+      );
+    };
 
     const renderProgress = (index) => {
       const { regionChainEvolution } = pokemon.evolveInfo;

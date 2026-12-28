@@ -15,11 +15,14 @@ import Team from "./components/Team";
 import Backpack from "./components/Backpack";
 import Battle from "./components/Battle";
 import League from "./components/League";
+import Stats from "./components/Stats";
+import Settings from "./components/Settings";
 import Footer from "./components/Footer";
 
 import {
   getConfig,
   getProfiles,
+  getSavedProfiles,
   getPokedex,
   getPokedexRarity,
   getAllPokedex,
@@ -31,6 +34,7 @@ import {
   getLevelFromXp,
   getNextUncaughtEncounters,
   getBadgesForRegion,
+  getRegionMapEntries,
   getCaughtPokemon,
   encodeTeam,
   decodeTeam,
@@ -56,7 +60,7 @@ import { getFooter } from "./App.Footer";
 import { useSaveHandler } from './App.SaveHandler';
 import { useRefresh } from "./App.Refresh";
 
-const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'profiles', 'default']);
+const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'stats', 'settings', 'profiles', 'default']);
 
 const getGameUrl = (trainer, region, page) => `/${encodeURIComponent(trainer)}/${encodeURIComponent(region)}/${page}`;
 
@@ -95,6 +99,11 @@ const getDisplayedPokedex = (region) => {
   }
   return region ? getPokedex(region) : [];
 };
+
+const getRegionalCollection = (trainerStatsPokedex) => getRegions().flatMap(region => {
+  const { trainerPokedex } = getTrainerPokedex(getPokedex(region), trainerStatsPokedex);
+  return trainerPokedex.map(pokemon => ({ ...pokemon, region }));
+});
 
 // Parc Safari : pas de niveau, tous les variants comptent.
 const getVariantsCount = (region, trainerPokedex, trainerVariants, unlockedRegions, level) => (region === SAFARI_REGION
@@ -142,9 +151,12 @@ const App = () => {
   const { trainer: trainerParam, region: regionParam, page: pageParam } = useParams();
 
   const trainers = getProfiles();
+  const savedTrainerNames = getSavedProfiles();
+  const savedTrainers = trainers.filter(item => savedTrainerNames.includes(item.name));
 
   const trainerRef = useRef('');
   const returningToProfiles = useRef(false);
+  const regionNavigationRef = useRef(null);
   const [trainer, setTrainerState] = useState('');
   const setTrainer = (name) => {
     trainerRef.current = name;
@@ -168,6 +180,7 @@ const App = () => {
     setTrainerVariants([]);
     setSettings({ region: '' });
     setTransientRoute(null);
+    regionNavigationRef.current = null;
     navigate('/');
   };
 
@@ -201,9 +214,10 @@ const App = () => {
     }
   };
 
-  const setRegionUrl = (region) => {
+  const setRegionUrl = (region, page = pageParam || 'encounters') => {
     if (trainerRef.current) {
-      navigate(getGameUrl(trainerRef.current, region, pageParam || 'encounters'), { replace: true });
+      regionNavigationRef.current = region;
+      navigate(getGameUrl(trainerRef.current, region, page), { replace: true });
     }
   };
 
@@ -228,6 +242,7 @@ const App = () => {
     trainerVariants,
     settings,
     route,
+    pageParam,
     displayedPokemons,
     lastUUID,
 
@@ -270,6 +285,13 @@ const App = () => {
       return;
     }
 
+    if (regionNavigationRef.current) {
+      if (regionParam === regionNavigationRef.current) {
+        regionNavigationRef.current = null;
+      }
+      return;
+    }
+
     if (trainerParam && trainerParam !== trainer) {
       const loadedRegion = loadTrainer(trainerParam, setters, routes, regionParam);
       if (pageParam && STABLE_PAGES.has(pageParam) && pageParam !== 'default') {
@@ -289,6 +311,10 @@ const App = () => {
 
   useEffect(() => {
     if (returningToProfiles.current || !pathname.startsWith('/jeu/') || !trainerParam || trainerParam !== trainer || !regionParam) {
+      return;
+    }
+
+    if (regionNavigationRef.current) {
       return;
     }
 
@@ -327,7 +353,14 @@ const App = () => {
     switch (route.page) {
       case "pokemonDetails": {
         const variants = route.pokemon.variants.filter(({ img }) => trainerVariants.includes(img));
-        return withContainer(<PokemonDetails pokemon={route.pokemon} region={route.pokemon.region} variants={variants} action={route.action}></PokemonDetails>);
+        return withContainer(<PokemonDetails
+          pokemon={route.pokemon}
+          region={route.pokemon.region}
+          variants={variants}
+          trainerStatsPokedex={trainerStatsPokedex}
+          trainerVariants={trainerVariants}
+          action={route.action}
+        ></PokemonDetails>);
       }
       case "character": {
         return withContainer(<Character region={settings.region} character={route.character} message={route.message} options={route.options} action={route.action}></Character>)
@@ -346,7 +379,7 @@ const App = () => {
           const save = saveRegionCaught(pokemon.uuid, savePokemon, states);
           updateCaught(savePokemon, setters, save, states, routes);
         };
-        return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} rates={getCatchRates(route.pokemon, usePokeballs, states)} action={route.action} onFlee={flee} />);
+        return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} rates={getCatchRates(route.pokemon, usePokeballs, states)} action={route.action} onFlee={flee} error={route.error} />);
       }
       case "pokeball": {
         return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} canSkip={route.canSkip} />);
@@ -357,21 +390,43 @@ const App = () => {
           pokemon={route.pokemon}
           evolvePokemon={route.evolvePokemon}
           updateCaught={pokemon => {
-            const save = saveRegionCaught(pokemon.uuid, pokemon, states);
+            const save = saveRegionCaught(pokemon.uuid, pokemon, states, false, true);
             updateCaught(pokemon, setters, save, states, routes, route.action);
           }}
         />);
       }
       case "pokedex": {
+        const collection = getRegionalCollection(trainerStatsPokedex);
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "img", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={trainerPokedex} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+        const initialRegion = settings.region === SAFARI_REGION ? 'all' : settings.region;
+        return withContainer(<PokemonList
+          key={`pokedex-${settings.region}`}
+          displayedPokemons={collection}
+          trainerVariants={trainerVariants}
+          trainerStatsPokedex={trainerStatsPokedex}
+          action={showPokemonDetails}
+          config={config}
+          filterable
+          initialFilters={{ region: initialRegion }}
+        ></PokemonList>);
       }
       case "pokedexPlus": {
-        const collection = getPokedexPlusCollection(trainerPokedex, trainerVariants, regions, level);
+        const regionalCollection = getRegionalCollection(trainerStatsPokedex);
+        const collection = getPokedexPlusCollection(regionalCollection, trainerVariants, regions, level);
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedexPlus) });
         const config = { key: "img", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={collection} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+        const initialRegion = settings.region === SAFARI_REGION ? 'all' : settings.region;
+        return withContainer(<PokemonList
+          key={`pokedex-plus-${settings.region}`}
+          displayedPokemons={collection}
+          trainerVariants={trainerVariants}
+          trainerStatsPokedex={trainerStatsPokedex}
+          action={showPokemonDetails}
+          config={config}
+          filterable
+          initialFilters={{ region: initialRegion }}
+        ></PokemonList>);
       }
       case "backpack": {
         const { pokeballs } = getConfig();
@@ -390,7 +445,15 @@ const App = () => {
           setRegionUrl(region);
           home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
         };
-        return withContainer(<Map regions={states.regions} action={action}></Map>);
+        return withContainer(<Map
+          regions={states.regions}
+          entries={getRegionMapEntries({
+            unlockedRegions: states.regions,
+            trainerStatsPokedex,
+            trainerVariants,
+          })}
+          action={action}
+        ></Map>);
       }
       case "rewards": {
         const badges = getBadgesForRegion(states.pokedex, trainerStatsPokedex, settings.region);
@@ -446,6 +509,18 @@ const App = () => {
         const collection = getPokedexRarity(pokedex);
         const config = { key: "id", displayMode: "rarity" };
         return withContainer(<PokemonList displayedPokemons={collection} trainerVariants={trainerVariants} config={config}></PokemonList>);
+      }
+      case "stats": {
+        return withContainer(<Stats
+          trainer={trainer}
+          trainerStatsPokedex={trainerStatsPokedex}
+          trainerVariants={trainerVariants}
+          trainerAllCaught={trainerAllCaught}
+          settings={settings}
+        ></Stats>);
+      }
+      case "settings": {
+        return withContainer(<Settings trainer={trainer} trainers={savedTrainers}></Settings>);
       }
       case "profiles": {
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);

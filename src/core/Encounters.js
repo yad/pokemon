@@ -449,8 +449,11 @@ const hasAllPokemonType = (pokedex, trainerStatsPokemon, type) => {
     }
 
     return {
-        "result": count === availableTypePokemon.length,
-        type
+        "result": availableTypePokemon.length > 0 && count === availableTypePokemon.length,
+        type,
+        count,
+        "total": availableTypePokemon.length,
+        "caughtPercent": availableTypePokemon.length ? Math.floor(count / availableTypePokemon.length * 100) : 0,
     };
 };
 

@@ -1,5 +1,6 @@
 import { makeStyles } from '@mui/styles';
 import { styled } from '@mui/material/styles';
+import Alert from '@mui/material/Alert';
 import Fab from '@mui/material/Fab';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
@@ -28,26 +29,42 @@ const StyledFab = styled(Fab)({
   },
 });
 
-const renderButton = (pokeball, amount, rate, action, classes) => (
-  <StyledFab
-    key={pokeball.type}
-    color="inherit"
-    aria-label={`${pokeball.name}, ${amount || 0} disponible(s)`}
-    disabled={!amount}
-    onClick={() => action(pokeball)}
-  >
-    <img
-      src={`img/${pokeball.type}.svg`}
-      alt=""
-      aria-hidden="true"
-      style={{ width: 52, height: 52, flex: '0 0 auto', filter: amount ? '' : 'grayscale(100%)' }}
-    />
-    <span className={classes.ballInfo}>
-      <span className={classes.ballName}>{pokeball.name}</span>
-      <span className={classes.ballAmount}>{amount ? `x ${amount} · ${rate}%` : 'Indisponible'}</span>
-    </span>
-  </StyledFab>
-);
+const renderButton = (pokeball, amount, rate, action, classes) => {
+  const numericRate = Number(rate) || 0;
+  const unavailable = !amount;
+  const impossible = numericRate <= 0;
+  const disabled = unavailable || impossible;
+  let reason = 'tentative disponible';
+  if (unavailable) {
+    reason = 'Poké Ball indisponible';
+  } else if (impossible) {
+    reason = 'tentative impossible, taux de capture à zéro';
+  }
+
+  return (
+    <StyledFab
+      key={pokeball.type}
+      color="inherit"
+      aria-label={`${pokeball.name}, ${amount || 0} disponible(s), taux de capture ${numericRate} %, ${reason}`}
+      disabled={disabled}
+      onClick={() => action(pokeball)}
+      title={impossible && !unavailable ? 'Ce Pokémon est trop supérieur en niveau pour cette Poké Ball.' : null}
+    >
+      <img
+        src={`img/${pokeball.type}.svg`}
+        alt=""
+        aria-hidden="true"
+        style={{ width: 52, height: 52, flex: '0 0 auto', filter: disabled ? 'grayscale(100%)' : '' }}
+      />
+      <span className={classes.ballInfo}>
+        <span className={classes.ballName}>{pokeball.name}</span>
+        <span className={classes.ballAmount}>
+          {amount ? `x ${amount} · ${numericRate} %${impossible ? ' · Impossible' : ''}` : `Indisponible · ${numericRate} %`}
+        </span>
+      </span>
+    </StyledFab>
+  );
+};
 
 const useStyles = makeStyles(() => ({
   wrapper: {
@@ -169,7 +186,7 @@ const useStyles = makeStyles(() => ({
   },
 }));
 
-const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee }) => {
+const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee, error }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
@@ -190,6 +207,7 @@ const Caught = ({ pokemon, pokeballs, settings, rates, action, onFlee }) => {
         <img className={classes.pokemon} src={getImageUrl(pokemon.img)} alt={pokemon.name} />
       </section>
       <section className={classes.controls} aria-label="Actions de capture">
+        {error && <Alert severity="warning" sx={{ width: '100%', maxWidth: 520 }}>{error}</Alert>}
         <Typography variant="subtitle1" fontWeight={700}>Choisis une Poké Ball</Typography>
         <div className={classes.ballGrid}>
           {Object.entries(pokeballs).map(([type, config]) => (

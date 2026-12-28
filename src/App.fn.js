@@ -4,7 +4,7 @@ import {
     getPokedex, getAllPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, getRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
-    migrateImageIdentifiers, canSkipPokeball,
+    migrateImageIdentifiers, canSkipPokeball, appendCaptureHistory,
 } from "./core";
 
 import { saveAs } from 'file-saver';
@@ -79,12 +79,15 @@ export const addRegionCaught = (newTrainerAllCaught, newTrainerStatsPokedex, reg
     };
 };
 
-export const saveRegionCaught = (uuid, pokemon, states) => {
+export const saveRegionCaught = (uuid, pokemon, states, recordHistory = false, recordVariant = false) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, trainer } = states
-    const newSettings = {
+    let newSettings = {
         ...settings,
         "lastSave": Date.now()
     };
+    if (recordHistory) {
+        newSettings = appendCaptureHistory(newSettings, pokemon, settings.region);
+    }
     let xpAdded = false;
 
     if (pokemon.level && pokemon.mod !== "ultimates" && settings.region !== SAFARI_REGION) {
@@ -103,7 +106,7 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
     };
 
     let newTrainerVariants = trainerVariants;
-    if (pokemon.img?.includes("-")) {
+    if (recordVariant && pokemon.img?.includes("-")) {
         newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]));
         profileValues.variants = newTrainerVariants;
     }
@@ -215,6 +218,7 @@ export const getMenu = (routes, setters, states) => {
         { label: "Sac à dos", img: "backpack", action: () => setRoute(routes.backpack) },
         { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
         { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
+        { label: "Statistiques", img: "rarity", action: () => setRoute(routes.stats) },
         {
             "label": "Pokéradar",
             "img": "pokeradar",
@@ -232,6 +236,7 @@ export const getMenu = (routes, setters, states) => {
             }
         },
         { label: "Pokamera", img: "pokamera", action: () => setRoute(routes.pokamera) },
+        { label: "Réglages", img: "storage", action: () => setRoute(routes.settings) },
         { label: "Profiles", img: "profiles", action: () => setRoute(routes.profiles) },
         {
             label: "Données",
@@ -462,9 +467,20 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { setRoute } = setters;
     const trainerLevel = getTrainerLevelForCatch(states);
     const canSkip = canSkipPokeball(pokemon, states.trainerStatsPokedex);
+    const captureRate = pokemon.mod === 'ultimates' ? 100 : getPokeballRate(pokeball, pokemon.level, trainerLevel);
     let successStatus = "loose";
     let chance = 3;
     let currentStates = states;
+
+    if (captureRate <= 0) {
+        setRoute({
+            "page": "caught",
+            pokemon,
+            "error": `${pokeball.name} a un taux de capture de 0 % contre ce Pokémon. Choisis une autre Poké Ball ou fuis.`,
+            "action": (p, ball) => launchPokeball(p, ball, setters, states, routes),
+        });
+        return;
+    }
 
     if (states.settings[pokeball.type] && !infiniteBalls && states.settings[pokeball.type] !== "∞") {
         const nextSettings = {
@@ -478,11 +494,10 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     if (pokemon.mod === "ultimates") {
         successStatus = "win";
     } else {
-        const rate = getPokeballRate(pokeball, pokemon.level, trainerLevel);
         const score = Math.floor(Math.random() * 100) + 1;
-        const segment = Math.floor(rate / maxCaughtTries);
+        const segment = Math.floor(captureRate / maxCaughtTries);
         for (let i = 1; i <= maxCaughtTries; i++) {
-            const threshold = i === maxCaughtTries ? rate : segment * i;
+            const threshold = i === maxCaughtTries ? captureRate : segment * i;
             if (score <= threshold) {
                 successStatus = "win";
                 chance = i;
@@ -515,7 +530,13 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
         const caughtAction = (pkmn, pkbl) => launchPokeball(pkmn, pkbl, setters, currentStates, routes);
         action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
-    const newSave = saveRegionCaught(pokemon.uuid, savePokemon, currentStates);
+    const newSave = saveRegionCaught(
+        pokemon.uuid,
+        savePokemon,
+        currentStates,
+        successStatus === 'win',
+        successStatus === 'win',
+    );
     if (newSave.saveError) {
         if (currentStates.settings !== states.settings) {
             setters.setSettings(states.settings);
@@ -531,6 +552,10 @@ export const onScan = (setters, states, scanId, region, props, routes) => {
     const goldenBall = { type: "golden-ball", ...config["golden-ball"] };
     const { setSettings, setRegionUrl } = setters;
     const { trainer, settings } = states;
+    const unlockedRegions = getTrainerRegions(states.trainerStatsPokedex, states.trainerVariants);
+    if (!unlockedRegions.includes(region)) {
+        throw new Error(`La région ${region} est verrouillée.`);
+    }
     const scanPokemon = getPokedex(region).find(({ id }) => id === scanId);
     if (!scanPokemon) {
         throw new Error(`Pokémon ${scanId} introuvable dans la région ${region}`);
@@ -602,6 +627,8 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "maps": { "page": "maps" },
         "pokeradar": { "page": "pokeradar" },
         "rarity": { "page": "rarity" },
+        "stats": { "page": "stats" },
+        "settings": { "page": "settings" },
         "pokamera": { "page": "pokamera" },
         "team": { "page": "team" },
         "noMorePokemons": {

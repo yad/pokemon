@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import { keyframes } from '@emotion/react';
 import Container from '@mui/material/Container';
@@ -13,7 +13,7 @@ import Tab from '@mui/material/Tab';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Footer from '../Footer';
-import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, capitalizeFirstLetter, getBattleSides, TEAM_SIZE, copyText } from '../../core';
+import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, capitalizeFirstLetter, getBattleSides, TEAM_SIZE, copyText, getMatchupPreview, hasSaveProfile, getLeagueProgress, recordLeagueResult, saveTrainerSettings } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
 const slideInRight = keyframes`from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -201,9 +201,52 @@ const ResultMatch = ({ pokemon1, pokemon2, winner }) => (
   </Box>
 );
 
+const BattlePreview = ({ result, leagueRegion, leagueIndex, onStart }) => (
+  <Box>
+    <Typography variant="h5" component="h1" fontWeight={800} gutterBottom>
+      Aperçu des matchups
+    </Typography>
+    {leagueRegion && (
+      <Typography color="text.secondary" sx={{ mb: 2 }}>
+        Ligue · adversaire {leagueIndex + 1}. Une victoire est requise pour débloquer le suivant.
+      </Typography>
+    )}
+    {result.matches.map((match, index) => {
+      const preview = getMatchupPreview(match.pokemon1, match.pokemon2);
+      let issue = match.pokemon2.name;
+      if (match.draw) {
+        issue = 'Égalité';
+      } else if (match.winner === 1) {
+        issue = match.pokemon1.name;
+      }
+      return (
+        <Box key={index} sx={{ mb: 1.5, p: 1.5, border: '1px solid #e8ebf1', borderRadius: 2 }}>
+          <Typography fontWeight={800} gutterBottom>
+            {match.pokemon1.name} vs {match.pokemon2.name}
+          </Typography>
+          <Typography variant="body2">
+            {match.pokemon1.name} : {getTypeLabel(preview.pokemon1Attack.attackType)} × {preview.pokemon1Attack.multiplier}
+          </Typography>
+          <Typography variant="body2">
+            {match.pokemon2.name} : {getTypeLabel(preview.pokemon2Attack.attackType)} × {preview.pokemon2Attack.multiplier}
+          </Typography>
+          <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+            Issue simulée : {issue}
+          </Typography>
+        </Box>
+      );
+    })}
+    <Button variant="contained" size="large" fullWidth onClick={onStart} sx={{ minHeight: 52 }}>
+      Commencer le combat
+    </Button>
+  </Box>
+);
+
 const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leagueIndex, onCopyReplay, onHome, onNextOpponent, onLeagueOverview }) => {
   const winner = result.wins1 > result.wins2 ? challenger.trainer : opponent.trainer;
-  const nextOpponent = leagueRegion ? league?.[leagueIndex + 1] : null;
+  const won = result.wins1 > result.wins2;
+  const nextOpponent = leagueRegion && won ? league?.[leagueIndex + 1] : null;
+  const isFinalOpponent = Boolean(leagueRegion && leagueIndex === league.length - 1);
   return (
     <>
       {leagueRegion && (
@@ -222,9 +265,14 @@ const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leag
       {result.matches.map(({ pokemon1, pokemon2, winner: matchWinner }, index) => (
         <ResultMatch key={index} pokemon1={pokemon1} pokemon2={pokemon2} winner={matchWinner} />
       ))}
-      {leagueRegion && !nextOpponent && (
+      {leagueRegion && isFinalOpponent && won && (
         <Typography align="center" variant="h6" color="success.main" sx={{ mt: 2, fontWeight: 800 }}>
           Ligue {leagueRegion} terminée !
+        </Typography>
+      )}
+      {leagueRegion && !won && (
+        <Typography align="center" color="text.secondary" sx={{ mt: 2 }}>
+          Victoire requise pour débloquer le suivant. Rejoue cet adversaire.
         </Typography>
       )}
       <Box sx={{ display: "flex", gap: 1, justifyContent: "center", mt: 2, flexWrap: "wrap" }}>
@@ -233,7 +281,12 @@ const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leag
             Affronter {capitalizeFirstLetter(nextOpponent.name)}
           </Button>
         )}
-        {leagueRegion && !nextOpponent && (
+        {leagueRegion && !won && (
+          <Button variant="contained" color="secondary" onClick={() => onNextOpponent(leagueIndex)}>
+            Rejouer cet adversaire
+          </Button>
+        )}
+        {leagueRegion && (!nextOpponent || !won) && (
           <Button variant="contained" color="secondary" onClick={onLeagueOverview}>Revoir la Ligue</Button>
         )}
         <Button variant="contained" onClick={onCopyReplay}>Partager le replay</Button>
@@ -251,7 +304,9 @@ const Battle = () => {
   const [turn, setTurn] = useState(0);
   const [hitPhase, setHitPhase] = useState(false);
   const [finished, setFinished] = useState(false);
+  const [started, setStarted] = useState(false);
   const [localTeamIndex, setLocalTeamIndex] = useState(0);
+  const recordedResult = useRef(false);
 
   const challengerParam = params.get("c");
   const challenger = useMemo(() => decodeTeam(challengerParam), [challengerParam]);
@@ -272,16 +327,29 @@ const Battle = () => {
     }
     return decodeTeam(opponentParam);
   }, [leagueRegion, leagueOpponent, opponentParam]);
-  const invalidLeague = Boolean(leagueRegion && (!league || !leagueOpponent || !leagueValid));
-
   const localTrainer = useMemo(() => getLastSaveProfile(), []);
+  const localSave = useMemo(() => (
+    hasSaveProfile(localTrainer) ? getSave(localTrainer) : null
+  ), [localTrainer]);
+  const leagueProgress = useMemo(() => {
+    if (!leagueRegion) {
+      return { unlockedIndex: 0, results: {} };
+    }
+    const progressSave = challenger?.trainer && hasSaveProfile(challenger.trainer)
+      ? getSave(challenger.trainer)
+      : localSave;
+    return getLeagueProgress(progressSave?.settings || {}, leagueRegion, challengerParam || 'default');
+  }, [localSave, leagueRegion, challengerParam, challenger]);
+  const leagueLocked = Boolean(leagueRegion && league && leagueIndex > leagueProgress.unlockedIndex);
+  const invalidLeague = Boolean(leagueRegion && (!league || !leagueOpponent || !leagueValid || leagueLocked));
+
   const localProfile = useMemo(() => {
     const trainer = localTrainer;
     if (!trainer) {
       return null;
     }
 
-    const settings = getSave(trainer).settings || {};
+    const settings = localSave?.settings || {};
     const storedTeams = settings.teams?.[settings.region] || [];
     let teamEntries = [];
     if (Array.isArray(storedTeams[0])) {
@@ -303,7 +371,7 @@ const Battle = () => {
       }
     }
     return teams.length ? { trainer, teams, region: settings.region } : null;
-  }, [localTrainer]);
+  }, [localTrainer, localSave]);
 
   const battleSides = getBattleSides({
     isLeague: Boolean(leagueRegion),
@@ -312,14 +380,14 @@ const Battle = () => {
   });
   const localTeam = localProfile?.teams[Math.min(localTeamIndex, localProfile.teams.length - 1)];
   const result = useMemo(() => {
-    if (!challenger || !opponent || opponent.team.length !== TEAM_SIZE || !leagueValid) {
+    if (!challenger || !opponent || opponent.team.length !== TEAM_SIZE || !leagueValid || invalidLeague) {
       return null;
     }
     const seed = leagueRegion
       ? `ligue:${leagueRegion}:${leagueIndex}:${challengerParam}`
       : `${challengerParam}${opponentParam}`;
     return simulateBattle(challenger.team, opponent.team, seed);
-  }, [challenger, opponent, challengerParam, opponentParam, leagueRegion, leagueIndex, leagueValid]);
+  }, [challenger, opponent, challengerParam, opponentParam, leagueRegion, leagueIndex, leagueValid, invalidLeague]);
 
   const match = result?.matches[matchIndex];
 
@@ -328,10 +396,12 @@ const Battle = () => {
     setTurn(0);
     setHitPhase(false);
     setFinished(false);
+    setStarted(false);
+    recordedResult.current = false;
   }, [challengerParam, opponentParam, leagueRegion, leagueIndex]);
 
   useEffect(() => {
-    if (!result || !match || finished) {
+    if (!result || !match || finished || !started) {
       return;
     }
     if (turn >= match.turns.length) {
@@ -352,9 +422,32 @@ const Battle = () => {
       setHitPhase(!hitPhase);
     }, hitPhase ? HIT_MS : CHARGE_MS);
     return () => clearTimeout(timeout);
-  }, [result, finished, match, matchIndex, turn, hitPhase]);
+  }, [result, finished, started, match, matchIndex, turn, hitPhase]);
 
-  const fight = () => setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localTeam.team.map(({ key }) => key)) }, { replace: true });
+  useEffect(() => {
+    if (!finished || !result || !leagueRegion || recordedResult.current || !challenger) {
+      return;
+    }
+    recordedResult.current = true;
+    if (!hasSaveProfile(challenger.trainer)) {
+      return;
+    }
+    const save = getSave(challenger.trainer);
+    const nextSettings = recordLeagueResult(save.settings || {}, {
+      region: leagueRegion,
+      teamKey: challengerParam || 'default',
+      index: leagueIndex,
+      won: result.wins1 > result.wins2,
+      draw: result.wins1 === result.wins2,
+      opponentCount: league.length,
+    });
+    saveTrainerSettings(challenger.trainer, nextSettings);
+  }, [finished, result, leagueRegion, leagueIndex, challenger, challengerParam]);
+
+  const fight = () => {
+    setStarted(false);
+    setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localTeam.team.map(({ key }) => key)) }, { replace: true });
+  };
   const copyReplay = async () => {
     setCopyMessage("");
     try {
@@ -365,6 +458,12 @@ const Battle = () => {
     }
   };
   const goToLeagueOpponent = (index) => {
+    setMatchIndex(0);
+    setTurn(0);
+    setHitPhase(false);
+    setFinished(false);
+    setStarted(false);
+    recordedResult.current = false;
     const leagueParams = new URLSearchParams({
       c: challengerParam,
       n: params.get("n") || "",
@@ -388,7 +487,13 @@ const Battle = () => {
     }
 
     if (invalidLeague) {
-      return <Typography>Adversaire de la Ligue invalide ou Pokémon absent du Pokédex régional.</Typography>;
+      return (
+        <Typography>
+          {leagueLocked
+            ? 'Cet adversaire est encore verrouillé. Vaincs d’abord les adversaires précédents.'
+            : 'Adversaire de la Ligue invalide ou Pokémon absent du Pokédex régional.'}
+        </Typography>
+      );
     }
 
     if (!result) {
@@ -434,6 +539,17 @@ const Battle = () => {
           onHome={() => navigate("/")}
           onNextOpponent={goToLeagueOpponent}
           onLeagueOverview={goToLeagueOverview}
+        />
+      );
+    }
+
+    if (!started) {
+      return (
+        <BattlePreview
+          result={result}
+          leagueRegion={leagueRegion}
+          leagueIndex={leagueIndex}
+          onStart={() => setStarted(true)}
         />
       );
     }
