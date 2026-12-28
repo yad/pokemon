@@ -1,5 +1,4 @@
-import { changeRegion, home } from "./App.fn";
-import { getLevelFromXp } from "./core";
+import { changeRegion, getHomeConfig, home, showSaveError } from "./App.fn";
 
 export const getFooter = (setters, states, routes, showRegionFooter = false) => {
     const { setSettings, setRegionUrl } = setters;
@@ -14,11 +13,15 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
     }
 
     const action = (region) => {
-        changeRegion(trainer, setSettings, settings, region);
+        const newSettings = changeRegion(trainer, setSettings, settings, region);
+        if (newSettings.saveError) {
+            showSaveError(setters, states, routes);
+            return;
+        }
         setRegionUrl(region);
-        const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
-        const { level } = getLevelFromXp(trainerRegionXp);
-        home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, level, settings.levels]);
+        if (route.page === routes.encounters.page || route.id === routes.noMorePokemons.id) {
+            home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
+        }
     };
     const [firstRegion] = regions;
     const first = {

@@ -3,6 +3,9 @@ const UPDATE_TIMEOUT = 20000;
 const REGISTRATION_TIMEOUT = 10000;
 const REPAIR_GUARD_KEY = 'pwa-auto-repair';
 const REPAIR_GUARD_DELAY = 60000;
+const POKEAPP_CACHE_PREFIXES = ['workbox-', 'pokemon-images-'];
+
+export const isPokeAppCache = key => POKEAPP_CACHE_PREFIXES.some(prefix => key.startsWith(prefix));
 
 function withTimeout(promise, ms, message) {
   return new Promise((resolve, reject) => {
@@ -114,8 +117,8 @@ export async function updatePwa(serviceWorker, {
 
 /**
  * Récupération « tout remettre à zéro » : désenregistre tous les service
- * workers et vide tous les caches de l'origine. Ne touche PAS au
- * localStorage (les sauvegardes y vivent).
+ * workers et vide les caches Workbox/PokéApp de l'origine. Ne touche PAS aux
+ * autres caches ni au localStorage (les sauvegardes y vivent).
  */
 export async function resetPwa({
   serviceWorker = globalThis.navigator?.serviceWorker,
@@ -143,7 +146,8 @@ export async function resetPwa({
   if (cacheStorage?.keys) {
     try {
       const keys = await cacheStorage.keys();
-      const outcomes = await Promise.allSettled(keys.map((key) => cacheStorage.delete(key)));
+      const pokeAppKeys = keys.filter(isPokeAppCache);
+      const outcomes = await Promise.allSettled(pokeAppKeys.map((key) => cacheStorage.delete(key)));
 
       outcomes.forEach((outcome) => {
         if (outcome.status === 'fulfilled') {

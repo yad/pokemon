@@ -1,12 +1,13 @@
 import { useEffect, useRef } from 'react';
 
 import { getLastUuid, getConfig, saveTrainerSettings } from "./core";
-import { getEncounters } from "./App.fn";
+import { getEncounters, showSaveError } from "./App.fn";
 
 export const useRefresh = (setters, states, routes) => {
     const { trainer } = states;
     const { pokeballs } = getConfig();
     const latest = useRef({ setters, states, routes });
+    const saveErrorRef = useRef(false);
 
     useEffect(() => {
         latest.current = { setters, states, routes };
@@ -105,8 +106,13 @@ export const useRefresh = (setters, states, routes) => {
             }
 
             if (settingsChanged) {
-                setSettings(newSettings);
-                saveTrainerSettings(current.states.trainer, newSettings);
+                if (saveTrainerSettings(current.states.trainer, newSettings)) {
+                    saveErrorRef.current = false;
+                    setSettings(newSettings);
+                } else if (!saveErrorRef.current) {
+                    saveErrorRef.current = true;
+                    showSaveError(current.setters, current.states, current.routes);
+                }
             }
         }, 100);
 

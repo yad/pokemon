@@ -1,8 +1,8 @@
 import {
     getConfig, generateEncounters, getXpFormPokemonLevel, getLevelFromXp,
     getSave, saveTrainerProfile, saveTrainerSettings, resetSave,
-    getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
-    getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
+    getPokedex, getAllPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
+    getTrainerRegions, getRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
     migrateImageIdentifiers, canSkipPokeball,
 } from "./core";
@@ -85,6 +85,15 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
         ...settings,
         "lastSave": Date.now()
     };
+    let xpAdded = false;
+
+    if (pokemon.level && pokemon.mod !== "ultimates" && settings.region !== SAFARI_REGION) {
+        const xp = getXpFormPokemonLevel(pokemon.level, pokemon.form);
+        const levels = { ...(settings.levels || {}) };
+        levels[settings.region] = (levels[settings.region] || 0) + xp;
+        newSettings.levels = levels;
+        xpAdded = true;
+    }
 
     const { newTrainerAllCaught, newTrainerStatsPokedex } = addRegionCaught(trainerAllCaught, trainerStatsPokedex, settings.region, uuid, pokemon);
     const profileValues = {
@@ -94,13 +103,20 @@ export const saveRegionCaught = (uuid, pokemon, states) => {
     };
 
     let newTrainerVariants = trainerVariants;
-    if (pokemon.img.includes("-")) {
+    if (pokemon.img?.includes("-")) {
         newTrainerVariants = Array.from(new Set([...newTrainerVariants, pokemon.img]));
         profileValues.variants = newTrainerVariants;
     }
-    saveTrainerProfile(trainer, profileValues);
+    const saved = saveTrainerProfile(trainer, profileValues);
 
-    return { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants };
+    return {
+        newSettings,
+        newTrainerAllCaught,
+        newTrainerStatsPokedex,
+        newTrainerVariants,
+        xpAdded,
+        saveError: saved ? null : new Error('Unable to save trainer profile'),
+    };
 };
 
 const getSafariTrainerLevel = (trainerLevels, fallbackLevel) => Object.values(trainerLevels || {}).reduce(
@@ -117,6 +133,29 @@ export const getEncounters = (allCaught, stats, variants, currentRegion, variant
     return generateEncounters(getPokedex(currentRegion), allCaught, stats, variants, regions, currentRegion, variantsPercent, trainerLevel);
 };
 
+export const getRegionProgress = (trainerStatsPokedex, trainerVariants, settings, region = settings.region) => {
+    let pokedex = [];
+    if (region === SAFARI_REGION) {
+        pokedex = getAllPokedex();
+    } else if (region) {
+        pokedex = getPokedex(region);
+    }
+    const { trainerPokedex } = getTrainerPokedex(pokedex, trainerStatsPokedex);
+    const regions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
+    const trainerRegionXp = (settings.levels && settings.levels[region]) || 0;
+    const { level } = getLevelFromXp(trainerRegionXp);
+    const variantsPercent = region === SAFARI_REGION
+        ? getTrainerVariants(trainerPokedex, trainerVariants, getRegions(), getConfig().maxGameLevel).variantsPercent
+        : getTrainerVariants(trainerPokedex, trainerVariants, regions, level).variantsPercent;
+
+    return { pokedex, regions, trainerPokedex, level, variantsPercent };
+};
+
+export const getHomeConfig = (allCaught, stats, variants, settings, region = settings.region) => {
+    const { level, variantsPercent } = getRegionProgress(stats, variants, settings, region);
+    return [allCaught, stats, variants, region, variantsPercent, level, settings.levels];
+};
+
 export const home = (setters, routes, config) => {
     const [allCaught, stats, variants, region, variantsPercent, trainerLevel, trainerLevels] = config;
     const { setRoute, setDisplayedPokemons } = setters;
@@ -127,6 +166,17 @@ export const home = (setters, routes, config) => {
         setDisplayedPokemons(newDisplayedPokemons);
         setRoute(routes.encounters, region);
     }
+};
+
+export const SAVE_ERROR_MESSAGE = "La sauvegarde a échoué. Vérifie l’espace de stockage de ton navigateur puis réessaie.";
+
+export const showSaveError = (setters, states, routes) => {
+    const homeConfig = getHomeConfig(states.trainerAllCaught, states.trainerStatsPokedex, states.trainerVariants, states.settings);
+    setters.setRoute({
+        "page": "character",
+        "message": SAVE_ERROR_MESSAGE,
+        "action": () => home(setters, routes, homeConfig),
+    });
 };
 
 export const getMenu = (routes, setters, states) => {
@@ -196,7 +246,10 @@ export const getMenu = (routes, setters, states) => {
                     danger: true,
                     confirmName: states.trainer,
                     action: () => {
-                        resetSave(states.trainer);
+                        if (!resetSave(states.trainer)) {
+                            showSaveError(setters, states, routes);
+                            return;
+                        }
                         document.location.reload();
                     }
                 },
@@ -208,9 +261,23 @@ export const getMenu = (routes, setters, states) => {
         return menu;
     }
 
-    // Ces écrans sont liés à une zone (badges, niveau, équipes régionales).
+    // Ces écrans sont liés à une zone : ils restent visibles, mais Chen explique leur indisponibilité.
     const regionalMenus = ["Équipes", "Pokédex+", "Badges", "Pokéradar"];
-    return menu.filter(({ label }) => !regionalMenus.includes(label));
+    const safariUnavailable = () => setRoute({
+        "page": "character",
+        "character": {
+            "characterCode": "chen",
+            "characterName": "Prof. Chen"
+        },
+        "message": "Cette fonctionnalité n'est pas disponible au Parc Safari.",
+        "action": () => home(setters, routes, homeConfig)
+    });
+    return menu.map((item) => {
+        if (regionalMenus.includes(item.label)) {
+            return { ...item, action: safariUnavailable };
+        }
+        return item;
+    });
 };
 
 export const changeRegion = (trainer, setSettings, settings, region, persist = true) => {
@@ -220,8 +287,9 @@ export const changeRegion = (trainer, setSettings, settings, region, persist = t
         "lastSave": Date.now()
     };
     setSettings(newSettings);
-    if (persist) {
-        saveTrainerSettings(trainer, newSettings);
+    if (persist && !saveTrainerSettings(trainer, newSettings)) {
+        setSettings(settings);
+        return { ...newSettings, saveError: new Error('Unable to save region') };
     }
     return newSettings;
 };
@@ -287,21 +355,25 @@ const getEvents = (pokedex, settings, regions, setRoute, variantsPercent) => [
     // },
 ];
 
-export const updateCaught = (pokemon, setters, newStates, states, routes) => {
+export const updateCaught = (pokemon, setters, newStates, states, routes, onComplete) => {
     const { setSettings, setTrainerAllCaught, setTrainerStatsPokedex, setTrainerVariants, setRoute } = setters;
-    const { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants } = newStates;
-    const { pokedex, regions, variantsPercent } = states;
+    const { newSettings: initialSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, xpAdded = false, saveError } = newStates;
+    let newSettings = initialSettings;
 
-    if (pokemon.level && pokemon.mod !== "ultimates" && newSettings.region !== SAFARI_REGION) {
+    if (saveError) {
+        showSaveError(setters, states, routes);
+        return;
+    }
+
+    if (!xpAdded && pokemon.level && pokemon.mod !== "ultimates" && newSettings.region !== SAFARI_REGION) {
         const xp = getXpFormPokemonLevel(pokemon.level, pokemon.form);
-        if (!newSettings.levels) {
-            newSettings.levels = {};
+        const levels = { ...(newSettings.levels || {}) };
+        levels[newSettings.region] = (levels[newSettings.region] || 0) + xp;
+        newSettings = { ...newSettings, levels };
+        if (!saveTrainerSettings(states.trainer, newSettings)) {
+            showSaveError(setters, states, routes);
+            return;
         }
-        if (!newSettings.levels[newSettings.region]) {
-            newSettings.levels[newSettings.region] = 0;
-        }
-        newSettings.levels[newSettings.region] += xp;
-        saveTrainerSettings(states.trainer, newSettings);
     }
 
     setSettings(newSettings);
@@ -309,13 +381,13 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
     setTrainerStatsPokedex(newTrainerStatsPokedex);
     setTrainerVariants(newTrainerVariants);
 
-    const trainerRegionXp = (newSettings.levels && newSettings.levels[newSettings.region]) || 0;
-    const { level } = getLevelFromXp(trainerRegionXp);
-    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, states.variantsPercent, level, newSettings.levels];
+    const progress = getRegionProgress(newTrainerStatsPokedex, newTrainerVariants, newSettings);
+    const homeConfig = [newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants, newSettings.region, progress.variantsPercent, progress.level, newSettings.levels];
+    const finalAction = onComplete || (() => home(setters, routes, homeConfig));
 
     home(setters, routes, homeConfig);
     if (pokemon.id) {
-        const events = getEvents(pokedex, newSettings, regions, setRoute, variantsPercent);
+        const events = getEvents(progress.pokedex, newSettings, progress.regions, setRoute, progress.variantsPercent);
         const triggerEvents = events.map(event => {
             const conditionResult = event.condition(pokemon, { newSettings, newTrainerAllCaught, newTrainerStatsPokedex, newTrainerVariants });
             return {
@@ -330,12 +402,10 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
                 reward(conditionResult);
             });
 
-            const actionsChain = [];
-            triggerEvents.reverse().forEach(({ action, conditionResult }, index) => {
-                const nextAction = () => action(actionsChain[index - 1] || (() => home(setters, routes, homeConfig)), conditionResult)
-                actionsChain.push(nextAction);
-            });
-            const firstAction = actionsChain[actionsChain.length - 1];
+            const firstAction = triggerEvents.reduceRight(
+                (nextAction, { action, conditionResult }) => () => action(nextAction, conditionResult),
+                finalAction
+            );
 
             if (pokemon.status === "caught") {
                 firstAction();
@@ -343,7 +413,9 @@ export const updateCaught = (pokemon, setters, newStates, states, routes) => {
                 setRoute({ "page": "pokemonDetails", pokemon, "action": firstAction });
             }
         } else if (pokemon.status !== "caught") {
-            setRoute({ "page": "pokemonDetails", pokemon, "action": () => home(setters, routes, homeConfig) });
+            setRoute({ "page": "pokemonDetails", pokemon, "action": finalAction });
+        } else if (onComplete) {
+            onComplete();
         }
     }
 };
@@ -444,6 +516,13 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
         action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
     const newSave = saveRegionCaught(pokemon.uuid, savePokemon, currentStates);
+    if (newSave.saveError) {
+        if (currentStates.settings !== states.settings) {
+            setters.setSettings(states.settings);
+        }
+        showSaveError(setters, states, routes);
+        return;
+    }
     setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, pokeball, chance, action, canSkip });
 };
 
@@ -491,18 +570,18 @@ export const loadTrainer = (newTrainer, setters, routes, requestedRegion) => {
         region
     };
     setSettings(settings);
-    if (region !== loadTrainerSettings.region) {
-        saveTrainerSettings(newTrainer, settings);
+    if (region !== loadTrainerSettings.region && !saveTrainerSettings(newTrainer, settings)) {
+        showSaveError(setters, {
+            trainer: newTrainer,
+            trainerAllCaught: loadTrainerCaught,
+            trainerStatsPokedex: loadTrainerPokedex,
+            trainerVariants: loadTrainerVariants,
+            settings,
+        }, routes);
+        return region;
     }
 
-    const trainerRegionXp = (loadTrainerSettings.levels && loadTrainerSettings.levels[region]) || 0;
-    const { level } = getLevelFromXp(trainerRegionXp);
-
-    const pokedex = getPokedex(region);
-    const regions = unlockedRegions;
-    const { trainerPokedex } = getTrainerPokedex(pokedex, loadTrainerPokedex);
-    const { variantsPercent } = getTrainerVariants(trainerPokedex, loadTrainerVariants, regions, level);
-    home(setters, routes, [loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, region, variantsPercent, level, loadTrainerSettings.levels]);
+    home(setters, routes, getHomeConfig(loadTrainerCaught, loadTrainerPokedex, loadTrainerVariants, settings));
     return region;
 };
 

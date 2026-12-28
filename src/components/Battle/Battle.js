@@ -13,7 +13,7 @@ import Tab from '@mui/material/Tab';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Footer from '../Footer';
-import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, capitalizeFirstLetter, getBattleSides, TEAM_SIZE } from '../../core';
+import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, capitalizeFirstLetter, getBattleSides, TEAM_SIZE, copyText } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
 const slideInRight = keyframes`from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -246,7 +246,7 @@ const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leag
 const Battle = () => {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
-  const [copied, setCopied] = useState(false);
+  const [copyMessage, setCopyMessage] = useState("");
   const [matchIndex, setMatchIndex] = useState(0);
   const [turn, setTurn] = useState(0);
   const [hitPhase, setHitPhase] = useState(false);
@@ -355,7 +355,15 @@ const Battle = () => {
   }, [result, finished, match, matchIndex, turn, hitPhase]);
 
   const fight = () => setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localTeam.team.map(({ key }) => key)) }, { replace: true });
-  const copyReplay = () => navigator.clipboard.writeText(window.location.href).then(() => setCopied(true));
+  const copyReplay = async () => {
+    setCopyMessage("");
+    try {
+      await copyText(window.location.href);
+      setCopyMessage("Lien copié !");
+    } catch {
+      setCopyMessage("Impossible de copier le lien.");
+    }
+  };
   const goToLeagueOpponent = (index) => {
     const leagueParams = new URLSearchParams({
       c: challengerParam,
@@ -468,7 +476,12 @@ const Battle = () => {
         {renderBody()}
       </Container>
       <Footer mode="status" text={challenger && opponent ? `${capitalizeFirstLetter(challenger.trainer)} vs ${capitalizeFirstLetter(opponent.trainer)}` : "Combat"} textTransform="none" />
-      <Snackbar open={copied} autoHideDuration={2500} onClose={() => setCopied(false)} message="Lien copié !" />
+      <Snackbar
+        open={Boolean(copyMessage)}
+        autoHideDuration={2500}
+        onClose={() => setCopyMessage("")}
+        message={copyMessage}
+      />
     </div>
   );
 };

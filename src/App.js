@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { useNavigate, useParams, useLocation, Routes, Route, Navigate } from 'react-router-dom';
+import { useNavigate, useParams, useLocation, useNavigationType, Routes, Route, Navigate } from 'react-router-dom';
 import Container from '@mui/material/Container';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
@@ -40,7 +40,9 @@ import {
 import {
   getRoutes,
   home,
+  getHomeConfig,
   getMenu,
+  showSaveError,
   saveRegionCaught,
   updateCaught,
   changeRegion,
@@ -136,6 +138,7 @@ const App = () => {
   const { radarMaxDisplay } = getConfig();
   const navigate = useNavigate();
   const { pathname } = useLocation();
+  const navigationType = useNavigationType();
   const { trainer: trainerParam, region: regionParam, page: pageParam } = useParams();
 
   const trainers = getProfiles();
@@ -246,8 +249,14 @@ const App = () => {
     variantsPercent
   };
 
-  const { openFilePicker } = useSaveHandler(states);
+  const { openFilePicker } = useSaveHandler(states, setters);
   const routes = getRoutes(setters, states, openFilePicker);
+
+  useEffect(() => {
+    if (navigationType === 'POP') {
+      setTransientRoute(null);
+    }
+  }, [pathname, navigationType]);
 
   useEffect(() => {
     if (returningToProfiles.current) {
@@ -349,9 +358,8 @@ const App = () => {
           evolvePokemon={route.evolvePokemon}
           updateCaught={pokemon => {
             const save = saveRegionCaught(pokemon.uuid, pokemon, states);
-            updateCaught(pokemon, setters, save, states, routes);
+            updateCaught(pokemon, setters, save, states, routes, route.action);
           }}
-          onClose={() => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels])}
         />);
       }
       case "pokedex": {
@@ -374,11 +382,13 @@ const App = () => {
       }
       case "maps": {
         const action = (region) => {
-          changeRegion(trainer, setSettings, settings, region);
+          const newSettings = changeRegion(trainer, setSettings, settings, region);
+          if (newSettings.saveError) {
+            showSaveError(setters, states, routes);
+            return;
+          }
           setRegionUrl(region);
-          const regionXp = (settings.levels && settings.levels[region]) || 0;
-          const { level: regionLevel } = getLevelFromXp(regionXp);
-          home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, region, states.variantsPercent, regionLevel, settings.levels]);
+          home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
         };
         return withContainer(<Map regions={states.regions} action={action}></Map>);
       }
@@ -415,8 +425,11 @@ const App = () => {
       case "team": {
         const onChange = (team) => {
           const newSettings = { ...settings, teams: { ...settings.teams, [settings.region]: team } };
+          if (!saveTrainerSettings(trainer, newSettings)) {
+            showSaveError(setters, states, routes);
+            return;
+          }
           setSettings(newSettings);
-          saveTrainerSettings(trainer, newSettings);
         };
         const pokemons = getCaughtPokemon(trainerStatsPokedex, trainerVariants, regions);
         const regionalTeams = getRegionalTeams(trainer, settings);

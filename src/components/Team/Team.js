@@ -24,7 +24,7 @@ import Avatar from '@mui/material/Avatar';
 import Snackbar from '@mui/material/Snackbar';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
-import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam, getImageUrl, getLeagueChallenge, isLeagueChallengeValid } from '../../core';
+import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, copyText } from '../../core';
 
 const bounce = keyframes`
   0% { transform: translateY(0); }
@@ -50,7 +50,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   const navigate = useNavigate();
   const [picking, setPicking] = useState(false);
   const [filter, setFilter] = useState("");
-  const [copied, setCopied] = useState(false);
+  const [copyMessage, setCopyMessage] = useState("");
   const [teamIndex, setTeamIndex] = useState(0);
   const [teamNameDraft, setTeamNameDraft] = useState(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -154,16 +154,22 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
     setConfirmDelete(false);
   };
 
-  const share = () => {
+  const share = async () => {
     const params = new URLSearchParams({
       c: encodeTeam(trainer, members.map(({ key }) => key)),
       n: teamName.trim()
     });
     const url = `${window.location.origin}/battle?${params}`;
+    setCopyMessage("");
     if (navigator.share && (/Mobi|Android/i).test(navigator.userAgent)) {
       navigator.share({ title: "Défi Pokémon", url }).catch(() => null);
-    } else {
-      navigator.clipboard.writeText(url).then(() => setCopied(true));
+      return;
+    }
+    try {
+      await copyText(url);
+      setCopyMessage("Lien copié !");
+    } catch {
+      setCopyMessage("Impossible de copier le lien.");
     }
   };
 
@@ -430,7 +436,12 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
         </DialogActions>
       </Dialog>
 
-      <Snackbar open={copied} autoHideDuration={2500} onClose={() => setCopied(false)} message="Lien copié !" />
+      <Snackbar
+        open={Boolean(copyMessage)}
+        autoHideDuration={2500}
+        onClose={() => setCopyMessage("")}
+        message={copyMessage}
+      />
     </>
   );
 };

@@ -1,18 +1,22 @@
 import { useEffect, useRef } from 'react';
 import { useFilePicker } from 'use-file-picker';
 
-import {
-    saveTrainerCaught, saveTrainerPokedex, saveTrainerSettings, saveTrainerVariants, migrateImageIdentifiers
-} from "./core";
+import { saveTrainerProfile, migrateImageIdentifiers } from "./core";
 
 import { addRegionCaught } from "./App.fn";
 
-export const useSaveHandler = (states) => {
+export const useSaveHandler = (states, setters) => {
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, trainer } = states;
+    const { setRoute } = setters;
     const { openFilePicker, filesContent, loading } = useFilePicker({
         accept: '.json',
     });
     const processedFile = useRef(null);
+    const latestSetRoute = useRef(setRoute);
+
+    useEffect(() => {
+        latestSetRoute.current = setRoute;
+    });
 
     useEffect(() => {
         if (loading || filesContent.length !== 1) {
@@ -34,6 +38,7 @@ export const useSaveHandler = (states) => {
 
             let nextAllCaught = trainerAllCaught;
             let nextStats = { ...trainerStatsPokedex };
+            const profileValues = {};
 
             if (data.caught && typeof data.caught === 'object') {
                 Object.entries(data.caught).forEach(([region, caught]) => {
@@ -46,7 +51,7 @@ export const useSaveHandler = (states) => {
                         nextStats = result.newTrainerStatsPokedex;
                     });
                 });
-                saveTrainerCaught(trainer, nextAllCaught);
+                profileValues.caught = nextAllCaught;
             }
 
             if (data.pokedex && typeof data.pokedex === 'object') {
@@ -64,25 +69,37 @@ export const useSaveHandler = (states) => {
             }
 
             if (data.caught || data.pokedex) {
-                saveTrainerPokedex(trainer, nextStats);
+                profileValues.pokedex = nextStats;
             }
 
             if (data.settings && typeof data.settings === 'object') {
-                saveTrainerSettings(trainer, {
+                profileValues.settings = {
                     ...data.settings,
                     "lastSave": Date.now()
-                });
+                };
             }
 
             if (Array.isArray(data.variants)) {
-                const nextVariants = Array.from(new Set([...trainerVariants, ...data.variants]));
-                saveTrainerVariants(trainer, nextVariants);
+                profileValues.variants = Array.from(new Set([...trainerVariants, ...data.variants]));
+            }
+
+            if (Object.keys(profileValues).length === 0) {
+                throw new Error('Le fichier ne contient aucune donnée restaurable.');
+            }
+
+            if (!saveTrainerProfile(trainer, profileValues)) {
+                throw new Error('Unable to write restored save');
             }
 
             document.location.reload();
         } catch (error) {
             processedFile.current = null;
             console.error('Unable to restore save:', error);
+            latestSetRoute.current({
+                "page": "character",
+                "message": "La restauration a échoué. La sauvegarde n’a pas été modifiée.",
+                "action": () => latestSetRoute.current({ "page": "encounters" }),
+            });
         }
     }, [filesContent, loading, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants]);
 

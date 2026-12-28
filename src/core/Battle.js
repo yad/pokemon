@@ -78,17 +78,22 @@ const fromBase64 = (value) => {
 };
 
 const decodeTeam = (value) => {
-    const [trainer = "", keys = ""] = (value?.includes("~") ? value : fromBase64(value || "")).split("~");
-    const list = keys.split(",");
-    const region = pokedexIndex.regions.find((candidate) => list.every((key) => getPokemonByKey(key, candidate)));
-    if (list.length !== TEAM_SIZE || !region) {
+    try {
+        const input = typeof value === "string" ? value : "";
+        const [trainer = "", keys = ""] = (input.includes("~") ? input : fromBase64(input)).split("~");
+        const list = keys.split(",");
+        const region = pokedexIndex.regions.find((candidate) => list.every((key) => getPokemonByKey(key, candidate)));
+        if (list.length !== TEAM_SIZE || !region) {
+            return null;
+        }
+
+        const team = list.map((key) => getPokemonByKey(key, region));
+        return new Set(team.map(({ baseKey }) => baseKey)).size === TEAM_SIZE
+            ? { trainer: decodeURIComponent(trainer), team, region }
+            : null;
+    } catch {
         return null;
     }
-
-    const team = list.map((key) => getPokemonByKey(key, region));
-    return new Set(team.map(({ baseKey }) => baseKey)).size === TEAM_SIZE
-        ? { trainer: decodeURIComponent(trainer), team, region }
-        : null;
 };
 
 const getMultiplier = (attackType, ...defTypes) => defTypes.reduce(
