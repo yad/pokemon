@@ -105,14 +105,11 @@ const getPokedexPlusCollection = (trainerPokedex, trainerVariants, regions, leve
   ]);
 };
 
-const AppFooter = ({ footer, showBottomNav, bottomNavItems, page }) => {
-  if (footer) {
-    return <Footer mode="navigation" first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last} />;
+const AppFooter = ({ footer }) => {
+  if (!footer) {
+    return null;
   }
-  if (showBottomNav) {
-    return <Footer mode="navigation" items={bottomNavItems} value={page} />;
-  }
-  return null;
+  return <Footer mode="navigation" first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last} />;
 };
 
 const App = () => {
@@ -430,14 +427,6 @@ const App = () => {
 
   const footer = getFooter(setters, states, routes);
   const hasFooter = Boolean(footer);
-  const goPokedex = () => setRoute(routes.pokedex);
-  const bottomNavItems = [
-    { value: "encounters", label: "Aventure", action: () => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels]) },
-    { value: "pokedex", label: "Pokédex", action: goPokedex },
-    { value: "backpack", label: "Sac", action: () => setRoute(routes.backpack) },
-    { value: "maps", label: "Carte", action: () => setRoute(routes.maps) },
-  ];
-  const showBottomNav = Boolean(trainer) && !transientRoute && !hasFooter && STABLE_PAGES.has(route.page) && route.page !== 'profiles' && route.page !== 'default';
 
   let mainPaddingBottom = "8px";
 
@@ -446,8 +435,6 @@ const App = () => {
       ["character", "encounters"].includes(route.page)
         ? "64px"
         : "0px";
-  } else if (showBottomNav) {
-    mainPaddingBottom = "72px";
   }
 
   return (
@@ -472,7 +459,7 @@ const App = () => {
           {render()}
         </main>
       </div>
-      <AppFooter footer={footer} showBottomNav={showBottomNav} bottomNavItems={bottomNavItems} page={route.page} />
+      <AppFooter footer={footer} />
     </>
   );
 }
