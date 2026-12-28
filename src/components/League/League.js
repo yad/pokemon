@@ -125,7 +125,7 @@ const League = () => {
       <Container maxWidth="md" component="main" sx={{ pt: '88px', pb: '72px' }}>
         {renderContent()}
       </Container>
-      <Footer text={challenger && challenge ? `Ligue ${capitalizeFirstLetter(region)} · ${capitalizeFirstLetter(challenger.trainer)}` : 'Ligue Pokémon'} textTransform="none" />
+      <Footer mode="status" text={challenger && challenge ? `Ligue ${capitalizeFirstLetter(region)} · ${capitalizeFirstLetter(challenger.trainer)}` : 'Ligue Pokémon'} textTransform="none" />
     </div>
   );
 };

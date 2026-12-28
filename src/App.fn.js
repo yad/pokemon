@@ -118,7 +118,7 @@ export const home = (setters, routes, config) => {
 };
 
 export const getMenu = (routes, setters, states) => {
-    const { setRoute, resetListPagination } = setters;
+    const { setRoute } = setters;
     const { trainerAllCaught, trainerStatsPokedex, trainerVariants, settings, level } = states;
     const homeConfig = [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels];
     const menu = [
@@ -128,7 +128,6 @@ export const getMenu = (routes, setters, states) => {
             "label": "Pokédex",
             "img": "pokedex",
             "action": () => {
-                resetListPagination();
                 setRoute(routes.pokedex);
             }
         },
@@ -141,7 +140,6 @@ export const getMenu = (routes, setters, states) => {
                 const { level: trainerLevel } = getLevelFromXp(trainerRegionXp);
                 const pokedexPlusUnlocked = Object.keys(ultimateEvolutions).some((region) => ((trainerLevel >= regionUltimateEvolutionsUnlockerLevel) && states.regions.some(trainerRegion => trainerRegion === region)));
                 if (pokedexPlusUnlocked) {
-                    resetListPagination();
                     setRoute(routes.pokedexPlus);
                 } else {
                     setRoute({
@@ -161,7 +159,6 @@ export const getMenu = (routes, setters, states) => {
             "action": () => {
                 const regionRadarUnlocked = isRegionRadarUnlocked(trainerStatsPokedex, settings.region);
                 if (regionRadarUnlocked.result) {
-                    resetListPagination();
                     setRoute(routes.pokeradar);
                 } else {
                     setRoute({

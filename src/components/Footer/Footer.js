@@ -3,6 +3,8 @@ import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Fab from '@mui/material/Fab';
 import Typography from '@mui/material/Typography';
+import BottomNavigation from '@mui/material/BottomNavigation';
+import BottomNavigationAction from '@mui/material/BottomNavigationAction';
 
 const StyledFab = styled(Fab)({
     position: 'absolute',
@@ -62,7 +64,48 @@ const renderButton = ({ action, text }) => {
     return null;
 };
 
-const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text = "", textTransform = "capitalize" }) => (
+const renderNavigation = (items, value) => (
+    <BottomNavigation
+        showLabels
+        value={value}
+        onChange={(event, newValue) => {
+            const item = items.find((entry) => entry.value === newValue);
+            if (item?.action) {
+                item.action();
+            }
+        }}
+        sx={{
+            height: 64,
+            backgroundColor: "#CC0000",
+            "& .MuiBottomNavigationAction-root": {
+                color: "rgba(255,255,255,.7)",
+            },
+            "& .MuiBottomNavigationAction-root.Mui-selected": {
+                color: "#FFFFFF",
+            },
+            "& .MuiBottomNavigationAction-label": {
+                color: "#FFFFFF",
+            },
+        }}
+    >
+        {items.map(({ value: itemValue, label }) => (
+            <BottomNavigationAction key={itemValue} value={itemValue} label={label} />
+        ))}
+    </BottomNavigation>
+);
+
+const Footer = ({
+    mode = "status",
+    items,
+    value,
+    first = {},
+    prev = {},
+    center = {},
+    next = {},
+    last = {},
+    text = "",
+    textTransform = "capitalize"
+}) => (
     <AppBar
         position="fixed"
         color="inherit"
@@ -71,19 +114,22 @@ const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text
             bottom: 0,
             backgroundColor: "#CC0000",
             color: "#FFFFFF",
-            height: 64
+            height: 64,
+            zIndex: 1100
         }}
     >
-        <Toolbar>
-            {renderButton(first)}
-            {renderButton(prev)}
-            {renderButton(center)}
-            <Typography style={{ textTransform, margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
-                {text}
-            </Typography>
-            {renderButton(next)}
-            {renderButton(last)}
-        </Toolbar>
+        {mode === "navigation" && items ? renderNavigation(items, value) : (
+            <Toolbar>
+                {renderButton(first)}
+                {renderButton(prev)}
+                {renderButton(center)}
+                <Typography style={{ textTransform, margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
+                    {text}
+                </Typography>
+                {renderButton(next)}
+                {renderButton(last)}
+            </Toolbar>
+        )}
     </AppBar>
 );
 

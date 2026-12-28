@@ -464,7 +464,7 @@ const Battle = () => {
       <Container maxWidth="md" component="main" sx={{ pt: "72px", pb: "72px" }}>
         {renderBody()}
       </Container>
-      <Footer text={challenger && opponent ? `${capitalizeFirstLetter(challenger.trainer)} vs ${capitalizeFirstLetter(opponent.trainer)}` : "Combat"} textTransform="none" />
+      <Footer mode="status" text={challenger && opponent ? `${capitalizeFirstLetter(challenger.trainer)} vs ${capitalizeFirstLetter(opponent.trainer)}` : "Combat"} textTransform="none" />
       <Snackbar open={copied} autoHideDuration={2500} onClose={() => setCopied(false)} message="Lien copié !" />
     </div>
   );

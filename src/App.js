@@ -1,9 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { useNavigate, useParams, useLocation, Routes, Route } from 'react-router-dom';
 import Container from '@mui/material/Container';
-import Paper from '@mui/material/Paper';
-import BottomNavigation from '@mui/material/BottomNavigation';
-import BottomNavigationAction from '@mui/material/BottomNavigationAction';
 import Menu from "./components/Menu";
 import PokemonList from "./components/PokemonList";
 import Caught from "./components/Caught";
@@ -24,6 +21,7 @@ import {
   getConfig,
   getProfiles,
   getPokedex,
+  getPokedexRarity,
   getAllPokedex,
   getRegions,
   SAFARI_REGION,
@@ -81,6 +79,42 @@ const getVariantsCount = (region, trainerPokedex, trainerVariants, unlockedRegio
   ? getTrainerVariants(trainerPokedex, trainerVariants, getRegions(), getConfig().maxGameLevel)
   : getTrainerVariants(trainerPokedex, trainerVariants, unlockedRegions, level));
 
+const getPokedexPlusCollection = (trainerPokedex, trainerVariants, regions, level) => {
+  const { ultimateEvolutions, regionUltimateEvolutionsUnlockerLevel } = getConfig();
+  const unlockedUltimateEvolutions = [];
+  const lockedUltimateEvolutions = [];
+
+  Object.entries(ultimateEvolutions).forEach(([region, variants]) => {
+    if (level >= regionUltimateEvolutionsUnlockerLevel && regions.includes(region)) {
+      unlockedUltimateEvolutions.push(...variants);
+    } else {
+      lockedUltimateEvolutions.push(...variants);
+    }
+  });
+
+  return trainerPokedex.flatMap((pokemon) => [
+    pokemon,
+    ...pokemon.variants.
+      filter((variant) => !lockedUltimateEvolutions.some((mod) => variant.img.includes(mod))).
+      map((variant) => ({
+        ...pokemon,
+        ...variant,
+        status: trainerVariants.includes(variant.img) ? "caught" : "unk",
+        mod: unlockedUltimateEvolutions.some((mod) => variant.img.includes(mod)) ? "ultimates" : ""
+      }))
+  ]);
+};
+
+const AppFooter = ({ footer, showBottomNav, bottomNavItems, page }) => {
+  if (footer) {
+    return <Footer mode="navigation" first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last} />;
+  }
+  if (showBottomNav) {
+    return <Footer mode="navigation" items={bottomNavItems} value={page} />;
+  }
+  return null;
+};
+
 const App = () => {
   const { radarMaxDisplay } = getConfig();
   const navigate = useNavigate();
@@ -106,12 +140,6 @@ const App = () => {
   const [displayedPokemons, setDisplayedPokemons] = useState([]);
   const [lastUUID, setLastUUID] = useState("-1");
 
-  const paginationDefaults = {
-    "index": 0,
-    "pagination": []
-  };
-  const [listPagination, setListPagination] = useState(paginationDefaults);
-  const resetListPagination = () => setListPagination(paginationDefaults);
   const returnToProfiles = () => {
     returningToProfiles.current = true;
     setTrainer('');
@@ -170,9 +198,7 @@ const App = () => {
     setRoute,
     setRegionUrl,
     setDisplayedPokemons,
-    setLastUUID,
-    setListPagination,
-    resetListPagination
+    setLastUUID
   };
 
   const states = {
@@ -184,7 +210,6 @@ const App = () => {
     route,
     displayedPokemons,
     lastUUID,
-    listPagination,
 
     pokedex,
     regions,
@@ -311,16 +336,15 @@ const App = () => {
         />);
       }
       case "pokedex": {
-        const { pagination } = listPagination;
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "img", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={trainerPokedex} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "pokedexPlus": {
-        const { pagination } = listPagination;
+        const collection = getPokedexPlusCollection(trainerPokedex, trainerVariants, regions, level);
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedexPlus) });
         const config = { key: "img", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={collection} trainerVariants={trainerVariants} action={showPokemonDetails} config={config}></PokemonList>);
       }
       case "backpack": {
         const { pokeballs } = getConfig();
@@ -389,9 +413,9 @@ const App = () => {
         />);
       }
       case "rarity": {
-        const { pagination } = listPagination;
+        const collection = getPokedexRarity(pokedex);
         const config = { key: "id", displayMode: "rarity" };
-        return withContainer(<PokemonList displayedPokemons={pagination} trainerVariants={trainerVariants} config={config}></PokemonList>);
+        return withContainer(<PokemonList displayedPokemons={collection} trainerVariants={trainerVariants} config={config}></PokemonList>);
       }
       case "profiles": {
         const loadProfile = (profileName) => loadTrainer(profileName, setters, routes);
@@ -404,24 +428,16 @@ const App = () => {
     }
   }
 
-  const hasFooter = Boolean(getFooter(setters, states, routes));
-
-  const renderFooter = () => {
-    const footer = getFooter(setters, states, routes);
-    return footer && (<Footer first={footer.first} prev={footer.prev} text={footer.text} next={footer.next} last={footer.last}></Footer>);
-  };
-
-  const showBottomNav = Boolean(trainer) && !transientRoute && !hasFooter && STABLE_PAGES.has(route.page) && route.page !== 'profiles' && route.page !== 'default';
-  const goPokedex = () => {
-    resetListPagination();
-    setRoute(routes.pokedex);
-  };
+  const footer = getFooter(setters, states, routes);
+  const hasFooter = Boolean(footer);
+  const goPokedex = () => setRoute(routes.pokedex);
   const bottomNavItems = [
-    ["encounters", "Aventure", () => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels])],
-    ["pokedex", "Pokédex", goPokedex],
-    ["backpack", "Sac", () => setRoute(routes.backpack)],
-    ["maps", "Carte", () => setRoute(routes.maps)],
+    { value: "encounters", label: "Aventure", action: () => home(setters, routes, [trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, states.variantsPercent, level, settings.levels]) },
+    { value: "pokedex", label: "Pokédex", action: goPokedex },
+    { value: "backpack", label: "Sac", action: () => setRoute(routes.backpack) },
+    { value: "maps", label: "Carte", action: () => setRoute(routes.maps) },
   ];
+  const showBottomNav = Boolean(trainer) && !transientRoute && !hasFooter && STABLE_PAGES.has(route.page) && route.page !== 'profiles' && route.page !== 'default';
 
   let mainPaddingBottom = "8px";
 
@@ -456,45 +472,7 @@ const App = () => {
           {render()}
         </main>
       </div>
-      {renderFooter()}
-      {showBottomNav && (
-        <Paper
-          elevation={8}
-          sx={{
-            position: "fixed",
-            bottom: 0,
-            left: 0,
-            right: 0,
-            zIndex: 1100,
-            backgroundColor: "#CC0000",
-            borderRadius: 0,
-          }}
-        >
-          <BottomNavigation
-            showLabels
-            value={route.page}
-            onChange={(event, page) =>
-              bottomNavItems.find(([key]) => key === page)[2]()
-            }
-            sx={{
-              backgroundColor: "#CC0000",
-              "& .MuiBottomNavigationAction-root": {
-                color: "rgba(255,255,255,.7)",
-              },
-              "& .MuiBottomNavigationAction-root.Mui-selected": {
-                color: "#FFFFFF",
-              },
-              "& .MuiBottomNavigationAction-label": {
-                color: "#FFFFFF",
-              },
-            }}
-          >
-            {bottomNavItems.map(([key, label]) => (
-              <BottomNavigationAction key={key} value={key} label={label} />
-            ))}
-          </BottomNavigation>
-        </Paper>
-      )}
+      <AppFooter footer={footer} showBottomNav={showBottomNav} bottomNavItems={bottomNavItems} page={route.page} />
     </>
   );
 }
