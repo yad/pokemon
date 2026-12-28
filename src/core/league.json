@@ -10,10 +10,6 @@
           "name": "Lamantine"
         },
         {
-          "id": 124,
-          "name": "Lippoutou"
-        },
-        {
           "id": 91,
           "name": "Crustabri"
         },
@@ -22,13 +18,16 @@
           "name": "Flagadoss"
         },
         {
+          "id": 124,
+          "name": "Lippoutou"
+        },
+        {
           "id": 131,
           "name": "Lokhlass"
         },
         {
           "id": 131,
-          "name": "Lokhlass",
-          "variant": "Gigamax"
+          "name": "Lokhlass"
         }
       ]
     },
@@ -38,8 +37,8 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 237,
-          "name": "Kapoera"
+          "id": 95,
+          "name": "Onix"
         },
         {
           "id": 107,
@@ -50,16 +49,16 @@
           "name": "Kicklee"
         },
         {
-          "id": 297,
-          "name": "Hariyama"
+          "id": 95,
+          "name": "Onix"
         },
         {
           "id": 68,
           "name": "Mackogneur"
         },
         {
-          "id": 448,
-          "name": "Lucario"
+          "id": 68,
+          "name": "Mackogneur"
         }
       ]
     },
@@ -69,29 +68,28 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 24,
-          "name": "Arbok"
-        },
-        {
-          "id": 105,
-          "name": "Ossatueur"
+          "id": 94,
+          "name": "Ectoplasma"
         },
         {
           "id": 42,
           "name": "Nosferalto"
         },
         {
+          "id": 93,
+          "name": "Spectrum"
+        },
+        {
+          "id": 24,
+          "name": "Arbok"
+        },
+        {
           "id": 94,
           "name": "Ectoplasma"
         },
         {
-          "id": 110,
-          "name": "Smogogo"
-        },
-        {
-          "id": 110,
-          "name": "Smogogo",
-          "variant": "Gigamax"
+          "id": 94,
+          "name": "Ectoplasma"
         }
       ]
     },
@@ -101,24 +99,24 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 373,
-          "name": "Drattak"
-        },
-        {
           "id": 130,
           "name": "Léviator"
         },
         {
-          "id": 445,
-          "name": "Carchacrok"
+          "id": 148,
+          "name": "Draco"
         },
         {
-          "id": 334,
-          "name": "Altaria"
+          "id": 148,
+          "name": "Draco"
         },
         {
-          "id": 6,
-          "name": "Dracaufeu"
+          "id": 142,
+          "name": "Ptéra"
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse"
         },
         {
           "id": 149,
@@ -144,16 +142,16 @@
           "name": "Arcanin"
         },
         {
-          "id": 464,
-          "name": "Rhinastoc"
+          "id": 130,
+          "name": "Léviator"
         },
         {
-          "id": 248,
-          "name": "Tyranocif"
+          "id": 112,
+          "name": "Rhinoféros"
         },
         {
-          "id": 68,
-          "name": "Mackogneur"
+          "id": 65,
+          "name": "Alakazam"
         }
       ]
     }
@@ -165,12 +163,12 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 437,
-          "name": "Archéodong"
+          "id": 178,
+          "name": "Xatu"
         },
         {
-          "id": 282,
-          "name": "Gardevoir"
+          "id": 103,
+          "name": "Noadkoko"
         },
         {
           "id": 80,
@@ -185,8 +183,8 @@
           "name": "Xatu"
         },
         {
-          "id": 326,
-          "name": "Groret"
+          "id": 178,
+          "name": "Xatu"
         }
       ]
     },
@@ -196,12 +194,12 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 435,
-          "name": "Moufflair"
+          "id": 168,
+          "name": "Migalos"
         },
         {
-          "id": 317,
-          "name": "Avaltout"
+          "id": 205,
+          "name": "Foretress"
         },
         {
           "id": 49,
@@ -212,8 +210,8 @@
           "name": "Nostenfer"
         },
         {
-          "id": 454,
-          "name": "Coatox"
+          "id": 89,
+          "name": "Grotadmorv"
         },
         {
           "id": 89,
@@ -239,16 +237,16 @@
           "name": "Kicklee"
         },
         {
-          "id": 297,
-          "name": "Hariyama"
+          "id": 95,
+          "name": "Onix"
         },
         {
           "id": 68,
           "name": "Mackogneur"
         },
         {
-          "id": 448,
-          "name": "Lucario"
+          "id": 68,
+          "name": "Mackogneur"
         }
       ]
     },
@@ -258,28 +256,28 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 461,
-          "name": "Dimoret"
+          "id": 197,
+          "name": "Noctali"
         },
         {
-          "id": 359,
-          "name": "Absol"
+          "id": 45,
+          "name": "Rafflesia"
         },
         {
-          "id": 430,
-          "name": "Corboss"
+          "id": 198,
+          "name": "Cornèbre"
         },
         {
-          "id": 442,
-          "name": "Spiritomb"
+          "id": 94,
+          "name": "Ectoplasma"
         },
         {
           "id": 229,
           "name": "Démolosse"
         },
         {
-          "id": 197,
-          "name": "Noctali"
+          "id": 229,
+          "name": "Démolosse"
         }
       ]
     },
@@ -289,28 +287,28 @@
       "role": "Maître de la Ligue",
       "team": [
         {
-          "id": 149,
-          "name": "Dracolosse"
+          "id": 130,
+          "name": "Léviator"
         },
         {
-          "id": 373,
-          "name": "Drattak"
+          "id": 149,
+          "name": "Dracolosse"
         },
         {
           "id": 230,
           "name": "Hyporoi"
         },
         {
-          "id": 635,
-          "name": "Trioxhydre"
+          "id": 142,
+          "name": "Ptéra"
         },
         {
-          "id": 612,
-          "name": "Tranchodon"
+          "id": 149,
+          "name": "Dracolosse"
         },
         {
-          "id": 330,
-          "name": "Libégon"
+          "id": 149,
+          "name": "Dracolosse"
         }
       ]
     }
@@ -322,24 +320,24 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 560,
-          "name": "Baggaïd"
+          "id": 262,
+          "name": "Grahyèna"
         },
         {
           "id": 275,
           "name": "Tengalice"
         },
         {
+          "id": 332,
+          "name": "Cacturne"
+        },
+        {
           "id": 319,
           "name": "Sharpedo"
         },
         {
-          "id": 571,
-          "name": "Zoroark"
-        },
-        {
-          "id": 630,
-          "name": "Vaututrice"
+          "id": 359,
+          "name": "Absol"
         },
         {
           "id": 359,
@@ -353,28 +351,28 @@
       "role": "Conseil 4",
       "team": [
         {
+          "id": 356,
+          "name": "Téraclope"
+        },
+        {
           "id": 354,
           "name": "Branette"
         },
         {
-          "id": 429,
-          "name": "Magirêve"
-        },
-        {
-          "id": 426,
-          "name": "Grodrive"
-        },
-        {
-          "id": 609,
-          "name": "Lugulabre"
-        },
-        {
-          "id": 477,
-          "name": "Noctunoir"
-        },
-        {
           "id": 302,
           "name": "Ténéfix"
+        },
+        {
+          "id": 354,
+          "name": "Branette"
+        },
+        {
+          "id": 356,
+          "name": "Téraclope"
+        },
+        {
+          "id": 356,
+          "name": "Téraclope"
         }
       ]
     },
@@ -384,28 +382,28 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 460,
-          "name": "Blizzaroi"
+          "id": 362,
+          "name": "Oniglali"
         },
         {
-          "id": 614,
-          "name": "Polagriffe"
+          "id": 364,
+          "name": "Phogleur"
         },
         {
-          "id": 478,
-          "name": "Momartik"
+          "id": 364,
+          "name": "Phogleur"
         },
         {
-          "id": 584,
-          "name": "Sorbouboul"
+          "id": 362,
+          "name": "Oniglali"
         },
         {
           "id": 365,
           "name": "Kaimorse"
         },
         {
-          "id": 362,
-          "name": "Oniglali"
+          "id": 365,
+          "name": "Kaimorse"
         }
       ]
     },
@@ -419,8 +417,8 @@
           "name": "Altaria"
         },
         {
-          "id": 691,
-          "name": "Kravarech"
+          "id": 330,
+          "name": "Libégon"
         },
         {
           "id": 230,
@@ -431,8 +429,8 @@
           "name": "Libégon"
         },
         {
-          "id": 612,
-          "name": "Tranchodon"
+          "id": 373,
+          "name": "Drattak"
         },
         {
           "id": 373,
@@ -495,8 +493,8 @@
           "name": "Scarhino"
         },
         {
-          "id": 330,
-          "name": "Libégon"
+          "id": 452,
+          "name": "Drascore"
         },
         {
           "id": 452,
@@ -518,16 +516,16 @@
           "name": "Scorvol"
         },
         {
-          "id": 34,
-          "name": "Nidoking"
-        },
-        {
           "id": 450,
           "name": "Hippodocus"
         },
         {
           "id": 473,
           "name": "Mammochon"
+        },
+        {
+          "id": 464,
+          "name": "Rhinastoc"
         },
         {
           "id": 464,
@@ -541,12 +539,12 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 38,
-          "name": "Feunard"
-        },
-        {
           "id": 229,
           "name": "Démolosse"
+        },
+        {
+          "id": 136,
+          "name": "Pyroli"
         },
         {
           "id": 78,
@@ -557,8 +555,8 @@
           "name": "Simiabraz"
         },
         {
-          "id": 59,
-          "name": "Arcanin"
+          "id": 467,
+          "name": "Maganon"
         },
         {
           "id": 467,
@@ -588,8 +586,8 @@
           "name": "Alakazam"
         },
         {
-          "id": 80,
-          "name": "Flagadoss"
+          "id": 475,
+          "name": "Gallame"
         },
         {
           "id": 475,
@@ -640,20 +638,20 @@
           "name": "Tutankafer"
         },
         {
-          "id": 429,
-          "name": "Magirêve"
-        },
-        {
-          "id": 478,
-          "name": "Momartik"
-        },
-        {
           "id": 426,
           "name": "Grodrive"
         },
         {
           "id": 623,
           "name": "Golemastoc"
+        },
+        {
+          "id": 354,
+          "name": "Branette"
+        },
+        {
+          "id": 609,
+          "name": "Lugulabre"
         },
         {
           "id": 609,
@@ -667,8 +665,8 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 430,
-          "name": "Corboss"
+          "id": 510,
+          "name": "Léopardus"
         },
         {
           "id": 560,
@@ -679,12 +677,12 @@
           "name": "Crocorible"
         },
         {
-          "id": 229,
-          "name": "Démolosse"
+          "id": 359,
+          "name": "Absol"
         },
         {
-          "id": 248,
-          "name": "Tyranocif"
+          "id": 625,
+          "name": "Scalproie"
         },
         {
           "id": 625,
@@ -702,12 +700,12 @@
           "name": "Mushana"
         },
         {
-          "id": 561,
-          "name": "Cryptéro"
-        },
-        {
           "id": 576,
           "name": "Sidérella"
+        },
+        {
+          "id": 561,
+          "name": "Cryptéro"
         },
         {
           "id": 437,
@@ -737,16 +735,16 @@
           "name": "Karaclée"
         },
         {
-          "id": 620,
-          "name": "Shaofouine"
-        },
-        {
           "id": 448,
           "name": "Lucario"
         },
         {
-          "id": 68,
-          "name": "Mackogneur"
+          "id": 620,
+          "name": "Shaofouine"
+        },
+        {
+          "id": 534,
+          "name": "Bétochef"
         },
         {
           "id": 534,
@@ -810,13 +808,11 @@
         },
         {
           "id": 212,
-          "name": "Cizayox",
-          "variant": "Méga-X"
+          "name": "Cizayox"
         },
         {
           "id": 212,
-          "name": "Cizayox",
-          "variant": "Gigamax"
+          "name": "Cizayox"
         }
       ]
     },
@@ -843,13 +839,11 @@
         },
         {
           "id": 621,
-          "name": "Drakkarmin",
-          "variant": "Méga-X"
+          "name": "Drakkarmin"
         },
         {
           "id": 621,
-          "name": "Drakkarmin",
-          "variant": "Méga-Y"
+          "name": "Drakkarmin"
         }
       ]
     },
@@ -876,13 +870,11 @@
         },
         {
           "id": 609,
-          "name": "Lugulabre",
-          "variant": "Méga-X"
+          "name": "Lugulabre"
         },
         {
           "id": 609,
-          "name": "Lugulabre",
-          "variant": "Méga-Y"
+          "name": "Lugulabre"
         }
       ]
     },
@@ -909,13 +901,11 @@
         },
         {
           "id": 121,
-          "name": "Staross",
-          "variant": "Méga-X"
+          "name": "Staross"
         },
         {
           "id": 121,
-          "name": "Staross",
-          "variant": "Gigamax"
+          "name": "Staross"
         }
       ]
     },
@@ -979,8 +969,7 @@
         },
         {
           "id": 740,
-          "name": "Crabominable",
-          "variant": "Méga-X"
+          "name": "Crabominable"
         }
       ]
     },
@@ -1011,8 +1000,7 @@
         },
         {
           "id": 745,
-          "name": "Lougaroc",
-          "variant": "Méga-X"
+          "name": "Lougaroc"
         }
       ]
     },
@@ -1043,8 +1031,7 @@
         },
         {
           "id": 770,
-          "name": "Trépassable",
-          "variant": "Méga-X"
+          "name": "Trépassable"
         }
       ]
     },
@@ -1075,8 +1062,7 @@
         },
         {
           "id": 169,
-          "name": "Nostenfer",
-          "variant": "Gigamax"
+          "name": "Nostenfer"
         }
       ]
     },
@@ -1139,8 +1125,8 @@
           "name": "Pyrobut"
         },
         {
-          "id": 6,
-          "name": "Dracaufeu"
+          "id": 815,
+          "name": "Pyrobut"
         }
       ]
     }
@@ -1152,24 +1138,24 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 51,
-          "name": "Triopikeur"
+          "id": 340,
+          "name": "Barbicha"
         },
         {
           "id": 323,
           "name": "Camérupt"
         },
         {
-          "id": 389,
-          "name": "Torterra"
-        },
-        {
-          "id": 340,
-          "name": "Barbicha"
-        },
-        {
           "id": 232,
           "name": "Donphan"
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur"
+        },
+        {
+          "id": 980,
+          "name": "Terraiste"
         },
         {
           "id": 980,
@@ -1245,12 +1231,12 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 884,
-          "name": "Duralugon"
-        },
-        {
           "id": 715,
           "name": "Bruyverne"
+        },
+        {
+          "id": 841,
+          "name": "Pomdrapi"
         },
         {
           "id": 149,
@@ -1280,16 +1266,16 @@
           "name": "Cléopsytra"
         },
         {
+          "id": 673,
+          "name": "Chevroum"
+        },
+        {
           "id": 713,
           "name": "Séracrawl"
         },
         {
           "id": 983,
           "name": "Scalpereur"
-        },
-        {
-          "id": 673,
-          "name": "Chevroum"
         },
         {
           "id": 976,

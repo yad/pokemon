@@ -329,7 +329,7 @@ const Battle = () => {
     }
 
     if (invalidLeague) {
-      return <Typography>Adversaire de la Ligue invalide, équipe incomplète ou visuels en double.</Typography>;
+      return <Typography>Adversaire de la Ligue invalide ou Pokémon absent du Pokédex régional.</Typography>;
     }
 
     if (!result) {

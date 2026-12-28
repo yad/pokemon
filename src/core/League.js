@@ -3,32 +3,85 @@ import pokedexIndex from "./pokedex/index.json";
 import { getPokedex } from "./Pokedex";
 
 const LEAGUE_TEAM_SIZE = 6;
+const MEGA_ORDER = ["Méga-X", "Méga-Y", "Méga-Z"];
 const toKey = (img) => img.replace((/^img\//), "").replace(/\.(?:png|webp)$/, "");
 
-// Les équipes de la Ligue peuvent contenir des Pokémon originaires d'une autre
-// région. On résout donc leurs identifiants dans tous les Pokédex, en privilégiant
-// l'entrée de la région du défi pour conserver ses types et ses images.
-const pokemonById = new Map();
+const getVariantModifier = (variant) => {
+    if (variant.modifier?.startsWith("Méga-")) {
+        return variant.modifier;
+    }
+    const match = variant.img.match(/-mega-(?<letter>[xyz])(?:\.|-)/i);
+    if (match) {
+        return `Méga-${match.groups.letter.toUpperCase()}`;
+    }
+    return (/-mega\./i).test(variant.img) ? "Méga-X" : null;
+};
+
+// Seuls les Pokémon du Pokédex régional sont autorisés. Les variantes peuvent
+// venir d'un autre Pokédex : elles changent uniquement le visuel, pas l'espèce.
 const variantsById = new Map();
 pokedexIndex.regions.forEach((region) => {
     getPokedex(region).forEach((pokemon) => {
-        if (!pokemonById.has(pokemon.id)) {
-            pokemonById.set(pokemon.id, pokemon);
-        }
-        if (!variantsById.has(pokemon.id)) {
-            variantsById.set(pokemon.id, new Map());
-        }
         (pokemon.variants || []).forEach((variant) => {
-            if (variant.modifier && !variantsById.get(pokemon.id).has(variant.modifier)) {
-                variantsById.get(pokemon.id).set(variant.modifier, variant);
+            const modifier = getVariantModifier(variant);
+            if (!modifier) {
+                return;
+            }
+            if (!variantsById.has(pokemon.id)) {
+                variantsById.set(pokemon.id, new Map());
+            }
+            if (!variantsById.get(pokemon.id).has(modifier)) {
+                variantsById.get(pokemon.id).set(modifier, variant);
             }
         });
     });
 });
 
 const findVariant = (pokemon, modifier) => {
-    const regionalVariant = pokemon.variants?.find((variant) => variant.modifier === modifier);
+    const regionalVariant = pokemon.variants?.find((variant) => getVariantModifier(variant) === modifier);
     return regionalVariant || variantsById.get(pokemon.id)?.get(modifier);
+};
+
+const getDefaultVariant = (pokemon) => {
+    for (const modifier of MEGA_ORDER) {
+        const variant = findVariant(pokemon, modifier);
+        if (variant) {
+            return variant;
+        }
+    }
+    return null;
+};
+
+const getRegionalFinalForm = (pokemon, regionalPokedex) => {
+    const chain = regionalPokedex.filter((entry) => String(entry.chain) === String(pokemon.chain));
+    if (!chain.length) {
+        return pokemon;
+    }
+    const maxForm = Math.max(...chain.map(({ form }) => form));
+    const finalForms = chain.filter(({ form }) => form === maxForm);
+    if (finalForms.some(({ id }) => id === pokemon.id)) {
+        return pokemon;
+    }
+    return [...finalForms].sort((a, b) => a.id - b.id)[0] || pokemon;
+};
+
+const resolveLeaguePokemon = (entry, regionalPokedex) => {
+    const regionalPokemon = regionalPokedex.find(({ id }) => id === entry.id);
+    if (!regionalPokemon) {
+        return null;
+    }
+    return {
+        entry,
+        pokemon: getRegionalFinalForm(regionalPokemon, regionalPokedex),
+    };
+};
+
+const getRequestedVariant = (entry, pokemon, occurrence) => {
+    const explicitModifier = entry.variant?.startsWith("Méga-") ? entry.variant : null;
+    const modifier = explicitModifier || MEGA_ORDER[occurrence % MEGA_ORDER.length];
+    return findVariant(pokemon, modifier) ||
+        (modifier === "Méga-Z" ? findVariant(pokemon, "Méga-X") : null) ||
+        getDefaultVariant(pokemon);
 };
 
 const challenges = new Map();
@@ -47,36 +100,42 @@ const getLeagueChallenge = (region) => {
     const regionalPokedex = getPokedex(region);
     const challenge = opponents.map((opponent) => {
         const missing = [];
-        const team = opponent.team.map((entry) => {
-            const pokemon = regionalPokedex.find(({ id }) => id === entry.id) || pokemonById.get(entry.id);
-            if (!pokemon) {
+        const resolvedTeam = opponent.team.map((entry) => {
+            const resolved = resolveLeaguePokemon(entry, regionalPokedex);
+            if (!resolved) {
                 missing.push(entry.name);
-                return null;
             }
-
-            const variant = entry.variant ? findVariant(pokemon, entry.variant) : null;
-            if (entry.variant && !variant) {
-                missing.push(`${entry.name} (${entry.variant})`);
-                return null;
-            }
-
-            const baseName = entry.name || pokemon.name;
+            return resolved;
+        }).filter(Boolean);
+        const occurrences = new Map();
+        const usedKeys = new Set();
+        const team = resolvedTeam.map(({ entry, pokemon }) => {
+            const occurrence = occurrences.get(pokemon.id) || 0;
+            occurrences.set(pokemon.id, occurrence + 1);
+            const variant = getRequestedVariant(entry, pokemon, occurrence);
+            const baseName = pokemon.id === entry.id ? entry.name || pokemon.name : pokemon.name;
             const img = variant?.img || pokemon.img;
-            const key = toKey(img);
+            const imageKey = toKey(img);
+            let key = imageKey;
+            let suffix = 1;
+            while (usedKeys.has(key)) {
+                key = `${imageKey}~${suffix}`;
+                suffix += 1;
+            }
+            usedKeys.add(key);
+            const variantModifier = variant ? getVariantModifier(variant) : null;
             return {
                 ...pokemon,
-                name: variant ? `${baseName} (${variant.modifier || "Variante"})` : baseName,
+                name: variantModifier ? `${baseName} (${variantModifier})` : baseName,
                 img,
                 key,
                 baseKey: toKey(pokemon.img),
                 region: pokemon.region || region,
-                ...(variant ? { variant: variant.modifier } : {}),
+                ...(variantModifier ? { variant: variantModifier } : {}),
             };
-        }).filter(Boolean);
-        const keys = team.map(({ key }) => key);
-        const duplicateKeys = keys.filter((key, index) => keys.indexOf(key) !== index);
+        });
 
-        return { ...opponent, team, missing, duplicateKeys };
+        return { ...opponent, team, missing };
     });
 
     challenges.set(region, challenge);
@@ -87,11 +146,7 @@ const isLeagueChallengeValid = (challenge) => {
     if (!challenge?.length) {
         return false;
     }
-    return challenge.every((opponent) => (
-        opponent.missing.length === 0 &&
-        opponent.duplicateKeys.length === 0 &&
-        opponent.team.length === LEAGUE_TEAM_SIZE
-    ));
+    return challenge.every((opponent) => opponent.missing.length === 0 && opponent.team.length === LEAGUE_TEAM_SIZE);
 };
 
 export { LEAGUE_TEAM_SIZE, getLeagueChallenge, isLeagueChallengeValid };

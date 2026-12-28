@@ -84,7 +84,7 @@ const League = () => {
         </Typography>
         {!valid && (
           <Typography color="error" sx={{ mb: 2 }}>
-            Certaines équipes sont incomplètes ou ont des visuels en double et ne peuvent pas être utilisées dans le pokebattle.
+            Certaines équipes contiennent des Pokémon absents du Pokédex régional et ne peuvent pas être utilisées dans le pokebattle.
           </Typography>
         )}
         <Button
@@ -98,7 +98,7 @@ const League = () => {
           Commencer le défi de la Ligue
         </Button>
         <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
-          Les adversaires sont affrontés dans l'ordre. Après chaque combat, tu pourras continuer vers le suivant.
+          Les adversaires sont affrontés dans l'ordre. Après chaque combat, tu pourras continuer vers le suivant. Les visuels Mega sont utilisés lorsqu'ils existent ; les Pokémon sans variant Mega conservent leur image régionale.
         </Typography>
         {challenge.map((opponent, index) => (
           <OpponentCard
