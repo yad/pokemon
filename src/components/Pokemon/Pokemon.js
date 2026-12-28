@@ -344,6 +344,17 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
       </Button>
     );
 
+    // Page Badges : l'entrée a à la fois un portrait (img) et un badge (icon).
+    const renderBadge = (locked) => (pokemon.img && pokemon.icon ? (
+      <img
+        src={getImageUrl(pokemon.icon)}
+        alt={locked ? "Badge non obtenu" : pokemon.name}
+        width={48}
+        height={48}
+        style={{ objectFit: "contain", margin: "0 8px", filter: locked ? "grayscale(100%) opacity(0.45)" : "none" }}
+      />
+    ) : null);
+
     const pokedexCaught = () => (pokemon.icon && !pokemon.img ? backpackItem() : (
       <Button className={classes.button} color="inherit" onClick={() => action()}>
         <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
@@ -351,6 +362,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
           <CardContent className={classes.cardContentMultiline}>
             {renderName(pokemon)}
           </CardContent>
+          {renderBadge(false)}
         </Card>
       </Button>
     ));
@@ -374,6 +386,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700, pl: 2 }}>???</Typography>
           </CardContent>
           <Typography variant="h5" component="span" sx={{ pr: 2, fontWeight: 800 }}>{pokemon.id}</Typography>
+          {renderBadge(true)}
         </Card>
       </Button>
     );

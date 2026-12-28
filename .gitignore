@@ -26,3 +26,5 @@ yarn-error.log*
 /.img-backup
 # cache du scraper de textes (npm run texts)
 /tools/pokebip-cache
+
+*.patch
