@@ -84,7 +84,7 @@ const League = () => {
         </Typography>
         {!valid && (
           <Typography color="error" sx={{ mb: 2 }}>
-            Certaines équipes sont incomplètes et ne peuvent pas être utilisées dans le pokebattle.
+            Certaines équipes sont incomplètes ou ont des visuels en double et ne peuvent pas être utilisées dans le pokebattle.
           </Typography>
         )}
         <Button

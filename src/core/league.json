@@ -14,10 +14,6 @@
           "name": "Lippoutou"
         },
         {
-          "id": 20,
-          "name": "Rattatac"
-        },
-        {
           "id": 91,
           "name": "Crustabri"
         },
@@ -28,6 +24,11 @@
         {
           "id": 131,
           "name": "Lokhlass"
+        },
+        {
+          "id": 131,
+          "name": "Lokhlass",
+          "variant": "Gigamax"
         }
       ]
     },
@@ -49,12 +50,12 @@
           "name": "Kicklee"
         },
         {
-          "id": 208,
-          "name": "Steelix"
-        },
-        {
           "id": 297,
           "name": "Hariyama"
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur"
         },
         {
           "id": 448,
@@ -72,24 +73,25 @@
           "name": "Arbok"
         },
         {
-          "id": 94,
-          "name": "Ectoplasma"
+          "id": 105,
+          "name": "Ossatueur"
         },
         {
           "id": 42,
           "name": "Nosferalto"
         },
         {
+          "id": 94,
+          "name": "Ectoplasma"
+        },
+        {
           "id": 110,
           "name": "Smogogo"
         },
         {
-          "id": 89,
-          "name": "Grotadmorv"
-        },
-        {
-          "id": 93,
-          "name": "Spectrum"
+          "id": 110,
+          "name": "Smogogo",
+          "variant": "Gigamax"
         }
       ]
     },
@@ -237,12 +239,12 @@
           "name": "Kicklee"
         },
         {
-          "id": 208,
-          "name": "Steelix"
-        },
-        {
           "id": 297,
           "name": "Hariyama"
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur"
         },
         {
           "id": 448,
@@ -807,12 +809,14 @@
           "name": "Cizayox"
         },
         {
-          "id": 6,
-          "name": "Dracaufeu"
+          "id": 212,
+          "name": "Cizayox",
+          "variant": "Méga-X"
         },
         {
-          "id": 612,
-          "name": "Tranchodon"
+          "id": 212,
+          "name": "Cizayox",
+          "variant": "Gigamax"
         }
       ]
     },
@@ -838,12 +842,14 @@
           "name": "Drakkarmin"
         },
         {
-          "id": 149,
-          "name": "Dracolosse"
+          "id": 621,
+          "name": "Drakkarmin",
+          "variant": "Méga-X"
         },
         {
-          "id": 998,
-          "name": "Glaivodo"
+          "id": 621,
+          "name": "Drakkarmin",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -869,12 +875,14 @@
           "name": "Lugulabre"
         },
         {
-          "id": 38,
-          "name": "Feunard"
+          "id": 609,
+          "name": "Lugulabre",
+          "variant": "Méga-X"
         },
         {
-          "id": 59,
-          "name": "Arcanin"
+          "id": 609,
+          "name": "Lugulabre",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -900,12 +908,14 @@
           "name": "Staross"
         },
         {
-          "id": 9,
-          "name": "Tortank"
+          "id": 121,
+          "name": "Staross",
+          "variant": "Méga-X"
         },
         {
-          "id": 171,
-          "name": "Lanturn"
+          "id": 121,
+          "name": "Staross",
+          "variant": "Gigamax"
         }
       ]
     },
@@ -968,8 +978,9 @@
           "name": "Crabominable"
         },
         {
-          "id": 68,
-          "name": "Mackogneur"
+          "id": 740,
+          "name": "Crabominable",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -999,8 +1010,9 @@
           "name": "Lougaroc"
         },
         {
-          "id": 348,
-          "name": "Armaldo"
+          "id": 745,
+          "name": "Lougaroc",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -1030,8 +1042,9 @@
           "name": "Trépassable"
         },
         {
-          "id": 354,
-          "name": "Branette"
+          "id": 770,
+          "name": "Trépassable",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -1061,8 +1074,9 @@
           "name": "Nostenfer"
         },
         {
-          "id": 628,
-          "name": "Gueriaigle"
+          "id": 169,
+          "name": "Nostenfer",
+          "variant": "Gigamax"
         }
       ]
     },
