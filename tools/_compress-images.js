@@ -42,7 +42,7 @@ async function compressImages(root = path.join(__dirname, "..")) {
                 const sourceStat = fs.statSync(sourcePath);
                 const targetStat = fs.statSync(target);
 
-                if (targetStat.mtimeMs >= sourceStat.mtimeMs) {
+                if (targetStat.mtimeMs >= Math.max(sourceStat.mtimeMs, sourceStat.ctimeMs)) {
                     console.log(`Déjà à jour, ignoré : ${file}`);
                     skipped++;
                     continue;

@@ -674,6 +674,94 @@
             "characterCode": "garrett",
             "characterRegion": "Hisui",
             "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Badge Coquillage",
+            "badgeCode": "alola-normal",
+            "characterName": "Althéo",
+            "characterCode": "altheo",
+            "characterRegion": "Alola",
+            "characterType": "normal"
+        },
+        {
+            "badgeLabel": "Badge Lagon",
+            "badgeCode": "alola-water",
+            "characterName": "Néphie",
+            "characterCode": "nephie",
+            "characterRegion": "Alola",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Badge Brasier",
+            "badgeCode": "alola-fire",
+            "characterName": "Kiawe",
+            "characterCode": "kiawe",
+            "characterRegion": "Alola",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Badge Jungle",
+            "badgeCode": "alola-grass",
+            "characterName": "Barbara",
+            "characterCode": "barbara",
+            "characterRegion": "Alola",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Badge Circuit",
+            "badgeCode": "alola-electric",
+            "characterName": "Chrys",
+            "characterCode": "chrys",
+            "characterRegion": "Alola",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Badge Lanterne",
+            "badgeCode": "alola-ghost",
+            "characterName": "Margie",
+            "characterCode": "margie",
+            "characterRegion": "Alola",
+            "characterType": "ghost"
+        },
+        {
+            "badgeLabel": "Badge Mele-Mele",
+            "badgeCode": "alola-fighting",
+            "characterName": "Pectorius",
+            "characterCode": "pectorius",
+            "characterRegion": "Alola",
+            "characterType": "fighting"
+        },
+        {
+            "badgeLabel": "Badge Akala",
+            "badgeCode": "alola-rock",
+            "characterName": "Alyxia",
+            "characterCode": "alyxia",
+            "characterRegion": "Alola",
+            "characterType": "rock"
+        },
+        {
+            "badgeLabel": "Badge Ula-Ula",
+            "badgeCode": "alola-dark",
+            "characterName": "Danh",
+            "characterCode": "danh",
+            "characterRegion": "Alola",
+            "characterType": "dark"
+        },
+        {
+            "badgeLabel": "Badge Poni",
+            "badgeCode": "alola-ground",
+            "characterName": "Paulie",
+            "characterCode": "paulie",
+            "characterRegion": "Alola",
+            "characterType": "ground"
+        },
+        {
+            "badgeLabel": "Badge Corolle",
+            "badgeCode": "alola-fairy",
+            "characterName": "Oléa",
+            "characterCode": "olea",
+            "characterRegion": "Alola",
+            "characterType": "fairy"
         }
     ],
     "totalPokemon": 1025,
