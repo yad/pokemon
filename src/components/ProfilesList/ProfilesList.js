@@ -7,6 +7,7 @@ import CardActionArea from '@mui/material/CardActionArea';
 import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
+import { capitalizeFirstLetter } from "../../core";
 
 const ProfilesList = ({trainers, action}) => {
   const [search, setSearch] = useState("");
@@ -33,18 +34,18 @@ const ProfilesList = ({trainers, action}) => {
             <Card sx={{ height: '100%', overflow: 'hidden', transition: 'transform 180ms ease, box-shadow 180ms ease', '&:hover': { transform: 'translateY(-3px)' }, '@media (prefers-reduced-motion: reduce)': { transition: 'none', '&:hover': { transform: 'none' } } }}>
               <CardActionArea
                 onClick={() => action(trainer.name)}
-                aria-label={`Charger le profil ${trainer.name}`}
+                aria-label={`Charger le profil ${capitalizeFirstLetter(trainer.name)}`}
                 sx={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'stretch' }}
               >
                 <CardMedia
                   component="img"
                   image={`/img/characters/${trainer.name}.webp`}
-                  alt={`Personnage du profil ${trainer.name}`}
+                  alt={`Personnage du profil ${capitalizeFirstLetter(trainer.name)}`}
                   sx={{ height: 210, objectFit: 'contain', p: 2, bgcolor: '#f8f9fc' }}
                 />
                 <CardContent sx={{ width: '100%', textAlign: 'center', py: 2 }}>
-                  <Typography component="h2" variant="h6" sx={{ fontWeight: 700, textTransform: 'capitalize' }}>
-                    {trainer.name}
+                  <Typography component="h2" variant="h6" sx={{ fontWeight: 700, textTransform: 'none' }}>
+                    {capitalizeFirstLetter(trainer.name)}
                   </Typography>
                   <Typography variant="body2" color="text.secondary">
                     {trainer.count} Pokémon capturés · {trainer.progress}

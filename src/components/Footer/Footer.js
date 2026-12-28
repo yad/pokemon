@@ -62,7 +62,7 @@ const renderButton = ({ action, text }) => {
     return null;
 };
 
-const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text = "" }) => (
+const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text = "", textTransform = "capitalize" }) => (
     <AppBar
         position="fixed"
         color="inherit"
@@ -78,7 +78,7 @@ const Footer = ({ first = {}, prev = {}, center = {}, next = {}, last = {}, text
             {renderButton(first)}
             {renderButton(prev)}
             {renderButton(center)}
-            <Typography style={{ textTransform: 'capitalize', margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
+            <Typography style={{ textTransform, margin: "auto", display: "block", color: "#FFFFFF" }} variant="h6" color="inherit" noWrap>
                 {text}
             </Typography>
             {renderButton(next)}

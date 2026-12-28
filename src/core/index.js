@@ -10,10 +10,13 @@ import {getColor, getTypeLabel} from './Types';
 import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, simulateBattle} from './Battle';
 import {LEAGUE_TEAM_SIZE, getLeagueChallenge, isLeagueChallengeValid} from './League';
 import {getImageUrl, migrateImageIdentifiers} from './Images.mjs';
+import {capitalizeFirstLetter, getBattleSides} from './BattleDisplay.mjs';
 
 export {
     getImageUrl,
     migrateImageIdentifiers,
+    capitalizeFirstLetter,
+    getBattleSides,
     getBadgeForTypeRegion,
     getBadgesForRegion,
     getLevelFromXp,

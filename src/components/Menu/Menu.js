@@ -27,7 +27,7 @@ import ListItemText from '@mui/material/ListItemText';
 import CircularProgress from '@mui/material/CircularProgress';
 import LinearProgress from '@mui/material/LinearProgress';
 import { Icon } from '@mui/material';
-import { getConfig, SAFARI_REGION } from "../../core";
+import { getConfig, SAFARI_REGION, capitalizeFirstLetter } from "../../core";
 
 const drawerWidth = 240;
 
@@ -177,20 +177,20 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
           >
             <MenuIcon />
           </IconButton>
-          <Typography style={{ textTransform: 'capitalize', marginRight: "10px" }} variant="h6" noWrap>
+          <Typography style={{ marginRight: "10px" }} variant="h6" noWrap>
             {!open && (
               <>
                 <ButtonBase
                   onClick={() => setConfirmAction("profiles")}
                   aria-label="Revenir à l'écran des personnages"
-                  sx={{ color: "inherit", font: "inherit", textTransform: "inherit", verticalAlign: "baseline", mr: 1 }}
+                  sx={{ color: "inherit", font: "inherit", textTransform: "none", verticalAlign: "baseline", mr: 1 }}
                 >
-                  {trainer}
+                  {capitalizeFirstLetter(trainer)}
                 </ButtonBase>
                 <ButtonBase
                   onClick={() => setConfirmAction("map")}
                   aria-label="Ouvrir la carte des régions"
-                  sx={{ color: "inherit", font: "inherit", textTransform: "inherit", verticalAlign: "baseline", mr: 1 }}
+                  sx={{ color: "inherit", font: "inherit", textTransform: "capitalize", verticalAlign: "baseline", mr: 1 }}
                 >
                   {region}
                 </ButtonBase>
@@ -302,7 +302,7 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
         <DialogTitle>{dangerItem?.label} ?</DialogTitle>
         <DialogContent>
           <DialogContentText>
-            Toute la progression de « {dangerItem?.confirmName} » sera perdue. Tape le nom du profil pour confirmer.
+            Toute la progression de « {capitalizeFirstLetter(dangerItem?.confirmName)} » sera perdue. Tape le nom du profil pour confirmer.
           </DialogContentText>
           <TextField
             autoFocus

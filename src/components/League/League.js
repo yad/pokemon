@@ -16,6 +16,7 @@ import {
   getImageUrl,
   getLeagueChallenge,
   isLeagueChallengeValid,
+  capitalizeFirstLetter,
 } from '../../core';
 
 const OpponentCard = ({ opponent, index, valid, onStart }) => (
@@ -23,12 +24,12 @@ const OpponentCard = ({ opponent, index, valid, onStart }) => (
     <CardMedia
       component="img"
       image={getImageUrl(`/img/characters/${opponent.character}.webp`)}
-      alt={opponent.name}
+      alt={capitalizeFirstLetter(opponent.name)}
       sx={{ width: 104, flexShrink: 0, objectFit: 'contain', p: 1, bgcolor: 'rgba(0, 0, 0, 0.06)' }}
     />
     <CardContent sx={{ flex: 1, minWidth: 0, '&:last-child': { pb: 1.5 } }}>
       <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', mb: 0.5 }}>
-        <Typography variant="h6" component="h2">{opponent.name}</Typography>
+        <Typography variant="h6" component="h2">{capitalizeFirstLetter(opponent.name)}</Typography>
         <Chip size="small" label={opponent.role} />
       </Box>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
@@ -36,7 +37,7 @@ const OpponentCard = ({ opponent, index, valid, onStart }) => (
         {opponent.missing.length > 0 && ` · Manquant : ${opponent.missing.join(', ')}`}
       </Typography>
       <Button size="small" variant="outlined" disabled={!valid} onClick={() => onStart(index)}>
-        Affronter {opponent.name}
+        Affronter {capitalizeFirstLetter(opponent.name)}
       </Button>
     </CardContent>
   </Card>
@@ -80,7 +81,7 @@ const League = () => {
       <>
         <Typography variant="h4" component="h1" gutterBottom>Ligue Pokémon — {region}</Typography>
         <Typography color="text.secondary" sx={{ mb: 2 }}>
-          {challenger.trainer} · {teamName} · {challenge.length} adversaire{challenge.length > 1 ? 's' : ''}
+          {capitalizeFirstLetter(challenger.trainer)} · {teamName} · {challenge.length} adversaire{challenge.length > 1 ? 's' : ''}
         </Typography>
         {!valid && (
           <Typography color="error" sx={{ mb: 2 }}>
@@ -124,7 +125,7 @@ const League = () => {
       <Container maxWidth="md" component="main" sx={{ pt: '88px', pb: '72px' }}>
         {renderContent()}
       </Container>
-      <Footer text={challenger && challenge ? `Ligue ${region} · ${challenger.trainer}` : 'Ligue Pokémon'} />
+      <Footer text={challenger && challenge ? `Ligue ${capitalizeFirstLetter(region)} · ${capitalizeFirstLetter(challenger.trainer)}` : 'Ligue Pokémon'} textTransform="none" />
     </div>
   );
 };

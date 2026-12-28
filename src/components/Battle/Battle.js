@@ -13,7 +13,7 @@ import Tab from '@mui/material/Tab';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Footer from '../Footer';
-import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, TEAM_SIZE } from '../../core';
+import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, capitalizeFirstLetter, getBattleSides, TEAM_SIZE } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
 const slideInRight = keyframes`from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -91,12 +91,11 @@ const getBarStatus = (index, matchIndex, winner, side) => {
   return winner === side ? "won" : "lost";
 };
 
-const TeamBar = ({ trainer, side, matches, matchIndex }) => {
-  const sideNumber = side === "left" ? 1 : 2;
+const TeamBar = ({ trainer, sideNumber, position, matches, matchIndex }) => {
   const score = matches.slice(0, matchIndex).filter(({ winner }) => winner === sideNumber).length;
   return (
-    <Box sx={{ position: "absolute", left: 0, right: 0, top: side === "left" ? 0 : { xs: "auto", sm: 0 }, bottom: side === "left" ? "auto" : { xs: 0, sm: "auto" }, height: 34, px: 1, display: "flex", alignItems: "center", gap: 1, bgcolor: "rgba(0, 0, 0, 0.55)", borderTop: side === "left" ? "none" : { xs: "3px solid #fff", sm: "none" }, borderBottom: side === "left" ? "3px solid #fff" : { xs: "none", sm: "3px solid #fff" }, zIndex: 3 }}>
-      <Typography noWrap fontWeight={800} sx={{ flexGrow: 1, minWidth: 0, textAlign: "left" }}>{trainer}</Typography>
+    <Box sx={{ position: "absolute", left: 0, right: 0, top: position === "top" ? 0 : "auto", bottom: position === "bottom" ? 0 : "auto", height: 34, px: 1, display: "flex", alignItems: "center", gap: 1, bgcolor: "rgba(0, 0, 0, 0.55)", borderTop: position === "bottom" ? "3px solid #fff" : "none", borderBottom: position === "top" ? "3px solid #fff" : "none", zIndex: 3 }}>
+      <Typography noWrap fontWeight={800} sx={{ flexGrow: 1, minWidth: 0, textAlign: "left" }}>{capitalizeFirstLetter(trainer)}</Typography>
       <Box sx={{ display: "flex", gap: 0.25 }}>
         {matches.map((match, index) => {
           const status = getBarStatus(index, matchIndex, match.winner, sideNumber);
@@ -117,8 +116,8 @@ const TeamBar = ({ trainer, side, matches, matchIndex }) => {
   );
 };
 
-const Fighter = ({ pokemon, hp, side, charging, hit, damage, bar }) => (
-  <Box sx={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1, minHeight: 0, color: "#fff", textAlign: "center", background: getTypeBackground(pokemon), pt: { xs: side === "left" ? "38px" : 0.5, sm: "38px" }, pb: { xs: side === "left" ? 0.5 : "38px", sm: 0 }, animation: `${side === "left" ? slideInLeft : slideInRight} 0.6s ease-out` }}>
+const Fighter = ({ pokemon, hp, sideNumber, position, charging, hit, damage, bar }) => (
+  <Box sx={{ gridArea: position, position: "relative", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1, minHeight: 0, color: "#fff", textAlign: "center", background: getTypeBackground(pokemon), pt: position === "top" ? "38px" : 0.5, pb: position === "bottom" ? "38px" : 0.5, animation: `${sideNumber === 1 ? slideInLeft : slideInRight} 0.6s ease-out` }}>
     {bar}
     <Box sx={{ position: "relative", "&::after": { content: '""', position: "absolute", left: "50%", bottom: 0, width: "120%", height: 22, transform: "translateX(-50%)", borderRadius: "50%", bgcolor: "rgba(0, 0, 0, 0.3)", border: "3px solid #fff", zIndex: 0 } }}>
       <Box
@@ -127,7 +126,7 @@ const Fighter = ({ pokemon, hp, side, charging, hit, damage, bar }) => (
         alt={pokemon.name}
         sx={{ "--type-color": getColor(pokemon.type1), position: "relative", zIndex: 1, display: "block", width: { xs: 96, sm: 150 }, height: { xs: 96, sm: 150 }, objectFit: "contain", animation: getAnimation(charging, hit) }}
       />
-      {charging && <Chip size="small" color="warning" label="Attaque !" sx={{ position: "absolute", top: "30%", [side === "left" ? "left" : "right"]: "100%", mx: 1, zIndex: 2, border: "2px solid #fff", fontWeight: 700, boxShadow: "0 0 0 1px rgba(0, 0, 0, 0.45)" }} />}
+      {charging && <Chip size="small" color="warning" label="Attaque !" sx={{ position: "absolute", top: "30%", [sideNumber === 1 ? "left" : "right"]: "100%", mx: 1, zIndex: 2, border: "2px solid #fff", fontWeight: 700, boxShadow: "0 0 0 1px rgba(0, 0, 0, 0.45)" }} />}
     </Box>
     <Typography fontWeight={700} sx={{ textShadow: "0 1px 3px rgba(0, 0, 0, 0.6)" }}>{pokemon.name}</Typography>
     <TypeChips pokemon={pokemon} />
@@ -140,6 +139,49 @@ const Fighter = ({ pokemon, hp, side, charging, hit, damage, bar }) => (
     )}
   </Box>
 );
+
+const BattleArena = ({ challenger, opponent, result, matchIndex, turn, hitPhase, sides }) => {
+  const match = result.matches[matchIndex];
+  const current = match.turns[turn];
+  const previous = match.turns[turn - 1];
+  const hp1 = (hitPhase ? current : previous)?.hp1 ?? 100;
+  const hp2 = (hitPhase ? current : previous)?.hp2 ?? 100;
+  const attacker = current?.attacker;
+  const hpBySide = {
+    1: current ? hp1 : match.hp1,
+    2: current ? hp2 : match.hp2,
+  };
+
+  const renderFighter = (side, position) => {
+    const isChallenger = side === "challenger";
+    const sideNumber = isChallenger ? 1 : 2;
+    const trainer = isChallenger ? challenger.trainer : opponent.trainer;
+    const pokemon = isChallenger ? match.pokemon1 : match.pokemon2;
+    const hp = hpBySide[sideNumber];
+    return (
+      <Fighter
+        key={side}
+        pokemon={pokemon}
+        bar={<TeamBar trainer={trainer} sideNumber={sideNumber} position={position} matches={result.matches} matchIndex={matchIndex} />}
+        hp={hp}
+        sideNumber={sideNumber}
+        position={position}
+        charging={!hitPhase && attacker === sideNumber}
+        hit={hitPhase && attacker === 3 - sideNumber}
+        damage={current}
+      />
+    );
+  };
+
+  return (
+    <Box sx={{ position: "relative", overflow: "hidden", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gridTemplateRows: "repeat(2, minmax(0, 1fr))", gridTemplateAreas: '"top" "bottom"', height: { xs: "min(580px, calc(100dvh - 152px))", sm: "min(680px, calc(100dvh - 152px))" }, minHeight: { xs: 480, sm: 600 }, borderRadius: 1, border: "4px solid #fff", boxShadow: 3 }}>
+      {renderFighter(sides.top, "top")}
+      {renderFighter(sides.bottom, "bottom")}
+      <Box sx={{ position: "absolute", top: "50%", left: 0, right: 0, height: 4, bgcolor: "#fff" }} />
+      <CenterBall size={34} />
+    </Box>
+  );
+};
 
 const ResultMatch = ({ pokemon1, pokemon2, winner }) => (
   <Box sx={{ position: "relative", overflow: "hidden", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3 }}>
@@ -163,16 +205,16 @@ const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leag
     <>
       {leagueRegion && (
         <Typography align="center" fontWeight={800} sx={{ mb: 1 }}>
-          Ligue {leagueRegion} · adversaire {leagueIndex + 1}/{league.length} — {opponent.name}
+          Ligue {leagueRegion} · adversaire {leagueIndex + 1}/{league.length} — {capitalizeFirstLetter(opponent.name)}
         </Typography>
       )}
       <Box sx={{ display: "flex", alignItems: "center", gap: 1, px: 1.5, py: 1, mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3, bgcolor: "rgba(0, 0, 0, 0.55)", color: "#fff", textAlign: "center" }}>
-        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{challenger.trainer}</Typography>
+        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{capitalizeFirstLetter(challenger.trainer)}</Typography>
         <Typography variant="h4" fontWeight={800}>{result.wins1} - {result.wins2}</Typography>
-        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{opponent.trainer}</Typography>
+        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{capitalizeFirstLetter(opponent.trainer)}</Typography>
       </Box>
       <Typography variant="h6" align="center" sx={{ mb: 1, fontWeight: 800 }}>
-        {result.wins1 === result.wins2 ? "Égalité !" : `${winner} remporte le combat !`}
+        {result.wins1 === result.wins2 ? "Égalité !" : `${capitalizeFirstLetter(winner)} remporte le combat !`}
       </Typography>
       {result.matches.map(({ pokemon1, pokemon2, winner: matchWinner }, index) => (
         <ResultMatch key={index} pokemon1={pokemon1} pokemon2={pokemon2} winner={matchWinner} />
@@ -185,7 +227,7 @@ const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leag
       <Box sx={{ display: "flex", gap: 1, justifyContent: "center", mt: 2, flexWrap: "wrap" }}>
         {nextOpponent && (
           <Button variant="contained" color="secondary" onClick={() => onNextOpponent(leagueIndex + 1)}>
-            Affronter {nextOpponent.name}
+            Affronter {capitalizeFirstLetter(nextOpponent.name)}
           </Button>
         )}
         {leagueRegion && !nextOpponent && (
@@ -229,8 +271,9 @@ const Battle = () => {
   }, [leagueRegion, leagueOpponent, opponentParam]);
   const invalidLeague = Boolean(leagueRegion && (!league || !leagueOpponent || !leagueValid));
 
+  const localTrainer = useMemo(() => getLastSaveProfile(), []);
   const localProfile = useMemo(() => {
-    const trainer = getLastSaveProfile();
+    const trainer = localTrainer;
     if (!trainer) {
       return null;
     }
@@ -257,8 +300,13 @@ const Battle = () => {
       }
     }
     return teams.length ? { trainer, teams, region: settings.region } : null;
-  }, []);
+  }, [localTrainer]);
 
+  const battleSides = getBattleSides({
+    isLeague: Boolean(leagueRegion),
+    opponentTrainer: opponent?.trainer,
+    localTrainer,
+  });
   const localTeam = localProfile?.teams[Math.min(localTeamIndex, localProfile.teams.length - 1)];
   const result = useMemo(() => {
     if (!challenger || !opponent || opponent.team.length !== TEAM_SIZE || !leagueValid) {
@@ -335,7 +383,7 @@ const Battle = () => {
     if (!result) {
       return (
         <>
-          <Typography variant="h5" gutterBottom>{challenger.trainer} souhaite te défier avec {params.get("n") || "son équipe"} !</Typography>
+          <Typography variant="h5" gutterBottom>{capitalizeFirstLetter(challenger.trainer)} souhaite te défier avec {params.get("n") || "son équipe"} !</Typography>
           {localProfile ? (
             <>
               {localProfile.teams.length > 1 && (
@@ -352,7 +400,7 @@ const Battle = () => {
                 </Tabs>
               )}
               <Button variant="contained" size="large" onClick={fight}>
-                Combattre avec {localTeam.name} de {localProfile.trainer}
+                Combattre avec {localTeam.name} de {capitalizeFirstLetter(localProfile.trainer)}
               </Button>
             </>
           ) : (
@@ -379,21 +427,16 @@ const Battle = () => {
       );
     }
 
-    const current = match.turns[turn];
-    const previous = match.turns[turn - 1];
-    const hp1 = (hitPhase ? current : previous)?.hp1 ?? 100;
-    const hp2 = (hitPhase ? current : previous)?.hp2 ?? 100;
-    const attacker = current?.attacker;
     return (
-      <>
-        <Box sx={{ position: "relative", overflow: "hidden", display: "grid", gridTemplateColumns: { xs: "minmax(0, 1fr)", sm: "repeat(2, minmax(0, 1fr))" }, gridTemplateRows: { xs: "repeat(2, minmax(0, 1fr))", sm: "minmax(0, 1fr)" }, height: { xs: "min(580px, calc(100dvh - 152px))", sm: 360 }, borderRadius: 1, border: "4px solid #fff", boxShadow: 3 }}>
-          <Fighter pokemon={match.pokemon1} bar={<TeamBar trainer={challenger.trainer} side="left" matches={result.matches} matchIndex={matchIndex} />} hp={current ? hp1 : match.hp1} side="left" charging={!hitPhase && attacker === 1} hit={hitPhase && attacker === 2} damage={current} />
-          <Fighter pokemon={match.pokemon2} bar={<TeamBar trainer={opponent.trainer} side="right" matches={result.matches} matchIndex={matchIndex} />} hp={current ? hp2 : match.hp2} side="right" charging={!hitPhase && attacker === 2} hit={hitPhase && attacker === 1} damage={current} />
-          <Box sx={{ position: "absolute", top: "50%", left: 0, right: 0, height: 4, bgcolor: "#fff", display: { sm: "none" } }} />
-          <Box sx={{ position: "absolute", left: "50%", top: 0, bottom: 0, width: 4, bgcolor: "#fff", display: { xs: "none", sm: "block" } }} />
-          <CenterBall size={34} />
-        </Box>
-      </>
+      <BattleArena
+        challenger={challenger}
+        opponent={opponent}
+        result={result}
+        matchIndex={matchIndex}
+        turn={turn}
+        hitPhase={hitPhase}
+        sides={battleSides}
+      />
     );
   };
 
@@ -421,7 +464,7 @@ const Battle = () => {
       <Container maxWidth="md" component="main" sx={{ pt: "72px", pb: "72px" }}>
         {renderBody()}
       </Container>
-      <Footer text={challenger && opponent ? `${challenger.trainer} vs ${opponent.trainer}` : "Combat"} />
+      <Footer text={challenger && opponent ? `${capitalizeFirstLetter(challenger.trainer)} vs ${capitalizeFirstLetter(opponent.trainer)}` : "Combat"} textTransform="none" />
       <Snackbar open={copied} autoHideDuration={2500} onClose={() => setCopied(false)} message="Lien copié !" />
     </div>
   );
