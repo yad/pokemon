@@ -1,0 +1,132 @@
+import { useMemo } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
+import AppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import Button from '@mui/material/Button';
+import Container from '@mui/material/Container';
+import Box from '@mui/material/Box';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import CardMedia from '@mui/material/CardMedia';
+import Chip from '@mui/material/Chip';
+import Typography from '@mui/material/Typography';
+import Footer from '../Footer';
+import {
+  decodeTeam,
+  getImageUrl,
+  getLeagueChallenge,
+  isLeagueChallengeValid,
+} from '../../core';
+
+const OpponentCard = ({ opponent, index, valid, onStart }) => (
+  <Card sx={{ display: 'flex', mb: 1.5, minHeight: 116 }}>
+    <CardMedia
+      component="img"
+      image={getImageUrl(`/img/characters/${opponent.character}.webp`)}
+      alt={opponent.name}
+      sx={{ width: 104, flexShrink: 0, objectFit: 'contain', p: 1, bgcolor: 'rgba(0, 0, 0, 0.06)' }}
+    />
+    <CardContent sx={{ flex: 1, minWidth: 0, '&:last-child': { pb: 1.5 } }}>
+      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', mb: 0.5 }}>
+        <Typography variant="h6" component="h2">{opponent.name}</Typography>
+        <Chip size="small" label={opponent.role} />
+      </Box>
+      <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+        {opponent.team.map(({ name }) => name).join(' · ')}
+        {opponent.missing.length > 0 && ` · Manquant : ${opponent.missing.join(', ')}`}
+      </Typography>
+      <Button size="small" variant="outlined" disabled={!valid} onClick={() => onStart(index)}>
+        Affronter {opponent.name}
+      </Button>
+    </CardContent>
+  </Card>
+);
+
+const League = () => {
+  const navigate = useNavigate();
+  const [params] = useSearchParams();
+  const region = params.get('region') || '';
+  const challengerParam = params.get('c');
+  const challenger = useMemo(() => decodeTeam(challengerParam), [challengerParam]);
+  const challenge = useMemo(() => getLeagueChallenge(region), [region]);
+  const valid = isLeagueChallengeValid(challenge);
+  const teamName = params.get('n') || 'Équipe du dresseur';
+
+  const start = (index = 0) => {
+    const battleParams = new URLSearchParams({
+      c: challengerParam,
+      n: teamName,
+      ligue: region,
+      ligueIndex: String(index),
+    });
+    navigate(`/battle?${battleParams}`);
+  };
+
+  const renderMessage = (message) => (
+    <Box sx={{ textAlign: 'center', py: 4 }}>
+      <Typography variant="h5" gutterBottom>{message}</Typography>
+      <Button variant="outlined" onClick={() => navigate('/')}>Retour à l'accueil</Button>
+    </Box>
+  );
+
+  const renderContent = () => {
+    if (!challenger) {
+      return renderMessage('Lien de combat invalide.');
+    }
+    if (!challenge) {
+      return renderMessage(`La Ligue de ${region || 'cette région'} n'est pas disponible.`);
+    }
+    return (
+      <>
+        <Typography variant="h4" component="h1" gutterBottom>Ligue Pokémon — {region}</Typography>
+        <Typography color="text.secondary" sx={{ mb: 2 }}>
+          {challenger.trainer} · {teamName} · {challenge.length} adversaire{challenge.length > 1 ? 's' : ''}
+        </Typography>
+        {!valid && (
+          <Typography color="error" sx={{ mb: 2 }}>
+            Certaines équipes sont incomplètes et ne peuvent pas être utilisées dans le pokebattle.
+          </Typography>
+        )}
+        <Button
+          fullWidth
+          variant="contained"
+          size="large"
+          disabled={!valid}
+          onClick={() => start(0)}
+          sx={{ mb: 2, minHeight: 52 }}
+        >
+          Commencer le défi de la Ligue
+        </Button>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+          Les adversaires sont affrontés dans l'ordre. Après chaque combat, tu pourras continuer vers le suivant.
+        </Typography>
+        {challenge.map((opponent, index) => (
+          <OpponentCard
+            key={`${opponent.character}-${index}`}
+            opponent={opponent}
+            index={index}
+            valid={valid}
+            onStart={start}
+          />
+        ))}
+      </>
+    );
+  };
+
+  return (
+    <div className="app-shell">
+      <AppBar position="fixed" sx={{ backgroundColor: '#CC0000' }}>
+        <Toolbar>
+          <Button color="inherit" onClick={() => navigate(-1)} sx={{ mr: 'auto' }}>Retour</Button>
+          <Typography fontWeight={800}>Ligue Pokémon</Typography>
+        </Toolbar>
+      </AppBar>
+      <Container maxWidth="md" component="main" sx={{ pt: '88px', pb: '72px' }}>
+        {renderContent()}
+      </Container>
+      <Footer text={challenger && challenge ? `Ligue ${region} · ${challenger.trainer}` : 'Ligue Pokémon'} />
+    </div>
+  );
+};
+
+export default League;

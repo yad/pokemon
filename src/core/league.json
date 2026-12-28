@@ -1,0 +1,1291 @@
+{
+  "Kanto": [
+    {
+      "name": "Olga",
+      "character": "olga",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 87,
+          "name": "Lamantine"
+        },
+        {
+          "id": 124,
+          "name": "Lippoutou"
+        },
+        {
+          "id": 20,
+          "name": "Rattatac"
+        },
+        {
+          "id": 91,
+          "name": "Crustabri"
+        },
+        {
+          "id": 80,
+          "name": "Flagadoss"
+        },
+        {
+          "id": 131,
+          "name": "Lokhlass"
+        }
+      ]
+    },
+    {
+      "name": "Aldo",
+      "character": "aldo",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 237,
+          "name": "Kapoera"
+        },
+        {
+          "id": 107,
+          "name": "Tygnon"
+        },
+        {
+          "id": 106,
+          "name": "Kicklee"
+        },
+        {
+          "id": 208,
+          "name": "Steelix"
+        },
+        {
+          "id": 297,
+          "name": "Hariyama"
+        },
+        {
+          "id": 448,
+          "name": "Lucario"
+        }
+      ]
+    },
+    {
+      "name": "Agatha",
+      "character": "agatha",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 24,
+          "name": "Arbok"
+        },
+        {
+          "id": 94,
+          "name": "Ectoplasma"
+        },
+        {
+          "id": 42,
+          "name": "Nosferalto"
+        },
+        {
+          "id": 110,
+          "name": "Smogogo"
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv"
+        },
+        {
+          "id": 93,
+          "name": "Spectrum"
+        }
+      ]
+    },
+    {
+      "name": "Peter",
+      "character": "peter",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 373,
+          "name": "Drattak"
+        },
+        {
+          "id": 130,
+          "name": "Léviator"
+        },
+        {
+          "id": 445,
+          "name": "Carchacrok"
+        },
+        {
+          "id": 334,
+          "name": "Altaria"
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu"
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse"
+        }
+      ]
+    },
+    {
+      "name": "Blue",
+      "character": "blue",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 18,
+          "name": "Roucarnage"
+        },
+        {
+          "id": 103,
+          "name": "Noadkoko"
+        },
+        {
+          "id": 59,
+          "name": "Arcanin"
+        },
+        {
+          "id": 464,
+          "name": "Rhinastoc"
+        },
+        {
+          "id": 248,
+          "name": "Tyranocif"
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur"
+        }
+      ]
+    }
+  ],
+  "Johto": [
+    {
+      "name": "Clément",
+      "character": "clement",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 437,
+          "name": "Archéodong"
+        },
+        {
+          "id": 282,
+          "name": "Gardevoir"
+        },
+        {
+          "id": 80,
+          "name": "Flagadoss"
+        },
+        {
+          "id": 124,
+          "name": "Lippoutou"
+        },
+        {
+          "id": 178,
+          "name": "Xatu"
+        },
+        {
+          "id": 326,
+          "name": "Groret"
+        }
+      ]
+    },
+    {
+      "name": "Koga",
+      "character": "koga",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 435,
+          "name": "Moufflair"
+        },
+        {
+          "id": 317,
+          "name": "Avaltout"
+        },
+        {
+          "id": 49,
+          "name": "Aéromite"
+        },
+        {
+          "id": 169,
+          "name": "Nostenfer"
+        },
+        {
+          "id": 454,
+          "name": "Coatox"
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv"
+        }
+      ]
+    },
+    {
+      "name": "Aldo",
+      "character": "aldo",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 237,
+          "name": "Kapoera"
+        },
+        {
+          "id": 107,
+          "name": "Tygnon"
+        },
+        {
+          "id": 106,
+          "name": "Kicklee"
+        },
+        {
+          "id": 208,
+          "name": "Steelix"
+        },
+        {
+          "id": 297,
+          "name": "Hariyama"
+        },
+        {
+          "id": 448,
+          "name": "Lucario"
+        }
+      ]
+    },
+    {
+      "name": "Marion",
+      "character": "marion",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 461,
+          "name": "Dimoret"
+        },
+        {
+          "id": 359,
+          "name": "Absol"
+        },
+        {
+          "id": 430,
+          "name": "Corboss"
+        },
+        {
+          "id": 442,
+          "name": "Spiritomb"
+        },
+        {
+          "id": 229,
+          "name": "Démolosse"
+        },
+        {
+          "id": 197,
+          "name": "Noctali"
+        }
+      ]
+    },
+    {
+      "name": "Peter",
+      "character": "peter",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 149,
+          "name": "Dracolosse"
+        },
+        {
+          "id": 373,
+          "name": "Drattak"
+        },
+        {
+          "id": 230,
+          "name": "Hyporoi"
+        },
+        {
+          "id": 635,
+          "name": "Trioxhydre"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon"
+        },
+        {
+          "id": 330,
+          "name": "Libégon"
+        }
+      ]
+    }
+  ],
+  "Hoenn": [
+    {
+      "name": "Damien",
+      "character": "damien",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 560,
+          "name": "Baggaïd"
+        },
+        {
+          "id": 275,
+          "name": "Tengalice"
+        },
+        {
+          "id": 319,
+          "name": "Sharpedo"
+        },
+        {
+          "id": 571,
+          "name": "Zoroark"
+        },
+        {
+          "id": 630,
+          "name": "Vaututrice"
+        },
+        {
+          "id": 359,
+          "name": "Absol"
+        }
+      ]
+    },
+    {
+      "name": "Spectra",
+      "character": "spectra",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 354,
+          "name": "Branette"
+        },
+        {
+          "id": 429,
+          "name": "Magirêve"
+        },
+        {
+          "id": 426,
+          "name": "Grodrive"
+        },
+        {
+          "id": 609,
+          "name": "Lugulabre"
+        },
+        {
+          "id": 477,
+          "name": "Noctunoir"
+        },
+        {
+          "id": 302,
+          "name": "Ténéfix"
+        }
+      ]
+    },
+    {
+      "name": "Glacia",
+      "character": "glacia",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 460,
+          "name": "Blizzaroi"
+        },
+        {
+          "id": 614,
+          "name": "Polagriffe"
+        },
+        {
+          "id": 478,
+          "name": "Momartik"
+        },
+        {
+          "id": 584,
+          "name": "Sorbouboul"
+        },
+        {
+          "id": 365,
+          "name": "Kaimorse"
+        },
+        {
+          "id": 362,
+          "name": "Oniglali"
+        }
+      ]
+    },
+    {
+      "name": "Aragon",
+      "character": "aragon",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 334,
+          "name": "Altaria"
+        },
+        {
+          "id": 691,
+          "name": "Kravarech"
+        },
+        {
+          "id": 230,
+          "name": "Hyporoi"
+        },
+        {
+          "id": 330,
+          "name": "Libégon"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon"
+        },
+        {
+          "id": 373,
+          "name": "Drattak"
+        }
+      ]
+    },
+    {
+      "name": "Pierre Rochard",
+      "character": "pierre_rochard",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 227,
+          "name": "Airmure"
+        },
+        {
+          "id": 344,
+          "name": "Kaorine"
+        },
+        {
+          "id": 306,
+          "name": "Galeking"
+        },
+        {
+          "id": 346,
+          "name": "Vacilys"
+        },
+        {
+          "id": 348,
+          "name": "Armaldo"
+        },
+        {
+          "id": 376,
+          "name": "Métalosse"
+        }
+      ]
+    }
+  ],
+  "Sinnoh": [
+    {
+      "name": "Aaron",
+      "character": "aaron",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 469,
+          "name": "Yanmega"
+        },
+        {
+          "id": 212,
+          "name": "Cizayox"
+        },
+        {
+          "id": 416,
+          "name": "Apireine"
+        },
+        {
+          "id": 214,
+          "name": "Scarhino"
+        },
+        {
+          "id": 330,
+          "name": "Libégon"
+        },
+        {
+          "id": 452,
+          "name": "Drascore"
+        }
+      ]
+    },
+    {
+      "name": "Terry",
+      "character": "terry",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 340,
+          "name": "Barbicha"
+        },
+        {
+          "id": 472,
+          "name": "Scorvol"
+        },
+        {
+          "id": 34,
+          "name": "Nidoking"
+        },
+        {
+          "id": 450,
+          "name": "Hippodocus"
+        },
+        {
+          "id": 473,
+          "name": "Mammochon"
+        },
+        {
+          "id": 464,
+          "name": "Rhinastoc"
+        }
+      ]
+    },
+    {
+      "name": "Adrien",
+      "character": "adrien",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 38,
+          "name": "Feunard"
+        },
+        {
+          "id": 229,
+          "name": "Démolosse"
+        },
+        {
+          "id": 78,
+          "name": "Galopa"
+        },
+        {
+          "id": 392,
+          "name": "Simiabraz"
+        },
+        {
+          "id": 59,
+          "name": "Arcanin"
+        },
+        {
+          "id": 467,
+          "name": "Maganon"
+        }
+      ]
+    },
+    {
+      "name": "Lucio",
+      "character": "lucio",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 122,
+          "name": "M. Mime"
+        },
+        {
+          "id": 196,
+          "name": "Mentali"
+        },
+        {
+          "id": 437,
+          "name": "Archéodong"
+        },
+        {
+          "id": 65,
+          "name": "Alakazam"
+        },
+        {
+          "id": 80,
+          "name": "Flagadoss"
+        },
+        {
+          "id": 475,
+          "name": "Gallame"
+        }
+      ]
+    },
+    {
+      "name": "Cynthia",
+      "character": "cynthia",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 442,
+          "name": "Spiritomb"
+        },
+        {
+          "id": 407,
+          "name": "Roserade"
+        },
+        {
+          "id": 468,
+          "name": "Togekiss"
+        },
+        {
+          "id": 448,
+          "name": "Lucario"
+        },
+        {
+          "id": 350,
+          "name": "Milobellus"
+        },
+        {
+          "id": 445,
+          "name": "Carchacrok"
+        }
+      ]
+    }
+  ],
+  "Unys": [
+    {
+      "name": "Anis",
+      "character": "anis",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 563,
+          "name": "Tutankafer"
+        },
+        {
+          "id": 429,
+          "name": "Magirêve"
+        },
+        {
+          "id": 478,
+          "name": "Momartik"
+        },
+        {
+          "id": 426,
+          "name": "Grodrive"
+        },
+        {
+          "id": 623,
+          "name": "Golemastoc"
+        },
+        {
+          "id": 609,
+          "name": "Lugulabre"
+        }
+      ]
+    },
+    {
+      "name": "Pieris",
+      "character": "pieris",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 430,
+          "name": "Corboss"
+        },
+        {
+          "id": 560,
+          "name": "Baggaïd"
+        },
+        {
+          "id": 553,
+          "name": "Crocorible"
+        },
+        {
+          "id": 229,
+          "name": "Démolosse"
+        },
+        {
+          "id": 248,
+          "name": "Tyranocif"
+        },
+        {
+          "id": 625,
+          "name": "Scalproie"
+        }
+      ]
+    },
+    {
+      "name": "Percila",
+      "character": "percila",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 518,
+          "name": "Mushana"
+        },
+        {
+          "id": 561,
+          "name": "Cryptéro"
+        },
+        {
+          "id": 576,
+          "name": "Sidérella"
+        },
+        {
+          "id": 437,
+          "name": "Archéodong"
+        },
+        {
+          "id": 579,
+          "name": "Symbios"
+        },
+        {
+          "id": 376,
+          "name": "Métalosse"
+        }
+      ]
+    },
+    {
+      "name": "Kunz",
+      "character": "kunz",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 538,
+          "name": "Judokrak"
+        },
+        {
+          "id": 539,
+          "name": "Karaclée"
+        },
+        {
+          "id": 620,
+          "name": "Shaofouine"
+        },
+        {
+          "id": 448,
+          "name": "Lucario"
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur"
+        },
+        {
+          "id": 534,
+          "name": "Bétochef"
+        }
+      ]
+    },
+    {
+      "name": "Goyah",
+      "character": "goyah",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 617,
+          "name": "Limaspeed"
+        },
+        {
+          "id": 626,
+          "name": "Frison"
+        },
+        {
+          "id": 534,
+          "name": "Bétochef"
+        },
+        {
+          "id": 589,
+          "name": "Lançargot"
+        },
+        {
+          "id": 628,
+          "name": "Gueriaigle"
+        },
+        {
+          "id": 637,
+          "name": "Pyrax"
+        }
+      ]
+    }
+  ],
+  "Kalos": [
+    {
+      "name": "Thyméo",
+      "character": "thymeo",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 707,
+          "name": "Trousselin"
+        },
+        {
+          "id": 476,
+          "name": "Tarinorme"
+        },
+        {
+          "id": 681,
+          "name": "Exagide"
+        },
+        {
+          "id": 212,
+          "name": "Cizayox"
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon"
+        }
+      ]
+    },
+    {
+      "name": "Dracéna",
+      "character": "dracena",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 691,
+          "name": "Kravarech"
+        },
+        {
+          "id": 334,
+          "name": "Altaria"
+        },
+        {
+          "id": 715,
+          "name": "Bruyverne"
+        },
+        {
+          "id": 621,
+          "name": "Drakkarmin"
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse"
+        },
+        {
+          "id": 998,
+          "name": "Glaivodo"
+        }
+      ]
+    },
+    {
+      "name": "Malva",
+      "character": "malva",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 668,
+          "name": "Némélios"
+        },
+        {
+          "id": 324,
+          "name": "Chartor"
+        },
+        {
+          "id": 663,
+          "name": "Flambusard"
+        },
+        {
+          "id": 609,
+          "name": "Lugulabre"
+        },
+        {
+          "id": 38,
+          "name": "Feunard"
+        },
+        {
+          "id": 59,
+          "name": "Arcanin"
+        }
+      ]
+    },
+    {
+      "name": "Narcisse",
+      "character": "narcisse",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 693,
+          "name": "Gamblast"
+        },
+        {
+          "id": 130,
+          "name": "Léviator"
+        },
+        {
+          "id": 689,
+          "name": "Golgopathe"
+        },
+        {
+          "id": 121,
+          "name": "Staross"
+        },
+        {
+          "id": 9,
+          "name": "Tortank"
+        },
+        {
+          "id": 171,
+          "name": "Lanturn"
+        }
+      ]
+    },
+    {
+      "name": "Dianthéa",
+      "character": "dianthea",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 701,
+          "name": "Brutalibré"
+        },
+        {
+          "id": 699,
+          "name": "Dragmara"
+        },
+        {
+          "id": 697,
+          "name": "Rexillius"
+        },
+        {
+          "id": 706,
+          "name": "Muplodocus"
+        },
+        {
+          "id": 711,
+          "name": "Banshitrouye"
+        },
+        {
+          "id": 282,
+          "name": "Gardevoir"
+        }
+      ]
+    }
+  ],
+  "Alola": [
+    {
+      "name": "Pectorius",
+      "character": "pectorius",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 297,
+          "name": "Hariyama"
+        },
+        {
+          "id": 57,
+          "name": "Colossinge"
+        },
+        {
+          "id": 760,
+          "name": "Chelours"
+        },
+        {
+          "id": 62,
+          "name": "Tartard"
+        },
+        {
+          "id": 740,
+          "name": "Crabominable"
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur"
+        }
+      ]
+    },
+    {
+      "name": "Alyxia",
+      "character": "alyxia",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 369,
+          "name": "Relicanth"
+        },
+        {
+          "id": 703,
+          "name": "Strassie"
+        },
+        {
+          "id": 76,
+          "name": "Grolem"
+        },
+        {
+          "id": 476,
+          "name": "Tarinorme"
+        },
+        {
+          "id": 745,
+          "name": "Lougaroc"
+        },
+        {
+          "id": 348,
+          "name": "Armaldo"
+        }
+      ]
+    },
+    {
+      "name": "Margie",
+      "character": "margie",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 302,
+          "name": "Ténéfix"
+        },
+        {
+          "id": 426,
+          "name": "Grodrive"
+        },
+        {
+          "id": 781,
+          "name": "Sinistrail"
+        },
+        {
+          "id": 478,
+          "name": "Momartik"
+        },
+        {
+          "id": 770,
+          "name": "Trépassable"
+        },
+        {
+          "id": 354,
+          "name": "Branette"
+        }
+      ]
+    },
+    {
+      "name": "Kahili",
+      "character": "kahili",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 227,
+          "name": "Airmure"
+        },
+        {
+          "id": 630,
+          "name": "Vaututrice"
+        },
+        {
+          "id": 741,
+          "name": "Plumeline"
+        },
+        {
+          "id": 733,
+          "name": "Bazoucan"
+        },
+        {
+          "id": 169,
+          "name": "Nostenfer"
+        },
+        {
+          "id": 628,
+          "name": "Gueriaigle"
+        }
+      ]
+    },
+    {
+      "name": "Euphorbe",
+      "character": "euphorbe",
+      "role": "Premier Maître de la Ligue",
+      "team": [
+        {
+          "id": 745,
+          "name": "Lougaroc"
+        },
+        {
+          "id": 143,
+          "name": "Ronflex"
+        },
+        {
+          "id": 462,
+          "name": "Magnézone"
+        },
+        {
+          "id": 724,
+          "name": "Archéduc"
+        },
+        {
+          "id": 38,
+          "name": "Feunard"
+        },
+        {
+          "id": 628,
+          "name": "Gueriaigle"
+        }
+      ]
+    }
+  ],
+  "Galar": [
+    {
+      "name": "Tarak",
+      "character": "tarak",
+      "role": "Maître de la Ligue",
+      "team": [
+        {
+          "id": 681,
+          "name": "Exagide"
+        },
+        {
+          "id": 887,
+          "name": "Lanssorien"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon"
+        },
+        {
+          "id": 537,
+          "name": "Crapustule"
+        },
+        {
+          "id": 815,
+          "name": "Pyrobut"
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu"
+        }
+      ]
+    }
+  ],
+  "Paldea": [
+    {
+      "name": "Cayenn",
+      "character": "cayenn",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 51,
+          "name": "Triopikeur"
+        },
+        {
+          "id": 323,
+          "name": "Camérupt"
+        },
+        {
+          "id": 389,
+          "name": "Torterra"
+        },
+        {
+          "id": 340,
+          "name": "Barbicha"
+        },
+        {
+          "id": 232,
+          "name": "Donphan"
+        },
+        {
+          "id": 980,
+          "name": "Terraiste"
+        }
+      ]
+    },
+    {
+      "name": "Popi",
+      "character": "popi",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 879,
+          "name": "Pachyradjah"
+        },
+        {
+          "id": 983,
+          "name": "Scalpereur"
+        },
+        {
+          "id": 823,
+          "name": "Corvaillus"
+        },
+        {
+          "id": 437,
+          "name": "Archéodong"
+        },
+        {
+          "id": 462,
+          "name": "Magnézone"
+        },
+        {
+          "id": 959,
+          "name": "Forgelina"
+        }
+      ]
+    },
+    {
+      "name": "Okuba",
+      "character": "okuba",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 916,
+          "name": "Fragroin"
+        },
+        {
+          "id": 128,
+          "name": "Tauros"
+        },
+        {
+          "id": 982,
+          "name": "Deusolourdo"
+        },
+        {
+          "id": 973,
+          "name": "Flamenroule"
+        },
+        {
+          "id": 334,
+          "name": "Altaria"
+        },
+        {
+          "id": 398,
+          "name": "Étouraptor"
+        }
+      ]
+    },
+    {
+      "name": "Hassa",
+      "character": "hassa",
+      "role": "Conseil 4",
+      "team": [
+        {
+          "id": 884,
+          "name": "Duralugon"
+        },
+        {
+          "id": 715,
+          "name": "Bruyverne"
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse"
+        },
+        {
+          "id": 691,
+          "name": "Kravarech"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon"
+        },
+        {
+          "id": 998,
+          "name": "Glaivodo"
+        }
+      ]
+    },
+    {
+      "name": "Alisma",
+      "character": "alisma",
+      "role": "Maîtresse en Chef",
+      "team": [
+        {
+          "id": 956,
+          "name": "Cléopsytra"
+        },
+        {
+          "id": 713,
+          "name": "Séracrawl"
+        },
+        {
+          "id": 983,
+          "name": "Scalpereur"
+        },
+        {
+          "id": 673,
+          "name": "Chevroum"
+        },
+        {
+          "id": 976,
+          "name": "Délestin"
+        },
+        {
+          "id": 970,
+          "name": "Floréclat"
+        }
+      ]
+    }
+  ]
+}

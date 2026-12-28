@@ -17,6 +17,7 @@ import Pokamera from "./components/Pokamera";
 import Team from "./components/Team";
 import Backpack from "./components/Backpack";
 import Battle from "./components/Battle";
+import League from "./components/League";
 import Footer from "./components/Footer";
 
 import {
@@ -503,6 +504,7 @@ const AppRouter = () => (
     <Route path="/" element={<App />} />
     <Route path="/profiles" element={<App />} />
     <Route path="/battle" element={<Battle />} />
+    <Route path="/ligue" element={<League />} />
     <Route path="/jeu/:trainer/:region/:page" element={<App />} />
     <Route path="/:trainer/:region/:page" element={<App />} />
     <Route path="/:trainer" element={<App />} />

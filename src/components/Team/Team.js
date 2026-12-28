@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { keyframes } from '@emotion/react';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
@@ -23,7 +24,7 @@ import Avatar from '@mui/material/Avatar';
 import Snackbar from '@mui/material/Snackbar';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
-import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam, getImageUrl } from '../../core';
+import { TEAM_SIZE, getPokemonByKey, getColor, encodeTeam, getImageUrl, getLeagueChallenge, isLeagueChallengeValid } from '../../core';
 
 const bounce = keyframes`
   0% { transform: translateY(0); }
@@ -46,6 +47,7 @@ const hasTeamName = (teamCollections, name, excludedIndex = -1) => {
 };
 
 const Team = ({ trainer, pokemons, teams, region, onChange }) => {
+  const navigate = useNavigate();
   const [picking, setPicking] = useState(false);
   const [filter, setFilter] = useState("");
   const [copied, setCopied] = useState(false);
@@ -78,6 +80,9 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
   const teamPokemon = team.map((key) => getPokemonByKey(key, region));
   const regionalPokemon = teamPokemon.filter((pokemon) => pokemon?.region === region);
   const members = Array.from(new Map(regionalPokemon.map((pokemon) => [pokemon.baseKey, pokemon])).values());
+  const leagueChallenge = getLeagueChallenge(region);
+  const leagueValid = isLeagueChallengeValid(leagueChallenge);
+  const battleReady = members.length === TEAM_SIZE && !teamNameError;
   const memberSpecies = new Set(members.map(({ baseKey }) => baseKey));
   const available = pokemons.filter(({ baseKey, name, region: pokemonRegion }) => pokemonRegion === region &&
     !memberSpecies.has(baseKey) &&
@@ -160,6 +165,18 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
     } else {
       navigator.clipboard.writeText(url).then(() => setCopied(true));
     }
+  };
+
+  const challengeLeague = () => {
+    if (!battleReady || !leagueValid) {
+      return;
+    }
+    const params = new URLSearchParams({
+      region,
+      c: encodeTeam(trainer, members.map(({ key }) => key)),
+      n: teamName.trim(),
+    });
+    navigate(`/ligue?${params}`);
   };
 
   return (
@@ -311,13 +328,28 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
               );
             })}
           </Grid>
-          <Box sx={{ display: "flex", justifyContent: "flex-end", gap: 1, mt: 1 }}>
+          <Box sx={{ display: "flex", justifyContent: "flex-end", gap: 1, mt: 1, flexWrap: "wrap" }}>
+            {leagueChallenge && (
+              <Tooltip title={leagueValid ? "Affronter le Conseil 4 et l’adversaire final de la Ligue" : "Les équipes de la Ligue sont incomplètes"}>
+                <span>
+                  <Button
+                    variant="contained"
+                    color="secondary"
+                    disabled={!battleReady || !leagueValid}
+                    onClick={challengeLeague}
+                    sx={{ minHeight: 40, whiteSpace: "nowrap" }}
+                  >
+                    Défier la Ligue
+                  </Button>
+                </span>
+              </Tooltip>
+            )}
             <Tooltip title="Envoyer un lien d'affrontement">
               <span>
                 <IconButton
                   color="primary"
                   aria-label="Envoyer un lien d'affrontement"
-                  disabled={members.length !== TEAM_SIZE || Boolean(teamNameError)}
+                  disabled={!battleReady}
                   onClick={share}
                   sx={{ "&.Mui-disabled img": { filter: "grayscale(1)", opacity: 0.4 } }}
                 >
@@ -389,11 +421,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
           <Button
             color="error"
             onClick={() => {
-              updateTeam(
-                members
-                  .filter((member) => member.key !== pokemonToRemove.key)
-                  .map((member) => member.key)
-              );
+              updateTeam(members.filter((member) => member.key !== pokemonToRemove.key).map((member) => member.key));
               setPokemonToRemove(null);
             }}
           >

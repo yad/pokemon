@@ -13,7 +13,7 @@ import Tab from '@mui/material/Tab';
 import AppBar from '@mui/material/AppBar';
 import Toolbar from '@mui/material/Toolbar';
 import Footer from '../Footer';
-import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl } from '../../core';
+import { getColor, getTypeLabel, getSave, getLastSaveProfile, encodeTeam, decodeTeam, simulateBattle, getImageUrl, getLeagueChallenge, isLeagueChallengeValid, TEAM_SIZE } from '../../core';
 
 const slideInLeft = keyframes`from { opacity: 0; transform: translateX(-100px); } to { opacity: 1; transform: translateX(0); }`;
 const slideInRight = keyframes`from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); }`;
@@ -141,6 +141,63 @@ const Fighter = ({ pokemon, hp, side, charging, hit, damage, bar }) => (
   </Box>
 );
 
+const ResultMatch = ({ pokemon1, pokemon2, winner }) => (
+  <Box sx={{ position: "relative", overflow: "hidden", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3 }}>
+    {[[pokemon1, 1], [pokemon2, 2]].map(([pokemon, side]) => (
+      <Box key={side} sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 0.5, py: 1, color: "#fff", textAlign: "center", background: getTypeBackground(pokemon), opacity: winner === side ? 1 : 0.5, filter: winner === side ? "none" : "grayscale(0.6)" }}>
+        <Box sx={{ position: "relative", "&::after": { content: '""', position: "absolute", left: "50%", bottom: 0, width: "120%", height: 14, transform: "translateX(-50%)", borderRadius: "50%", bgcolor: "rgba(0, 0, 0, 0.3)", border: "2px solid #fff", zIndex: 0 } }}>
+          <Box component="img" src={getImageUrl(`/${pokemon.img}`)} alt={pokemon.name} sx={{ position: "relative", zIndex: 1, display: "block", width: 64, height: 64, objectFit: "contain", animation: winner === side ? `${winnerBounce} 0.6s ease-in-out infinite alternate` : "none" }} />
+        </Box>
+        <Typography variant="body2" fontWeight={700} noWrap sx={{ maxWidth: "100%", px: 0.5, textShadow: "0 1px 3px rgba(0, 0, 0, 0.6)" }}>{pokemon.name}</Typography>
+        <TypeChips pokemon={pokemon} />
+      </Box>
+    ))}
+    <CenterBall size={24} />
+  </Box>
+);
+
+const BattleResult = ({ challenger, opponent, result, leagueRegion, league, leagueIndex, onCopyReplay, onHome, onNextOpponent, onLeagueOverview }) => {
+  const winner = result.wins1 > result.wins2 ? challenger.trainer : opponent.trainer;
+  const nextOpponent = leagueRegion ? league?.[leagueIndex + 1] : null;
+  return (
+    <>
+      {leagueRegion && (
+        <Typography align="center" fontWeight={800} sx={{ mb: 1 }}>
+          Ligue {leagueRegion} · adversaire {leagueIndex + 1}/{league.length} — {opponent.name}
+        </Typography>
+      )}
+      <Box sx={{ display: "flex", alignItems: "center", gap: 1, px: 1.5, py: 1, mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3, bgcolor: "rgba(0, 0, 0, 0.55)", color: "#fff", textAlign: "center" }}>
+        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{challenger.trainer}</Typography>
+        <Typography variant="h4" fontWeight={800}>{result.wins1} - {result.wins2}</Typography>
+        <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{opponent.trainer}</Typography>
+      </Box>
+      <Typography variant="h6" align="center" sx={{ mb: 1, fontWeight: 800 }}>
+        {result.wins1 === result.wins2 ? "Égalité !" : `${winner} remporte le combat !`}
+      </Typography>
+      {result.matches.map(({ pokemon1, pokemon2, winner: matchWinner }, index) => (
+        <ResultMatch key={index} pokemon1={pokemon1} pokemon2={pokemon2} winner={matchWinner} />
+      ))}
+      {leagueRegion && !nextOpponent && (
+        <Typography align="center" variant="h6" color="success.main" sx={{ mt: 2, fontWeight: 800 }}>
+          Ligue {leagueRegion} terminée !
+        </Typography>
+      )}
+      <Box sx={{ display: "flex", gap: 1, justifyContent: "center", mt: 2, flexWrap: "wrap" }}>
+        {nextOpponent && (
+          <Button variant="contained" color="secondary" onClick={() => onNextOpponent(leagueIndex + 1)}>
+            Affronter {nextOpponent.name}
+          </Button>
+        )}
+        {leagueRegion && !nextOpponent && (
+          <Button variant="contained" color="secondary" onClick={onLeagueOverview}>Revoir la Ligue</Button>
+        )}
+        <Button variant="contained" onClick={onCopyReplay}>Partager le replay</Button>
+        <Button variant="outlined" onClick={onHome}>Retour</Button>
+      </Box>
+    </>
+  );
+};
+
 const Battle = () => {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
@@ -151,9 +208,26 @@ const Battle = () => {
   const [finished, setFinished] = useState(false);
   const [localTeamIndex, setLocalTeamIndex] = useState(0);
 
-  const challenger = useMemo(() => decodeTeam(params.get("c")), [params]);
+  const challengerParam = params.get("c");
+  const challenger = useMemo(() => decodeTeam(challengerParam), [challengerParam]);
   const opponentParam = params.get("o");
-  const opponent = useMemo(() => decodeTeam(opponentParam), [opponentParam]);
+  const leagueRegion = params.get("ligue");
+  const leagueIndex = Math.max(0, Number.parseInt(params.get("ligueIndex") || "0", 10) || 0);
+  const league = useMemo(() => {
+    if (leagueRegion) {
+      return getLeagueChallenge(leagueRegion);
+    }
+    return null;
+  }, [leagueRegion]);
+  const leagueValid = !leagueRegion || isLeagueChallengeValid(league);
+  const leagueOpponent = league?.[leagueIndex] || null;
+  const opponent = useMemo(() => {
+    if (leagueRegion) {
+      return leagueOpponent ? { ...leagueOpponent, trainer: leagueOpponent.name } : null;
+    }
+    return decodeTeam(opponentParam);
+  }, [leagueRegion, leagueOpponent, opponentParam]);
+  const invalidLeague = Boolean(leagueRegion && (!league || !leagueOpponent || !leagueValid));
 
   const localProfile = useMemo(() => {
     const trainer = getLastSaveProfile();
@@ -186,15 +260,27 @@ const Battle = () => {
   }, []);
 
   const localTeam = localProfile?.teams[Math.min(localTeamIndex, localProfile.teams.length - 1)];
-  const result = useMemo(
-    () => challenger && opponent && simulateBattle(challenger.team, opponent.team, `${params.get("c")}${opponentParam}`),
-    [challenger, opponent, params, opponentParam]
-  );
+  const result = useMemo(() => {
+    if (!challenger || !opponent || opponent.team.length !== TEAM_SIZE || !leagueValid) {
+      return null;
+    }
+    const seed = leagueRegion
+      ? `ligue:${leagueRegion}:${leagueIndex}:${challengerParam}`
+      : `${challengerParam}${opponentParam}`;
+    return simulateBattle(challenger.team, opponent.team, seed);
+  }, [challenger, opponent, challengerParam, opponentParam, leagueRegion, leagueIndex, leagueValid]);
 
   const match = result?.matches[matchIndex];
 
   useEffect(() => {
-    if (!result || finished) {
+    setMatchIndex(0);
+    setTurn(0);
+    setHitPhase(false);
+    setFinished(false);
+  }, [challengerParam, opponentParam, leagueRegion, leagueIndex]);
+
+  useEffect(() => {
+    if (!result || !match || finished) {
       return;
     }
     if (turn >= match.turns.length) {
@@ -219,10 +305,31 @@ const Battle = () => {
 
   const fight = () => setParams({ c: params.get("c"), o: encodeTeam(localProfile.trainer, localTeam.team.map(({ key }) => key)) }, { replace: true });
   const copyReplay = () => navigator.clipboard.writeText(window.location.href).then(() => setCopied(true));
+  const goToLeagueOpponent = (index) => {
+    const leagueParams = new URLSearchParams({
+      c: challengerParam,
+      n: params.get("n") || "",
+      ligue: leagueRegion,
+      ligueIndex: String(index),
+    });
+    navigate(`/battle?${leagueParams}`);
+  };
+  const goToLeagueOverview = () => {
+    const leagueParams = new URLSearchParams({
+      region: leagueRegion,
+      c: challengerParam,
+      n: params.get("n") || "",
+    });
+    navigate(`/ligue?${leagueParams}`);
+  };
 
   const renderBody = () => {
     if (!challenger) {
       return <Typography>Lien de combat invalide.</Typography>;
+    }
+
+    if (invalidLeague) {
+      return <Typography>Adversaire de la Ligue invalide ou équipe incomplète.</Typography>;
     }
 
     if (!result) {
@@ -256,36 +363,19 @@ const Battle = () => {
     }
 
     if (finished) {
-      const winner = result.wins1 > result.wins2 ? challenger.trainer : opponent.trainer;
       return (
-        <>
-          <Box sx={{ display: "flex", alignItems: "center", gap: 1, px: 1.5, py: 1, mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3, bgcolor: "rgba(0, 0, 0, 0.55)", color: "#fff", textAlign: "center" }}>
-            <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{challenger.trainer}</Typography>
-            <Typography variant="h4" fontWeight={800}>{result.wins1} - {result.wins2}</Typography>
-            <Typography noWrap fontWeight={800} sx={{ flex: 1, minWidth: 0 }}>{opponent.trainer}</Typography>
-          </Box>
-          <Typography variant="h6" align="center" sx={{ mb: 1, fontWeight: 800 }}>
-            {result.wins1 === result.wins2 ? "Égalité !" : `${winner} remporte le combat !`}
-          </Typography>
-          {result.matches.map(({ pokemon1, pokemon2, winner: matchWinner }, index) => (
-            <Box key={index} sx={{ position: "relative", overflow: "hidden", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", mb: 1, borderRadius: 1, border: "4px solid #fff", boxShadow: 3 }}>
-              {[[pokemon1, 1], [pokemon2, 2]].map(([pokemon, side]) => (
-                <Box key={side} sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 0.5, py: 1, color: "#fff", textAlign: "center", background: getTypeBackground(pokemon), opacity: matchWinner === side ? 1 : 0.5, filter: matchWinner === side ? "none" : "grayscale(0.6)" }}>
-                  <Box sx={{ position: "relative", "&::after": { content: '""', position: "absolute", left: "50%", bottom: 0, width: "120%", height: 14, transform: "translateX(-50%)", borderRadius: "50%", bgcolor: "rgba(0, 0, 0, 0.3)", border: "2px solid #fff", zIndex: 0 } }}>
-                    <Box component="img" src={getImageUrl(`/${pokemon.img}`)} alt={pokemon.name} sx={{ position: "relative", zIndex: 1, display: "block", width: 64, height: 64, objectFit: "contain", animation: matchWinner === side ? `${winnerBounce} 0.6s ease-in-out infinite alternate` : "none" }} />
-                  </Box>
-                  <Typography variant="body2" fontWeight={700} noWrap sx={{ maxWidth: "100%", px: 0.5, textShadow: "0 1px 3px rgba(0, 0, 0, 0.6)" }}>{pokemon.name}</Typography>
-                  <TypeChips pokemon={pokemon} />
-                </Box>
-              ))}
-              <CenterBall size={24} />
-            </Box>
-          ))}
-          <Box sx={{ display: "flex", gap: 1, justifyContent: "center", mt: 2 }}>
-            <Button variant="contained" onClick={copyReplay}>Partager le replay</Button>
-            <Button variant="outlined" onClick={() => navigate("/")}>Retour</Button>
-          </Box>
-        </>
+        <BattleResult
+          challenger={challenger}
+          opponent={opponent}
+          result={result}
+          leagueRegion={leagueRegion}
+          league={league}
+          leagueIndex={leagueIndex}
+          onCopyReplay={copyReplay}
+          onHome={() => navigate("/")}
+          onNextOpponent={goToLeagueOpponent}
+          onLeagueOverview={goToLeagueOverview}
+        />
       );
     }
 
