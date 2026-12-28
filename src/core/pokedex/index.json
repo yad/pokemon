@@ -594,6 +594,86 @@
             "characterCode": "grusha",
             "characterRegion": "Paldea",
             "characterType": "ice"
+        },
+        {
+            "badgeLabel": "Sceau de Cerbyllin",
+            "badgeCode": "plaine",
+            "characterName": "Ryza",
+            "characterCode": "ryza",
+            "characterRegion": "Hisui",
+            "characterType": "normal"
+        },
+        {
+            "badgeLabel": "Sceau de Hachécateur",
+            "badgeCode": "essaim",
+            "characterName": "Élian",
+            "characterCode": "elian",
+            "characterRegion": "Hisui",
+            "characterType": "bug"
+        },
+        {
+            "badgeLabel": "Sceau d’Ursaking",
+            "badgeCode": "terre",
+            "characterName": "Lagéna",
+            "characterCode": "lagena",
+            "characterRegion": "Hisui",
+            "characterType": "ground"
+        },
+        {
+            "badgeLabel": "Sceau de Fragilady",
+            "badgeCode": "plante",
+            "characterName": "Marcia",
+            "characterCode": "marcia",
+            "characterRegion": "Hisui",
+            "characterType": "grass"
+        },
+        {
+            "badgeLabel": "Sceau de Paragruel",
+            "badgeCode": "eau",
+            "characterName": "Graham",
+            "characterCode": "graham",
+            "characterRegion": "Hisui",
+            "characterType": "water"
+        },
+        {
+            "badgeLabel": "Sceau d’Arcanin",
+            "badgeCode": "feu",
+            "characterName": "Garana",
+            "characterCode": "garana",
+            "characterRegion": "Hisui",
+            "characterType": "fire"
+        },
+        {
+            "badgeLabel": "Sceau de Farfurex",
+            "badgeCode": "toxique",
+            "characterName": "Chammal",
+            "characterCode": "chammal",
+            "characterRegion": "Hisui",
+            "characterType": "poison"
+        },
+        {
+            "badgeLabel": "Sceau d’Électrode",
+            "badgeCode": "foudre",
+            "characterName": "Camille",
+            "characterCode": "camille",
+            "characterRegion": "Hisui",
+            "characterType": "electric"
+        },
+        {
+            "badgeLabel": "Sceau de Gueriaigle",
+            "badgeCode": "psychisme",
+            "characterName": "Sabi",
+            "characterCode": "sabi",
+            "characterRegion": "Hisui",
+            "characterType": "psychic"
+        },
+        {
+            "badgeLabel": "Sceau de Séracrawl",
+            "badgeCode": "glace",
+            "characterName": "Garrett",
+            "characterCode": "garrett",
+            "characterRegion": "Hisui",
+            "characterType": "ice"
         }
     ],
     "totalPokemon": 1025,
