@@ -57,6 +57,7 @@ import {
 } from "./App.fn";
 
 import { getFooter } from "./App.Footer";
+import { getRegionNavigationGuard } from "./AppNavigation.mjs";
 import { useSaveHandler } from './App.SaveHandler';
 import { useRefresh } from "./App.Refresh";
 
@@ -216,7 +217,7 @@ const App = () => {
 
   const setRegionUrl = (region, page = pageParam || 'encounters') => {
     if (trainerRef.current) {
-      regionNavigationRef.current = region;
+      regionNavigationRef.current = getRegionNavigationGuard(region, regionParam, settings.region);
       navigate(getGameUrl(trainerRef.current, region, page), { replace: true });
     }
   };
@@ -270,8 +271,23 @@ const App = () => {
   useEffect(() => {
     if (navigationType === 'POP') {
       setTransientRoute(null);
+      regionNavigationRef.current = null;
     }
   }, [pathname, navigationType]);
+
+  const changeRegionFromUrl = () => {
+    const unlockedRegions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
+    if (!unlockedRegions.includes(regionParam)) {
+      navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
+      return;
+    }
+
+    const newSettings = changeRegion(trainer, setSettings, settings, regionParam);
+    if (newSettings.saveError) {
+      showSaveError(setters, states, routes);
+      navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
+    }
+  };
 
   useEffect(() => {
     if (returningToProfiles.current) {
@@ -300,12 +316,7 @@ const App = () => {
     } else if (trainerParam && trainerParam === trainer && !regionParam) {
       navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
     } else if (trainerParam === trainer && regionParam && regionParam !== settings.region) {
-      const unlockedRegions = getTrainerRegions(trainerStatsPokedex, trainerVariants);
-      if (unlockedRegions.includes(regionParam)) {
-        changeRegion(trainer, setSettings, settings, regionParam);
-      } else {
-        navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
-      }
+      changeRegionFromUrl();
     }
   }, [trainerParam, trainer, regionParam, pageParam, settings.region, pathname, navigate]);
 
