@@ -320,7 +320,7 @@ const App = () => {
         return (<Caught pokemon={route.pokemon} pokeballs={usePokeballs} settings={useSettings} rates={getCatchRates(route.pokemon, usePokeballs, states)} action={route.action} onFlee={flee} />);
       }
       case "pokeball": {
-        return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} />);
+        return (<Pokeball chance={route.chance} successStatus={route.successStatus} pokeball={route.pokeball} pokemon={route.pokemon} savePokemon={route.savePokemon} save={route.save} action={route.action} canSkip={route.canSkip} />);
       }
       case "evolve": {
         const save = saveRegionCaught(route.evolvePokemon.uuid, route.evolvePokemon, states);
@@ -425,17 +425,10 @@ const App = () => {
     }
   }
 
-  const footer = getFooter(setters, states, routes);
+  const showRegionFooter = Boolean(trainer) && !transientRoute && STABLE_PAGES.has(route.page) && route.page !== 'profiles' && route.page !== 'default';
+  const footer = getFooter(setters, states, routes, showRegionFooter);
   const hasFooter = Boolean(footer);
-
-  let mainPaddingBottom = "8px";
-
-  if (hasFooter) {
-    mainPaddingBottom =
-      ["character", "encounters"].includes(route.page)
-        ? "64px"
-        : "0px";
-  }
+  const mainPaddingBottom = hasFooter ? "64px" : "8px";
 
   return (
     <>

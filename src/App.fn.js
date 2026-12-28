@@ -4,7 +4,7 @@ import {
     getPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
     getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
-    migrateImageIdentifiers,
+    migrateImageIdentifiers, canSkipPokeball,
 } from "./core";
 
 import { saveAs } from 'file-saver';
@@ -374,6 +374,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { maxCaughtTries, infiniteBalls } = getConfig();
     const { setRoute } = setters;
     const trainerLevel = getTrainerLevelForCatch(states);
+    const canSkip = canSkipPokeball(pokemon, states.trainerStatsPokedex);
     let successStatus = "loose";
     let chance = 3;
 
@@ -424,7 +425,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
         action = () => setRoute({ "page": "caught", pokemon, "action": caughtAction });
     }
     const newSave = saveRegionCaught(pokemon.uuid, savePokemon, states);
-    setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, pokeball, chance, action });
+    setRoute({ "page": "pokeball", pokemon, savePokemon, "save": newSave, successStatus, pokeball, chance, action, canSkip });
 };
 
 export const onScan = (setters, states, scanId, region, props, routes) => {

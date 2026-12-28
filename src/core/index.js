@@ -11,10 +11,12 @@ import {TEAM_SIZE, getPokemonByKey, getCaughtPokemon, encodeTeam, decodeTeam, si
 import {LEAGUE_TEAM_SIZE, getLeagueChallenge, isLeagueChallengeValid} from './League';
 import {getImageUrl, migrateImageIdentifiers} from './Images.mjs';
 import {capitalizeFirstLetter, getBattleSides} from './BattleDisplay.mjs';
+import {canSkipPokeball} from './Pokeball';
 
 export {
     getImageUrl,
     migrateImageIdentifiers,
+    canSkipPokeball,
     capitalizeFirstLetter,
     getBattleSides,
     getBadgeForTypeRegion,

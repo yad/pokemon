@@ -1,11 +1,12 @@
 import { changeRegion, home } from "./App.fn";
 import { getLevelFromXp } from "./core";
 
-export const getFooter = (setters, states, routes) => {
+export const getFooter = (setters, states, routes, showRegionFooter = false) => {
     const { setSettings, setRegionUrl } = setters;
     const { settings, trainer, trainerAllCaught, trainerStatsPokedex, trainerVariants, route, regions } = states;
 
     if (
+        !showRegionFooter &&
         route.page !== routes.encounters.page &&
         route.id !== routes.noMorePokemons.id
     ) {

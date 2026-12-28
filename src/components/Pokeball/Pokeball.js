@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { makeStyles } from '@mui/styles';
 
-import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION } from "../../core";
+import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION, canSkipPokeball } from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -22,9 +22,9 @@ const messages = {
   escaped: (name) => `${name} s'est enfui !`,
 };
 
-const getTimeoutDuration = (chance, successStatus) => {
+const getTimeoutDuration = (chance, successStatus, canSkip) => {
   const { fastCaught } = getConfig();
-  if (fastCaught) {
+  if (fastCaught && canSkip) {
     return 100;
   }
 
@@ -64,14 +64,17 @@ const useStyles = makeStyles(() => {
     return acc;
   }, {});
 
-  // Shadow appears when the ball lands and leaves with it when it drops away
+  // Keep the shadow on the ground while matching the ball's fall, shake and exit.
   const groundClasses = [1, 2, 3].reduce((acc, chance) => {
     ["win", "loose", "escaped"].forEach(successStatus => {
       acc[`ground-${chance}-${successStatus}`] = {
         animation: [
-          "$shadow-in .75s ease-in 1.75s both",
-          successStatus === "win" ? null : `$shadow-out .5s ease-in ${2.5 + (chance * 1.25)}s forwards`,
-        ].filter(u => u).join(", "),
+          "$shadow-fall 1.25s ease-in-out 1.25s both",
+          `$shadow-shake 1.25s cubic-bezier(.36,.07,.19,.97) 2.5s ${chance}`,
+          successStatus === "win"
+            ? `$shadow-win 1.5s linear ${2.5 + (chance * 1.25)}s forwards`
+            : `$shadow-out 1.5s linear ${2.5 + (chance * 1.25)}s forwards`,
+        ].join(", "),
       };
     });
     return acc;
@@ -216,8 +219,24 @@ const useStyles = makeStyles(() => {
       "20%": { opacity: 1, transform: "translate(-50%, 0)" },
       "100%": { opacity: 1, transform: "translate(-50%, 0)" },
     },
-    "@keyframes shadow-in": {
+    "@keyframes shadow-fall": {
       "0%": { transform: "translateX(-50%) scale(.3)", opacity: 0 },
+      "60%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
+      "80%": { transform: "translateX(-50%) scale(.75)", opacity: 0.2 },
+      "100%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
+    },
+    "@keyframes shadow-shake": {
+      "0%": { translate: "0 0" },
+      "20%": { translate: "-10px 0" },
+      "30%": { translate: "10px 0" },
+      "50%": { translate: "-10px 0" },
+      "60%": { translate: "10px 0" },
+      "100%": { translate: "0 0" },
+    },
+    "@keyframes shadow-win": {
+      "0%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
+      "30%": { transform: "translateX(-50%) scale(1.15)", opacity: 0.35 },
+      "60%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
       "100%": { transform: "translateX(-50%) scale(1)", opacity: 0.35 },
     },
     "@keyframes shadow-out": {
@@ -250,15 +269,16 @@ const useStyles = makeStyles(() => {
   }
 });
 
-const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save, action }) => {
+const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save, action, canSkip }) => {
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
+  const skippable = canSkip ?? canSkipPokeball(pokemon);
 
   useEffect(() => {
     const timeout = setTimeout(() => {
       action(savePokemon, save);
-    }, getTimeoutDuration(chance, successStatus));
+    }, getTimeoutDuration(chance, successStatus, skippable));
 
     // returned function will be called on component unmount
     return () => {
@@ -273,7 +293,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
     <div
       className={classes.wrapper}
       style={{ background: `linear-gradient(45deg, ${color2} 50%, ${color1} 50%)` }}
-      onClick={() => action(savePokemon, save)}
+      onClick={skippable ? () => action(savePokemon, save) : null}
     >
       <div className={`${classes.ground} ${classes[`ground-${chance}-${successStatus}`]}`} />
       <img className={classes[`pokemon-${chance}-${successStatus}`]} src={getImageUrl(pokemon.img)} alt="" />
