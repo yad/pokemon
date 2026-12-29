@@ -4,7 +4,7 @@ import Box from '@mui/material/Box';
 import Pagination from '@mui/material/Pagination';
 import Pokemon from '../Pokemon';
 
-const PAGE_SIZE = 24;
+const PAGE_SIZE = 9;
 
 // Page consultée par liste : on la retrouve au retour de la fiche d'un Pokémon.
 const savedPages = new Map();
@@ -37,7 +37,6 @@ const PokemonList = ({
 
   return (
     <>
-      {pagination}
       <Grid container spacing={1} rowSpacing={0} sx={{ mt: '8px', justifyContent: 'center' }}>
         {visiblePokemons.map((pokemon) => (
           <Pokemon
