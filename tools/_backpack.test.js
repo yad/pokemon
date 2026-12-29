@@ -10,6 +10,7 @@ let Backpack;
 
 before(async () => {
   server = await createServer({
+    configLoader: 'native',
     configFile: 'vite.config.mjs',
     root: process.cwd(),
     server: { middlewareMode: true, hmr: false, ws: false },

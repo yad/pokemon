@@ -21,8 +21,8 @@ test('la prochaine rencontre normale est au début de la minute suivante', () =>
   assert.equal(now.getSeconds(), 30, 'la date fournie ne doit pas être mutée');
   assert.equal(formatEncounterDate('Kanto', now), '10:21');
   assert.equal(
-    getNextEncounterMessage('Kanto', now),
-    'Prochaine rencontre possible : 10:21.',
+    getNextEncounterMessage(),
+    'Prochaine rencontre possible dans :',
   );
 });
 
@@ -44,5 +44,5 @@ test('le Parc Safari planifie la prochaine rencontre au prochain minuit local', 
   assert.equal(next.getHours(), 0);
   assert.equal(next.getMinutes(), 0);
   assert.equal(next.getSeconds(), 0);
-  assert.match(getNextEncounterMessage('Safari', now), /^Prochaine rencontre possible : .+\.$/);
+  assert.equal(getNextEncounterMessage(), 'Prochaine rencontre possible dans :');
 });
