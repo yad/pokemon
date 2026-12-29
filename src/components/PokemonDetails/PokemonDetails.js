@@ -10,7 +10,6 @@ import DialogActions from '@mui/material/DialogActions';
 import Typography from '@mui/material/Typography';
 import Chip from '@mui/material/Chip';
 import Stack from '@mui/material/Stack';
-import Box from '@mui/material/Box';
 import { getColor, getTypeLabel, getImageUrl } from "../../core";
 import QrCode from "../QrCode";
 
@@ -121,7 +120,7 @@ const useStyles = makeStyles(() => ({
     },
 }));
 
-const PokemonDetails = ({ pokemon, region, variants = [], action, trainerStatsPokedex = {}, trainerVariants }) => {
+const PokemonDetails = ({ pokemon, region, action }) => {
     const classes = useStyles();
     const [qrOpen, setQrOpen] = useState(false);
     const color1 = getColor(pokemon.type1);
