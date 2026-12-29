@@ -77,11 +77,12 @@ const Backpack = ({ items, settings = {}, pokeballs = {} }) => {
           const recharge = getNextRecharge(settings, type, pokeballs[type], now);
           const rechargeLabel = getRechargeLabel(recharge, now, stock.full);
           const secondary = [stock.label, rechargeLabel].filter(Boolean).join(' · ');
-          const rechargeProgress = recharge.status === 'ready'
-            ? 100
-            : recharge.status === 'waiting' && recharge.timer > 0
-              ? Math.min(100, Math.max(0, ((now - (recharge.nextAt - recharge.timer)) / recharge.timer) * 100))
-              : null;
+          let rechargeProgress = null;
+          if (recharge.status === 'ready') {
+            rechargeProgress = 100;
+          } else if (recharge.status === 'waiting' && recharge.timer > 0) {
+            rechargeProgress = Math.min(100, Math.max(0, ((now - (recharge.nextAt - recharge.timer)) / recharge.timer) * 100));
+          }
           return (
             <ListItem
               key={type}

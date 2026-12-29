@@ -99,7 +99,9 @@ const Character = ({ character, region, message, options, action, countdown = fa
     const [now, setNow] = useState(() => Date.now());
 
     useEffect(() => {
-        if (!countdown) return undefined;
+        if (!countdown) {
+            return;
+        }
         setCountdownWindow(getCountdownWindow());
         setNow(Date.now());
         const interval = setInterval(() => setNow(Date.now()), 1000);

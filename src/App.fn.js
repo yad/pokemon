@@ -283,9 +283,12 @@ export const getMenu = (routes, setters, states) => {
 
     // Ces fonctionnalités restent visibles dans le menu, mais sont désactivées au Parc Safari.
     const safariUnavailable = ["Équipes", "Pokédex", "Pokédex+", "Badges", "Pokéradar", "Pokamera"];
-    return menu.map((item) => safariUnavailable.includes(item.label)
-        ? { ...item, disabled: true }
-        : item);
+    return menu.map((item) => {
+        if (!safariUnavailable.includes(item.label)) {
+            return item;
+        }
+        return { ...item, disabled: true };
+    });
 };
 
 export const changeRegion = (trainer, setSettings, settings, region, persist = true) => {

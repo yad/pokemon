@@ -67,6 +67,7 @@ import { useRefresh } from "./App.Refresh";
 const STABLE_PAGES = new Set(['encounters', 'pokedex', 'pokedexPlus', 'backpack', 'maps', 'rewards', 'pokeradar', 'pokamera', 'team', 'rarity', 'settings', 'profiles', 'default']);
 
 const getGameUrl = (trainer, region, page) => `/${encodeURIComponent(trainer)}/${encodeURIComponent(region)}/${page}`;
+const isProfilePath = (pathname) => pathname === '/' || pathname === '/profiles';
 
 const SHELL_CLASSES = {
   encounters: 'encounters-shell',
@@ -305,13 +306,13 @@ const App = () => {
 
   useEffect(() => {
     if (returningToProfiles.current) {
-      if (pathname === '/' || pathname === '/profiles') {
+      if (isProfilePath(pathname)) {
         returningToProfiles.current = false;
       }
       return;
     }
 
-    if (pathname === '/' || pathname === '/profiles') {
+    if (isProfilePath(pathname)) {
       return;
     }
 

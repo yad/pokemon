@@ -222,13 +222,17 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
         <List>
           {menu.map((item) => {
             const { label, img, action, danger } = item;
+            let itemSx = {};
+            if (item.disabled) {
+              itemSx = { opacity: 0.45, filter: "grayscale(1)" };
+            } else if (danger) {
+              itemSx = { color: "error.main" };
+            }
             return (
               <div key={label}>
                 <ListItemButton
                   disabled={item.disabled}
-                  sx={item.disabled
-                    ? { opacity: 0.45, filter: "grayscale(1)" }
-                    : danger ? { color: "error.main" } : {}}
+                  sx={itemSx}
                   onClick={() => {
                   handleDrawerClose();
                   if (item.submenu) {
