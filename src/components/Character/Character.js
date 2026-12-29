@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { makeStyles } from '@mui/styles';
 import Grid from '@mui/material/Grid';
 import Button from '@mui/material/Button';
@@ -6,7 +7,9 @@ import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import CardActions from '@mui/material/CardActions';
 import Typography from '@mui/material/Typography';
-import { getColor } from "../../core";
+import LinearProgress from '@mui/material/LinearProgress';
+import { getColor, SAFARI_REGION } from "../../core";
+import { getNextEncounterDate } from "../../core/EncounterSchedule.mjs";
 
 const useStyles = makeStyles(() => ({
     grid: {
@@ -71,7 +74,42 @@ const profs = {
     "Paldea": "turo",
 }
 
-const Character = ({ character, region, message, options, action }) => {
+const formatCountdown = milliseconds => {
+    const totalSeconds = Math.max(0, Math.ceil(milliseconds / 1000));
+    const days = Math.floor(totalSeconds / 86400);
+    const hours = Math.floor((totalSeconds % 86400) / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    const clock = [hours, minutes, seconds].map(value => String(value).padStart(2, '0')).join(':');
+    return days > 0 ? `${days} j ${clock}` : clock;
+};
+
+const Character = ({ character, region, message, options, action, countdown = false }) => {
+    const getCountdownWindow = () => {
+        const target = getNextEncounterDate(region);
+        const start = new Date(target);
+        if (region === SAFARI_REGION) {
+            start.setDate(start.getDate() - 1);
+        } else {
+            start.setMinutes(start.getMinutes() - 1);
+        }
+        return { startAt: start.getTime(), targetAt: target.getTime() };
+    };
+    const [countdownWindow, setCountdownWindow] = useState(getCountdownWindow);
+    const [now, setNow] = useState(() => Date.now());
+
+    useEffect(() => {
+        if (!countdown) return undefined;
+        setCountdownWindow(getCountdownWindow());
+        setNow(Date.now());
+        const interval = setInterval(() => setNow(Date.now()), 1000);
+        return () => clearInterval(interval);
+    }, [countdown, region]);
+
+    const { startAt: countdownStart, targetAt: countdownTarget } = countdownWindow;
+    const countdownProgress = countdownTarget > countdownStart
+        ? Math.min(100, Math.max(0, ((now - countdownStart) / (countdownTarget - countdownStart)) * 100))
+        : 0;
     let useCharacter = character;
     if (!useCharacter) {
         const prof = profs[region] || profs.default;
@@ -123,6 +161,19 @@ const Character = ({ character, region, message, options, action }) => {
                             <Typography variant="body2" color="textSecondary" style={{ color: "#FFFFFF" }} component="p">
                                 {message}
                             </Typography>
+                            {countdown && (
+                                <div style={{ width: 'min(320px, 85%)', margin: '12px auto 0' }}>
+                                    <Typography variant="h6" component="p" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums', fontWeight: 700 }}>
+                                        {now >= countdownTarget ? 'Rencontre imminente' : formatCountdown(countdownTarget - now)}
+                                    </Typography>
+                                    <LinearProgress
+                                        variant="determinate"
+                                        value={countdownProgress}
+                                        aria-label="Temps avant la prochaine rencontre"
+                                        sx={{ mt: 1, height: 7, borderRadius: 4, backgroundColor: 'rgba(255,255,255,.35)', '& .MuiLinearProgress-bar': { transition: 'transform 1s linear' } }}
+                                    />
+                                </div>
+                            )}
                         </CardContent>
                     </Card>
                 </Button>

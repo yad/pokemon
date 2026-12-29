@@ -6,6 +6,8 @@ import ListItemText from '@mui/material/ListItemText';
 import Avatar from '@mui/material/Avatar';
 import Chip from '@mui/material/Chip';
 import Typography from '@mui/material/Typography';
+import Box from '@mui/material/Box';
+import LinearProgress from '@mui/material/LinearProgress';
 import { getNextRecharge } from '../../core/Stats';
 
 const LOW_STOCK_THRESHOLD = 3;
@@ -75,6 +77,11 @@ const Backpack = ({ items, settings = {}, pokeballs = {} }) => {
           const recharge = getNextRecharge(settings, type, pokeballs[type], now);
           const rechargeLabel = getRechargeLabel(recharge, now, stock.full);
           const secondary = [stock.label, rechargeLabel].filter(Boolean).join(' · ');
+          const rechargeProgress = recharge.status === 'ready'
+            ? 100
+            : recharge.status === 'waiting' && recharge.timer > 0
+              ? Math.min(100, Math.max(0, ((now - (recharge.nextAt - recharge.timer)) / recharge.timer) * 100))
+              : null;
           return (
             <ListItem
               key={type}
@@ -87,7 +94,19 @@ const Backpack = ({ items, settings = {}, pokeballs = {} }) => {
               </ListItemAvatar>
               <ListItemText
                 primary={name}
-                secondary={secondary}
+                secondary={(
+                  <Box component="span" sx={{ display: 'block' }}>
+                    <Typography component="span" variant="body2" color="text.secondary">{secondary}</Typography>
+                    {rechargeProgress !== null && !stock.full && (
+                      <LinearProgress
+                        variant="determinate"
+                        value={rechargeProgress}
+                        aria-label={`Recharge de ${name} : ${Math.floor(rechargeProgress)} %`}
+                        sx={{ mt: 0.75, height: 5, borderRadius: 3, '& .MuiLinearProgress-bar': { transition: 'transform 1s linear' } }}
+                      />
+                    )}
+                  </Box>
+                )}
                 sx={stock.empty ? { opacity: 0.65 } : {}}
               />
             </ListItem>

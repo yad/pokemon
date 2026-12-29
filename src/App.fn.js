@@ -234,7 +234,6 @@ export const getMenu = (routes, setters, states) => {
                 }
             }
         },
-        // { label: "Statistiques", img: "rarity", action: () => setRoute(routes.stats) },
         {
             "label": "Pokéradar",
             "img": "pokeradar",
@@ -640,7 +639,6 @@ export const getRoutes = (setters, states, openFileSelector) => {
         "maps": { "page": "maps" },
         "pokeradar": { "page": "pokeradar" },
         "rarity": { "page": "rarity" },
-        "stats": { "page": "stats" },
         "settings": { "page": "settings" },
         "pokamera": { "page": "pokamera" },
         "team": { "page": "team" },
