@@ -14,14 +14,12 @@ export const getNextEncounterDate = (region, now = new Date()) => {
 export const formatEncounterDate = (region, now = new Date()) => {
     const date = getNextEncounterDate(region, now);
     const options = region === SAFARI_REGION
-        ? { dateStyle: 'short', timeStyle: 'short' }
+        ? { dateStyle: 'short' }
         : { hour: '2-digit', minute: '2-digit' };
     return new Intl.DateTimeFormat('fr-FR', options).format(date);
 };
 
-export const getNextEncounterMessage = (region, now = new Date()) => (
-    `Prochaine rencontre possible : ${formatEncounterDate(region, now)}.`
-);
+export const getNextEncounterMessage = () => 'Prochaine rencontre possible dans :';
 
 // L'uuid d'une rencontre est sa minute d'apparition (jjMMaaaaHHmm, sans zéro initial).
 export const getEncounterExpiry = (uuid, lifetimeMinutes) => {
