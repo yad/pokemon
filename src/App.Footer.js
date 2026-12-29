@@ -53,14 +53,19 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
         "action": !isSafari && prevRegion && (() => action(prevRegion)),
         "text": "<"
     };
+    const currentPage = getCurrentPage(pageParam, route.page);
+    const safariIndex = regions.indexOf(SAFARI_REGION);
+    const lastAllowedIndex = currentPage === routes.pokedex.page && safariIndex >= 0
+        ? safariIndex - 1
+        : regions.length - 1;
     const nextRegion = regions[indexOfRegion + 1];
     const next = {
-        "action": nextRegion && nextRegion !== SAFARI_REGION && (() => action(nextRegion)),
+        "action": !isSafari && indexOfRegion < lastAllowedIndex && nextRegion && (() => action(nextRegion)),
         "text": ">"
     };
-    const lastRegion = regions[regions.length - 1];
+    const lastRegion = regions[lastAllowedIndex];
     const last = {
-        "action": !isSafari && lastRegion !== SAFARI_REGION && lastRegion !== settings.region && (() => action(lastRegion)),
+        "action": !isSafari && lastRegion && lastRegion !== settings.region && (() => action(lastRegion)),
         "text": ">>"
     };
 
