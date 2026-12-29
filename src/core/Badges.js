@@ -7,6 +7,14 @@ const { badges } = pokedexIndex;
 const getBadgeForTypeRegion = (type, region) => badges.
     find(({ characterType, characterRegion }) => characterType === type && characterRegion === region);
 
+const hasBadgesForRegion = (region) => badges.
+    some(({ characterRegion }) => characterRegion === region);
+
+const getBadgeMessage = (type, champion) => {
+    const message = `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`;
+    return champion ? `${message}\nmoi ${champion.characterName} te remets le ${champion.badgeLabel} !` : message;
+};
+
 const getBadgesForRegion = (pokedex, trainerStatsPokedex, region) => badges.
     filter(({ characterRegion }) => characterRegion === region).
     map(({ characterCode, characterName, characterType, badgeLabel, badgeCode }) => {
@@ -31,4 +39,4 @@ const getBadgesForRegion = (pokedex, trainerStatsPokedex, region) => badges.
         };
     });
 
-export { getBadgeForTypeRegion, getBadgesForRegion };
+export { getBadgeForTypeRegion, getBadgeMessage, getBadgesForRegion, hasBadgesForRegion };

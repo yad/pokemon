@@ -34,6 +34,8 @@ import {
   getTrainerRegions,
   getLevelFromXp,
   getNextUncaughtEncounters,
+  getBadgeForTypeRegion,
+  getBadgeMessage,
   getBadgesForRegion,
   getRegionMapEntries,
   getCaughtPokemon,
@@ -505,7 +507,12 @@ const App = () => {
       case "rewards": {
         const badges = getBadgesForRegion(states.pokedex, trainerStatsPokedex, settings.region);
         const config = { key: "id", displayMode: "pokedex" };
-        return withContainer(<PokemonList displayedPokemons={badges} trainerVariants={trainerVariants} config={config}></PokemonList>);
+        // Seuls les badges obtenus sont cliquables : on revoit le message du champion.
+        const showChampion = ({ type1 }) => {
+          const champion = getBadgeForTypeRegion(type1, settings.region);
+          setRoute({ "page": "character", "character": champion, "message": getBadgeMessage(type1, champion), "action": () => setRoute(routes.rewards) });
+        };
+        return withContainer(<PokemonList displayedPokemons={badges} trainerVariants={trainerVariants} action={showChampion} config={config}></PokemonList>);
       }
       case "encounters": {
         const config = { key: "uuid", displayMode: "adventure" };

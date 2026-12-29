@@ -3,7 +3,7 @@ import {
     getSave, saveTrainerProfile, saveTrainerSettings, resetSave,
     getPokedex, getAllPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, getRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
-    getBadgeForTypeRegion, getTypeLabel, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
+    getBadgeForTypeRegion, getBadgeMessage, hasBadgesForRegion, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
     migrateImageIdentifiers, canSkipPokeball, appendCaptureHistory,
 } from "./core";
 
@@ -218,7 +218,22 @@ export const getMenu = (routes, setters, states) => {
         },
         { label: "Sac à dos", img: "backpack", action: () => setRoute(routes.backpack) },
         { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
-        { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
+        {
+            "label": "Badges",
+            "img": "rewards",
+            "action": () => {
+                if (hasBadgesForRegion(settings.region)) {
+                    setRoute(routes.rewards);
+                } else {
+                    // Sans personnage précisé, c'est le professeur de la région qui parle.
+                    setRoute({
+                        "page": "character",
+                        "message": `Il n'y a pas de Champion d'Arène à ${settings.region} : il n'y a rien à faire ici !`,
+                        "action": () => home(setters, routes, homeConfig)
+                    });
+                }
+            }
+        },
         // { label: "Statistiques", img: "rarity", action: () => setRoute(routes.stats) },
         {
             "label": "Pokéradar",
@@ -302,10 +317,7 @@ export const changeRegion = (trainer, setSettings, settings, region, persist = t
 
 const eventAddBadge = (action, { type }, settings, setRoute) => {
     const champion = getBadgeForTypeRegion(type, settings.region);
-    let message = `Félicitations ! Tu as capturé tous les Pokémon de type ${getTypeLabel(type)} !`;
-    if (champion) {
-        message += `\nmoi ${champion.characterName} te remets le ${champion.badgeLabel} !`;
-    }
+    const message = getBadgeMessage(type, champion);
 
     setRoute({ "page": "character", "character": champion, message, action });
 };

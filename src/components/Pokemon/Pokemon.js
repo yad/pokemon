@@ -288,13 +288,13 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
     );
   };
 
-  const renderImage = ({ img, icon }, useClass) => {
+  const renderImage = ({ img, icon }, useClass, style) => {
     const src = img || icon;
     if (src) {
       return (<CardMedia
         className={classes[useClass]}
         image={getImageUrl(src)}
-        style={{ backgroundSize: 'contain' }}
+        style={{ backgroundSize: 'contain', ...style }}
         title=""
         alt=""
       />);
@@ -386,6 +386,7 @@ const Pokemon = ({ pokemon, action, config, trainerVariants }) => {
             aria-label={`${pokemon.name}, badge non obtenu, ${pokemon.typeLabel}, ${pokemon.caughtNumber || 0} sur ${pokemon.maxCaught || 0}`}
           >
             <Card className={classes.cardPokedex} sx={{ background: pokedexBg, color: textColor }}>
+              {renderImage(pokemon, "cardMediaPokedex", { filter: "grayscale(100%) opacity(0.45)", animation: "none" })}
               <CardContent className={classes.cardContentMultiline}>
                 <Typography variant="subtitle1" component="h2" color="inherit" sx={{ fontWeight: 700 }}>
                   {pokemon.name}

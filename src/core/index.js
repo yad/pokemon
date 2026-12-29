@@ -1,4 +1,4 @@
-import {getBadgeForTypeRegion, getBadgesForRegion} from './Badges';
+import {getBadgeForTypeRegion, getBadgeMessage, getBadgesForRegion, hasBadgesForRegion} from './Badges';
 import {getLevelFromXp, getXpFormPokemonLevel} from "./Levels";
 import {getConfig} from './Config';
 import {getLastUuid, getTrainerPokedex, getTrainerVariants, generateEncounters, generateSafariEncounter, getNextUncaughtEncounters, getPokedexRarity, hasAllPokemonType, shouldEvolve} from './Encounters';
@@ -28,7 +28,9 @@ export {
     capitalizeFirstLetter,
     getBattleSides,
     getBadgeForTypeRegion,
+    getBadgeMessage,
     getBadgesForRegion,
+    hasBadgesForRegion,
     getLevelFromXp,
     getXpFormPokemonLevel,
     getConfig,
