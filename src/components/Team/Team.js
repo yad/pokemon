@@ -264,7 +264,7 @@ const Team = ({ trainer, pokemons, teams, region, onChange }) => {
                             overflowWrap: "anywhere"
                           }}
                         >
-                          {pokemon.name}
+                          {pokemon.name}{pokemon.modifier ? ` ${pokemon.modifier}` : ""}
                         </Typography>
                         <Box sx={{
                           display: "flex",
