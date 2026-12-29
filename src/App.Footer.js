@@ -1,4 +1,5 @@
 import { changeRegion, getHomeConfig, home, showSaveError } from "./App.fn";
+import { SAFARI_REGION } from "./core";
 
 const getCurrentPage = (pageParam, routePage) => {
     const fallback = pageParam || routePage;
@@ -41,24 +42,25 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
         }
     };
     const [firstRegion] = regions;
+    const isSafari = settings.region === SAFARI_REGION;
     const first = {
-        "action": firstRegion !== settings.region && (() => action(firstRegion)),
+        "action": !isSafari && firstRegion !== settings.region && (() => action(firstRegion)),
         "text": "<<"
     };
     const indexOfRegion = regions.indexOf(settings.region);
     const prevRegion = regions[indexOfRegion - 1];
     const prev = {
-        "action": prevRegion && (() => action(prevRegion)),
+        "action": !isSafari && prevRegion && (() => action(prevRegion)),
         "text": "<"
     };
     const nextRegion = regions[indexOfRegion + 1];
     const next = {
-        "action": nextRegion && (() => action(nextRegion)),
+        "action": nextRegion && nextRegion !== SAFARI_REGION && (() => action(nextRegion)),
         "text": ">"
     };
     const lastRegion = regions[regions.length - 1];
     const last = {
-        "action": lastRegion !== settings.region && (() => action(lastRegion)),
+        "action": !isSafari && lastRegion !== SAFARI_REGION && lastRegion !== settings.region && (() => action(lastRegion)),
         "text": ">>"
     };
 

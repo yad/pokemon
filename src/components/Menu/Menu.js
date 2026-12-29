@@ -224,7 +224,12 @@ const Menu = ({ trainer, region, caughtNumber, maxCaught, caughtPercent, variant
             const { label, img, action, danger } = item;
             return (
               <div key={label}>
-                <ListItemButton sx={danger ? { color: "error.main" } : {}} onClick={() => {
+                <ListItemButton
+                  disabled={item.disabled}
+                  sx={item.disabled
+                    ? { opacity: 0.45, filter: "grayscale(1)" }
+                    : danger ? { color: "error.main" } : {}}
+                  onClick={() => {
                   handleDrawerClose();
                   if (item.submenu) {
                     setSubmenu(item);

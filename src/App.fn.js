@@ -281,23 +281,11 @@ export const getMenu = (routes, setters, states) => {
         return menu;
     }
 
-    // Ces écrans sont liés à une zone : ils restent visibles, mais Chen explique leur indisponibilité.
-    const regionalMenus = ["Équipes", "Pokédex+", "Badges", "Pokéradar"];
-    const safariUnavailable = () => setRoute({
-        "page": "character",
-        "character": {
-            "characterCode": "chen",
-            "characterName": "Prof. Chen"
-        },
-        "message": "Cette fonctionnalité n'est pas disponible au Parc Safari.",
-        "action": () => home(setters, routes, homeConfig)
-    });
-    return menu.map((item) => {
-        if (regionalMenus.includes(item.label)) {
-            return { ...item, action: safariUnavailable };
-        }
-        return item;
-    });
+    // Ces fonctionnalités restent visibles dans le menu, mais sont désactivées au Parc Safari.
+    const safariUnavailable = ["Équipes", "Pokédex", "Pokédex+", "Badges", "Pokéradar", "Pokamera"];
+    return menu.map((item) => safariUnavailable.includes(item.label)
+        ? { ...item, disabled: true }
+        : item);
 };
 
 export const changeRegion = (trainer, setSettings, settings, region, persist = true) => {
