@@ -77,8 +77,13 @@ const resolveLeaguePokemon = (entry, regionalPokedex) => {
 };
 
 const getRequestedVariant = (entry, pokemon, occurrence) => {
-    const explicitModifier = entry.variant?.startsWith("Méga-") ? entry.variant : null;
-    const modifier = explicitModifier || MEGA_ORDER[occurrence % MEGA_ORDER.length];
+    if (entry.variant === "base") {
+        return null;
+    }
+    if (entry.variant) {
+        return findVariant(pokemon, entry.variant) || null;
+    }
+    const modifier = MEGA_ORDER[occurrence % MEGA_ORDER.length];
     return findVariant(pokemon, modifier) ||
         (modifier === "Méga-Z" ? findVariant(pokemon, "Méga-X") : null) ||
         getDefaultVariant(pokemon);

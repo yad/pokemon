@@ -7,27 +7,33 @@
       "team": [
         {
           "id": 87,
-          "name": "Lamantine"
+          "name": "Lamantine",
+          "variant": "Méga-X"
         },
         {
           "id": 91,
-          "name": "Crustabri"
+          "name": "Crustabri",
+          "variant": "Méga-X"
         },
         {
           "id": 80,
-          "name": "Flagadoss"
+          "name": "Flagadoss",
+          "variant": "Méga-X"
         },
         {
           "id": 124,
-          "name": "Lippoutou"
+          "name": "Lippoutou",
+          "variant": "Méga-X"
         },
         {
           "id": 131,
-          "name": "Lokhlass"
+          "name": "Lokhlass",
+          "variant": "Méga-X"
         },
         {
           "id": 131,
-          "name": "Lokhlass"
+          "name": "Lokhlass",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -38,27 +44,33 @@
       "team": [
         {
           "id": 95,
-          "name": "Onix"
+          "name": "Onix",
+          "variant": "base"
         },
         {
           "id": 107,
-          "name": "Tygnon"
+          "name": "Tygnon",
+          "variant": "Méga-X"
         },
         {
           "id": 106,
-          "name": "Kicklee"
+          "name": "Kicklee",
+          "variant": "Méga-X"
         },
         {
           "id": 95,
-          "name": "Onix"
+          "name": "Onix",
+          "variant": "base"
         },
         {
           "id": 68,
-          "name": "Mackogneur"
+          "name": "Mackogneur",
+          "variant": "Méga-X"
         },
         {
           "id": 68,
-          "name": "Mackogneur"
+          "name": "Mackogneur",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -69,27 +81,33 @@
       "team": [
         {
           "id": 94,
-          "name": "Ectoplasma"
+          "name": "Ectoplasma",
+          "variant": "Méga-X"
         },
         {
           "id": 42,
-          "name": "Nosferalto"
+          "name": "Nosferalto",
+          "variant": "base"
         },
         {
           "id": 93,
-          "name": "Spectrum"
+          "name": "Spectrum",
+          "variant": "Méga-Y"
         },
         {
           "id": 24,
-          "name": "Arbok"
+          "name": "Arbok",
+          "variant": "Méga-X"
         },
         {
           "id": 94,
-          "name": "Ectoplasma"
+          "name": "Ectoplasma",
+          "variant": "Méga-X"
         },
         {
           "id": 94,
-          "name": "Ectoplasma"
+          "name": "Ectoplasma",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -100,27 +118,33 @@
       "team": [
         {
           "id": 130,
-          "name": "Léviator"
+          "name": "Léviator",
+          "variant": "Méga-X"
         },
         {
           "id": 148,
-          "name": "Draco"
+          "name": "Draco",
+          "variant": "Méga-X"
         },
         {
           "id": 148,
-          "name": "Draco"
+          "name": "Draco",
+          "variant": "Méga-Y"
         },
         {
           "id": 142,
-          "name": "Ptéra"
+          "name": "Ptéra",
+          "variant": "Méga-X"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-Z"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -131,27 +155,33 @@
       "team": [
         {
           "id": 18,
-          "name": "Roucarnage"
+          "name": "Roucarnage",
+          "variant": "Méga-X"
         },
         {
           "id": 103,
-          "name": "Noadkoko"
+          "name": "Noadkoko",
+          "variant": "Méga-X"
         },
         {
           "id": 59,
-          "name": "Arcanin"
+          "name": "Arcanin",
+          "variant": "Méga-X"
         },
         {
           "id": 130,
-          "name": "Léviator"
+          "name": "Léviator",
+          "variant": "Méga-X"
         },
         {
           "id": 112,
-          "name": "Rhinoféros"
+          "name": "Rhinoféros",
+          "variant": "base"
         },
         {
           "id": 65,
-          "name": "Alakazam"
+          "name": "Alakazam",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -164,27 +194,33 @@
       "team": [
         {
           "id": 178,
-          "name": "Xatu"
+          "name": "Xatu",
+          "variant": "Méga-X"
         },
         {
           "id": 103,
-          "name": "Noadkoko"
+          "name": "Noadkoko",
+          "variant": "Méga-X"
         },
         {
           "id": 80,
-          "name": "Flagadoss"
+          "name": "Flagadoss",
+          "variant": "Méga-X"
         },
         {
           "id": 124,
-          "name": "Lippoutou"
+          "name": "Lippoutou",
+          "variant": "Méga-X"
         },
         {
           "id": 178,
-          "name": "Xatu"
+          "name": "Xatu",
+          "variant": "Méga-Y"
         },
         {
           "id": 178,
-          "name": "Xatu"
+          "name": "Xatu",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -195,27 +231,33 @@
       "team": [
         {
           "id": 168,
-          "name": "Migalos"
+          "name": "Migalos",
+          "variant": "Méga-X"
         },
         {
           "id": 205,
-          "name": "Foretress"
+          "name": "Foretress",
+          "variant": "Méga-X"
         },
         {
           "id": 49,
-          "name": "Aéromite"
+          "name": "Aéromite",
+          "variant": "Méga-X"
         },
         {
           "id": 169,
-          "name": "Nostenfer"
+          "name": "Nostenfer",
+          "variant": "Méga-X"
         },
         {
           "id": 89,
-          "name": "Grotadmorv"
+          "name": "Grotadmorv",
+          "variant": "Méga-X"
         },
         {
           "id": 89,
-          "name": "Grotadmorv"
+          "name": "Grotadmorv",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -226,27 +268,33 @@
       "team": [
         {
           "id": 237,
-          "name": "Kapoera"
+          "name": "Kapoera",
+          "variant": "base"
         },
         {
           "id": 107,
-          "name": "Tygnon"
+          "name": "Tygnon",
+          "variant": "Méga-X"
         },
         {
           "id": 106,
-          "name": "Kicklee"
+          "name": "Kicklee",
+          "variant": "Méga-X"
         },
         {
           "id": 95,
-          "name": "Onix"
+          "name": "Onix",
+          "variant": "Méga-X"
         },
         {
           "id": 68,
-          "name": "Mackogneur"
+          "name": "Mackogneur",
+          "variant": "Méga-X"
         },
         {
           "id": 68,
-          "name": "Mackogneur"
+          "name": "Mackogneur",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -257,27 +305,33 @@
       "team": [
         {
           "id": 197,
-          "name": "Noctali"
+          "name": "Noctali",
+          "variant": "Méga-X"
         },
         {
           "id": 45,
-          "name": "Rafflesia"
+          "name": "Rafflesia",
+          "variant": "Méga-X"
         },
         {
           "id": 198,
-          "name": "Cornèbre"
+          "name": "Cornèbre",
+          "variant": "base"
         },
         {
           "id": 94,
-          "name": "Ectoplasma"
+          "name": "Ectoplasma",
+          "variant": "Méga-X"
         },
         {
           "id": 229,
-          "name": "Démolosse"
+          "name": "Démolosse",
+          "variant": "Méga-X"
         },
         {
           "id": 229,
-          "name": "Démolosse"
+          "name": "Démolosse",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -288,27 +342,33 @@
       "team": [
         {
           "id": 130,
-          "name": "Léviator"
+          "name": "Léviator",
+          "variant": "Méga-X"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-X"
         },
         {
           "id": 230,
-          "name": "Hyporoi"
+          "name": "Hyporoi",
+          "variant": "Méga-X"
         },
         {
           "id": 142,
-          "name": "Ptéra"
+          "name": "Ptéra",
+          "variant": "Méga-X"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-Y"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-Z"
         }
       ]
     }
@@ -321,27 +381,33 @@
       "team": [
         {
           "id": 262,
-          "name": "Grahyèna"
+          "name": "Grahyèna",
+          "variant": "Méga-X"
         },
         {
           "id": 275,
-          "name": "Tengalice"
+          "name": "Tengalice",
+          "variant": "Méga-X"
         },
         {
           "id": 332,
-          "name": "Cacturne"
+          "name": "Cacturne",
+          "variant": "Méga-X"
         },
         {
           "id": 319,
-          "name": "Sharpedo"
+          "name": "Sharpedo",
+          "variant": "Méga-X"
         },
         {
           "id": 359,
-          "name": "Absol"
+          "name": "Absol",
+          "variant": "Méga-X"
         },
         {
           "id": 359,
-          "name": "Absol"
+          "name": "Absol",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -352,27 +418,33 @@
       "team": [
         {
           "id": 356,
-          "name": "Téraclope"
+          "name": "Téraclope",
+          "variant": "Méga-X"
         },
         {
           "id": 354,
-          "name": "Branette"
+          "name": "Branette",
+          "variant": "Méga-X"
         },
         {
           "id": 302,
-          "name": "Ténéfix"
+          "name": "Ténéfix",
+          "variant": "Méga-X"
         },
         {
           "id": 354,
-          "name": "Branette"
+          "name": "Branette",
+          "variant": "Méga-Y"
         },
         {
           "id": 356,
-          "name": "Téraclope"
+          "name": "Téraclope",
+          "variant": "Méga-Y"
         },
         {
           "id": 356,
-          "name": "Téraclope"
+          "name": "Téraclope",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -383,27 +455,33 @@
       "team": [
         {
           "id": 362,
-          "name": "Oniglali"
+          "name": "Oniglali",
+          "variant": "Méga-X"
         },
         {
           "id": 364,
-          "name": "Phogleur"
+          "name": "Phogleur",
+          "variant": "Méga-X"
         },
         {
           "id": 364,
-          "name": "Phogleur"
+          "name": "Phogleur",
+          "variant": "Méga-Y"
         },
         {
           "id": 362,
-          "name": "Oniglali"
+          "name": "Oniglali",
+          "variant": "Méga-Y"
         },
         {
           "id": 365,
-          "name": "Kaimorse"
+          "name": "Kaimorse",
+          "variant": "Méga-X"
         },
         {
           "id": 365,
-          "name": "Kaimorse"
+          "name": "Kaimorse",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -414,27 +492,33 @@
       "team": [
         {
           "id": 334,
-          "name": "Altaria"
+          "name": "Altaria",
+          "variant": "Méga-X"
         },
         {
           "id": 330,
-          "name": "Libégon"
+          "name": "Libégon",
+          "variant": "Méga-X"
         },
         {
           "id": 230,
-          "name": "Hyporoi"
+          "name": "Hyporoi",
+          "variant": "Méga-X"
         },
         {
           "id": 330,
-          "name": "Libégon"
+          "name": "Libégon",
+          "variant": "Méga-Y"
         },
         {
           "id": 373,
-          "name": "Drattak"
+          "name": "Drattak",
+          "variant": "Méga-X"
         },
         {
           "id": 373,
-          "name": "Drattak"
+          "name": "Drattak",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -445,27 +529,33 @@
       "team": [
         {
           "id": 227,
-          "name": "Airmure"
+          "name": "Airmure",
+          "variant": "Méga-X"
         },
         {
           "id": 344,
-          "name": "Kaorine"
+          "name": "Kaorine",
+          "variant": "Méga-X"
         },
         {
           "id": 306,
-          "name": "Galeking"
+          "name": "Galeking",
+          "variant": "Méga-X"
         },
         {
           "id": 346,
-          "name": "Vacilys"
+          "name": "Vacilys",
+          "variant": "Méga-X"
         },
         {
           "id": 348,
-          "name": "Armaldo"
+          "name": "Armaldo",
+          "variant": "Méga-X"
         },
         {
           "id": 376,
-          "name": "Métalosse"
+          "name": "Métalosse",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -478,27 +568,33 @@
       "team": [
         {
           "id": 469,
-          "name": "Yanmega"
+          "name": "Yanmega",
+          "variant": "Méga-X"
         },
         {
           "id": 212,
-          "name": "Cizayox"
+          "name": "Cizayox",
+          "variant": "Méga-X"
         },
         {
           "id": 416,
-          "name": "Apireine"
+          "name": "Apireine",
+          "variant": "Méga-X"
         },
         {
           "id": 214,
-          "name": "Scarhino"
+          "name": "Scarhino",
+          "variant": "Méga-X"
         },
         {
           "id": 452,
-          "name": "Drascore"
+          "name": "Drascore",
+          "variant": "Méga-X"
         },
         {
           "id": 452,
-          "name": "Drascore"
+          "name": "Drascore",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -509,27 +605,33 @@
       "team": [
         {
           "id": 340,
-          "name": "Barbicha"
+          "name": "Barbicha",
+          "variant": "Méga-X"
         },
         {
           "id": 472,
-          "name": "Scorvol"
+          "name": "Scorvol",
+          "variant": "Méga-X"
         },
         {
           "id": 450,
-          "name": "Hippodocus"
+          "name": "Hippodocus",
+          "variant": "Méga-X"
         },
         {
           "id": 473,
-          "name": "Mammochon"
+          "name": "Mammochon",
+          "variant": "Méga-X"
         },
         {
           "id": 464,
-          "name": "Rhinastoc"
+          "name": "Rhinastoc",
+          "variant": "Méga-X"
         },
         {
           "id": 464,
-          "name": "Rhinastoc"
+          "name": "Rhinastoc",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -540,27 +642,33 @@
       "team": [
         {
           "id": 229,
-          "name": "Démolosse"
+          "name": "Démolosse",
+          "variant": "Méga-X"
         },
         {
           "id": 136,
-          "name": "Pyroli"
+          "name": "Pyroli",
+          "variant": "Méga-X"
         },
         {
           "id": 78,
-          "name": "Galopa"
+          "name": "Galopa",
+          "variant": "Méga-X"
         },
         {
           "id": 392,
-          "name": "Simiabraz"
+          "name": "Simiabraz",
+          "variant": "Méga-X"
         },
         {
           "id": 467,
-          "name": "Maganon"
+          "name": "Maganon",
+          "variant": "Méga-X"
         },
         {
           "id": 467,
-          "name": "Maganon"
+          "name": "Maganon",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -571,27 +679,33 @@
       "team": [
         {
           "id": 122,
-          "name": "M. Mime"
+          "name": "M. Mime",
+          "variant": "Méga-X"
         },
         {
           "id": 196,
-          "name": "Mentali"
+          "name": "Mentali",
+          "variant": "Méga-X"
         },
         {
           "id": 437,
-          "name": "Archéodong"
+          "name": "Archéodong",
+          "variant": "Méga-X"
         },
         {
           "id": 65,
-          "name": "Alakazam"
+          "name": "Alakazam",
+          "variant": "Méga-X"
         },
         {
           "id": 475,
-          "name": "Gallame"
+          "name": "Gallame",
+          "variant": "Méga-X"
         },
         {
           "id": 475,
-          "name": "Gallame"
+          "name": "Gallame",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -602,27 +716,33 @@
       "team": [
         {
           "id": 442,
-          "name": "Spiritomb"
+          "name": "Spiritomb",
+          "variant": "Méga-X"
         },
         {
           "id": 407,
-          "name": "Roserade"
+          "name": "Roserade",
+          "variant": "Méga-X"
         },
         {
           "id": 468,
-          "name": "Togekiss"
+          "name": "Togekiss",
+          "variant": "Méga-X"
         },
         {
           "id": 448,
-          "name": "Lucario"
+          "name": "Lucario",
+          "variant": "Méga-X"
         },
         {
           "id": 350,
-          "name": "Milobellus"
+          "name": "Milobellus",
+          "variant": "Méga-X"
         },
         {
           "id": 445,
-          "name": "Carchacrok"
+          "name": "Carchacrok",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -635,27 +755,33 @@
       "team": [
         {
           "id": 563,
-          "name": "Tutankafer"
+          "name": "Tutankafer",
+          "variant": "Méga-X"
         },
         {
           "id": 426,
-          "name": "Grodrive"
+          "name": "Grodrive",
+          "variant": "Méga-X"
         },
         {
           "id": 623,
-          "name": "Golemastoc"
+          "name": "Golemastoc",
+          "variant": "Méga-X"
         },
         {
           "id": 354,
-          "name": "Branette"
+          "name": "Branette",
+          "variant": "Méga-X"
         },
         {
           "id": 609,
-          "name": "Lugulabre"
+          "name": "Lugulabre",
+          "variant": "Méga-X"
         },
         {
           "id": 609,
-          "name": "Lugulabre"
+          "name": "Lugulabre",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -666,27 +792,33 @@
       "team": [
         {
           "id": 510,
-          "name": "Léopardus"
+          "name": "Léopardus",
+          "variant": "Méga-X"
         },
         {
           "id": 560,
-          "name": "Baggaïd"
+          "name": "Baggaïd",
+          "variant": "Méga-X"
         },
         {
           "id": 553,
-          "name": "Crocorible"
+          "name": "Crocorible",
+          "variant": "Méga-X"
         },
         {
           "id": 359,
-          "name": "Absol"
+          "name": "Absol",
+          "variant": "Méga-X"
         },
         {
           "id": 625,
-          "name": "Scalproie"
+          "name": "Scalproie",
+          "variant": "Méga-X"
         },
         {
           "id": 625,
-          "name": "Scalproie"
+          "name": "Scalproie",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -697,27 +829,33 @@
       "team": [
         {
           "id": 518,
-          "name": "Mushana"
+          "name": "Mushana",
+          "variant": "Méga-X"
         },
         {
           "id": 576,
-          "name": "Sidérella"
+          "name": "Sidérella",
+          "variant": "Méga-X"
         },
         {
           "id": 561,
-          "name": "Cryptéro"
+          "name": "Cryptéro",
+          "variant": "Méga-X"
         },
         {
           "id": 437,
-          "name": "Archéodong"
+          "name": "Archéodong",
+          "variant": "Méga-X"
         },
         {
           "id": 579,
-          "name": "Symbios"
+          "name": "Symbios",
+          "variant": "Méga-X"
         },
         {
           "id": 376,
-          "name": "Métalosse"
+          "name": "Métalosse",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -728,27 +866,33 @@
       "team": [
         {
           "id": 538,
-          "name": "Judokrak"
+          "name": "Judokrak",
+          "variant": "Méga-X"
         },
         {
           "id": 539,
-          "name": "Karaclée"
+          "name": "Karaclée",
+          "variant": "Méga-X"
         },
         {
           "id": 448,
-          "name": "Lucario"
+          "name": "Lucario",
+          "variant": "Méga-X"
         },
         {
           "id": 620,
-          "name": "Shaofouine"
+          "name": "Shaofouine",
+          "variant": "Méga-X"
         },
         {
           "id": 534,
-          "name": "Bétochef"
+          "name": "Bétochef",
+          "variant": "Méga-X"
         },
         {
           "id": 534,
-          "name": "Bétochef"
+          "name": "Bétochef",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -759,27 +903,33 @@
       "team": [
         {
           "id": 617,
-          "name": "Limaspeed"
+          "name": "Limaspeed",
+          "variant": "Méga-X"
         },
         {
           "id": 626,
-          "name": "Frison"
+          "name": "Frison",
+          "variant": "Méga-X"
         },
         {
           "id": 534,
-          "name": "Bétochef"
+          "name": "Bétochef",
+          "variant": "Méga-X"
         },
         {
           "id": 589,
-          "name": "Lançargot"
+          "name": "Lançargot",
+          "variant": "Méga-X"
         },
         {
           "id": 628,
-          "name": "Gueriaigle"
+          "name": "Gueriaigle",
+          "variant": "Méga-X"
         },
         {
           "id": 637,
-          "name": "Pyrax"
+          "name": "Pyrax",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -792,27 +942,33 @@
       "team": [
         {
           "id": 707,
-          "name": "Trousselin"
+          "name": "Trousselin",
+          "variant": "Méga-X"
         },
         {
           "id": 476,
-          "name": "Tarinorme"
+          "name": "Tarinorme",
+          "variant": "Méga-X"
         },
         {
           "id": 681,
-          "name": "Exagide"
+          "name": "Exagide",
+          "variant": "Méga-X"
         },
         {
           "id": 212,
-          "name": "Cizayox"
+          "name": "Cizayox",
+          "variant": "Méga-X"
         },
         {
           "id": 212,
-          "name": "Cizayox"
+          "name": "Cizayox",
+          "variant": "Méga-Y"
         },
         {
           "id": 212,
-          "name": "Cizayox"
+          "name": "Cizayox",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -823,27 +979,33 @@
       "team": [
         {
           "id": 691,
-          "name": "Kravarech"
+          "name": "Kravarech",
+          "variant": "Méga-X"
         },
         {
           "id": 334,
-          "name": "Altaria"
+          "name": "Altaria",
+          "variant": "Méga-X"
         },
         {
           "id": 715,
-          "name": "Bruyverne"
+          "name": "Bruyverne",
+          "variant": "Méga-X"
         },
         {
           "id": 621,
-          "name": "Drakkarmin"
+          "name": "Drakkarmin",
+          "variant": "Méga-X"
         },
         {
           "id": 621,
-          "name": "Drakkarmin"
+          "name": "Drakkarmin",
+          "variant": "Méga-Y"
         },
         {
           "id": 621,
-          "name": "Drakkarmin"
+          "name": "Drakkarmin",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -854,27 +1016,33 @@
       "team": [
         {
           "id": 668,
-          "name": "Némélios"
+          "name": "Némélios",
+          "variant": "Méga-X"
         },
         {
           "id": 324,
-          "name": "Chartor"
+          "name": "Chartor",
+          "variant": "Méga-X"
         },
         {
           "id": 663,
-          "name": "Flambusard"
+          "name": "Flambusard",
+          "variant": "Méga-X"
         },
         {
           "id": 609,
-          "name": "Lugulabre"
+          "name": "Lugulabre",
+          "variant": "Méga-X"
         },
         {
           "id": 609,
-          "name": "Lugulabre"
+          "name": "Lugulabre",
+          "variant": "Méga-Y"
         },
         {
           "id": 609,
-          "name": "Lugulabre"
+          "name": "Lugulabre",
+          "variant": "Méga-Z"
         }
       ]
     },
@@ -885,27 +1053,33 @@
       "team": [
         {
           "id": 693,
-          "name": "Gamblast"
+          "name": "Gamblast",
+          "variant": "Méga-X"
         },
         {
           "id": 130,
-          "name": "Léviator"
+          "name": "Léviator",
+          "variant": "Méga-X"
         },
         {
           "id": 689,
-          "name": "Golgopathe"
+          "name": "Golgopathe",
+          "variant": "Méga-X"
         },
         {
           "id": 121,
-          "name": "Staross"
+          "name": "Staross",
+          "variant": "Méga-X"
         },
         {
           "id": 121,
-          "name": "Staross"
+          "name": "Staross",
+          "variant": "Méga-Y"
         },
         {
           "id": 121,
-          "name": "Staross"
+          "name": "Staross",
+          "variant": "Méga-Z"
         }
       ]
     },
@@ -916,27 +1090,33 @@
       "team": [
         {
           "id": 701,
-          "name": "Brutalibré"
+          "name": "Brutalibré",
+          "variant": "Méga-X"
         },
         {
           "id": 699,
-          "name": "Dragmara"
+          "name": "Dragmara",
+          "variant": "Méga-X"
         },
         {
           "id": 697,
-          "name": "Rexillius"
+          "name": "Rexillius",
+          "variant": "Méga-X"
         },
         {
           "id": 706,
-          "name": "Muplodocus"
+          "name": "Muplodocus",
+          "variant": "Méga-X"
         },
         {
           "id": 711,
-          "name": "Banshitrouye"
+          "name": "Banshitrouye",
+          "variant": "Méga-X"
         },
         {
           "id": 282,
-          "name": "Gardevoir"
+          "name": "Gardevoir",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -949,27 +1129,33 @@
       "team": [
         {
           "id": 297,
-          "name": "Hariyama"
+          "name": "Hariyama",
+          "variant": "Méga-X"
         },
         {
           "id": 57,
-          "name": "Colossinge"
+          "name": "Colossinge",
+          "variant": "Méga-X"
         },
         {
           "id": 760,
-          "name": "Chelours"
+          "name": "Chelours",
+          "variant": "Méga-X"
         },
         {
           "id": 62,
-          "name": "Tartard"
+          "name": "Tartard",
+          "variant": "Méga-X"
         },
         {
           "id": 740,
-          "name": "Crabominable"
+          "name": "Crabominable",
+          "variant": "Méga-X"
         },
         {
           "id": 740,
-          "name": "Crabominable"
+          "name": "Crabominable",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -980,27 +1166,33 @@
       "team": [
         {
           "id": 369,
-          "name": "Relicanth"
+          "name": "Relicanth",
+          "variant": "Méga-X"
         },
         {
           "id": 703,
-          "name": "Strassie"
+          "name": "Strassie",
+          "variant": "Méga-X"
         },
         {
           "id": 76,
-          "name": "Grolem"
+          "name": "Grolem",
+          "variant": "Méga-X"
         },
         {
           "id": 476,
-          "name": "Tarinorme"
+          "name": "Tarinorme",
+          "variant": "Méga-X"
         },
         {
           "id": 745,
-          "name": "Lougaroc"
+          "name": "Lougaroc",
+          "variant": "Méga-X"
         },
         {
           "id": 745,
-          "name": "Lougaroc"
+          "name": "Lougaroc",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -1011,27 +1203,33 @@
       "team": [
         {
           "id": 302,
-          "name": "Ténéfix"
+          "name": "Ténéfix",
+          "variant": "Méga-X"
         },
         {
           "id": 426,
-          "name": "Grodrive"
+          "name": "Grodrive",
+          "variant": "Méga-X"
         },
         {
           "id": 781,
-          "name": "Sinistrail"
+          "name": "Sinistrail",
+          "variant": "Méga-X"
         },
         {
           "id": 478,
-          "name": "Momartik"
+          "name": "Momartik",
+          "variant": "Méga-X"
         },
         {
           "id": 770,
-          "name": "Trépassable"
+          "name": "Trépassable",
+          "variant": "Méga-X"
         },
         {
           "id": 770,
-          "name": "Trépassable"
+          "name": "Trépassable",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -1042,27 +1240,33 @@
       "team": [
         {
           "id": 227,
-          "name": "Airmure"
+          "name": "Airmure",
+          "variant": "Méga-X"
         },
         {
           "id": 630,
-          "name": "Vaututrice"
+          "name": "Vaututrice",
+          "variant": "Méga-X"
         },
         {
           "id": 741,
-          "name": "Plumeline"
+          "name": "Plumeline",
+          "variant": "Méga-X"
         },
         {
           "id": 733,
-          "name": "Bazoucan"
+          "name": "Bazoucan",
+          "variant": "Méga-X"
         },
         {
           "id": 169,
-          "name": "Nostenfer"
+          "name": "Nostenfer",
+          "variant": "Méga-X"
         },
         {
           "id": 169,
-          "name": "Nostenfer"
+          "name": "Nostenfer",
+          "variant": "Méga-Y"
         }
       ]
     },
@@ -1073,27 +1277,33 @@
       "team": [
         {
           "id": 745,
-          "name": "Lougaroc"
+          "name": "Lougaroc",
+          "variant": "Méga-X"
         },
         {
           "id": 143,
-          "name": "Ronflex"
+          "name": "Ronflex",
+          "variant": "Méga-X"
         },
         {
           "id": 462,
-          "name": "Magnézone"
+          "name": "Magnézone",
+          "variant": "Méga-X"
         },
         {
           "id": 724,
-          "name": "Archéduc"
+          "name": "Archéduc",
+          "variant": "Méga-X"
         },
         {
           "id": 38,
-          "name": "Feunard"
+          "name": "Feunard",
+          "variant": "Méga-X"
         },
         {
           "id": 628,
-          "name": "Gueriaigle"
+          "name": "Gueriaigle",
+          "variant": "Méga-X"
         }
       ]
     }
@@ -1106,27 +1316,33 @@
       "team": [
         {
           "id": 681,
-          "name": "Exagide"
+          "name": "Exagide",
+          "variant": "Méga-X"
         },
         {
           "id": 887,
-          "name": "Lanssorien"
+          "name": "Lanssorien",
+          "variant": "Méga-X"
         },
         {
           "id": 612,
-          "name": "Tranchodon"
+          "name": "Tranchodon",
+          "variant": "Méga-X"
         },
         {
           "id": 537,
-          "name": "Crapustule"
+          "name": "Crapustule",
+          "variant": "Méga-X"
         },
         {
           "id": 815,
-          "name": "Pyrobut"
+          "name": "Pyrobut",
+          "variant": "Méga-X"
         },
         {
           "id": 815,
-          "name": "Pyrobut"
+          "name": "Pyrobut",
+          "variant": "Méga-Y"
         }
       ]
     }
@@ -1139,27 +1355,33 @@
       "team": [
         {
           "id": 340,
-          "name": "Barbicha"
+          "name": "Barbicha",
+          "variant": "Méga-X"
         },
         {
           "id": 323,
-          "name": "Camérupt"
+          "name": "Camérupt",
+          "variant": "Méga-X"
         },
         {
           "id": 232,
-          "name": "Donphan"
+          "name": "Donphan",
+          "variant": "Méga-X"
         },
         {
           "id": 51,
-          "name": "Triopikeur"
+          "name": "Triopikeur",
+          "variant": "Méga-X"
         },
         {
           "id": 980,
-          "name": "Terraiste"
+          "name": "Terraiste",
+          "variant": "base"
         },
         {
           "id": 980,
-          "name": "Terraiste"
+          "name": "Terraiste",
+          "variant": "base"
         }
       ]
     },
@@ -1170,27 +1392,33 @@
       "team": [
         {
           "id": 879,
-          "name": "Pachyradjah"
+          "name": "Pachyradjah",
+          "variant": "Méga-X"
         },
         {
           "id": 983,
-          "name": "Scalpereur"
+          "name": "Scalpereur",
+          "variant": "base"
         },
         {
           "id": 823,
-          "name": "Corvaillus"
+          "name": "Corvaillus",
+          "variant": "Méga-X"
         },
         {
           "id": 437,
-          "name": "Archéodong"
+          "name": "Archéodong",
+          "variant": "Méga-X"
         },
         {
           "id": 462,
-          "name": "Magnézone"
+          "name": "Magnézone",
+          "variant": "Méga-X"
         },
         {
           "id": 959,
-          "name": "Forgelina"
+          "name": "Forgelina",
+          "variant": "base"
         }
       ]
     },
@@ -1201,27 +1429,33 @@
       "team": [
         {
           "id": 916,
-          "name": "Fragroin"
+          "name": "Fragroin",
+          "variant": "base"
         },
         {
           "id": 128,
-          "name": "Tauros"
+          "name": "Tauros",
+          "variant": "Méga-X"
         },
         {
           "id": 982,
-          "name": "Deusolourdo"
+          "name": "Deusolourdo",
+          "variant": "base"
         },
         {
           "id": 973,
-          "name": "Flamenroule"
+          "name": "Flamenroule",
+          "variant": "base"
         },
         {
           "id": 334,
-          "name": "Altaria"
+          "name": "Altaria",
+          "variant": "Méga-X"
         },
         {
           "id": 398,
-          "name": "Étouraptor"
+          "name": "Étouraptor",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -1232,27 +1466,33 @@
       "team": [
         {
           "id": 715,
-          "name": "Bruyverne"
+          "name": "Bruyverne",
+          "variant": "Méga-X"
         },
         {
           "id": 841,
-          "name": "Pomdrapi"
+          "name": "Pomdrapi",
+          "variant": "base"
         },
         {
           "id": 149,
-          "name": "Dracolosse"
+          "name": "Dracolosse",
+          "variant": "Méga-X"
         },
         {
           "id": 691,
-          "name": "Kravarech"
+          "name": "Kravarech",
+          "variant": "Méga-X"
         },
         {
           "id": 612,
-          "name": "Tranchodon"
+          "name": "Tranchodon",
+          "variant": "Méga-X"
         },
         {
           "id": 998,
-          "name": "Glaivodo"
+          "name": "Glaivodo",
+          "variant": "Méga-X"
         }
       ]
     },
@@ -1263,27 +1503,33 @@
       "team": [
         {
           "id": 956,
-          "name": "Cléopsytra"
+          "name": "Cléopsytra",
+          "variant": "base"
         },
         {
           "id": 673,
-          "name": "Chevroum"
+          "name": "Chevroum",
+          "variant": "Méga-X"
         },
         {
           "id": 713,
-          "name": "Séracrawl"
+          "name": "Séracrawl",
+          "variant": "Méga-X"
         },
         {
           "id": 983,
-          "name": "Scalpereur"
+          "name": "Scalpereur",
+          "variant": "base"
         },
         {
           "id": 976,
-          "name": "Délestin"
+          "name": "Délestin",
+          "variant": "base"
         },
         {
           "id": 970,
-          "name": "Floréclat"
+          "name": "Floréclat",
+          "variant": "Méga-X"
         }
       ]
     }
