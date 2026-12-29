@@ -68,9 +68,6 @@ const Backpack = ({ items, settings = {}, pokeballs = {} }) => {
       <Typography component="h1" variant="h5" sx={{ pt: 2, pb: 1, px: 2, fontWeight: 700 }}>
         Sac à dos
       </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ px: 2, pb: 1 }}>
-        Les stocks de {LOW_STOCK_THRESHOLD} Poké Balls ou moins sont signalés.
-      </Typography>
       <List sx={{ pb: 2 }}>
         {items.map(item => {
           const { type, name, quantity } = item;
