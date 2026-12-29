@@ -4,8 +4,6 @@ import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
 import MenuItem from '@mui/material/MenuItem';
 import Button from '@mui/material/Button';
-import ToggleButton from '@mui/material/ToggleButton';
-import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
 import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 import Pokemon from '../Pokemon';
@@ -15,16 +13,8 @@ import pokedexIndex from '../../core/pokedex/index.json';
 
 const DEFAULT_FILTERS = {
   search: '',
-  type: 'all',
-  status: 'all',
+  type: 'all'
 };
-
-const STATUS_OPTIONS = [
-  { value: 'all', label: 'Tous' },
-  { value: 'caught', label: 'Capturés' },
-  { value: 'view', label: 'Vus' },
-  { value: 'unk', label: 'Inconnus' },
-];
 
 const FilterSelect = ({ label, value, onChange, children, sx }) => (
   <TextField
@@ -80,22 +70,8 @@ const PokemonList = ({
               <MenuItem value="all">Tous les types</MenuItem>
               {options.types.map(type => <MenuItem key={type} value={type}>{getTypeLabel(type)}</MenuItem>)}
             </FilterSelect>
-            <ToggleButtonGroup
-              exclusive
-              size="small"
-              color="primary"
-              aria-label="Statut"
-              value={filters.status}
-              onChange={(event, value) => value && updateFilter('status', value)}
-              sx={{ width: { xs: '100%', sm: 'auto' }, '& .MuiToggleButton-root': { flex: 1, px: 1.5 } }}
-            >
-              {STATUS_OPTIONS.map(({ value, label }) => <ToggleButton key={value} value={value}>{label}</ToggleButton>)}
-            </ToggleButtonGroup>
             <Button onClick={resetFilters} sx={{ minHeight: 40 }}>Réinitialiser</Button>
           </Stack>
-          <Typography variant="body2" color="text.secondary" sx={{ py: 1 }}>
-            {visiblePokemons.length} / {displayedPokemons.length} Pokémon affichés
-          </Typography>
         </Box>
       )}
       <Grid container spacing={1} rowSpacing={0} sx={{ mt: filterable ? 0 : '8px', justifyContent: 'center' }}>

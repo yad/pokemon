@@ -6,10 +6,6 @@ const normalizeText = value => String(value ?? '').
 
 export const isVariantPokemon = pokemon => Boolean(pokemon?.modifier || pokemon?.mod || (pokemon?.img && pokemon.img.includes('-')));
 
-const getStatus = (pokemon, trainerStatsPokedex) => (
-    pokemon?.status || trainerStatsPokedex?.[pokemon?.id]?.status || 'unk'
-);
-
 // Pokédex+ : formes normales, puis variants, puis Méga, puis Gigamax.
 const getFormRank = ({ img = '' }, base) => {
     if (img === base.img) {
@@ -31,7 +27,7 @@ export const groupPokedexForms = entries => {
 };
 
 export const filterPokemons = (pokemons, filters = {}, trainerStatsPokedex = {}) => {
-    const { search = '', type = 'all', status = 'all' } = filters;
+    const { search = '', type = 'all' } = filters;
     const query = normalizeText(search);
 
     return pokemons.filter(pokemon => {
@@ -48,7 +44,7 @@ export const filterPokemons = (pokemons, filters = {}, trainerStatsPokedex = {})
         if (type !== 'all' && pokemon.type1 !== type && pokemon.type2 !== type) {
             return false;
         }
-        return status === 'all' || getStatus(pokemon, trainerStatsPokedex) === status;
+        return true;
     });
 };
 
