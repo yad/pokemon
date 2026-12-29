@@ -317,6 +317,9 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
 
   const finish = event => {
     event?.stopPropagation();
+    if (!fastSkip) {
+      return;
+    }
     finishRef.current();
   };
 
@@ -355,7 +358,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
         {messages[successStatus](pokemon.name)}
         {gainedXp > 0 && <div style={{ fontSize: "0.85em", color: "gold" }}>+{gainedXp} XP</div>}
       </div>
-      <Button
+      {fastSkip && <Button
         type="button"
         variant="outlined"
         className={classes.skipButton}
@@ -363,7 +366,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
         aria-label="Passer l’animation de capture"
       >
         Passer
-      </Button>
+      </Button>}
     </div>
   );
 }
