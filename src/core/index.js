@@ -13,7 +13,7 @@ import {getImageUrl, migrateImageIdentifiers} from './Images.mjs';
 import {capitalizeFirstLetter, getBattleSides} from './BattleDisplay.mjs';
 import {canSkipPokeball} from './Pokeball';
 import {copyText} from './Clipboard.mjs';
-import {filterAndSortPokemons, getPokedexFilterOptions, getCaptureCount, isVariantPokemon} from './PokedexFilters';
+import {filterPokemons, groupPokedexForms, getPokedexFilterOptions, isVariantPokemon} from './PokedexFilters';
 import {getPokemonDetails} from './PokemonDetails';
 import {getStatsDashboard, appendCaptureHistory, getRecentCaptures, getNextRecharge} from './Stats';
 import {getRegionMapEntries, getRegionProgress as getRegionProgressDetails} from './RegionProgress.mjs';
@@ -79,9 +79,9 @@ export {
     LEAGUE_TEAM_SIZE,
     getLeagueChallenge,
     isLeagueChallengeValid,
-    filterAndSortPokemons,
+    filterPokemons,
+    groupPokedexForms,
     getPokedexFilterOptions,
-    getCaptureCount,
     isVariantPokemon,
     getPokemonDetails,
     getStatsDashboard,

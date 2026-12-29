@@ -4,21 +4,27 @@ import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
 import MenuItem from '@mui/material/MenuItem';
 import Button from '@mui/material/Button';
+import ToggleButton from '@mui/material/ToggleButton';
+import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
 import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 import Pokemon from '../Pokemon';
-import { filterAndSortPokemons, getPokedexFilterOptions } from '../../core/PokedexFilters';
+import { filterPokemons, getPokedexFilterOptions } from '../../core/PokedexFilters';
 import { getTypeLabel } from '../../core/Types';
 import pokedexIndex from '../../core/pokedex/index.json';
 
 const DEFAULT_FILTERS = {
   search: '',
   type: 'all',
-  region: 'all',
   status: 'all',
-  variant: 'all',
-  sort: 'id',
 };
+
+const STATUS_OPTIONS = [
+  { value: 'all', label: 'Tous' },
+  { value: 'caught', label: 'Capturés' },
+  { value: 'view', label: 'Vus' },
+  { value: 'unk', label: 'Inconnus' },
+];
 
 const FilterSelect = ({ label, value, onChange, children, sx }) => (
   <TextField
@@ -40,23 +46,22 @@ const PokemonList = ({
   trainerVariants = [],
   trainerStatsPokedex = {},
   filterable = false,
-  initialFilters = {},
 }) => {
-  const [filters, setFilters] = useState({ ...DEFAULT_FILTERS, ...initialFilters });
+  const [filters, setFilters] = useState(DEFAULT_FILTERS);
   const options = useMemo(() => {
     if (filterable) {
       return getPokedexFilterOptions(displayedPokemons, pokedexIndex);
     }
-    return { regions: [], types: [] };
+    return { types: [] };
   }, [displayedPokemons, filterable]);
   const visiblePokemons = useMemo(() => (
     filterable
-      ? filterAndSortPokemons(displayedPokemons, filters, trainerStatsPokedex, trainerVariants)
+      ? filterPokemons(displayedPokemons, filters, trainerStatsPokedex)
       : displayedPokemons
-  ), [displayedPokemons, filterable, filters, trainerStatsPokedex, trainerVariants]);
+  ), [displayedPokemons, filterable, filters, trainerStatsPokedex]);
 
   const updateFilter = (key, value) => setFilters(current => ({ ...current, [key]: value }));
-  const resetFilters = () => setFilters({ ...DEFAULT_FILTERS, ...initialFilters });
+  const resetFilters = () => setFilters(DEFAULT_FILTERS);
 
   return (
     <>
@@ -75,29 +80,17 @@ const PokemonList = ({
               <MenuItem value="all">Tous les types</MenuItem>
               {options.types.map(type => <MenuItem key={type} value={type}>{getTypeLabel(type)}</MenuItem>)}
             </FilterSelect>
-            <FilterSelect label="Région" value={filters.region} onChange={value => updateFilter('region', value)}>
-              <MenuItem value="all">Toutes les régions</MenuItem>
-              {options.regions.map(region => <MenuItem key={region} value={region}>{region}</MenuItem>)}
-            </FilterSelect>
-            <FilterSelect label="Statut" value={filters.status} onChange={value => updateFilter('status', value)}>
-              <MenuItem value="all">Tous les statuts</MenuItem>
-              <MenuItem value="caught">Capturé</MenuItem>
-              <MenuItem value="view">Vu</MenuItem>
-              <MenuItem value="unk">Inconnu</MenuItem>
-            </FilterSelect>
-            <FilterSelect label="Variante" value={filters.variant} onChange={value => updateFilter('variant', value)}>
-              <MenuItem value="all">Toutes les formes</MenuItem>
-              <MenuItem value="base">Formes de base</MenuItem>
-              <MenuItem value="variants">Avec variante</MenuItem>
-              <MenuItem value="caught">Variantes capturées</MenuItem>
-              <MenuItem value="missing">Variantes à capturer</MenuItem>
-            </FilterSelect>
-            <FilterSelect label="Trier par" value={filters.sort} onChange={value => updateFilter('sort', value)}>
-              <MenuItem value="id">Numéro</MenuItem>
-              <MenuItem value="name">Nom</MenuItem>
-              <MenuItem value="captures">Captures (décroissant)</MenuItem>
-              <MenuItem value="rarity">Rareté de capture (plus rare d’abord)</MenuItem>
-            </FilterSelect>
+            <ToggleButtonGroup
+              exclusive
+              size="small"
+              color="primary"
+              aria-label="Statut"
+              value={filters.status}
+              onChange={(event, value) => value && updateFilter('status', value)}
+              sx={{ width: { xs: '100%', sm: 'auto' }, '& .MuiToggleButton-root': { flex: 1, px: 1.5 } }}
+            >
+              {STATUS_OPTIONS.map(({ value, label }) => <ToggleButton key={value} value={value}>{label}</ToggleButton>)}
+            </ToggleButtonGroup>
             <Button onClick={resetFilters} sx={{ minHeight: 40 }}>Réinitialiser</Button>
           </Stack>
           <Typography variant="body2" color="text.secondary" sx={{ py: 1 }}>

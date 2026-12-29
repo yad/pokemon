@@ -26,6 +26,7 @@ import {
   getPokedex,
   getPokedexRarity,
   getAllPokedex,
+  groupPokedexForms,
   getRegions,
   SAFARI_REGION,
   getTrainerPokedex,
@@ -101,11 +102,6 @@ const getDisplayedPokedex = (region) => {
   return region ? getPokedex(region) : [];
 };
 
-const getRegionalCollection = (trainerStatsPokedex) => getRegions().flatMap(region => {
-  const { trainerPokedex } = getTrainerPokedex(getPokedex(region), trainerStatsPokedex);
-  return trainerPokedex.map(pokemon => ({ ...pokemon, region }));
-});
-
 // Parc Safari : pas de niveau, tous les variants comptent.
 const getVariantsCount = (region, trainerPokedex, trainerVariants, unlockedRegions, level) => (region === SAFARI_REGION
   ? getTrainerVariants(trainerPokedex, trainerVariants, getRegions(), getConfig().maxGameLevel)
@@ -124,17 +120,20 @@ const getPokedexPlusCollection = (trainerPokedex, trainerVariants, regions, leve
     }
   });
 
-  return trainerPokedex.flatMap((pokemon) => [
-    pokemon,
-    ...pokemon.variants.
-      filter((variant) => !lockedUltimateEvolutions.some((mod) => variant.img.includes(mod))).
-      map((variant) => ({
-        ...pokemon,
-        ...variant,
-        status: trainerVariants.includes(variant.img) ? "caught" : "unk",
-        mod: unlockedUltimateEvolutions.some((mod) => variant.img.includes(mod)) ? "ultimates" : ""
-      }))
-  ]);
+  return groupPokedexForms(trainerPokedex.map((pokemon) => ({
+    base: pokemon,
+    forms: [
+      pokemon,
+      ...pokemon.variants.
+        filter((variant) => !lockedUltimateEvolutions.some((mod) => variant.img.includes(mod))).
+        map((variant) => ({
+          ...pokemon,
+          ...variant,
+          status: trainerVariants.includes(variant.img) ? "caught" : "unk",
+          mod: unlockedUltimateEvolutions.some((mod) => variant.img.includes(mod)) ? "ultimates" : ""
+        }))
+    ]
+  })));
 };
 
 const AppFooter = ({ footer }) => {
@@ -407,27 +406,22 @@ const App = () => {
         />);
       }
       case "pokedex": {
-        const collection = getRegionalCollection(trainerStatsPokedex);
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedex) });
         const config = { key: "img", displayMode: "pokedex" };
-        const initialRegion = settings.region === SAFARI_REGION ? 'all' : settings.region;
         return withContainer(<PokemonList
           key={`pokedex-${settings.region}`}
-          displayedPokemons={collection}
+          displayedPokemons={trainerPokedex}
           trainerVariants={trainerVariants}
           trainerStatsPokedex={trainerStatsPokedex}
           action={showPokemonDetails}
           config={config}
           filterable
-          initialFilters={{ region: initialRegion }}
         ></PokemonList>);
       }
       case "pokedexPlus": {
-        const regionalCollection = getRegionalCollection(trainerStatsPokedex);
-        const collection = getPokedexPlusCollection(regionalCollection, trainerVariants, regions, level);
+        const collection = getPokedexPlusCollection(trainerPokedex, trainerVariants, regions, level);
         const showPokemonDetails = (pokemon) => setRoute({ "page": "pokemonDetails", pokemon, "action": () => setRoute(routes.pokedexPlus) });
         const config = { key: "img", displayMode: "pokedex" };
-        const initialRegion = settings.region === SAFARI_REGION ? 'all' : settings.region;
         return withContainer(<PokemonList
           key={`pokedex-plus-${settings.region}`}
           displayedPokemons={collection}
@@ -436,7 +430,6 @@ const App = () => {
           action={showPokemonDetails}
           config={config}
           filterable
-          initialFilters={{ region: initialRegion }}
         ></PokemonList>);
       }
       case "backpack": {
