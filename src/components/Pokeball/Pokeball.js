@@ -347,7 +347,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
           <span key={i} className={classes.sparkle} style={{ "--angle": `${i * 45}deg`, animationDelay: endDelay }} />
         ))}
         <div className={classes[`pokeball-${chance}-${successStatus}`]}>
-          <img src={`img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
+          <img src={`/img/${pokeball.type}.svg`} alt="" style={{ position: "absolute", top: 0, left: 0, width: "200px", height: "200px" }} />
           <div className={classes.button}></div>
         </div>
       </div>

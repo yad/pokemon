@@ -51,7 +51,7 @@ const renderButton = (pokeball, amount, rate, action, classes) => {
       title={impossible && !unavailable ? 'Ce Pokémon est trop supérieur en niveau pour cette Poké Ball.' : null}
     >
       <img
-        src={`img/${pokeball.type}.svg`}
+        src={`/img/${pokeball.type}.svg`}
         alt=""
         aria-hidden="true"
         style={{ width: 52, height: 52, flex: '0 0 auto', filter: disabled ? 'grayscale(100%)' : '' }}

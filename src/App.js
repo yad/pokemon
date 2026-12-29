@@ -433,6 +433,9 @@ const App = () => {
         if (route.pokemon.mod === "ultimates") {
           usePokeballs = { "golden-ball": config["golden-ball"] };
           useSettings = { "golden-ball": "∞" }
+        } else if (route.pokemon.region === SAFARI_REGION) {
+          usePokeballs = { "safari-ball": { rate: 0, name: "Safari Ball" } };
+          useSettings = { "safari-ball": "∞" };
         }
         const flee = (pokemon) => {
           const savePokemon = { escaped: pokemon.id, img: pokemon.img, variants: pokemon.variants };
