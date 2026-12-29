@@ -1,80 +1,44 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import Grid from '@mui/material/Grid';
-import Stack from '@mui/material/Stack';
-import TextField from '@mui/material/TextField';
-import MenuItem from '@mui/material/MenuItem';
-import Button from '@mui/material/Button';
-import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
+import Pagination from '@mui/material/Pagination';
 import Pokemon from '../Pokemon';
-import { filterPokemons, getPokedexFilterOptions } from '../../core/PokedexFilters';
-import { getTypeLabel } from '../../core/Types';
-import pokedexIndex from '../../core/pokedex/index.json';
 
-const DEFAULT_FILTERS = {
-  search: '',
-  type: 'all'
-};
+const PAGE_SIZE = 24;
 
-const FilterSelect = ({ label, value, onChange, children, sx }) => (
-  <TextField
-    select
-    size="small"
-    label={label}
-    value={value}
-    onChange={event => onChange(event.target.value)}
-    sx={{ minWidth: { xs: '100%', sm: 150 }, flex: 1, ...sx }}
-  >
-    {children}
-  </TextField>
-);
+// Page consultée par liste : on la retrouve au retour de la fiche d'un Pokémon.
+const savedPages = new Map();
 
 const PokemonList = ({
   displayedPokemons,
   action,
   config,
   trainerVariants = [],
-  trainerStatsPokedex = {},
-  filterable = false,
+  pageKey,
 }) => {
-  const [filters, setFilters] = useState(DEFAULT_FILTERS);
-  const options = useMemo(() => {
-    if (filterable) {
-      return getPokedexFilterOptions(displayedPokemons, pokedexIndex);
-    }
-    return { types: [] };
-  }, [displayedPokemons, filterable]);
-  const visiblePokemons = useMemo(() => (
-    filterable
-      ? filterPokemons(displayedPokemons, filters, trainerStatsPokedex)
-      : displayedPokemons
-  ), [displayedPokemons, filterable, filters, trainerStatsPokedex]);
+  const [page, setPage] = useState(() => savedPages.get(pageKey) || 1);
+  const pageCount = pageKey ? Math.max(1, Math.ceil(displayedPokemons.length / PAGE_SIZE)) : 1;
+  const currentPage = Math.min(page, pageCount);
+  const visiblePokemons = pageKey
+    ? displayedPokemons.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+    : displayedPokemons;
 
-  const updateFilter = (key, value) => setFilters(current => ({ ...current, [key]: value }));
-  const resetFilters = () => setFilters(DEFAULT_FILTERS);
+  const changePage = (event, value) => {
+    savedPages.set(pageKey, value);
+    setPage(value);
+    window.scrollTo({ top: 0 });
+  };
+
+  const pagination = pageCount > 1 && (
+    <Box sx={{ display: 'flex', justifyContent: 'center', py: 1 }}>
+      <Pagination count={pageCount} page={currentPage} onChange={changePage} color="primary" siblingCount={0} />
+    </Box>
+  );
 
   return (
     <>
-      {filterable && (
-        <Box sx={{ px: 2, pt: 2 }}>
-          <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
-            <TextField
-              size="small"
-              label="Rechercher un Pokémon"
-              placeholder="Nom, numéro ou variante"
-              value={filters.search}
-              onChange={event => updateFilter('search', event.target.value)}
-              sx={{ minWidth: { xs: '100%', sm: 220 }, flex: 2 }}
-            />
-            <FilterSelect label="Type" value={filters.type} onChange={value => updateFilter('type', value)}>
-              <MenuItem value="all">Tous les types</MenuItem>
-              {options.types.map(type => <MenuItem key={type} value={type}>{getTypeLabel(type)}</MenuItem>)}
-            </FilterSelect>
-            <Button onClick={resetFilters} sx={{ minHeight: 40 }}>Réinitialiser</Button>
-          </Stack>
-        </Box>
-      )}
-      <Grid container spacing={1} rowSpacing={0} sx={{ mt: filterable ? 0 : '8px', justifyContent: 'center' }}>
+      {pagination}
+      <Grid container spacing={1} rowSpacing={0} sx={{ mt: '8px', justifyContent: 'center' }}>
         {visiblePokemons.map((pokemon) => (
           <Pokemon
             key={`${pokemon.region || ''}|${pokemon[config.key]}`}
@@ -85,11 +49,7 @@ const PokemonList = ({
           />
         ))}
       </Grid>
-      {filterable && visiblePokemons.length === 0 && (
-        <Typography color="text.secondary" align="center" sx={{ py: 4 }}>
-          Aucun Pokémon ne correspond à ces filtres.
-        </Typography>
-      )}
+      {pagination}
     </>
   );
 };

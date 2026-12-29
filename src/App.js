@@ -457,10 +457,9 @@ const App = () => {
           key={`pokedex-${settings.region}`}
           displayedPokemons={trainerPokedex}
           trainerVariants={trainerVariants}
-          trainerStatsPokedex={trainerStatsPokedex}
           action={showPokemonDetails}
           config={config}
-          filterable
+          pageKey={`pokedex|${trainer}|${settings.region}`}
         ></PokemonList>);
       }
       case "pokedexPlus": {
@@ -471,10 +470,9 @@ const App = () => {
           key={`pokedex-plus-${settings.region}`}
           displayedPokemons={collection}
           trainerVariants={trainerVariants}
-          trainerStatsPokedex={trainerStatsPokedex}
           action={showPokemonDetails}
           config={config}
-          filterable
+          pageKey={`pokedex-plus|${trainer}|${settings.region}`}
         ></PokemonList>);
       }
       case "backpack": {

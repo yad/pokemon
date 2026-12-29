@@ -29,7 +29,7 @@
     "test": "npm run test:pwa && npm run test:images && npm run test:pokedex && npm run test:save && npm run test:evolution && npm run test:clipboard && npm run test:app && npm run test:navigation && npm run test:features",
     "test:app": "node --test ./tools/_app.test.js",
     "test:navigation": "node --test ./tools/_navigation.test.js",
-    "test:features": "node --test ./tools/_pokedex-filters.test.js ./tools/_league-progress.test.js ./tools/_notifications.test.js ./tools/_type-chart.test.js ./tools/_stats.test.js ./tools/_encounter-schedule.test.js ./tools/_backpack.test.js",
+    "test:features": "node --test ./tools/_pokedex-forms.test.js ./tools/_league-progress.test.js ./tools/_notifications.test.js ./tools/_type-chart.test.js ./tools/_stats.test.js ./tools/_encounter-schedule.test.js ./tools/_backpack.test.js",
     "test:clipboard": "node --test ./tools/_clipboard.test.js",
     "test:evolution": "node --test ./tools/_evolution.test.js",
     "test:images": "node --test ./tools/_images.test.js",
