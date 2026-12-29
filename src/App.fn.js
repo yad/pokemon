@@ -219,7 +219,7 @@ export const getMenu = (routes, setters, states) => {
         { label: "Sac à dos", img: "backpack", action: () => setRoute(routes.backpack) },
         { label: "Carte", img: "maps", action: () => setRoute(routes.maps) },
         { label: "Badges", img: "rewards", action: () => setRoute(routes.rewards) },
-        { label: "Statistiques", img: "rarity", action: () => setRoute(routes.stats) },
+        // { label: "Statistiques", img: "rarity", action: () => setRoute(routes.stats) },
         {
             "label": "Pokéradar",
             "img": "pokeradar",
