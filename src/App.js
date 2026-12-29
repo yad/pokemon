@@ -53,6 +53,7 @@ import {
   changeRegion,
   launchPokeball,
   getCatchRates,
+  getEncounters,
   onScan,
   loadTrainer
 } from "./App.fn";
@@ -146,7 +147,7 @@ const AppFooter = ({ footer }) => {
 const App = () => {
   const { radarMaxDisplay } = getConfig();
   const navigate = useNavigate();
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const navigationType = useNavigationType();
   const { trainer: trainerParam, region: regionParam, page: pageParam } = useParams();
 
@@ -288,6 +289,19 @@ const App = () => {
     }
   };
 
+  const pendingEncounter = useRef(null);
+  const latest = useRef(null);
+  latest.current = { setters, states, routes };
+
+  // Déclaré avant le chargement du profil, qui réécrit l'URL sans ses paramètres.
+  useEffect(() => {
+    const query = new URLSearchParams(search);
+    const uuid = query.get('encounter');
+    if (uuid && trainerParam && regionParam) {
+      pendingEncounter.current = { uuid, name: query.get('name'), trainer: trainerParam, region: regionParam };
+    }
+  }, [search, trainerParam, regionParam]);
+
   useEffect(() => {
     if (returningToProfiles.current) {
       if (pathname === '/' || pathname === '/profiles') {
@@ -334,6 +348,37 @@ const App = () => {
       navigate(getGameUrl(trainer, targetRegion, pageParam || 'encounters'), { replace: true });
     }
   }, [pathname, trainerParam, trainer, regionParam, pageParam, settings.region, trainerStatsPokedex, trainerVariants, navigate]);
+
+  // Ouvre la rencontre demandée par une notification, une fois le profil et la zone chargés.
+  useEffect(() => {
+    const pending = pendingEncounter.current;
+    if (!pending || pending.trainer !== trainer || !settings.region || ['pokeball', 'evolve'].includes(route.page)) {
+      return;
+    }
+    const unlocked = regions.includes(pending.region);
+    if (unlocked && pending.region !== settings.region) {
+      return;
+    }
+    pendingEncounter.current = null;
+
+    const encounters = getEncounters(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings.region, variantsPercent, level, settings.levels);
+    const pokemon = unlocked && encounters.find(({ uuid }) => uuid === pending.uuid);
+    setDisplayedPokemons(encounters);
+    if (pokemon) {
+      const action = (target, pokeball) => launchPokeball(target, pokeball, latest.current.setters, latest.current.states, latest.current.routes);
+      setTransientRoute({ page: 'caught', pokemon, action });
+    } else {
+      const homeConfig = getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, settings);
+      setTransientRoute({
+        page: 'character',
+        message: `${pending.name || 'Ce Pokémon'} est parti !`,
+        action: () => home(latest.current.setters, latest.current.routes, homeConfig),
+      });
+    }
+    if (search) {
+      navigate(pathname, { replace: true });
+    }
+  }, [trainer, settings.region, route.page, pathname, search]);
 
   useRefresh(setters, states, routes);
 
@@ -561,7 +606,31 @@ const App = () => {
   );
 }
 
-const AppRouter = () => (
+// Le service worker demande à la fenêtre ouverte d'afficher une rencontre.
+const useNotificationNavigation = () => {
+  const navigate = useNavigate();
+  const navigateRef = useRef(navigate);
+  navigateRef.current = navigate;
+
+  useEffect(() => {
+    const worker = navigator.serviceWorker;
+    if (!worker) {
+      return () => null;
+    }
+    const onMessage = ({ data }) => {
+      if (data?.type === 'OPEN_ENCOUNTER' && data.path?.startsWith('/')) {
+        navigateRef.current(data.path);
+      }
+    };
+    worker.addEventListener('message', onMessage);
+    worker.startMessages();
+    return () => worker.removeEventListener('message', onMessage);
+  }, []);
+};
+
+const AppRouter = () => {
+  useNotificationNavigation();
+  return (
   <Routes>
     <Route path="/" element={<App />} />
     <Route path="/profiles" element={<App />} />
@@ -573,6 +642,7 @@ const AppRouter = () => (
     <Route path="/:trainer/:page" element={<App />} />
     <Route path="*" element={<Navigate to="/" replace />} />
   </Routes>
-);
+  );
+};
 
 export default AppRouter;

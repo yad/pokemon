@@ -140,7 +140,7 @@ const Settings = ({ trainer, trainers = [] }) => {
             setMessage('Fréquence de notification mise à jour.');
           }
         }}
-        helperText="Les vérifications sont regroupées pour éviter de notifier chaque rencontre individuellement."
+        helperText="Chaque Pokémon disponible a sa propre notification. Les vérifications ont lieu uniquement quand l’application est ouverte."
       >
         <MenuItem value="daily">Tous les jours</MenuItem>
         <MenuItem value="weekly">Chaque semaine</MenuItem>

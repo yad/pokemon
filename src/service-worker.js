@@ -10,8 +10,9 @@
 import { clientsClaim } from 'workbox-core';
 import { precacheAndRoute, cleanupOutdatedCaches, matchPrecache } from 'workbox-precaching';
 import { registerRoute } from 'workbox-routing';
-import { getTrainerRegions, getPokedex, generateEncounters, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
-import { getSelectedNotificationProfiles, getNotificationInterval, normalizeNotificationSettings } from "./core/Notifications.mjs";
+import { getConfig, getTrainerRegions, getPokedex, generateEncounters, isRegionRadarUnlocked, getLevelFromXp, getTrainerPokedex, getTrainerVariants, getImageUrl, migrateImageIdentifiers } from "./core";
+import { getSelectedNotificationProfiles, getNotificationInterval, normalizeNotificationSettings, getEncounterNotificationPath } from "./core/Notifications.mjs";
+import { getEncounterExpiry } from "./core/EncounterSchedule.mjs";
 
 clientsClaim();
 
@@ -139,7 +140,8 @@ const getNotificationKey = (trainer, region, uuid) => `${trainer}|${region}_${uu
 
 const context = {
   "baseUrl": "",
-  "storage": "{}",
+  // null tant que l'application n'a pas envoyé la sauvegarde.
+  "storage": null,
   "notificationSettings": normalizeNotificationSettings(),
 };
 
@@ -198,10 +200,6 @@ const checkEncounters = (force = false) => {
         return;
     }
 
-    const now = Date.now();
-    if (!force && now - lastCheck < getNotificationInterval(settings.frequency)) {
-        return;
-    }
     let allSaves;
     try {
         allSaves = JSON.parse(storage) || {};
@@ -221,7 +219,6 @@ const checkEncounters = (force = false) => {
         }).catch(() => null);
         return;
     }
-    lastCheck = now;
     const profileEncounters = profiles.map(trainer => ({
         trainer,
         pokemon: getUncaughtPokemon(allSaves, trainer),
@@ -244,6 +241,12 @@ const checkEncounters = (force = false) => {
         console.warn('Unable to list notifications:', error);
     });
 
+    const now = Date.now();
+    if (!force && now - lastCheck < getNotificationInterval(settings.frequency)) {
+        return;
+    }
+    lastCheck = now;
+
     profileEncounters.forEach(({ trainer, pokemon }) => {
         pokemon.forEach(({ name, modifier, img, uuid, region }) => {
             const key = getNotificationKey(trainer, region, uuid);
@@ -252,11 +255,14 @@ const checkEncounters = (force = false) => {
             }
             const label = [name, modifier].filter(Boolean).join(" ").toUpperCase();
             displayedNotifications.add(key);
+            const until = getEncounterExpiry(uuid, getConfig().maxDisplayPokemon)
+                ?.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
             Promise.resolve()
                 .then(() => self.registration.showNotification(
                     label,
                     {
-                        "body": `${trainer.toUpperCase()} ${region}`,
+                        "body": `${trainer.toUpperCase()} ${region}${until ? ` · jusqu'à ${until}` : ''}`,
+                        "data": { trainer, region, uuid, name: label },
                         "icon": `${baseUrl}/${getImageUrl(img)}`,
                         "requireInteraction": false,
                         "silent": false,
@@ -293,6 +299,24 @@ const handleNotifications = () => {
     }, getNotificationInterval(settings.frequency));
 };
 
+// Ouvre la rencontre dans la fenêtre existante, sinon dans une nouvelle.
+const openEncounter = async (path) => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const client = windows.find(({ focused }) => focused) || windows[0];
+    if (client) {
+        client.postMessage({ type: 'OPEN_ENCOUNTER', path });
+        return client.focus();
+    }
+    return self.clients.openWindow(new URL(path, self.registration.scope).href);
+};
+
+self.addEventListener('notificationclick', (event) => {
+    event.notification.close();
+    if (event.notification.data) {
+        event.waitUntil(openEncounter(getEncounterNotificationPath(event.notification.data)));
+    }
+});
+
 self.addEventListener('message', (event) => {
     if (event.data?.type === 'STORAGE_SAVE') {
         const { baseUrl, storage, notificationSettings } = event.data;
@@ -319,5 +343,3 @@ self.addEventListener('message', (event) => {
         }
     }
 });
-
-handleNotifications();

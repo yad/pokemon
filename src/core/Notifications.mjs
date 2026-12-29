@@ -49,3 +49,7 @@ export const getSelectedNotificationProfiles = (settings, allSaves = {}) => {
         allSaves?.[profile] && typeof allSaves[profile] === 'object' && !Array.isArray(allSaves[profile])
     ));
 };
+
+export const getEncounterNotificationPath = ({ trainer, region, uuid, name }) => (
+    `/${encodeURIComponent(trainer)}/${encodeURIComponent(region)}/encounters?${new URLSearchParams({ encounter: uuid, name })}`
+);

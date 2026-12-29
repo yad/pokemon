@@ -4,12 +4,14 @@ import test from 'node:test';
 import {
   DEFAULT_NOTIFICATION_SETTINGS,
   NOTIFICATION_STORAGE_KEY,
+  getEncounterNotificationPath,
   getNotificationInterval,
   getSelectedNotificationProfiles,
   loadNotificationSettings,
   normalizeNotificationSettings,
   saveNotificationSettings,
 } from '../src/core/Notifications.mjs';
+import { getEncounterExpiry } from '../src/core/EncounterSchedule.mjs';
 
 const createStorage = initial => {
   const values = new Map(Object.entries(initial || {}));
@@ -38,4 +40,15 @@ test('les fréquences et les profils sauvegardés sont respectés', () => {
   const settings = { enabled: true, profiles: ['ana', 'inconnu'], frequency: 'daily' };
   assert.deepEqual(getSelectedNotificationProfiles(settings, { ana: { pokedex: {} } }), ['ana']);
   assert.deepEqual(getSelectedNotificationProfiles({ ...settings, enabled: false }, { ana: {} }), []);
+});
+
+test('une notification mène à la rencontre dans la bonne zone', () => {
+  const path = getEncounterNotificationPath({ trainer: 'ana', region: 'Kanto', uuid: '291220261022', name: 'PIKACHU' });
+  assert.equal(path, '/ana/Kanto/encounters?encounter=291220261022&name=PIKACHU');
+});
+
+test('l’expiration se déduit de la minute d’apparition', () => {
+  assert.deepEqual(getEncounterExpiry('291220262355', 10), new Date(2026, 11, 30, 0, 5));
+  assert.deepEqual(getEncounterExpiry('10120261022', 10), new Date(2026, 0, 1, 10, 32));
+  assert.equal(getEncounterExpiry('safari-2026-12-29', 10), null);
 });

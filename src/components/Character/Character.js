@@ -77,7 +77,7 @@ const Character = ({ character, region, message, options, action }) => {
         const prof = profs[region] || profs.default;
         useCharacter = {
             characterCode: prof,
-            characterName: `Prof. ${prof}`
+            characterName: `Prof. ${prof.charAt(0).toUpperCase()}${prof.slice(1)}`
         };
     }
 
