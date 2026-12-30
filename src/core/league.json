@@ -33,7 +33,8 @@
         {
           "id": 131,
           "name": "Lokhlass",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -43,9 +44,9 @@
       "role": "Conseil 4",
       "team": [
         {
-          "id": 95,
-          "name": "Onix",
-          "variant": "base"
+          "id": 76,
+          "name": "Grolem",
+          "variant": "Méga-X"
         },
         {
           "id": 107,
@@ -58,9 +59,9 @@
           "variant": "Méga-X"
         },
         {
-          "id": 95,
-          "name": "Onix",
-          "variant": "base"
+          "id": 76,
+          "name": "Grolem",
+          "variant": "Méga-Y"
         },
         {
           "id": 68,
@@ -70,7 +71,8 @@
         {
           "id": 68,
           "name": "Mackogneur",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -85,9 +87,9 @@
           "variant": "Méga-X"
         },
         {
-          "id": 42,
-          "name": "Nosferalto",
-          "variant": "base"
+          "id": 169,
+          "name": "Nostenfer",
+          "variant": "Méga-X"
         },
         {
           "id": 93,
@@ -107,7 +109,8 @@
         {
           "id": 94,
           "name": "Ectoplasma",
-          "variant": "Méga-X"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -144,7 +147,8 @@
         {
           "id": 149,
           "name": "Dracolosse",
-          "variant": "Méga-X"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -152,6 +156,7 @@
       "name": "Blue",
       "character": "blue",
       "role": "Maître de la Ligue",
+      "teamLabel": "Florizarre",
       "team": [
         {
           "id": 18,
@@ -174,14 +179,93 @@
           "variant": "Méga-X"
         },
         {
-          "id": 112,
-          "name": "Rhinoféros",
-          "variant": "base"
+          "id": 464,
+          "name": "Rhinastoc",
+          "variant": "Méga-X"
         },
         {
-          "id": 65,
-          "name": "Alakazam",
+          "id": 3,
+          "name": "Florizarre",
+          "variant": "Gigamax X",
+          "masterpiece": true
+        }
+      ]
+    },
+    {
+      "name": "Blue",
+      "character": "blue",
+      "role": "Maître de la Ligue",
+      "teamLabel": "Dracaufeu",
+      "team": [
+        {
+          "id": 18,
+          "name": "Roucarnage",
           "variant": "Méga-X"
+        },
+        {
+          "id": 103,
+          "name": "Noadkoko",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 130,
+          "name": "Léviator",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 464,
+          "name": "Rhinastoc",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu",
+          "variant": "Gigamax X",
+          "masterpiece": true
+        }
+      ]
+    },
+    {
+      "name": "Blue",
+      "character": "blue",
+      "role": "Maître de la Ligue",
+      "teamLabel": "Tortank",
+      "team": [
+        {
+          "id": 18,
+          "name": "Roucarnage",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 103,
+          "name": "Noadkoko",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 130,
+          "name": "Léviator",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 464,
+          "name": "Rhinastoc",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 9,
+          "name": "Tortank",
+          "variant": "Gigamax X",
+          "masterpiece": true
         }
       ]
     }
@@ -220,7 +304,8 @@
         {
           "id": 178,
           "name": "Xatu",
-          "variant": "Méga-X"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -257,7 +342,8 @@
         {
           "id": 89,
           "name": "Grotadmorv",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -268,8 +354,7 @@
       "team": [
         {
           "id": 237,
-          "name": "Kapoera",
-          "variant": "base"
+          "name": "Kapoera"
         },
         {
           "id": 107,
@@ -294,7 +379,8 @@
         {
           "id": 68,
           "name": "Mackogneur",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -314,9 +400,9 @@
           "variant": "Méga-X"
         },
         {
-          "id": 198,
-          "name": "Cornèbre",
-          "variant": "base"
+          "id": 430,
+          "name": "Corboss",
+          "variant": "Méga-X"
         },
         {
           "id": 94,
@@ -331,7 +417,8 @@
         {
           "id": 229,
           "name": "Démolosse",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -368,8 +455,26 @@
         {
           "id": 149,
           "name": "Dracolosse",
-          "variant": "Méga-Z"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Silver",
+      "character": "silvere",
+      "role": "Rival",
+      "team": [
+        { "id": 212, "name": "Cizayox", "variant": "Méga-X" },
+        { "id": 229, "name": "Démolosse", "variant": "Méga-X" },
+        { "id": 205, "name": "Foretress", "variant": "Méga-X" },
+        { "id": 197, "name": "Noctali", "variant": "Méga-X" },
+        { "id": 24, "name": "Arbok", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Méganium", "starterId": 154, "starterName": "Méganium", "variant": "Gigamax" },
+        { "teamLabel": "Typhlosion", "starterId": 157, "starterName": "Typhlosion", "variant": "Gigamax" },
+        { "teamLabel": "Aligatueur", "starterId": 160, "starterName": "Aligatueur", "variant": "Gigamax" }
       ]
     }
   ],
@@ -407,7 +512,8 @@
         {
           "id": 359,
           "name": "Absol",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -444,7 +550,8 @@
         {
           "id": 356,
           "name": "Téraclope",
-          "variant": "Méga-X"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -481,7 +588,8 @@
         {
           "id": 365,
           "name": "Kaimorse",
-          "variant": "Méga-X"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -516,9 +624,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 373,
-          "name": "Drattak",
-          "variant": "Méga-Y"
+          "id": 230,
+          "name": "Hyporoi",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -553,10 +662,28 @@
           "variant": "Méga-X"
         },
         {
-          "id": 376,
-          "name": "Métalosse",
-          "variant": "Méga-X"
+          "id": 227,
+          "name": "Airmure",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Brice",
+      "character": "brice",
+      "role": "Rival",
+      "team": [
+        { "id": 253, "name": "Maskadra", "variant": "Méga-X" },
+        { "id": 264, "name": "Linéon", "variant": "Méga-X" },
+        { "id": 262, "name": "Grahyèna", "variant": "Méga-X" },
+        { "id": 310, "name": "Élecsprint", "variant": "Méga-X" },
+        { "id": 272, "name": "Blindalys", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Jungko", "starterId": 254, "starterName": "Jungko", "variant": "Méga-X" },
+        { "teamLabel": "Braségali", "starterId": 257, "starterName": "Braségali", "variant": "Méga-X" },
+        { "teamLabel": "Laggron", "starterId": 260, "starterName": "Laggron", "variant": "Méga-X" }
       ]
     }
   ],
@@ -592,9 +719,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 452,
-          "name": "Drascore",
-          "variant": "Méga-Y"
+          "id": 214,
+          "name": "Scarhino",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -631,7 +759,8 @@
         {
           "id": 464,
           "name": "Rhinastoc",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -666,9 +795,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 467,
-          "name": "Maganon",
-          "variant": "Méga-Y"
+          "id": 78,
+          "name": "Galopa",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -703,9 +833,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 475,
-          "name": "Gallame",
-          "variant": "Méga-Y"
+          "id": 65,
+          "name": "Alakazam",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -740,10 +871,28 @@
           "variant": "Méga-X"
         },
         {
-          "id": 445,
-          "name": "Carchacrok",
-          "variant": "Méga-X"
+          "id": 350,
+          "name": "Milobellus",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Barry",
+      "character": "barry",
+      "role": "Rival",
+      "team": [
+        { "id": 398, "name": "Étouraptor", "variant": "Méga-X" },
+        { "id": 452, "name": "Drascore", "variant": "Méga-X" },
+        { "id": 464, "name": "Rhinastoc", "variant": "Méga-X" },
+        { "id": 448, "name": "Lucario", "variant": "Méga-X" },
+        { "id": 430, "name": "Corboss", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Torterra", "starterId": 389, "starterName": "Torterra", "variant": "Méga-X" },
+        { "teamLabel": "Simiabraz", "starterId": 392, "starterName": "Simiabraz", "variant": "Méga-X" },
+        { "teamLabel": "Pingoléon", "starterId": 395, "starterName": "Pingoléon" }
       ]
     }
   ],
@@ -781,7 +930,8 @@
         {
           "id": 609,
           "name": "Lugulabre",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -818,7 +968,8 @@
         {
           "id": 625,
           "name": "Scalproie",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -853,9 +1004,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 376,
-          "name": "Métalosse",
-          "variant": "Méga-X"
+          "id": 579,
+          "name": "Symbios",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -892,7 +1044,8 @@
         {
           "id": 534,
           "name": "Bétochef",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -927,10 +1080,28 @@
           "variant": "Méga-X"
         },
         {
-          "id": 637,
-          "name": "Pyrax",
-          "variant": "Méga-X"
+          "id": 628,
+          "name": "Gueriaigle",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Tcheren",
+      "character": "tcheren",
+      "role": "Rival",
+      "team": [
+        { "id": 526, "name": "Gigalithe", "variant": "Méga-X" },
+        { "id": 604, "name": "Lampéroie", "variant": "Méga-X" },
+        { "id": 625, "name": "Scalproie", "variant": "Méga-X" },
+        { "id": 635, "name": "Trioxhydre", "variant": "Méga-X" },
+        { "id": 611, "name": "Inciséro", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Majaspic", "starterId": 497, "starterName": "Majaspic", "variant": "Méga-X" },
+        { "teamLabel": "Roitiflam", "starterId": 500, "starterName": "Roitiflam", "variant": "Méga-X" },
+        { "teamLabel": "Clamiral", "starterId": 503, "starterName": "Clamiral", "variant": "Méga-X" }
       ]
     }
   ],
@@ -968,7 +1139,8 @@
         {
           "id": 212,
           "name": "Cizayox",
-          "variant": "Méga-X"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1005,7 +1177,8 @@
         {
           "id": 621,
           "name": "Drakkarmin",
-          "variant": "Méga-X"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -1042,7 +1215,8 @@
         {
           "id": 609,
           "name": "Lugulabre",
-          "variant": "Méga-Z"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -1079,7 +1253,8 @@
         {
           "id": 121,
           "name": "Staross",
-          "variant": "Méga-Z"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1114,10 +1289,28 @@
           "variant": "Méga-X"
         },
         {
-          "id": 282,
-          "name": "Gardevoir",
-          "variant": "Méga-X"
+          "id": 711,
+          "name": "Banshitrouye",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Serena",
+      "character": "serena",
+      "role": "Rival",
+      "team": [
+        { "id": 282, "name": "Gardevoir", "variant": "Méga-X" },
+        { "id": 668, "name": "Némélios", "variant": "Méga-X" },
+        { "id": 697, "name": "Rexillius", "variant": "Méga-X" },
+        { "id": 681, "name": "Exagide", "variant": "Méga-X" },
+        { "id": 706, "name": "Muplodocus", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Blindépique", "starterId": 652, "starterName": "Blindépique", "variant": "Méga-X" },
+        { "teamLabel": "Goupelin", "starterId": 655, "starterName": "Goupelin", "variant": "Méga-X" },
+        { "teamLabel": "Amphinobi", "starterId": 658, "starterName": "Amphinobi", "variant": "Méga-X" }
       ]
     }
   ],
@@ -1153,9 +1346,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 740,
-          "name": "Crabominable",
-          "variant": "Méga-Y"
+          "id": 62,
+          "name": "Tartard",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1192,7 +1386,8 @@
         {
           "id": 745,
           "name": "Lougaroc",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -1229,7 +1424,8 @@
         {
           "id": 770,
           "name": "Trépassable",
-          "variant": "Méga-Y"
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -1266,7 +1462,8 @@
         {
           "id": 169,
           "name": "Nostenfer",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1301,8 +1498,61 @@
           "variant": "Méga-X"
         },
         {
-          "id": 628,
-          "name": "Gueriaigle",
+          "id": 143,
+          "name": "Ronflex",
+          "variant": "Gigamax",
+          "masterpiece": true
+        }
+      ]
+    },
+    {
+      "name": "Noa",
+      "character": "noa",
+      "role": "Rival",
+      "team": [
+        {
+          "id": 248,
+          "name": "Tyranocif",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 738,
+          "name": "Lucanon",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 430,
+          "name": "Corboss",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 743,
+          "name": "Rubombelle",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 784,
+          "name": "Ama-Ama",
+          "variant": "Méga-X"
+        }
+      ],
+      "rivalTeams": [
+        {
+          "teamLabel": "Archéduc",
+          "starterId": 724,
+          "starterName": "Archéduc",
+          "variant": "Méga-X"
+        },
+        {
+          "teamLabel": "Félinferno",
+          "starterId": 727,
+          "starterName": "Félinferno",
+          "variant": "Méga-X"
+        },
+        {
+          "teamLabel": "Oratoria",
+          "starterId": 730,
+          "starterName": "Oratoria",
           "variant": "Méga-X"
         }
       ]
@@ -1313,6 +1563,46 @@
       "name": "Tarak",
       "character": "tarak",
       "role": "Maître de la Ligue",
+      "teamLabel": "Gorythmic",
+      "team": [
+        {
+          "id": 681,
+          "name": "Exagide",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 887,
+          "name": "Lanssorien",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 537,
+          "name": "Crapustule",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 812,
+          "name": "Gorythmic",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 812,
+          "name": "Gorythmic",
+          "variant": "Gigamax",
+          "masterpiece": true
+        }
+      ]
+    },
+    {
+      "name": "Tarak",
+      "character": "tarak",
+      "role": "Maître de la Ligue",
+      "teamLabel": "Pyrobut",
       "team": [
         {
           "id": 681,
@@ -1342,7 +1632,47 @@
         {
           "id": 815,
           "name": "Pyrobut",
-          "variant": "Méga-Y"
+          "variant": "Gigamax",
+          "masterpiece": true
+        }
+      ]
+    },
+    {
+      "name": "Tarak",
+      "character": "tarak",
+      "role": "Maître de la Ligue",
+      "teamLabel": "Lézargus",
+      "team": [
+        {
+          "id": 681,
+          "name": "Exagide",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 887,
+          "name": "Lanssorien",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 612,
+          "name": "Tranchodon",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 537,
+          "name": "Crapustule",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 818,
+          "name": "Lézargus",
+          "variant": "Méga-X"
+        },
+        {
+          "id": 818,
+          "name": "Lézargus",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     }
@@ -1375,13 +1705,13 @@
         },
         {
           "id": 980,
-          "name": "Terraiste",
-          "variant": "base"
+          "name": "Terraiste"
         },
         {
-          "id": 980,
-          "name": "Terraiste",
-          "variant": "base"
+          "id": 51,
+          "name": "Triopikeur",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1397,8 +1727,7 @@
         },
         {
           "id": 983,
-          "name": "Scalpereur",
-          "variant": "base"
+          "name": "Scalpereur"
         },
         {
           "id": 823,
@@ -1416,9 +1745,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 959,
-          "name": "Forgelina",
-          "variant": "base"
+          "id": 823,
+          "name": "Corvaillus",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1429,8 +1759,7 @@
       "team": [
         {
           "id": 916,
-          "name": "Fragroin",
-          "variant": "base"
+          "name": "Fragroin"
         },
         {
           "id": 128,
@@ -1439,13 +1768,11 @@
         },
         {
           "id": 982,
-          "name": "Deusolourdo",
-          "variant": "base"
+          "name": "Deusolourdo"
         },
         {
           "id": 973,
-          "name": "Flamenroule",
-          "variant": "base"
+          "name": "Flamenroule"
         },
         {
           "id": 334,
@@ -1453,9 +1780,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 398,
-          "name": "Étouraptor",
-          "variant": "Méga-X"
+          "id": 334,
+          "name": "Altaria",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
       ]
     },
@@ -1472,7 +1800,7 @@
         {
           "id": 841,
           "name": "Pomdrapi",
-          "variant": "base"
+          "variant": "Méga-X"
         },
         {
           "id": 149,
@@ -1490,9 +1818,10 @@
           "variant": "Méga-X"
         },
         {
-          "id": 998,
-          "name": "Glaivodo",
-          "variant": "Méga-X"
+          "id": 149,
+          "name": "Dracolosse",
+          "variant": "Gigamax",
+          "masterpiece": true
         }
       ]
     },
@@ -1503,8 +1832,7 @@
       "team": [
         {
           "id": 956,
-          "name": "Cléopsytra",
-          "variant": "base"
+          "name": "Cléopsytra"
         },
         {
           "id": 673,
@@ -1518,19 +1846,35 @@
         },
         {
           "id": 983,
-          "name": "Scalpereur",
-          "variant": "base"
+          "name": "Scalpereur"
         },
         {
           "id": 976,
-          "name": "Délestin",
-          "variant": "base"
+          "name": "Délestin"
         },
         {
-          "id": 970,
-          "name": "Floréclat",
-          "variant": "Méga-X"
+          "id": 713,
+          "name": "Séracrawl",
+          "variant": "Méga-X",
+          "masterpiece": true
         }
+      ]
+    },
+    {
+      "name": "Néphie",
+      "character": "nephie",
+      "role": "Rivale",
+      "team": [
+        { "id": 248, "name": "Tyranocif", "variant": "Méga-X" },
+        { "id": 229, "name": "Démolosse", "variant": "Méga-X" },
+        { "id": 530, "name": "Minotaupe", "variant": "Méga-X" },
+        { "id": 700, "name": "Nymphali", "variant": "Méga-X" },
+        { "id": 738, "name": "Lucanon", "variant": "Méga-X" }
+      ],
+      "rivalTeams": [
+        { "teamLabel": "Miascarade", "starterId": 908, "starterName": "Miascarade" },
+        { "teamLabel": "Flâmigator", "starterId": 911, "starterName": "Flâmigator" },
+        { "teamLabel": "Palmaval", "starterId": 914, "starterName": "Palmaval" }
       ]
     }
   ]

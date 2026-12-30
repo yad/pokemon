@@ -1,12 +1,15 @@
 import leagueData from "./league.json";
 import pokedexIndex from "./pokedex/index.json";
-import { getPokedex } from "./Pokedex";
+import { getAllPokedex, getPokedex } from "./Pokedex";
 
 const LEAGUE_TEAM_SIZE = 6;
 const MEGA_ORDER = ["Méga-X", "Méga-Y", "Méga-Z"];
 const toKey = (img) => img.replace((/^img\//), "").replace(/\.(?:png|webp)$/, "");
 
 const getVariantModifier = (variant) => {
+    if (variant.modifier?.startsWith("Gigamax")) {
+        return variant.modifier;
+    }
     if (variant.modifier?.startsWith("Méga-")) {
         return variant.modifier;
     }
@@ -67,12 +70,13 @@ const getRegionalFinalForm = (pokemon, regionalPokedex) => {
 
 const resolveLeaguePokemon = (entry, regionalPokedex) => {
     const regionalPokemon = regionalPokedex.find(({ id }) => id === entry.id);
-    if (!regionalPokemon) {
+    const pokemon = regionalPokemon || getAllPokedex().find(({ id }) => id === entry.id);
+    if (!pokemon) {
         return null;
     }
     return {
         entry,
-        pokemon: getRegionalFinalForm(regionalPokemon, regionalPokedex),
+        pokemon: getRegionalFinalForm(pokemon, regionalPokedex),
     };
 };
 
@@ -89,6 +93,57 @@ const getRequestedVariant = (entry, pokemon, occurrence) => {
         getDefaultVariant(pokemon);
 };
 
+const findGigamaxVariant = (pokemon) => (
+    pokemon.variants?.find((variant) => getVariantModifier(variant)?.startsWith("Gigamax")) || null
+);
+
+const getMasterpiece = (opponent, resolvedTeam) => {
+    const firstFive = resolvedTeam.slice(0, LEAGUE_TEAM_SIZE - 1);
+    if (!firstFive.length) {
+        return null;
+    }
+
+    const declaredEntry = opponent.team.find((entry) => entry.masterpiece);
+    const declaredId = declaredEntry?.id;
+    const declaredCandidate = declaredId
+        ? firstFive.find(({ pokemon }) => pokemon.id === declaredId)
+        : null;
+
+    if (declaredCandidate && findGigamaxVariant(declaredCandidate.pokemon)) {
+        return {
+            entry: declaredEntry,
+            pokemon: declaredCandidate.pokemon,
+            variant: findGigamaxVariant(declaredCandidate.pokemon),
+        };
+    }
+
+    const gigamaxCandidates = firstFive.filter(({ pokemon }) => findGigamaxVariant(pokemon));
+    if (gigamaxCandidates.length) {
+        const candidate = gigamaxCandidates[gigamaxCandidates.length - 1];
+        return {
+            entry: declaredEntry || candidate.entry,
+            pokemon: candidate.pokemon,
+            variant: findGigamaxVariant(candidate.pokemon),
+        };
+    }
+
+    if (declaredCandidate) {
+        return {
+            entry: declaredEntry,
+            pokemon: declaredCandidate.pokemon,
+            variant: getDefaultVariant(declaredCandidate.pokemon),
+        };
+    }
+
+    const megaCandidates = firstFive.filter(({ pokemon }) => getDefaultVariant(pokemon));
+    const candidate = megaCandidates[megaCandidates.length - 1] || firstFive[firstFive.length - 1];
+    return {
+        entry: declaredEntry || candidate.entry,
+        pokemon: candidate.pokemon,
+        variant: getDefaultVariant(candidate.pokemon),
+    };
+};
+
 const challenges = new Map();
 
 const getLeagueChallenge = (region) => {
@@ -96,11 +151,35 @@ const getLeagueChallenge = (region) => {
         return challenges.get(region);
     }
 
-    const opponents = leagueData[region];
-    if (!opponents) {
+    const configuredOpponents = leagueData[region];
+    if (!configuredOpponents) {
         challenges.set(region, null);
         return null;
     }
+    const opponents = configuredOpponents.flatMap((opponent) => {
+        if (!opponent.rivalTeams) {
+            return [opponent];
+        }
+        return opponent.rivalTeams.map((rivalTeam) => {
+            const starterEntry = {
+                id: rivalTeam.starterId,
+                name: rivalTeam.starterName,
+                ...(rivalTeam.variant ? { variant: rivalTeam.variant } : {}),
+            };
+            return {
+                ...opponent,
+                teamLabel: rivalTeam.teamLabel,
+                team: [
+                    ...opponent.team.slice(0, 4),
+                    starterEntry,
+                    {
+                        ...starterEntry,
+                        masterpiece: true,
+                    },
+                ],
+            };
+        });
+    });
 
     const regionalPokedex = getPokedex(region);
     const challenge = opponents.map((opponent) => {
@@ -112,9 +191,27 @@ const getLeagueChallenge = (region) => {
             }
             return resolved;
         }).filter(Boolean);
+        const masterpiece = getMasterpiece(opponent, resolvedTeam);
+        const leagueTeam = resolvedTeam.length >= LEAGUE_TEAM_SIZE
+            ? [
+                ...resolvedTeam.slice(0, LEAGUE_TEAM_SIZE - 1),
+                {
+                    entry: {
+                        ...masterpiece?.entry,
+                        id: masterpiece?.pokemon.id,
+                        name: masterpiece?.pokemon.name,
+                        variant: masterpiece?.variant
+                            ? getVariantModifier(masterpiece.variant)
+                            : undefined,
+                        masterpiece: true,
+                    },
+                    pokemon: masterpiece?.pokemon,
+                },
+            ].filter(({ pokemon }) => Boolean(pokemon))
+            : resolvedTeam;
         const occurrences = new Map();
         const usedKeys = new Set();
-        const team = resolvedTeam.map(({ entry, pokemon }) => {
+        const team = leagueTeam.map(({ entry, pokemon }, teamIndex) => {
             const occurrence = occurrences.get(pokemon.id) || 0;
             occurrences.set(pokemon.id, occurrence + 1);
             const variant = getRequestedVariant(entry, pokemon, occurrence);
@@ -137,6 +234,7 @@ const getLeagueChallenge = (region) => {
                 baseKey: toKey(pokemon.img),
                 region: pokemon.region || region,
                 ...(variantModifier ? { variant: variantModifier } : {}),
+                ...(teamIndex === LEAGUE_TEAM_SIZE - 1 ? { masterpiece: true } : {}),
             };
         });
 

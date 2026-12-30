@@ -63,7 +63,10 @@ const OpponentCard = ({ opponent, index, valid, unlocked, result, onStart }) => 
     />
     <CardContent sx={{ flex: 1, minWidth: 0, '&:last-child': { pb: 1.5 } }}>
       <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', mb: 0.5 }}>
-        <Typography variant="h6" component="h2">{capitalizeFirstLetter(opponent.name)}</Typography>
+        <Typography variant="h6" component="h2">
+          {capitalizeFirstLetter(opponent.name)}
+          {opponent.teamLabel && ` — ${opponent.teamLabel}`}
+        </Typography>
         <Chip size="small" label={opponent.role} />
         {result && (
           <Chip
