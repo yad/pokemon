@@ -200,9 +200,9 @@ const getLeagueChallenge = (region) => {
                         ...masterpiece?.entry,
                         id: masterpiece?.pokemon.id,
                         name: masterpiece?.pokemon.name,
-                        variant: masterpiece?.variant
-                            ? getVariantModifier(masterpiece.variant)
-                            : undefined,
+                        ...(masterpiece?.variant
+                            ? { variant: getVariantModifier(masterpiece.variant) }
+                            : {}),
                         masterpiece: true,
                     },
                     pokemon: masterpiece?.pokemon,
