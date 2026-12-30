@@ -105,6 +105,44 @@ test('le footer revient aux rencontres lors du changement depuis le message sans
   assert.equal(routeUpdates.at(-1).page, 'encounters');
 });
 
+test('le footer permet de quitter le Parc Safari après avoir épuisé les rencontres', () => {
+  globalThis.localStorage = createStorage();
+  const routes = {
+    encounters: { page: 'encounters' },
+    pokedex: { page: 'pokedex' },
+    noMorePokemons: { page: 'character', id: 'noMorePokemons' },
+  };
+  let savedRegionUrl;
+  let savedSettings;
+  const setters = {
+    setSettings(settings) {
+      savedSettings = settings;
+    },
+    setRegionUrl(region, page) {
+      savedRegionUrl = { region, page };
+    },
+    setRoute() {},
+    setDisplayedPokemons() {},
+  };
+  const states = {
+    settings: { region: 'Safari', levels: {} },
+    trainer: 'test',
+    trainerAllCaught: {},
+    trainerStatsPokedex: {},
+    trainerVariants: [],
+    route: { page: 'character', id: 'noMorePokemons' },
+    regions: ['Kanto', 'Johto', 'Safari'],
+    pageParam: 'character',
+  };
+
+  const footer = appFooter.getFooter(setters, states, routes, false);
+  assert.equal(typeof footer.prev.action, 'function');
+  footer.prev.action();
+
+  assert.equal(savedSettings.region, 'Johto');
+  assert.deepEqual(savedRegionUrl, { region: 'Johto', page: 'encounters' });
+});
+
 test('les progrès régionaux sont recalculés avec les nouvelles variantes et le nouveau niveau', () => {
   const regions = core.getRegions();
   const stats = {};

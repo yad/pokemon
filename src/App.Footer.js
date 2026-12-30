@@ -45,15 +45,14 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
         }
     };
     const [firstRegion] = regions;
-    const isSafari = settings.region === SAFARI_REGION;
     const first = {
-        "action": !isSafari && firstRegion !== settings.region && (() => action(firstRegion)),
+        "action": firstRegion !== settings.region && (() => action(firstRegion)),
         "text": "<<"
     };
     const indexOfRegion = regions.indexOf(settings.region);
     const prevRegion = regions[indexOfRegion - 1];
     const prev = {
-        "action": !isSafari && prevRegion && (() => action(prevRegion)),
+        "action": prevRegion && (() => action(prevRegion)),
         "text": "<"
     };
     const currentPage = getCurrentPage(pageParam, route.page);
@@ -63,12 +62,12 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
         : regions.length - 1;
     const nextRegion = regions[indexOfRegion + 1];
     const next = {
-        "action": !isSafari && indexOfRegion < lastAllowedIndex && nextRegion && (() => action(nextRegion)),
+        "action": indexOfRegion < lastAllowedIndex && nextRegion && (() => action(nextRegion)),
         "text": ">"
     };
     const lastRegion = regions[lastAllowedIndex];
     const last = {
-        "action": !isSafari && lastRegion && lastRegion !== settings.region && (() => action(lastRegion)),
+        "action": lastRegion && lastRegion !== settings.region && (() => action(lastRegion)),
         "text": ">>"
     };
 
