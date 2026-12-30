@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { makeStyles } from '@mui/styles';
 import Button from '@mui/material/Button';
 
-import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION, canSkipPokeball } from "../../core";
+import { getColor, getConfig, getXpFormPokemonLevel, getImageUrl, SAFARI_REGION } from "../../core";
 
 const animationPokeball = (chance, successStatus) => [
   "$fall 1.25s ease-in-out 1.25s 1",
@@ -290,7 +290,7 @@ const Pokeball = ({ chance, successStatus, pokeball, pokemon, savePokemon, save,
   const color1 = getColor(pokemon.type1);
   const color2 = getColor(pokemon.type2);
   const classes = useStyles();
-  const fastSkip = canSkip ?? canSkipPokeball(pokemon);
+  const fastSkip = canSkip ?? false;
   const latestAction = useRef(action);
   const latestSavePokemon = useRef(savePokemon);
   const latestSave = useRef(save);

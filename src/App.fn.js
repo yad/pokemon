@@ -469,7 +469,7 @@ export const launchPokeball = (pokemon, pokeball, setters, states, routes) => {
     const { maxCaughtTries, infiniteBalls } = getConfig();
     const { setRoute } = setters;
     const trainerLevel = getTrainerLevelForCatch(states);
-    const canSkip = canSkipPokeball(pokemon, states.trainerStatsPokedex);
+    const canSkip = canSkipPokeball(pokemon, states.trainerStatsPokedex, states.trainerVariants);
     const captureRate = pokemon.mod === 'ultimates' ? 100 : getPokeballRate(pokeball, pokemon.level, trainerLevel);
     let successStatus = "loose";
     let chance = 3;

@@ -1,14 +1,19 @@
-const getStatus = (pokemon, trainerStatsPokedex) => (
-    pokemon.status ?? trainerStatsPokedex[pokemon.id]?.status ?? "unk"
-);
+const getStatus = (pokemon, trainerStatsPokedex, trainerVariants) => {
+    if (pokemon?.img?.includes("-")) {
+        return trainerVariants.includes(pokemon.img) ? "caught" : "unk";
+    }
 
-const canSkipPokeball = (pokemon, trainerStatsPokedex = {}) => {
-    if (getStatus(pokemon, trainerStatsPokedex) !== "caught") {
+    return trainerStatsPokedex[pokemon?.id]?.status ?? pokemon?.status ?? "unk";
+};
+
+const canSkipPokeball = (pokemon, trainerStatsPokedex = {}, trainerVariants = []) => {
+    if (getStatus(pokemon, trainerStatsPokedex, trainerVariants) !== "caught") {
         return false;
     }
 
     const { evolveInfo } = pokemon;
-    const hasUncaughtEvolution = evolveInfo?.regionChainEvolution?.some(evolution => getStatus(evolution, trainerStatsPokedex) !== "caught") || (evolveInfo?.evolvePokemon && getStatus(evolveInfo.evolvePokemon, trainerStatsPokedex) !== "caught");
+    const hasUncaughtEvolution = evolveInfo?.regionChainEvolution?.some(evolution => getStatus(evolution, trainerStatsPokedex, trainerVariants) !== "caught") ||
+        (evolveInfo?.evolvePokemon && getStatus(evolveInfo.evolvePokemon, trainerStatsPokedex, trainerVariants) !== "caught");
     return !hasUncaughtEvolution;
 };
 
