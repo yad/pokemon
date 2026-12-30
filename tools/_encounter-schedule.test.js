@@ -22,7 +22,7 @@ test('la prochaine rencontre normale est au début de la minute suivante', () =>
   assert.equal(formatEncounterDate('Kanto', now), '10:21');
   assert.equal(
     getNextEncounterMessage(),
-    'Prochaine rencontre possible dans :',
+    'Prochaine rencontre dans :',
   );
 });
 
@@ -44,5 +44,5 @@ test('le Parc Safari planifie la prochaine rencontre au prochain minuit local', 
   assert.equal(next.getHours(), 0);
   assert.equal(next.getMinutes(), 0);
   assert.equal(next.getSeconds(), 0);
-  assert.equal(getNextEncounterMessage(), 'Prochaine rencontre possible dans :');
+  assert.equal(getNextEncounterMessage(), 'Prochaine rencontre dans :');
 });

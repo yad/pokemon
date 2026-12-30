@@ -19,7 +19,7 @@ export const formatEncounterDate = (region, now = new Date()) => {
     return new Intl.DateTimeFormat('fr-FR', options).format(date);
 };
 
-export const getNextEncounterMessage = () => 'Prochaine rencontre possible dans :';
+export const getNextEncounterMessage = () => 'Prochaine rencontre dans :';
 
 // L'uuid d'une rencontre est sa minute d'apparition (jjMMaaaaHHmm, sans zéro initial).
 export const getEncounterExpiry = (uuid, lifetimeMinutes) => {
