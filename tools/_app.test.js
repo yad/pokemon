@@ -105,11 +105,16 @@ test('le footer revient aux rencontres lors du changement depuis le message sans
   assert.equal(routeUpdates.at(-1).page, 'encounters');
 });
 
-test('le footer permet de quitter le Parc Safari après avoir épuisé les rencontres', () => {
+test('le footer bloque les régions depuis les écrans désactivés du Parc Safari', () => {
   globalThis.localStorage = createStorage();
   const routes = {
     encounters: { page: 'encounters' },
     pokedex: { page: 'pokedex' },
+    pokedexPlus: { page: 'pokedexPlus' },
+    team: { page: 'team' },
+    rewards: { page: 'rewards' },
+    pokeradar: { page: 'pokeradar' },
+    pokamera: { page: 'pokamera' },
     noMorePokemons: { page: 'character', id: 'noMorePokemons' },
   };
   let savedRegionUrl;
@@ -132,7 +137,46 @@ test('le footer permet de quitter le Parc Safari après avoir épuisé les renco
     trainerVariants: [],
     route: { page: 'character', id: 'noMorePokemons' },
     regions: ['Kanto', 'Johto', 'Safari'],
-    pageParam: 'character',
+    pageParam: 'pokedex',
+  };
+
+  const footer = appFooter.getFooter(setters, states, routes, false);
+  assert.equal(footer.prev.action, false);
+  assert.equal(footer.first.action, false);
+  assert.equal(footer.next.action, false);
+  assert.equal(footer.last.action, false);
+  assert.equal(savedSettings, undefined);
+  assert.equal(savedRegionUrl, undefined);
+});
+
+test('le footer permet les régions depuis les écrans disponibles du Parc Safari', () => {
+  globalThis.localStorage = createStorage();
+  const routes = {
+    encounters: { page: 'encounters' },
+    pokedex: { page: 'pokedex' },
+    noMorePokemons: { page: 'character', id: 'noMorePokemons' },
+  };
+  let savedSettings;
+  let savedRegionUrl;
+  const setters = {
+    setSettings(settings) {
+      savedSettings = settings;
+    },
+    setRegionUrl(region, page) {
+      savedRegionUrl = { region, page };
+    },
+    setRoute() {},
+    setDisplayedPokemons() {},
+  };
+  const states = {
+    settings: { region: 'Safari', levels: {} },
+    trainer: 'test',
+    trainerAllCaught: {},
+    trainerStatsPokedex: {},
+    trainerVariants: [],
+    route: { page: 'character', id: 'noMorePokemons' },
+    regions: ['Kanto', 'Johto', 'Safari'],
+    pageParam: 'encounters',
   };
 
   const footer = appFooter.getFooter(setters, states, routes, false);

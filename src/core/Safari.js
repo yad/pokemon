@@ -1,5 +1,14 @@
 export const SAFARI_REGION = "Safari";
 
+export const SAFARI_UNAVAILABLE_FEATURES = [
+    { key: "team", label: "Équipes" },
+    { key: "pokedex", label: "Pokédex" },
+    { key: "pokedexPlus", label: "Pokédex+" },
+    { key: "rewards", label: "Badges" },
+    { key: "pokeradar", label: "Pokéradar" },
+    { key: "pokamera", label: "Pokamera" },
+];
+
 export const getSafariDailyUuid = (date = new Date()) => {
     const year = date.getFullYear();
     const monthValue = date.getMonth() + 1;

@@ -1,5 +1,5 @@
 import { changeRegion, getHomeConfig, home, showSaveError } from "./App.fn";
-import { SAFARI_REGION } from "./core";
+import { SAFARI_REGION, SAFARI_UNAVAILABLE_FEATURES } from "./core";
 import { shouldRefreshRegionEncounters } from "./AppNavigation.mjs";
 
 const getCurrentPage = (pageParam, routePage) => {
@@ -15,6 +15,13 @@ const getCurrentPage = (pageParam, routePage) => {
         return segments[2] || fallback;
     }
     return fallback;
+};
+
+const isSafariRegionNavigationDisabled = (region, currentPage, routes) => {
+    if (region !== SAFARI_REGION) {
+        return false;
+    }
+    return SAFARI_UNAVAILABLE_FEATURES.some(({key}) => routes[key]?.page === currentPage);
 };
 
 export const getFooter = (setters, states, routes, showRegionFooter = false) => {
@@ -45,29 +52,30 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
         }
     };
     const [firstRegion] = regions;
+    const currentPage = getCurrentPage(pageParam, route.page);
+    const regionNavigationDisabled = isSafariRegionNavigationDisabled(settings.region, currentPage, routes);
     const first = {
-        "action": firstRegion !== settings.region && (() => action(firstRegion)),
+        "action": !regionNavigationDisabled && firstRegion !== settings.region && (() => action(firstRegion)),
         "text": "<<"
     };
     const indexOfRegion = regions.indexOf(settings.region);
     const prevRegion = regions[indexOfRegion - 1];
     const prev = {
-        "action": prevRegion && (() => action(prevRegion)),
+        "action": !regionNavigationDisabled && prevRegion && (() => action(prevRegion)),
         "text": "<"
     };
-    const currentPage = getCurrentPage(pageParam, route.page);
     const safariIndex = regions.indexOf(SAFARI_REGION);
     const lastAllowedIndex = currentPage === routes.pokedex.page && safariIndex >= 0
         ? safariIndex - 1
         : regions.length - 1;
     const nextRegion = regions[indexOfRegion + 1];
     const next = {
-        "action": indexOfRegion < lastAllowedIndex && nextRegion && (() => action(nextRegion)),
+        "action": !regionNavigationDisabled && indexOfRegion < lastAllowedIndex && nextRegion && (() => action(nextRegion)),
         "text": ">"
     };
     const lastRegion = regions[lastAllowedIndex];
     const last = {
-        "action": lastRegion && lastRegion !== settings.region && (() => action(lastRegion)),
+        "action": !regionNavigationDisabled && lastRegion && lastRegion !== settings.region && (() => action(lastRegion)),
         "text": ">>"
     };
 

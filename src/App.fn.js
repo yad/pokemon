@@ -3,7 +3,7 @@ import {
     getSave, saveTrainerProfile, saveTrainerSettings, resetSave,
     getPokedex, getAllPokedex, hasAllPokemonType, shouldEvolve, getTrainerVariants, getTrainerPokedex,
     getTrainerRegions, getRegions, isRegionRadarUnlocked, isRegionCompleted, isNextRegionUnlocked,
-    getBadgeForTypeRegion, getBadgeMessage, hasBadgesForRegion, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION,
+    getBadgeForTypeRegion, getBadgeMessage, hasBadgesForRegion, generateSafariEncounter, getSafariDailyUuid, SAFARI_REGION, SAFARI_UNAVAILABLE_FEATURES,
     migrateImageIdentifiers, canSkipPokeball, appendCaptureHistory,
 } from "./core";
 
@@ -282,9 +282,9 @@ export const getMenu = (routes, setters, states) => {
     }
 
     // Ces fonctionnalités restent visibles dans le menu, mais sont désactivées au Parc Safari.
-    const safariUnavailable = ["Équipes", "Pokédex", "Pokédex+", "Badges", "Pokéradar", "Pokamera"];
+    const safariUnavailableLabels = new Set(SAFARI_UNAVAILABLE_FEATURES.map(({label}) => label));
     return menu.map((item) => {
-        if (!safariUnavailable.includes(item.label)) {
+        if (!safariUnavailableLabels.has(item.label)) {
             return item;
         }
         return { ...item, disabled: true };
