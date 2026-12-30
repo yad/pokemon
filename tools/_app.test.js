@@ -8,6 +8,7 @@ let server;
 let app;
 let core;
 let battle;
+let appFooter;
 
 const createStorage = () => {
   const values = new Map();
@@ -54,11 +55,54 @@ before(async () => {
   app = await server.ssrLoadModule('/src/App.fn.js');
   core = await server.ssrLoadModule('/src/core/index.js');
   battle = await server.ssrLoadModule('/src/core/Battle.js');
+  appFooter = await server.ssrLoadModule('/src/App.Footer.js');
 });
 
 after(async () => {
   await server?.close();
   delete globalThis.localStorage;
+});
+
+test('le footer revient aux rencontres lors du changement depuis le message sans Pokémon', () => {
+  globalThis.localStorage = createStorage();
+  const routes = {
+    encounters: { page: 'encounters' },
+    pokedex: { page: 'pokedex' },
+    noMorePokemons: { page: 'character', id: 'noMorePokemons' },
+  };
+  let savedSettings;
+  let savedRegionUrl;
+  const routeUpdates = [];
+  const setters = {
+    setSettings(settings) {
+      savedSettings = settings;
+    },
+    setRegionUrl(region, page) {
+      savedRegionUrl = { region, page };
+    },
+    setRoute(route) {
+      routeUpdates.push(route);
+    },
+    setDisplayedPokemons() {},
+  };
+  const states = {
+    settings: { region: 'Johto', levels: {} },
+    trainer: 'test',
+    trainerAllCaught: {},
+    trainerStatsPokedex: {},
+    trainerVariants: [],
+    route: { page: 'character', id: 'noMorePokemons' },
+    regions: ['Kanto', 'Johto'],
+    pageParam: 'character',
+  };
+
+  const footer = appFooter.getFooter(setters, states, routes, false);
+  assert.equal(typeof footer.prev.action, 'function');
+  footer.prev.action();
+
+  assert.equal(savedSettings.region, 'Kanto');
+  assert.deepEqual(savedRegionUrl, { region: 'Kanto', page: 'encounters' });
+  assert.equal(routeUpdates.at(-1).page, 'encounters');
 });
 
 test('les progrès régionaux sont recalculés avec les nouvelles variantes et le nouveau niveau', () => {

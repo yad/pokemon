@@ -1,5 +1,6 @@
 import { changeRegion, getHomeConfig, home, showSaveError } from "./App.fn";
 import { SAFARI_REGION } from "./core";
+import { shouldRefreshRegionEncounters } from "./AppNavigation.mjs";
 
 const getCurrentPage = (pageParam, routePage) => {
     const fallback = pageParam || routePage;
@@ -35,9 +36,11 @@ export const getFooter = (setters, states, routes, showRegionFooter = false) => 
             return;
         }
         // L'URL peut changer avant le prochain rendu React : lire la page au clic évite de repartir vers Aventure.
-        const currentPage = getCurrentPage(pageParam, route.page);
+        const currentPage = route.id === routes.noMorePokemons.id
+            ? routes.encounters.page
+            : getCurrentPage(pageParam, route.page);
         setRegionUrl(region, currentPage);
-        if (currentPage === routes.encounters.page || route.id === routes.noMorePokemons.id) {
+        if (shouldRefreshRegionEncounters(currentPage, route.id, routes)) {
             home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
         }
     };

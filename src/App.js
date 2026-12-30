@@ -60,7 +60,7 @@ import {
 } from "./App.fn";
 
 import { getFooter } from "./App.Footer";
-import { getRegionNavigationGuard } from "./AppNavigation.mjs";
+import { getRegionNavigationGuard, shouldRefreshRegionEncounters } from "./AppNavigation.mjs";
 import { useSaveHandler } from './App.SaveHandler';
 import { useRefresh } from "./App.Refresh";
 
@@ -288,6 +288,10 @@ const App = () => {
     if (newSettings.saveError) {
       showSaveError(setters, states, routes);
       navigate(getGameUrl(trainer, settings.region, pageParam || 'encounters'), { replace: true });
+      return;
+    }
+    if (shouldRefreshRegionEncounters(pageParam, route.id, routes)) {
+      home(setters, routes, getHomeConfig(trainerAllCaught, trainerStatsPokedex, trainerVariants, newSettings));
     }
   };
 
